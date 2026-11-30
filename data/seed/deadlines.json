@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1294,
+  "count": 1299,
   "with_deadline": 178,
   "items": [
     {
@@ -95852,6 +95852,104 @@
       "snippet": "2026年12月12日将进行全国大学外语四、六级考试。已报名参加本次考试的我校考生有资格报名参加2026年12月2日下午举行的全国大学英语四、六级预测考试（四级预测考试14:25，六级预测考试15:50）。预测考试题型仅包括对应正式考试的客观题部分，考试地点为兴庆校区外文楼A座。 一、报名条件 报名参加预测考试的考生必须为我校已报名参加12月12日全国大学英语四、六级考试的考生。 预测考试不收取任何费用，考生自愿报名参加，名额有限，先报先得。考生报名信息成功提交后不要再次提交报名信息，否则取消资格，将考位释放给候补同学。 二、报名时间和方式 报名时间为11月24日18:00到11月27日14:00。 报名采用网上报名方式： 四级报名链接为https://www.wjx.top/m/89488523.aspx# 也可以扫二维码报名 六级报名链接为https://www.wjx.top/m/89486022.aspx# 也可以扫二维码报名 三、预测考试注意事项 （一）考生参加四、六级预测考试时必须携带12月12日正式考试的准考证。"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1171/10684.htm",
+      "title": "2026年12月全国大学英语四、六级预测考试考生名单及考场安排通知",
+      "noticeDate": "2026-11-30",
+      "contentHash": "80cbc4d07d69eb364df00a4999705594bbec1b895100314bd80855f74111b0ad",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-02",
+          "raw": "2026年12月2日（星期三）下午将举行全国大学英语四、六级预测考试。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1171/10684.htm",
+          "location": {
+            "type": "body",
+            "start": 0,
+            "end": 35
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月2日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-12",
+          "raw": "（一）考生参加四、六级预测考试时必须携带12月12日正式考试的准考证及学生卡等有效证件。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1171/10684.htm",
+          "location": {
+            "type": "body",
+            "start": 112,
+            "end": 156
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月12日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-01",
+          "raw": "（请12月1日起登录正式考试报名系统自行打印正式考试准考证，不带准考证不得进入考场参加考试。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1171/10684.htm",
+          "location": {
+            "type": "body",
+            "start": 156,
+            "end": 202
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-11-30",
+          "raw": "2026年11月30日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1171/10684.htm",
+          "location": {
+            "type": "body",
+            "start": 393,
+            "end": 404
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年11月30日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 404,
+      "snippet": "2026年12月2日（星期三）下午将举行全国大学英语四、六级预测考试。本次预测考试时间四级为14:25,六级为15:50。 已报名参加预测考试的考生请查看附件中的考试时间及考场安排，并确认个人信息是否正确。 考试注意事项： （一）考生参加四、六级预测考试时必须携带12月12日正式考试的准考证及学生卡等有效证件。（请12月1日起登录正式考试报名系统自行打印正式考试准考证，不带准考证不得进入考场参加考试。） （二）本次四、六级预测考试无需使用调频收音机或耳机，采用U盘进行播放。 （三）参加四级预测考试的考生务必14:20前到达考场。参加六级预测考试的考生务必15:45前到达考场。 （四）因考位有限，已报名但在候补表中的考生，可加入候考群（QQ群：751792744），了解考位信息。候考群仅限已报名但暂时没有考位的考生加入。 咨询电话：82663962 俞老师 外国语学院 教务处 2026年11月30日"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1171/7723.htm",
       "title": "关于2023年下半年全国大学英语四、六级考试报名的通知",
       "noticeDate": "2023-09-12",
@@ -145316,6 +145414,617 @@
       ],
       "bodyLen": 2400,
       "snippet": "一、活动主题 思创聚力·青创致远 二、活动目的 为深入贯彻落实创新创业驱动发展战略，坚持立德树人根本任务，将思想政治引领全面融入青年创业实践，共青团西安交通大学委员会、马克思主义学院联合发起，西安交通大学国家大学科技园支持共建“思创力”青年创业者俱乐部。俱乐部挂靠团委学生科技创新指导中心独立运行，依托创业校友捐资设立的西安交通大学思创力发展基金，以“思政铸魂、创业赋能、价值引领、实践育人”为宗旨，汇聚在校创业青年，搭建实践交流平台，强化价值引导，培育兼具家国情怀、商业能力与社会担当的新时代青年创业者。 三、活动内容 1.遴选成员并立项扶持 面向西安交通大学全日制在校真实创业学生，遴选20个青年创业项目进入“思创力”青年创业者俱乐部；同步立项扶持20个创业项目，扶持资金总额20万元。 A类扶持项目4个：每个扶持3万元，用于研发与产品迭代、市场与渠道拓展、设备与生产条件升级、合规财税与知识产权建设等经营发展支出。 B类一般项目16个：每个扶持5000元，用于企业调研、行业交流、城市间交通、住宿、市内交通、企业参访与展会门票等专项调研支出。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4808",
+      "title": "团团帮推 | 快来参加西安交通大学·赛因杯-“实验室安全海报设计大赛”",
+      "noticeDate": "2026-11-28",
+      "contentHash": "6819ff6a5b745b39ff93a777a1bd4b041a491c349627a862587783e1ed71536a",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-06",
+          "raw": "作品征集：即日起至12月6日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4808",
+          "location": {
+            "type": "body",
+            "start": 329,
+            "end": 343
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月6日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-07",
+          "raw": "作品评选：12月7日至12月13日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4808",
+          "location": {
+            "type": "body",
+            "start": 344,
+            "end": 361
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "date_range"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月7日",
+          "endDate": "2026-12-13",
+          "superseded": false
+        },
+        {
+          "value": "2026-12-13",
+          "raw": "作品评选：12月7日至12月13日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4808",
+          "location": {
+            "type": "body",
+            "start": 344,
+            "end": 361
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "range_endpoint"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月13日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "获奖作品公示及作品展示：12月18日起",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4808",
+          "location": {
+            "type": "body",
+            "start": 362,
+            "end": 381
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-06",
+          "raw": "12月6日18:00之前，发送电子作品及报名表扫描件（见附件）至指定邮箱：hgtw@xjtu.edu.cn，邮件名称以“海报设计大赛+学院+姓名+学号或工号+联系方式”命名。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4808",
+          "location": {
+            "type": "body",
+            "start": 605,
+            "end": 692
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "18:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月6日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-06",
+          "raw": "西安交通大学全体在校师生 e 12 月 6 日 18:00 前提交",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/2a542d70-a87a-40a5-9757-a865346bd405.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "873c50e08165a097f853e82f915667cf29f5d3d9ade6b3859d6a900e79b8e759",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 105,
+            "end": 138
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": "18:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 6 日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-06",
+          "raw": "作品征集 : ”即日起至 12 月 6 日 APES: 海报设计大赛 + 学院 + 姓名 i",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/2a542d70-a87a-40a5-9757-a865346bd405.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "873c50e08165a097f853e82f915667cf29f5d3d9ade6b3859d6a900e79b8e759",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 190,
+            "end": 236
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 6 日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-07",
+          "raw": "e 作品评选 :12 月 7 日至 12 月 13 日 + 学号或工号 + 联系方式 = 参赛通知及附件",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/2a542d70-a87a-40a5-9757-a865346bd405.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "873c50e08165a097f853e82f915667cf29f5d3d9ade6b3859d6a900e79b8e759",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 237,
+            "end": 289
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "date_range",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 7 日",
+          "endDate": "2026-12-13",
+          "superseded": false
+        },
+        {
+          "value": "2026-12-13",
+          "raw": "e 作品评选 :12 月 7 日至 12 月 13 日 + 学号或工号 + 联系方式 = 参赛通知及附件",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/2a542d70-a87a-40a5-9757-a865346bd405.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "873c50e08165a097f853e82f915667cf29f5d3d9ade6b3859d6a900e79b8e759",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 237,
+            "end": 289
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "range_endpoint",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 13 日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "e 公示展示 : 12 月 18 日起",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/2a542d70-a87a-40a5-9757-a865346bd405.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "873c50e08165a097f853e82f915667cf29f5d3d9ade6b3859d6a900e79b8e759",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 290,
+            "end": 309
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 18 日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 999,
+      "snippet": "活动详情 为进一步加强全校师生的实验室安全意识，营造良好的实验室安全文化氛围，结合学校第八届“西安交通大学实验室安全月”工作安排，学校计划开展赛因杯-“实验室安全海报设计大赛”，现将有关事项通知如下。 1.参赛对象 面向西安交通大学全体在校师生 2.作品要求 1、内容要求 参赛作品原创，内容应与实验室安全内容相关，旨在增强实验室安全意识，营造良好文化氛围。 2、作品要求 综合运用Microsoft Office和Photoshop等软件制作并可打印的电脑作品。 3、格式要求 大小统一尺寸为60cm*80cm的竖版海报，统一设置为300dpi的分辨率，保存为JPG格式；使用PS软件制作者还需提交psd源文件一份。单幅作品不超过10MB。 3.时间安排 作品征集：即日起至12月6日 作品评选：12月7日至12月13日 获奖作品公示及作品展示：12月18日起 4。赛制说明 采取线上投票与线下专家评审相结合的方式进行评比。根据作品主题、专业规范性、创意程度、展示效果和海报质量等方面对作品进行综合评分。 5。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4809",
+      "title": "团团帮推 | 快来参加西安交通大学“化”守安全，“工”筑防线·势也锐杯-“实验室安全我来拍” 短视频创作大赛",
+      "noticeDate": "2026-11-28",
+      "contentHash": "ab44ebaef937a795f6c87b9917ef5638c5b8adb3b6de68f106053044fcf7395b",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-06",
+          "raw": "作品征集：即日起至12月6日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4809",
+          "location": {
+            "type": "body",
+            "start": 301,
+            "end": 315
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月6日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-07",
+          "raw": "作品评选：12月7日至12月13日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4809",
+          "location": {
+            "type": "body",
+            "start": 316,
+            "end": 333
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "date_range"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月7日",
+          "endDate": "2026-12-13",
+          "superseded": false
+        },
+        {
+          "value": "2026-12-13",
+          "raw": "作品评选：12月7日至12月13日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4809",
+          "location": {
+            "type": "body",
+            "start": 316,
+            "end": 333
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "range_endpoint"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月13日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "获奖作品公示及作品展示：12月18日起",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4809",
+          "location": {
+            "type": "body",
+            "start": 334,
+            "end": 353
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-06",
+          "raw": "12月6日18:00之前，发送作品、报名表和承诺书扫描件（见附件）至指定邮箱：hgtw@xjtu.edu.cn，邮件名称为“视频大赛+单位+姓名+学号或工号+联系方式”，作品发送后请确保邮件发送成功，如5个工作日后未收到回复，请与我们联系。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4809",
+          "location": {
+            "type": "body",
+            "start": 593,
+            "end": 713
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "18:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月6日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-06",
+          "raw": "+ 作品征集 : 即日起至 12 月 6 日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/1d6d0284-cf31-48f5-b6b1-3f84896a10bf.jpg",
+          "location": {
+            "type": "resource",
+            "resourceId": "3b70c26c3814b0163083c8f3cdafabe1e467f502c1001d1821f307116283a10b",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 92,
+            "end": 114
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 6 日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-07",
+          "raw": "+ 作品评选 : 12 月 7 日至 12 月 13 日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/1d6d0284-cf31-48f5-b6b1-3f84896a10bf.jpg",
+          "location": {
+            "type": "resource",
+            "resourceId": "3b70c26c3814b0163083c8f3cdafabe1e467f502c1001d1821f307116283a10b",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 115,
+            "end": 143
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "date_range",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 7 日",
+          "endDate": "2026-12-13",
+          "superseded": false
+        },
+        {
+          "value": "2026-12-13",
+          "raw": "+ 作品评选 : 12 月 7 日至 12 月 13 日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/1d6d0284-cf31-48f5-b6b1-3f84896a10bf.jpg",
+          "location": {
+            "type": "resource",
+            "resourceId": "3b70c26c3814b0163083c8f3cdafabe1e467f502c1001d1821f307116283a10b",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 115,
+            "end": 143
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "range_endpoint",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 13 日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "x * 获奖公示及展示 : 12 月 18 日起",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/1d6d0284-cf31-48f5-b6b1-3f84896a10bf.jpg",
+          "location": {
+            "type": "resource",
+            "resourceId": "3b70c26c3814b0163083c8f3cdafabe1e467f502c1001d1821f307116283a10b",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 144,
+            "end": 168
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 18 日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-06",
+          "raw": "12 月 6 日 18:00 前 ， 作品及报名表扫描件",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/1d6d0284-cf31-48f5-b6b1-3f84896a10bf.jpg",
+          "location": {
+            "type": "resource",
+            "resourceId": "3b70c26c3814b0163083c8f3cdafabe1e467f502c1001d1821f307116283a10b",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 264,
+            "end": 292
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "18:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 6 日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 952,
+      "snippet": "活动详情 为进一步加强全校师生的实验室安全意识，营造良好的实验室安全文化氛围，结合学校第八届“西安交通大学实验室安全月”工作安排，学校计划开展“化”守安全，“工”筑防线·势也锐杯-“实验室安全我来拍”短视频创作大赛，现将有关事项通知如下。 1.参赛对象 面向西安交通大学全体在校师生 2.作品要求 1.内容要求 内容应与实验室安全内容相关，原创，内容为实验室安全知识介绍、安全隐患展示、安全事故模拟、安全事故急救等多方面，可采用多种形式，主题明确，立意深刻。 2.格式要求 视频以不低于720P像素的MP4、MPEG、AVI、MOV等常见格式横屏录制，尺寸为16:9，时长为2-5分钟。 3.时间安排 作品征集：即日起至12月6日 作品评选：12月7日至12月13日 获奖作品公示及作品展示：12月18日起 4.赛制说明 采取线上投票与线下专家评审相结合的方式进行评比。根据作品主题、专业规范性、创意程度、展示效果和视频质量等方面对作品进行综合评分。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4810",
+      "title": "金色梧桐节 | 金风梧桐 共赴雅集 | “梧桐雅集”文艺汇演节目单正式揭晓",
+      "noticeDate": "2026-11-28",
+      "contentHash": "8868df41da58b1c757d8802c86e389a6e9bdc0f9ffa4e226a91088da0bb8cbcd",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-11-28",
+          "raw": "11月28日12:30-14:00",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4810",
+          "location": {
+            "type": "body",
+            "start": 106,
+            "end": 123
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "12:30",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "11月28日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 152,
+      "snippet": "梧桐鎏金，雅集溢彩。 校园邂逅缤纷舞台，热爱碰撞多元艺术。 以青春为名，以热爱为序。 第八届“梧桐雅集”文艺汇演蓄势待发， 诚邀共赴视听盛宴！ 节目预热 【演出地点】 西安交通大学兴庆校区腾飞塔前 【演出时间】 11月28日12:30-14:00 梧桐鎏金，雅集溢彩。 第八届“梧桐雅集”文艺汇演等你来～"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
+      "title": "第四十一届“最佳团日”研究生团支部“最佳人气奖”评选",
+      "noticeDate": "2026-11-28",
+      "contentHash": "f4e00279611e9a0b59399ccba424cb6d80657e824961444ab43b67dad748c625",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": null,
+          "raw": "15篇报道登上10余个平台，浏览量超13.8万次，以青春之我书写为中国式现代化挺膺担当的青春答卷。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
+          "location": {
+            "type": "body",
+            "start": 7332,
+            "end": 7381
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "invalid_date"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "13.8",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-01",
+          "raw": "截止时间：12月1日(周二) 12:00",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
+          "location": {
+            "type": "body",
+            "start": 8083,
+            "end": 8103
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "12:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月1日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 8120,
+      "snippet": "百卅薪火相传，青春挺膺担当。自西安交通大学第四十一届\"最佳团日\"评选活动启动以来，2026级研究生各团支部积极响应、主动作为，立足时代脉搏与学校发展大局，紧扣\"赓续百卅西迁薪火，青春建功挺膺新程\"主题，结合学科优势与科研实践，凝心聚智、守正创新，精心筹备并开展了一系列有深度、有温度、有活力的主题团日活动，以实干实绩诠释西迁初心，彰显了交大研究生青年投身强国建设的使命意识与奋进姿态。 现将入围最佳人气奖评选的30个研究生团支部活动风采集中展示如下，快来为你心仪的团支部投出宝贵一票吧！ ★ 01 ★ 数学与统计学院 硕6095班团支部 数统学院硕6095班团支部以\"学思践悟承薪火，青春力行担使命\"为旗帜，开展一系列的团日活动，贯通理论学习、精神传承、文化浸润与实践锻炼。 支部组织原著研读、读书分享和网上团课，筑牢思想根基；观看西迁影像、走进高等工程教育博物馆研学，感悟先辈报国初心；重温长征故事、传唱红色经典，砥砺使命担当；体验非遗文化，增强文化自信，投身科研实践与志愿服务，锤炼本领。"
     },
     {
       "url": "https://tuanwei.xjtu.edu.cn/passage?id=51",

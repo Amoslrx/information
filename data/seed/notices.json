@@ -180,13 +180,13 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2431,
+  "count": 2436,
   "matched_count": 535,
-  "competition_related_count": 889,
+  "competition_related_count": 891,
   "by_site": {
-    "教务处": 533,
+    "教务处": 534,
+    "校团委": 1049,
     "实践教学中心": 402,
-    "校团委": 1045,
     "电气学院": 227,
     "能动学院": 69,
     "RoboMaster官网": 26,
@@ -201,9 +201,9 @@
     "西交ACM校队（VJudge）": 1
   },
   "by_site_competition": {
+    "校团委": 208,
     "教务处": 179,
     "实践教学中心": 332,
-    "校团委": 206,
     "电气学院": 22,
     "RoboMaster官网": 10,
     "ROBOCON官网": 9,
@@ -217,6 +217,61 @@
     "西交ACM校队（VJudge）": 1
   },
   "items": [
+    {
+      "date": "2026-11-30",
+      "title": "2026年12月全国大学英语四、六级预测考试考生名单及考场安排通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1171/10684.htm",
+      "source": "jwc_ksap",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-11-28",
+      "title": "金色梧桐节 | 金风梧桐 共赴雅集 | “梧桐雅集”文艺汇演节目单正式揭晓",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4810",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-11-28",
+      "title": "第四十一届“最佳团日”研究生团支部“最佳人气奖”评选",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-11-28",
+      "title": "团团帮推 | 快来参加西安交通大学“化”守安全，“工”筑防线·势也锐杯-“实验室安全我来拍” 短视频创作大赛",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4809",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": true
+    },
+    {
+      "date": "2026-11-28",
+      "title": "团团帮推 | 快来参加西安交通大学·赛因杯-“实验室安全海报设计大赛”",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4808",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": true
+    },
     {
       "date": "2026-11-25",
       "title": "关于西安交通大学2026年本科教学秘书素质能力大赛审评结果的公示",

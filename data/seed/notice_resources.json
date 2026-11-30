@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 114,
+  "count": 124,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -29762,6 +29762,6513 @@
         "mime": "image/png",
         "format": "image",
         "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261125/d6b949ed-68aa-436d-a7cd-bd7e8a494734.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "873c50e08165a097f853e82f915667cf29f5d3d9ade6b3859d6a900e79b8e759",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261129/2a542d70-a87a-40a5-9757-a865346bd405.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4808",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "f6315a0baef3b846d42736d881a38d27f66bd992949c46d198c67bd849c6de2e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-11-30T08:33:54.530552+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "了 3 了学 | @erzasacse |G) | OO RNR\n= 第八届西安交通大学实验室安全月 =\nAL BRE LFRA\nYW Ae”\nriz ®&, ® ®\n验室安全海报设计大赛\n将\ncD chan\n西安交通大学全体在校师生 e 12 月 6 日 18:00 前提交\n电子作品 、 报名表和承诺书扫描件\n时间安排 © 投稿邮箱 : hgtw@xjtu.edu.cn\n。 作品征集 : ”即日起至 12 月 6 日 APES: 海报设计大赛 + 学院 + 姓名 i\ne 作品评选 :12 月 7 日至 12 月 13 日 + 学号或工号 + 联系方式 = 参赛通知及附件\ne 公示展示 : 12 月 18 日起\nY ”奖项设置\n= 赛制 j —\nSisal\n。 线上投票 + 线下专家评审\n© 综合考量主题 .专业规范性 、 创意程度 、 eke. ji | it page\n展示效果和海报质量 Im 打印机\n(4 作品要求 REL ET\n。 原创作品 ， 围绕实验室安全主题 GRY 漫步者 a\n© 坚版 60cmx80cm | 300dpi | JPG “Gu FitBudsTurbo 到 ca |\n@ 单幅不超过 10MB; PS 作品另附 PSD 源文件蓝牙耳机\naw. > pp: R.\n主办 : 实验室管理处 | A: 化学工程与技术学院",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/248f725f74e2a723e1277ea6db135e3c157578788999f110c907d82d75fc5ce8/image.jpg",
+          "textHash": "4558c8bfe983fad2e74a4cbc155c904f2becc5a83257b0e62b609f7019a44b9a",
+          "previewUrl": "media/2bf901954f7043bb1bf4072c65779953eac1bd71db428e94a1c702f07cf61303.jpg"
+        },
+        {
+          "id": "image-qr-0",
+          "page": null,
+          "text": "https://xjtu-safety-poster.surge.sh/",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/248f725f74e2a723e1277ea6db135e3c157578788999f110c907d82d75fc5ce8/image.jpg",
+          "textHash": "ee974430969986d68cfbb75646a1159ef87d22ef60d9056f39eea2733e65e968",
+          "previewUrl": "media/2bf901954f7043bb1bf4072c65779953eac1bd71db428e94a1c702f07cf61303.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/248f725f74e2a723e1277ea6db135e3c157578788999f110c907d82d75fc5ce8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "success",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "了 3 了 学 | @erzasacse |G) | OO RNR",
+                "words": [
+                  {
+                    "text": "了",
+                    "confidence": 0.55759514,
+                    "bbox": [
+                      110,
+                      29,
+                      21,
+                      45
+                    ]
+                  },
+                  {
+                    "text": "3",
+                    "confidence": 0.20736418,
+                    "bbox": [
+                      132,
+                      24,
+                      40,
+                      51
+                    ]
+                  },
+                  {
+                    "text": "了",
+                    "confidence": 0.30812501999999997,
+                    "bbox": [
+                      167,
+                      22,
+                      110,
+                      52
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.28985071,
+                    "bbox": [
+                      242,
+                      1,
+                      43,
+                      84
+                    ]
+                  },
+                  {
+                    "text": "|",
+                    "confidence": 0.9254246500000001,
+                    "bbox": [
+                      300,
+                      25,
+                      2,
+                      45
+                    ]
+                  },
+                  {
+                    "text": "@erzasacse",
+                    "confidence": 0.04921894,
+                    "bbox": [
+                      326,
+                      23,
+                      289,
+                      50
+                    ]
+                  },
+                  {
+                    "text": "|G)",
+                    "confidence": 0.70296486,
+                    "bbox": [
+                      638,
+                      1,
+                      91,
+                      84
+                    ]
+                  },
+                  {
+                    "text": "|",
+                    "confidence": 0.95863152,
+                    "bbox": [
+                      751,
+                      25,
+                      2,
+                      45
+                    ]
+                  },
+                  {
+                    "text": "OO",
+                    "confidence": 0.82584259,
+                    "bbox": [
+                      792,
+                      1,
+                      56,
+                      84
+                    ]
+                  },
+                  {
+                    "text": "RNR",
+                    "confidence": 0.37089546,
+                    "bbox": [
+                      865,
+                      24,
+                      128,
+                      45
+                    ]
+                  }
+                ],
+                "confidence": 0.04921894
+              },
+              {
+                "text": "= 第 八 届 西 安 交通 大 学 实验 室 安全 月 =",
+                "words": [
+                  {
+                    "text": "=",
+                    "confidence": 0.68706284,
+                    "bbox": [
+                      93,
+                      138,
+                      72,
+                      3
+                    ]
+                  },
+                  {
+                    "text": "第",
+                    "confidence": 0.9264308200000001,
+                    "bbox": [
+                      235,
+                      121,
+                      52,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "八",
+                    "confidence": 0.90889931,
+                    "bbox": [
+                      291,
+                      122,
+                      13,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "届",
+                    "confidence": 0.92798271,
+                    "bbox": [
+                      319,
+                      122,
+                      20,
+                      33
+                    ]
+                  },
+                  {
+                    "text": "西",
+                    "confidence": 0.86165619,
+                    "bbox": [
+                      359,
+                      121,
+                      40,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "安",
+                    "confidence": 0.9320938099999999,
+                    "bbox": [
+                      399,
+                      117,
+                      32,
+                      64
+                    ]
+                  },
+                  {
+                    "text": "交通",
+                    "confidence": 0.9611417400000001,
+                    "bbox": [
+                      431,
+                      122,
+                      56,
+                      33
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.96950203,
+                    "bbox": [
+                      503,
+                      121,
+                      21,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.96932602,
+                    "bbox": [
+                      539,
+                      122,
+                      22,
+                      33
+                    ]
+                  },
+                  {
+                    "text": "实验",
+                    "confidence": 0.93208344,
+                    "bbox": [
+                      579,
+                      121,
+                      76,
+                      56
+                    ]
+                  },
+                  {
+                    "text": "室",
+                    "confidence": 0.92851974,
+                    "bbox": [
+                      655,
+                      117,
+                      36,
+                      64
+                    ]
+                  },
+                  {
+                    "text": "安全",
+                    "confidence": 0.96349274,
+                    "bbox": [
+                      691,
+                      121,
+                      55,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.96753059,
+                    "bbox": [
+                      755,
+                      122,
+                      24,
+                      33
+                    ]
+                  },
+                  {
+                    "text": "=",
+                    "confidence": 0.5518994899999999,
+                    "bbox": [
+                      851,
+                      138,
+                      74,
+                      3
+                    ]
+                  }
+                ],
+                "confidence": 0.5518994899999999
+              },
+              {
+                "text": "AL BRE LFRA",
+                "words": [
+                  {
+                    "text": "AL",
+                    "confidence": 0.47852333,
+                    "bbox": [
+                      229,
+                      175,
+                      75,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "BRE",
+                    "confidence": 0.47852333,
+                    "bbox": [
+                      315,
+                      169,
+                      178,
+                      59
+                    ]
+                  },
+                  {
+                    "text": "LFRA",
+                    "confidence": 0.6402273599999999,
+                    "bbox": [
+                      540,
+                      169,
+                      248,
+                      59
+                    ]
+                  }
+                ],
+                "confidence": 0.47852333
+              },
+              {
+                "text": "YW Ae”",
+                "words": [
+                  {
+                    "text": "YW",
+                    "confidence": 0.41492634,
+                    "bbox": [
+                      276,
+                      265,
+                      48,
+                      46
+                    ]
+                  },
+                  {
+                    "text": "Ae”",
+                    "confidence": 0.0,
+                    "bbox": [
+                      553,
+                      259,
+                      96,
+                      49
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "riz ®&, ® ®",
+                "words": [
+                  {
+                    "text": "riz",
+                    "confidence": 0.58135551,
+                    "bbox": [
+                      322,
+                      324,
+                      81,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "®&,",
+                    "confidence": 0.39474289,
+                    "bbox": [
+                      491,
+                      325,
+                      29,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "®",
+                    "confidence": 0.50692139,
+                    "bbox": [
+                      658,
+                      330,
+                      22,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "®",
+                    "confidence": 0.40713959000000005,
+                    "bbox": [
+                      739,
+                      330,
+                      22,
+                      22
+                    ]
+                  }
+                ],
+                "confidence": 0.39474289
+              },
+              {
+                "text": "验 室 安全 海报 设计 大 赛",
+                "words": [
+                  {
+                    "text": "验",
+                    "confidence": 0.92179718,
+                    "bbox": [
+                      146,
+                      327,
+                      91,
+                      83
+                    ]
+                  },
+                  {
+                    "text": "室",
+                    "confidence": 0.90709137,
+                    "bbox": [
+                      268,
+                      327,
+                      51,
+                      81
+                    ]
+                  },
+                  {
+                    "text": "安全",
+                    "confidence": 0.96919853,
+                    "bbox": [
+                      350,
+                      327,
+                      138,
+                      83
+                    ]
+                  },
+                  {
+                    "text": "海报",
+                    "confidence": 0.9183724999999999,
+                    "bbox": [
+                      513,
+                      328,
+                      171,
+                      82
+                    ]
+                  },
+                  {
+                    "text": "设计",
+                    "confidence": 0.9649228700000001,
+                    "bbox": [
+                      692,
+                      329,
+                      119,
+                      81
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.93211166,
+                    "bbox": [
+                      841,
+                      328,
+                      52,
+                      82
+                    ]
+                  },
+                  {
+                    "text": "赛",
+                    "confidence": 0.92154678,
+                    "bbox": [
+                      922,
+                      327,
+                      58,
+                      84
+                    ]
+                  }
+                ],
+                "confidence": 0.90709137
+              },
+              {
+                "text": "将",
+                "words": [
+                  {
+                    "text": "将",
+                    "confidence": 0.59568214,
+                    "bbox": [
+                      56,
+                      326,
+                      89,
+                      84
+                    ]
+                  }
+                ],
+                "confidence": 0.59568214
+              },
+              {
+                "text": "cD chan",
+                "words": [
+                  {
+                    "text": "cD",
+                    "confidence": 0.42912818999999996,
+                    "bbox": [
+                      30,
+                      746,
+                      621,
+                      56
+                    ]
+                  },
+                  {
+                    "text": "chan",
+                    "confidence": 0.26092602,
+                    "bbox": [
+                      432,
+                      746,
+                      219,
+                      56
+                    ]
+                  }
+                ],
+                "confidence": 0.26092602
+              },
+              {
+                "text": "西安 交通 大 学 全 体 在 校 师 生 e 12 月 6 日 18:00 前 提交",
+                "words": [
+                  {
+                    "text": "西安",
+                    "confidence": 0.9247217600000001,
+                    "bbox": [
+                      60,
+                      796,
+                      56,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "交通",
+                    "confidence": 0.9525154100000001,
+                    "bbox": [
+                      115,
+                      800,
+                      37,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.96491249,
+                    "bbox": [
+                      163,
+                      800,
+                      13,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.96926834,
+                    "bbox": [
+                      185,
+                      800,
+                      14,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "全",
+                    "confidence": 0.9319414500000001,
+                    "bbox": [
+                      209,
+                      800,
+                      14,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "体",
+                    "confidence": 0.91026939,
+                    "bbox": [
+                      231,
+                      800,
+                      16,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "在",
+                    "confidence": 0.92161736,
+                    "bbox": [
+                      257,
+                      800,
+                      27,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "校",
+                    "confidence": 0.92989685,
+                    "bbox": [
+                      298,
+                      800,
+                      6,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "师",
+                    "confidence": 0.93230682,
+                    "bbox": [
+                      307,
+                      801,
+                      11,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "生",
+                    "confidence": 0.9281040199999999,
+                    "bbox": [
+                      327,
+                      800,
+                      15,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "e",
+                    "confidence": 0.74586884,
+                    "bbox": [
+                      447,
+                      808,
+                      10,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "12",
+                    "confidence": 0.93057335,
+                    "bbox": [
+                      472,
+                      804,
+                      23,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.9309271200000001,
+                    "bbox": [
+                      504,
+                      803,
+                      11,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "6",
+                    "confidence": 0.9684685500000001,
+                    "bbox": [
+                      521,
+                      804,
+                      23,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "日",
+                    "confidence": 0.96121986,
+                    "bbox": [
+                      557,
+                      805,
+                      9,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "18:00",
+                    "confidence": 0.9220706900000001,
+                    "bbox": [
+                      565,
+                      802,
+                      116,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "前",
+                    "confidence": 0.92661613,
+                    "bbox": [
+                      620,
+                      796,
+                      23,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "提交",
+                    "confidence": 0.96282959,
+                    "bbox": [
+                      642,
+                      796,
+                      42,
+                      35
+                    ]
+                  }
+                ],
+                "confidence": 0.74586884
+              },
+              {
+                "text": "电子 作品 、 报 名 表 和 承诺 书 扫描 件",
+                "words": [
+                  {
+                    "text": "电子",
+                    "confidence": 0.95966484,
+                    "bbox": [
+                      473,
+                      831,
+                      38,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "作品",
+                    "confidence": 0.93222519,
+                    "bbox": [
+                      522,
+                      831,
+                      40,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.93118057,
+                    "bbox": [
+                      563,
+                      817,
+                      17,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "报",
+                    "confidence": 0.9304550899999999,
+                    "bbox": [
+                      579,
+                      830,
+                      25,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "名",
+                    "confidence": 0.9311376199999999,
+                    "bbox": [
+                      603,
+                      817,
+                      20,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "表",
+                    "confidence": 0.92712196,
+                    "bbox": [
+                      622,
+                      830,
+                      12,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "和",
+                    "confidence": 0.93138588,
+                    "bbox": [
+                      640,
+                      831,
+                      15,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "承诺",
+                    "confidence": 0.58232956,
+                    "bbox": [
+                      662,
+                      830,
+                      37,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "书",
+                    "confidence": 0.9198988300000001,
+                    "bbox": [
+                      708,
+                      830,
+                      11,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "扫描",
+                    "confidence": 0.92103989,
+                    "bbox": [
+                      726,
+                      830,
+                      36,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "件",
+                    "confidence": 0.9262131499999999,
+                    "bbox": [
+                      769,
+                      831,
+                      14,
+                      19
+                    ]
+                  }
+                ],
+                "confidence": 0.58232956
+              },
+              {
+                "text": "时 间 安 排 © 投稿 邮箱 : hgtw@xjtu.edu.cn",
+                "words": [
+                  {
+                    "text": "时",
+                    "confidence": 0.9329451799999999,
+                    "bbox": [
+                      112,
+                      865,
+                      26,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "间",
+                    "confidence": 0.8848925,
+                    "bbox": [
+                      145,
+                      866,
+                      22,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "安",
+                    "confidence": 0.92755814,
+                    "bbox": [
+                      177,
+                      865,
+                      36,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "排",
+                    "confidence": 0.9283284,
+                    "bbox": [
+                      221,
+                      866,
+                      8,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "©",
+                    "confidence": 0.8025957499999999,
+                    "bbox": [
+                      447,
+                      875,
+                      10,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "投稿",
+                    "confidence": 0.9328483599999999,
+                    "bbox": [
+                      483,
+                      864,
+                      36,
+                      29
+                    ]
+                  },
+                  {
+                    "text": "邮箱",
+                    "confidence": 0.9301168099999999,
+                    "bbox": [
+                      531,
+                      864,
+                      89,
+                      26
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.92670105,
+                    "bbox": [
+                      571,
+                      859,
+                      10,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "hgtw@xjtu.edu.cn",
+                    "confidence": 0.91523071,
+                    "bbox": [
+                      588,
+                      864,
+                      198,
+                      26
+                    ]
+                  }
+                ],
+                "confidence": 0.8025957499999999
+              },
+              {
+                "text": "。 作品 征集 : ”即日 起 至 12 月 6 日 APES: 海报 设计 大 赛 + 学 院 + 姓名 i",
+                "words": [
+                  {
+                    "text": "。",
+                    "confidence": 0.90572075,
+                    "bbox": [
+                      51,
+                      919,
+                      11,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "作品",
+                    "confidence": 0.96169296,
+                    "bbox": [
+                      79,
+                      913,
+                      48,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "征集",
+                    "confidence": 0.9319091,
+                    "bbox": [
+                      127,
+                      913,
+                      41,
+                      20
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.86944748,
+                    "bbox": [
+                      167,
+                      900,
+                      12,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "”即日",
+                    "confidence": 0.30717987,
+                    "bbox": [
+                      201,
+                      913,
+                      162,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "起",
+                    "confidence": 0.96641731,
+                    "bbox": [
+                      251,
+                      900,
+                      25,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "至",
+                    "confidence": 0.96862984,
+                    "bbox": [
+                      275,
+                      900,
+                      17,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "12",
+                    "confidence": 0.89938942,
+                    "bbox": [
+                      291,
+                      900,
+                      28,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.93196526,
+                    "bbox": [
+                      318,
+                      900,
+                      17,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "6",
+                    "confidence": 0.9691350599999999,
+                    "bbox": [
+                      334,
+                      900,
+                      17,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "日",
+                    "confidence": 0.69416756,
+                    "bbox": [
+                      350,
+                      900,
+                      17,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "APES:",
+                    "confidence": 0.32324885999999997,
+                    "bbox": [
+                      447,
+                      912,
+                      114,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "海报",
+                    "confidence": 0.95494225,
+                    "bbox": [
+                      582,
+                      912,
+                      42,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "设计",
+                    "confidence": 0.96707802,
+                    "bbox": [
+                      633,
+                      912,
+                      19,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.93275352,
+                    "bbox": [
+                      660,
+                      912,
+                      23,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "赛",
+                    "confidence": 0.91195221,
+                    "bbox": [
+                      693,
+                      916,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "+",
+                    "confidence": 0.96887405,
+                    "bbox": [
+                      700,
+                      898,
+                      15,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.93204674,
+                    "bbox": [
+                      714,
+                      912,
+                      11,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "院",
+                    "confidence": 0.93097496,
+                    "bbox": [
+                      735,
+                      912,
+                      10,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "+",
+                    "confidence": 0.96950638,
+                    "bbox": [
+                      752,
+                      916,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "姓名",
+                    "confidence": 0.96567078,
+                    "bbox": [
+                      768,
+                      912,
+                      29,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "i",
+                    "confidence": 0.69505936,
+                    "bbox": [
+                      950,
+                      910,
+                      4,
+                      4
+                    ]
+                  }
+                ],
+                "confidence": 0.30717987
+              },
+              {
+                "text": "e 作品 评选 :12 月 7 日 至 12 月 13 日 + 学 号 或 工 号 + 联系 方式 = 参赛 通知 及 附件",
+                "words": [
+                  {
+                    "text": "e",
+                    "confidence": 0.69004486,
+                    "bbox": [
+                      51,
+                      950,
+                      11,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "作品",
+                    "confidence": 0.96670059,
+                    "bbox": [
+                      80,
+                      945,
+                      38,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "评选",
+                    "confidence": 0.96829979,
+                    "bbox": [
+                      127,
+                      945,
+                      42,
+                      20
+                    ]
+                  },
+                  {
+                    "text": ":12",
+                    "confidence": 0.19842186,
+                    "bbox": [
+                      172,
+                      935,
+                      51,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.9689057200000001,
+                    "bbox": [
+                      232,
+                      946,
+                      9,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "7",
+                    "confidence": 0.9679778299999999,
+                    "bbox": [
+                      248,
+                      947,
+                      9,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "日",
+                    "confidence": 0.96542847,
+                    "bbox": [
+                      267,
+                      946,
+                      27,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "至",
+                    "confidence": 0.9695755800000001,
+                    "bbox": [
+                      294,
+                      935,
+                      15,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "12",
+                    "confidence": 0.92925713,
+                    "bbox": [
+                      308,
+                      935,
+                      27,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.9325968899999999,
+                    "bbox": [
+                      334,
+                      946,
+                      10,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "13",
+                    "confidence": 0.9304819500000001,
+                    "bbox": [
+                      353,
+                      935,
+                      19,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "日",
+                    "confidence": 0.9101560999999999,
+                    "bbox": [
+                      379,
+                      946,
+                      13,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "+",
+                    "confidence": 0.9670012699999999,
+                    "bbox": [
+                      577,
+                      943,
+                      11,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.96041359,
+                    "bbox": [
+                      596,
+                      939,
+                      25,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "号",
+                    "confidence": 0.96861031,
+                    "bbox": [
+                      632,
+                      939,
+                      10,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "或",
+                    "confidence": 0.9187612199999999,
+                    "bbox": [
+                      652,
+                      941,
+                      12,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "工",
+                    "confidence": 0.9233794399999999,
+                    "bbox": [
+                      673,
+                      939,
+                      10,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "号",
+                    "confidence": 0.93103889,
+                    "bbox": [
+                      682,
+                      935,
+                      17,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "+",
+                    "confidence": 0.93173248,
+                    "bbox": [
+                      698,
+                      943,
+                      11,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "联系",
+                    "confidence": 0.93173248,
+                    "bbox": [
+                      722,
+                      939,
+                      44,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "方式",
+                    "confidence": 0.7507112100000001,
+                    "bbox": [
+                      776,
+                      935,
+                      33,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "=",
+                    "confidence": 0.30901918,
+                    "bbox": [
+                      823,
+                      935,
+                      4,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "参赛",
+                    "confidence": 0.9395195,
+                    "bbox": [
+                      841,
+                      947,
+                      46,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "通知",
+                    "confidence": 0.96660271,
+                    "bbox": [
+                      897,
+                      935,
+                      30,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "及",
+                    "confidence": 0.96696564,
+                    "bbox": [
+                      926,
+                      948,
+                      10,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "附件",
+                    "confidence": 0.90988258,
+                    "bbox": [
+                      945,
+                      947,
+                      31,
+                      19
+                    ]
+                  }
+                ],
+                "confidence": 0.19842186
+              },
+              {
+                "text": "e 公示 展示 : 12 月 18 日 起",
+                "words": [
+                  {
+                    "text": "e",
+                    "confidence": 0.87868378,
+                    "bbox": [
+                      51,
+                      982,
+                      11,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "公示",
+                    "confidence": 0.95477745,
+                    "bbox": [
+                      80,
+                      977,
+                      38,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "展示",
+                    "confidence": 0.9305294000000001,
+                    "bbox": [
+                      127,
+                      977,
+                      34,
+                      19
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.72157288,
+                    "bbox": [
+                      167,
+                      981,
+                      3,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "12",
+                    "confidence": 0.65047745,
+                    "bbox": [
+                      201,
+                      977,
+                      117,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.9653531599999999,
+                    "bbox": [
+                      234,
+                      973,
+                      20,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "18",
+                    "confidence": 0.93230042,
+                    "bbox": [
+                      253,
+                      973,
+                      29,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "日",
+                    "confidence": 0.9151976,
+                    "bbox": [
+                      281,
+                      973,
+                      25,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "起",
+                    "confidence": 0.96820358,
+                    "bbox": [
+                      305,
+                      973,
+                      16,
+                      30
+                    ]
+                  }
+                ],
+                "confidence": 0.65047745
+              },
+              {
+                "text": "Y ”奖项 设置",
+                "words": [
+                  {
+                    "text": "Y",
+                    "confidence": 0.40593521000000005,
+                    "bbox": [
+                      459,
+                      1007,
+                      3,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "”奖项",
+                    "confidence": 0.25441551,
+                    "bbox": [
+                      493,
+                      1003,
+                      67,
+                      41
+                    ]
+                  },
+                  {
+                    "text": "设置",
+                    "confidence": 0.9666241499999999,
+                    "bbox": [
+                      572,
+                      1008,
+                      48,
+                      26
+                    ]
+                  }
+                ],
+                "confidence": 0.25441551
+              },
+              {
+                "text": "= 赛制 j —",
+                "words": [
+                  {
+                    "text": "=",
+                    "confidence": 0.17874106999999997,
+                    "bbox": [
+                      56,
+                      1045,
+                      37,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "赛制",
+                    "confidence": 0.90975143,
+                    "bbox": [
+                      158,
+                      1047,
+                      20,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "j",
+                    "confidence": 0.62296032,
+                    "bbox": [
+                      172,
+                      1033,
+                      9,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "—",
+                    "confidence": 0.42382946,
+                    "bbox": [
+                      835,
+                      1064,
+                      81,
+                      4
+                    ]
+                  }
+                ],
+                "confidence": 0.17874106999999997
+              },
+              {
+                "text": "Sisal",
+                "words": [
+                  {
+                    "text": "Sisal",
+                    "confidence": 0.0,
+                    "bbox": [
+                      56,
+                      1047,
+                      170,
+                      31
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "。 线 上 投票 + 线 下 专家 评审",
+                "words": [
+                  {
+                    "text": "。",
+                    "confidence": 0.2776627,
+                    "bbox": [
+                      49,
+                      1103,
+                      11,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "线",
+                    "confidence": 0.2776627,
+                    "bbox": [
+                      79,
+                      1097,
+                      11,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "上",
+                    "confidence": 0.93247406,
+                    "bbox": [
+                      98,
+                      1097,
+                      13,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "投票",
+                    "confidence": 0.9690407600000001,
+                    "bbox": [
+                      117,
+                      1084,
+                      47,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "+",
+                    "confidence": 0.79120056,
+                    "bbox": [
+                      163,
+                      1101,
+                      10,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "线",
+                    "confidence": 0.82413956,
+                    "bbox": [
+                      187,
+                      1097,
+                      11,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "下",
+                    "confidence": 0.95226639,
+                    "bbox": [
+                      206,
+                      1098,
+                      13,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "专家",
+                    "confidence": 0.9676758599999999,
+                    "bbox": [
+                      227,
+                      1097,
+                      35,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "评审",
+                    "confidence": 0.96082718,
+                    "bbox": [
+                      270,
+                      1097,
+                      35,
+                      20
+                    ]
+                  }
+                ],
+                "confidence": 0.2776627
+              },
+              {
+                "text": "© 综合 考量 主题 .专业 规范 性 、 创意 程度 、 eke. ji | it page",
+                "words": [
+                  {
+                    "text": "©",
+                    "confidence": 0.40957520000000003,
+                    "bbox": [
+                      49,
+                      1134,
+                      11,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "综合",
+                    "confidence": 0.45106116999999996,
+                    "bbox": [
+                      78,
+                      1129,
+                      42,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "考量",
+                    "confidence": 0.93897919,
+                    "bbox": [
+                      120,
+                      1114,
+                      28,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "主题",
+                    "confidence": 0.96712029,
+                    "bbox": [
+                      156,
+                      1130,
+                      36,
+                      19
+                    ]
+                  },
+                  {
+                    "text": ".专业",
+                    "confidence": 0.6596876500000001,
+                    "bbox": [
+                      192,
+                      1114,
+                      46,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "规范",
+                    "confidence": 0.96896675,
+                    "bbox": [
+                      246,
+                      1130,
+                      31,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "性",
+                    "confidence": 0.9318544799999999,
+                    "bbox": [
+                      285,
+                      1130,
+                      11,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.55941029,
+                    "bbox": [
+                      300,
+                      1143,
+                      3,
+                      6
+                    ]
+                  },
+                  {
+                    "text": "创意",
+                    "confidence": 0.93966606,
+                    "bbox": [
+                      321,
+                      1130,
+                      39,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "程度",
+                    "confidence": 0.8914682,
+                    "bbox": [
+                      360,
+                      1114,
+                      33,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.92672417,
+                    "bbox": [
+                      393,
+                      1114,
+                      6,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "eke.",
+                    "confidence": 0.02555799,
+                    "bbox": [
+                      565,
+                      1118,
+                      119,
+                      44
+                    ]
+                  },
+                  {
+                    "text": "ji",
+                    "confidence": 0.07825918,
+                    "bbox": [
+                      666,
+                      1113,
+                      19,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "|",
+                    "confidence": 0.42712044,
+                    "bbox": [
+                      707,
+                      1113,
+                      19,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "it",
+                    "confidence": 0.16814423,
+                    "bbox": [
+                      745,
+                      1123,
+                      85,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "page",
+                    "confidence": 0.21757145,
+                    "bbox": [
+                      861,
+                      1117,
+                      118,
+                      47
+                    ]
+                  }
+                ],
+                "confidence": 0.02555799
+              },
+              {
+                "text": "展示 效果 和 海报 质量 Im 打印 机",
+                "words": [
+                  {
+                    "text": "展示",
+                    "confidence": 0.96217697,
+                    "bbox": [
+                      71,
+                      1160,
+                      38,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "效果",
+                    "confidence": 0.9688265199999999,
+                    "bbox": [
+                      118,
+                      1159,
+                      32,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "和",
+                    "confidence": 0.97016441,
+                    "bbox": [
+                      155,
+                      1159,
+                      15,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "海报",
+                    "confidence": 0.93763718,
+                    "bbox": [
+                      177,
+                      1159,
+                      35,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "质量",
+                    "confidence": 0.96910286,
+                    "bbox": [
+                      220,
+                      1159,
+                      33,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "Im",
+                    "confidence": 0.42682400000000004,
+                    "bbox": [
+                      748,
+                      1159,
+                      74,
+                      29
+                    ]
+                  },
+                  {
+                    "text": "打印",
+                    "confidence": 0.76199684,
+                    "bbox": [
+                      860,
+                      1170,
+                      63,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "机",
+                    "confidence": 0.96817719,
+                    "bbox": [
+                      910,
+                      1148,
+                      16,
+                      46
+                    ]
+                  }
+                ],
+                "confidence": 0.42682400000000004
+              },
+              {
+                "text": "(4 作品 要 求 REL ET",
+                "words": [
+                  {
+                    "text": "(4",
+                    "confidence": 0.30755688,
+                    "bbox": [
+                      58,
+                      1233,
+                      35,
+                      33
+                    ]
+                  },
+                  {
+                    "text": "作品",
+                    "confidence": 0.9364183,
+                    "bbox": [
+                      112,
+                      1234,
+                      116,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "要",
+                    "confidence": 0.93021599,
+                    "bbox": [
+                      181,
+                      1229,
+                      28,
+                      62
+                    ]
+                  },
+                  {
+                    "text": "求",
+                    "confidence": 0.46398182,
+                    "bbox": [
+                      209,
+                      1229,
+                      24,
+                      62
+                    ]
+                  },
+                  {
+                    "text": "REL",
+                    "confidence": 0.30557222,
+                    "bbox": [
+                      791,
+                      1247,
+                      68,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "ET",
+                    "confidence": 0.30557222,
+                    "bbox": [
+                      882,
+                      1247,
+                      44,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.30557222
+              },
+              {
+                "text": "。 原创 作品 ， 围 绕 实验 室 安全 主题 GRY 漫步 者 a",
+                "words": [
+                  {
+                    "text": "。",
+                    "confidence": 0.82083183,
+                    "bbox": [
+                      51,
+                      1295,
+                      11,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "原创",
+                    "confidence": 0.96779366,
+                    "bbox": [
+                      81,
+                      1290,
+                      33,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "作品",
+                    "confidence": 0.9305739599999999,
+                    "bbox": [
+                      124,
+                      1290,
+                      39,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.9117141700000001,
+                    "bbox": [
+                      167,
+                      1277,
+                      18,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "围",
+                    "confidence": 0.69025162,
+                    "bbox": [
+                      184,
+                      1290,
+                      22,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "绕",
+                    "confidence": 0.89013405,
+                    "bbox": [
+                      205,
+                      1277,
+                      20,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "实验",
+                    "confidence": 0.9318134299999999,
+                    "bbox": [
+                      224,
+                      1290,
+                      33,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "室",
+                    "confidence": 0.9023378,
+                    "bbox": [
+                      264,
+                      1290,
+                      25,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "安全",
+                    "confidence": 0.96589409,
+                    "bbox": [
+                      288,
+                      1277,
+                      30,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "主题",
+                    "confidence": 0.71915108,
+                    "bbox": [
+                      326,
+                      1290,
+                      33,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "GRY",
+                    "confidence": 0.48993893,
+                    "bbox": [
+                      462,
+                      1295,
+                      78,
+                      23
+                    ]
+                  },
+                  {
+                    "text": "漫步",
+                    "confidence": 0.92522896,
+                    "bbox": [
+                      568,
+                      1290,
+                      62,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "者",
+                    "confidence": 0.83778664,
+                    "bbox": [
+                      621,
+                      1276,
+                      13,
+                      46
+                    ]
+                  },
+                  {
+                    "text": "a",
+                    "confidence": 0.74977486,
+                    "bbox": [
+                      781,
+                      1294,
+                      50,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.48993893
+              },
+              {
+                "text": "© 坚 版 60cmx80cm | 300dpi | JPG “Gu FitBudsTurbo 到 ca |",
+                "words": [
+                  {
+                    "text": "©",
+                    "confidence": 0.72741379,
+                    "bbox": [
+                      51,
+                      1328,
+                      11,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "坚",
+                    "confidence": 0.8377216300000001,
+                    "bbox": [
+                      80,
+                      1323,
+                      29,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "版",
+                    "confidence": 0.95634621,
+                    "bbox": [
+                      116,
+                      1325,
+                      10,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "60cmx80cm",
+                    "confidence": 0.21013727,
+                    "bbox": [
+                      127,
+                      1323,
+                      106,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "|",
+                    "confidence": 0.91181923,
+                    "bbox": [
+                      243,
+                      1323,
+                      2,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "300dpi",
+                    "confidence": 0.77790756,
+                    "bbox": [
+                      254,
+                      1324,
+                      65,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "|",
+                    "confidence": 0.9664267700000001,
+                    "bbox": [
+                      330,
+                      1322,
+                      1,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "JPG",
+                    "confidence": 0.9659901399999999,
+                    "bbox": [
+                      341,
+                      1325,
+                      36,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "“Gu",
+                    "confidence": 0.14782133,
+                    "bbox": [
+                      459,
+                      1308,
+                      49,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "FitBudsTurbo",
+                    "confidence": 0.48723838999999997,
+                    "bbox": [
+                      569,
+                      1317,
+                      127,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "到",
+                    "confidence": 0.0,
+                    "bbox": [
+                      751,
+                      1318,
+                      26,
+                      23
+                    ]
+                  },
+                  {
+                    "text": "ca",
+                    "confidence": 0.30758781,
+                    "bbox": [
+                      860,
+                      1303,
+                      65,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "|",
+                    "confidence": 0.44104519000000003,
+                    "bbox": [
+                      955,
+                      1305,
+                      25,
+                      46
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "@ 单 幅 不 超过 10MB; PS 作品 另 附 PSD 源 文件 蓝牙 耳机",
+                "words": [
+                  {
+                    "text": "@",
+                    "confidence": 0.61051971,
+                    "bbox": [
+                      51,
+                      1361,
+                      11,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "单",
+                    "confidence": 0.69853783,
+                    "bbox": [
+                      79,
+                      1356,
+                      13,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "幅",
+                    "confidence": 0.8700619500000001,
+                    "bbox": [
+                      101,
+                      1356,
+                      9,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.9089135,
+                    "bbox": [
+                      118,
+                      1356,
+                      19,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "超过",
+                    "confidence": 0.96946938,
+                    "bbox": [
+                      136,
+                      1351,
+                      34,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "10MB;",
+                    "confidence": 0.92756737,
+                    "bbox": [
+                      169,
+                      1356,
+                      46,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "PS",
+                    "confidence": 0.96404053,
+                    "bbox": [
+                      227,
+                      1357,
+                      18,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "作品",
+                    "confidence": 0.92881157,
+                    "bbox": [
+                      248,
+                      1356,
+                      42,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "另",
+                    "confidence": 0.9280289500000001,
+                    "bbox": [
+                      299,
+                      1356,
+                      10,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "附",
+                    "confidence": 0.9259343699999999,
+                    "bbox": [
+                      317,
+                      1358,
+                      6,
+                      15
+                    ]
+                  },
+                  {
+                    "text": "PSD",
+                    "confidence": 0.9269918800000001,
+                    "bbox": [
+                      322,
+                      1351,
+                      27,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "源",
+                    "confidence": 0.92606956,
+                    "bbox": [
+                      355,
+                      1356,
+                      22,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "文件",
+                    "confidence": 0.92384132,
+                    "bbox": [
+                      376,
+                      1351,
+                      26,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "蓝牙",
+                    "confidence": 0.9245203399999999,
+                    "bbox": [
+                      569,
+                      1342,
+                      40,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "耳机",
+                    "confidence": 0.47218192999999997,
+                    "bbox": [
+                      620,
+                      1342,
+                      34,
+                      20
+                    ]
+                  }
+                ],
+                "confidence": 0.47218192999999997
+              },
+              {
+                "text": "aw. > pp: R.",
+                "words": [
+                  {
+                    "text": "aw.",
+                    "confidence": 0.14344673,
+                    "bbox": [
+                      142,
+                      1359,
+                      24,
+                      22
+                    ]
+                  },
+                  {
+                    "text": ">",
+                    "confidence": 0.42829952,
+                    "bbox": [
+                      212,
+                      1369,
+                      4,
+                      7
+                    ]
+                  },
+                  {
+                    "text": "pp:",
+                    "confidence": 0.7466793800000001,
+                    "bbox": [
+                      264,
+                      1361,
+                      19,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "R.",
+                    "confidence": 0.38657269,
+                    "bbox": [
+                      364,
+                      1369,
+                      3,
+                      4
+                    ]
+                  }
+                ],
+                "confidence": 0.14344673
+              },
+              {
+                "text": "主办 : 实验 室 管理 处 | A: 化 学 工程 与 技术 学 院",
+                "words": [
+                  {
+                    "text": "主办",
+                    "confidence": 0.9322538,
+                    "bbox": [
+                      66,
+                      1472,
+                      63,
+                      27
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.89330025,
+                    "bbox": [
+                      119,
+                      1468,
+                      12,
+                      44
+                    ]
+                  },
+                  {
+                    "text": "实验",
+                    "confidence": 0.93252502,
+                    "bbox": [
+                      145,
+                      1472,
+                      158,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "室",
+                    "confidence": 0.9298479500000001,
+                    "bbox": [
+                      207,
+                      1468,
+                      29,
+                      44
+                    ]
+                  },
+                  {
+                    "text": "管理",
+                    "confidence": 0.9686108400000001,
+                    "bbox": [
+                      235,
+                      1472,
+                      61,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "处",
+                    "confidence": 0.77170868,
+                    "bbox": [
+                      295,
+                      1468,
+                      26,
+                      44
+                    ]
+                  },
+                  {
+                    "text": "|",
+                    "confidence": 0.8671058700000001,
+                    "bbox": [
+                      353,
+                      1474,
+                      4,
+                      25
+                    ]
+                  },
+                  {
+                    "text": "A:",
+                    "confidence": 0.6792207299999999,
+                    "bbox": [
+                      404,
+                      1473,
+                      61,
+                      25
+                    ]
+                  },
+                  {
+                    "text": "化",
+                    "confidence": 0.9683786000000001,
+                    "bbox": [
+                      488,
+                      1472,
+                      14,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.96952942,
+                    "bbox": [
+                      515,
+                      1472,
+                      13,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "工程",
+                    "confidence": 0.94405655,
+                    "bbox": [
+                      540,
+                      1473,
+                      56,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "与",
+                    "confidence": 0.9671462200000001,
+                    "bbox": [
+                      608,
+                      1472,
+                      13,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "技术",
+                    "confidence": 0.9693169399999999,
+                    "bbox": [
+                      620,
+                      1468,
+                      39,
+                      44
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.9318010700000001,
+                    "bbox": [
+                      669,
+                      1472,
+                      16,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "院",
+                    "confidence": 0.9145816000000001,
+                    "bbox": [
+                      694,
+                      1472,
+                      17,
+                      26
+                    ]
+                  }
+                ],
+                "confidence": 0.6792207299999999
+              }
+            ],
+            "text": "了 3 了学 | @erzasacse |G) | OO RNR\n= 第八届西安交通大学实验室安全月 =\nAL BRE LFRA\nYW Ae”\nriz ®&, ® ®\n验室安全海报设计大赛\n将\ncD chan\n西安交通大学全体在校师生 e 12 月 6 日 18:00 前提交\n电子作品 、 报名表和承诺书扫描件\n时间安排 © 投稿邮箱 : hgtw@xjtu.edu.cn\n。 作品征集 : ”即日起至 12 月 6 日 APES: 海报设计大赛 + 学院 + 姓名 i\ne 作品评选 :12 月 7 日至 12 月 13 日 + 学号或工号 + 联系方式 = 参赛通知及附件\ne 公示展示 : 12 月 18 日起\nY ”奖项设置\n= 赛制 j —\nSisal\n。 线上投票 + 线下专家评审\n© 综合考量主题 .专业规范性 、 创意程度 、 eke. ji | it page\n展示效果和海报质量 Im 打印机\n(4 作品要求 REL ET\n。 原创作品 ， 围绕实验室安全主题 GRY 漫步者 a\n© 坚版 60cmx80cm | 300dpi | JPG “Gu FitBudsTurbo 到 ca |\n@ 单幅不超过 10MB; PS 作品另附 PSD 源文件蓝牙耳机\naw. > pp: R.\n主办 : 实验室管理处 | A: 化学工程与技术学院",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1024,
+            "height": 1536
+          },
+          "qr": [
+            {
+              "text": "https://xjtu-safety-poster.surge.sh/",
+              "format": "QR Code",
+              "position": "849x805 962x805 961x917 849x918"
+            }
+          ],
+          "previewUrl": "media/2bf901954f7043bb1bf4072c65779953eac1bd71db428e94a1c702f07cf61303.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/248f725f74e2a723e1277ea6db135e3c157578788999f110c907d82d75fc5ce8.img",
+        "sha256": "248f725f74e2a723e1277ea6db135e3c157578788999f110c907d82d75fc5ce8",
+        "bytes": 2067867,
+        "filename": "2a542d70-a87a-40a5-9757-a865346bd405.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/2a542d70-a87a-40a5-9757-a865346bd405.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "bd0f743c036d75f8ff7e8748af8e562f718cca6bbe8e9810e259a63fd9128cc6",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261129/8193f07a-d3ff-4b6b-92bb-b88308af11b6.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4808",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "f6315a0baef3b846d42736d881a38d27f66bd992949c46d198c67bd849c6de2e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-11-30T08:34:05.948981+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/e449508a76e19f72cc86de320642e1b35f0ae9e32e3b9554d967031640b7f64d/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 984,
+            "height": 891
+          },
+          "qr": [],
+          "previewUrl": "media/3ed14e7387e8788a8408faff37f5d66aebef5c6fc23a8fd8bf239861d20a6aba.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/e449508a76e19f72cc86de320642e1b35f0ae9e32e3b9554d967031640b7f64d.img",
+        "sha256": "e449508a76e19f72cc86de320642e1b35f0ae9e32e3b9554d967031640b7f64d",
+        "bytes": 73987,
+        "filename": "8193f07a-d3ff-4b6b-92bb-b88308af11b6.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/8193f07a-d3ff-4b6b-92bb-b88308af11b6.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "3b70c26c3814b0163083c8f3cdafabe1e467f502c1001d1821f307116283a10b",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261129/1d6d0284-cf31-48f5-b6b1-3f84896a10bf.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4809",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "57f8e6d1e744f358a43f6b7a81407a6954f480bd56d4d6d326568bea5666d93e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-11-30T08:34:08.660420+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "D> o. weornr sens\nTAU OSC\n“ (Gi se Ey Al ed\nPULP © HAE EEE RAL 加\n参赛对象\n面向西安交通大学全体在校师生\n时间安排 ]\n+ 作品征集 : 即日起至 12 月 6 日\n+ 作品评选 : 12 月 7 日至 12 月 13 日\nx * 获奖公示及展示 : 12 月 18 日起\nep\n线上投票与线下专家评审\n相结合 ， 按主题 、 专业规\n范性 、 创意程度 、 展示效\n果 、 视频质量综合评分 ，\nCol\nSri Wa S30\nSEAS\n中\n扫码查看大赛资料 y\n12 月 6 日 18:00 前 ， 作品及报名表扫描件\nRZ hgtw@xjtu.edu.cn\n邮件命名 : 视频大赛 + 单位 + 姓名 +\n学号 / 工号 + 联系方式\nGans\n作品须原创 ， 与实验室安全相关 ， 可采用情\n景剧 、 文艺表演或动漫等形式 ; 主题明确 、\n寓意深刻 。 视频不低于 720P，MP4 等常\n见格式 ，16:9 横屏 ， 时长 2 一 5 分钟 ; 附\n100 字以内说明 。\naa\n2X1 DJI Osmo Pocket 4 (标准版 )\n三等奖\n3 项\nKW DJI Osmo Mobile 8 (Suh)\n二等奖 »\n影石 Insta360 GO 3S (标准版)\n优秀奖\n若干\n爹士驴 128G 双接口 U 盘\nSe Ta\nee",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/b3a0c462ac65eb665e0c4a84cf8da7bca9da1becdef99656ef49ad15e2c4d8c4/image.jpg",
+          "textHash": "c330d68b70e29ec37d2ebe9f751ea85ea70b53797407c49d2b34f95381c6ecbc",
+          "previewUrl": "media/2b19f194255b812077aab06fccbe0fa7208c918dfc02ce936a17c64806b78ebf.jpg"
+        },
+        {
+          "id": "image-qr-0",
+          "page": null,
+          "text": "https://qm.qq.com/q/kg3pFjmq76",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/b3a0c462ac65eb665e0c4a84cf8da7bca9da1becdef99656ef49ad15e2c4d8c4/image.jpg",
+          "textHash": "8b76aa670ae618d8ae4cb9ecee6dd23dea07fe33ad35f3677de6875d7819e7c4",
+          "previewUrl": "media/2b19f194255b812077aab06fccbe0fa7208c918dfc02ce936a17c64806b78ebf.jpg"
+        },
+        {
+          "id": "image-qr-1",
+          "page": null,
+          "text": "https://m.tuwenfujian.com/w/788987751688183808",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/b3a0c462ac65eb665e0c4a84cf8da7bca9da1becdef99656ef49ad15e2c4d8c4/image.jpg",
+          "textHash": "ca3e1a9b56a59c5f082543f718b30b9f17e68b5403cecf47081c5960fbc63cc6",
+          "previewUrl": "media/2b19f194255b812077aab06fccbe0fa7208c918dfc02ce936a17c64806b78ebf.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/b3a0c462ac65eb665e0c4a84cf8da7bca9da1becdef99656ef49ad15e2c4d8c4/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "success",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "D> o. weornr sens",
+                "words": [
+                  {
+                    "text": "D>",
+                    "confidence": 0.11970654,
+                    "bbox": [
+                      85,
+                      51,
+                      189,
+                      93
+                    ]
+                  },
+                  {
+                    "text": "o.",
+                    "confidence": 0.0,
+                    "bbox": [
+                      364,
+                      125,
+                      41,
+                      57
+                    ]
+                  },
+                  {
+                    "text": "weornr",
+                    "confidence": 0.0,
+                    "bbox": [
+                      419,
+                      125,
+                      344,
+                      57
+                    ]
+                  },
+                  {
+                    "text": "sens",
+                    "confidence": 0.48077655999999996,
+                    "bbox": [
+                      648,
+                      47,
+                      108,
+                      162
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "TAU OSC",
+                "words": [
+                  {
+                    "text": "TAU",
+                    "confidence": 0.41944328,
+                    "bbox": [
+                      206,
+                      1524,
+                      73,
+                      53
+                    ]
+                  },
+                  {
+                    "text": "OSC",
+                    "confidence": 0.55319386,
+                    "bbox": [
+                      585,
+                      1526,
+                      63,
+                      36
+                    ]
+                  }
+                ],
+                "confidence": 0.41944328
+              },
+              {
+                "text": "“ (Gi se Ey Al ed",
+                "words": [
+                  {
+                    "text": "“",
+                    "confidence": 0.0,
+                    "bbox": [
+                      107,
+                      1526,
+                      47,
+                      53
+                    ]
+                  },
+                  {
+                    "text": "(Gi",
+                    "confidence": 0.42293148,
+                    "bbox": [
+                      155,
+                      1522,
+                      118,
+                      94
+                    ]
+                  },
+                  {
+                    "text": "se",
+                    "confidence": 0.33735371000000003,
+                    "bbox": [
+                      305,
+                      1524,
+                      150,
+                      92
+                    ]
+                  },
+                  {
+                    "text": "Ey",
+                    "confidence": 0.41353951,
+                    "bbox": [
+                      485,
+                      1528,
+                      87,
+                      82
+                    ]
+                  },
+                  {
+                    "text": "Al",
+                    "confidence": 0.07776766,
+                    "bbox": [
+                      624,
+                      1522,
+                      24,
+                      92
+                    ]
+                  },
+                  {
+                    "text": "ed",
+                    "confidence": 0.49238425999999996,
+                    "bbox": [
+                      693,
+                      1526,
+                      60,
+                      83
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "PULP © HAE EEE RAL 加",
+                "words": [
+                  {
+                    "text": "PULP",
+                    "confidence": 0.32621459999999997,
+                    "bbox": [
+                      76,
+                      1641,
+                      186,
+                      52
+                    ]
+                  },
+                  {
+                    "text": "©",
+                    "confidence": 0.33348999,
+                    "bbox": [
+                      291,
+                      1644,
+                      8,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "HAE",
+                    "confidence": 0.0,
+                    "bbox": [
+                      286,
+                      1634,
+                      128,
+                      99
+                    ]
+                  },
+                  {
+                    "text": "EEE",
+                    "confidence": 0.0,
+                    "bbox": [
+                      430,
+                      1641,
+                      116,
+                      88
+                    ]
+                  },
+                  {
+                    "text": "RAL",
+                    "confidence": 0.0,
+                    "bbox": [
+                      562,
+                      1638,
+                      92,
+                      45
+                    ]
+                  },
+                  {
+                    "text": "加",
+                    "confidence": 0.37330742,
+                    "bbox": [
+                      628,
+                      1714,
+                      31,
+                      11
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "参赛 对 象",
+                "words": [
+                  {
+                    "text": "参赛",
+                    "confidence": 0.58284714,
+                    "bbox": [
+                      86,
+                      2196,
+                      120,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "对",
+                    "confidence": 0.9281392700000001,
+                    "bbox": [
+                      157,
+                      2191,
+                      22,
+                      50
+                    ]
+                  },
+                  {
+                    "text": "象",
+                    "confidence": 0.75651352,
+                    "bbox": [
+                      178,
+                      2191,
+                      20,
+                      50
+                    ]
+                  }
+                ],
+                "confidence": 0.58284714
+              },
+              {
+                "text": "面向 西安 交通 大 学 全 体 在 校 师 生",
+                "words": [
+                  {
+                    "text": "面向",
+                    "confidence": 0.9597775300000001,
+                    "bbox": [
+                      82,
+                      2240,
+                      43,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "西安",
+                    "confidence": 0.96480919,
+                    "bbox": [
+                      136,
+                      2240,
+                      34,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "交通",
+                    "confidence": 0.9691677900000001,
+                    "bbox": [
+                      179,
+                      2240,
+                      35,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.90515907,
+                    "bbox": [
+                      225,
+                      2240,
+                      12,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.9650020600000001,
+                    "bbox": [
+                      246,
+                      2240,
+                      13,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "全",
+                    "confidence": 0.9193882800000001,
+                    "bbox": [
+                      267,
+                      2240,
+                      14,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "体",
+                    "confidence": 0.92206161,
+                    "bbox": [
+                      289,
+                      2240,
+                      15,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "在",
+                    "confidence": 0.93022339,
+                    "bbox": [
+                      313,
+                      2240,
+                      26,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "校",
+                    "confidence": 0.92868744,
+                    "bbox": [
+                      338,
+                      2227,
+                      22,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "师",
+                    "confidence": 0.93207573,
+                    "bbox": [
+                      359,
+                      2240,
+                      12,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "生",
+                    "confidence": 0.88217506,
+                    "bbox": [
+                      378,
+                      2240,
+                      15,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.88217506
+              },
+              {
+                "text": "时 间 安排 ]",
+                "words": [
+                  {
+                    "text": "时",
+                    "confidence": 0.19533319,
+                    "bbox": [
+                      82,
+                      2292,
+                      127,
+                      37
+                    ]
+                  },
+                  {
+                    "text": "间",
+                    "confidence": 0.87619896,
+                    "bbox": [
+                      128,
+                      2288,
+                      25,
+                      54
+                    ]
+                  },
+                  {
+                    "text": "安排",
+                    "confidence": 0.9266302500000001,
+                    "bbox": [
+                      152,
+                      2292,
+                      45,
+                      37
+                    ]
+                  },
+                  {
+                    "text": "]",
+                    "confidence": 0.40363792,
+                    "bbox": [
+                      206,
+                      2288,
+                      7,
+                      54
+                    ]
+                  }
+                ],
+                "confidence": 0.19533319
+              },
+              {
+                "text": "+ 作品 征集 : 即日 起 至 12 月 6 日",
+                "words": [
+                  {
+                    "text": "+",
+                    "confidence": 0.67924706,
+                    "bbox": [
+                      83,
+                      2345,
+                      7,
+                      6
+                    ]
+                  },
+                  {
+                    "text": "作品",
+                    "confidence": 0.96665672,
+                    "bbox": [
+                      104,
+                      2337,
+                      37,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "征集",
+                    "confidence": 0.9323660300000001,
+                    "bbox": [
+                      150,
+                      2337,
+                      43,
+                      21
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.9172522700000001,
+                    "bbox": [
+                      192,
+                      2331,
+                      10,
+                      37
+                    ]
+                  },
+                  {
+                    "text": "即日",
+                    "confidence": 0.95577263,
+                    "bbox": [
+                      211,
+                      2336,
+                      171,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "起",
+                    "confidence": 0.9698555,
+                    "bbox": [
+                      266,
+                      2331,
+                      24,
+                      37
+                    ]
+                  },
+                  {
+                    "text": "至",
+                    "confidence": 0.96963272,
+                    "bbox": [
+                      289,
+                      2331,
+                      19,
+                      37
+                    ]
+                  },
+                  {
+                    "text": "12",
+                    "confidence": 0.93254509,
+                    "bbox": [
+                      307,
+                      2331,
+                      27,
+                      37
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.93200905,
+                    "bbox": [
+                      333,
+                      2331,
+                      19,
+                      37
+                    ]
+                  },
+                  {
+                    "text": "6",
+                    "confidence": 0.9698358899999999,
+                    "bbox": [
+                      351,
+                      2331,
+                      18,
+                      37
+                    ]
+                  },
+                  {
+                    "text": "日",
+                    "confidence": 0.9275970499999999,
+                    "bbox": [
+                      368,
+                      2331,
+                      17,
+                      37
+                    ]
+                  }
+                ],
+                "confidence": 0.67924706
+              },
+              {
+                "text": "+ 作品 评选 : 12 月 7 日 至 12 月 13 日",
+                "words": [
+                  {
+                    "text": "+",
+                    "confidence": 0.6546556099999999,
+                    "bbox": [
+                      83,
+                      2379,
+                      7,
+                      7
+                    ]
+                  },
+                  {
+                    "text": "作品",
+                    "confidence": 0.95566071,
+                    "bbox": [
+                      101,
+                      2371,
+                      40,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "评选",
+                    "confidence": 0.93278709,
+                    "bbox": [
+                      151,
+                      2371,
+                      44,
+                      22
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.9285710899999999,
+                    "bbox": [
+                      196,
+                      2366,
+                      9,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "12",
+                    "confidence": 0.93029343,
+                    "bbox": [
+                      216,
+                      2372,
+                      19,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.9322683700000001,
+                    "bbox": [
+                      245,
+                      2372,
+                      12,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "7",
+                    "confidence": 0.9664528699999999,
+                    "bbox": [
+                      263,
+                      2373,
+                      9,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "日",
+                    "confidence": 0.90256096,
+                    "bbox": [
+                      283,
+                      2372,
+                      26,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "至",
+                    "confidence": 0.96288872,
+                    "bbox": [
+                      320,
+                      2372,
+                      7,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "12",
+                    "confidence": 0.93074867,
+                    "bbox": [
+                      326,
+                      2366,
+                      17,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.9302919799999999,
+                    "bbox": [
+                      353,
+                      2372,
+                      21,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "13",
+                    "confidence": 0.92731873,
+                    "bbox": [
+                      373,
+                      2366,
+                      20,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "日",
+                    "confidence": 0.84144272,
+                    "bbox": [
+                      400,
+                      2372,
+                      15,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.6546556099999999
+              },
+              {
+                "text": "x * 获奖 公示 及 展示 : 12 月 18 日 起",
+                "words": [
+                  {
+                    "text": "x",
+                    "confidence": 0.59810577,
+                    "bbox": [
+                      32,
+                      2411,
+                      17,
+                      29
+                    ]
+                  },
+                  {
+                    "text": "*",
+                    "confidence": 0.78590179,
+                    "bbox": [
+                      83,
+                      2414,
+                      7,
+                      6
+                    ]
+                  },
+                  {
+                    "text": "获奖",
+                    "confidence": 0.9655806699999999,
+                    "bbox": [
+                      98,
+                      2405,
+                      164,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "公示",
+                    "confidence": 0.9679245799999999,
+                    "bbox": [
+                      153,
+                      2400,
+                      41,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "及",
+                    "confidence": 0.9612184899999999,
+                    "bbox": [
+                      193,
+                      2400,
+                      27,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "展示",
+                    "confidence": 0.93176834,
+                    "bbox": [
+                      219,
+                      2400,
+                      39,
+                      34
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.9270651999999999,
+                    "bbox": [
+                      257,
+                      2400,
+                      12,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "12",
+                    "confidence": 0.9290366400000001,
+                    "bbox": [
+                      278,
+                      2405,
+                      119,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.9159182,
+                    "bbox": [
+                      312,
+                      2400,
+                      22,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "18",
+                    "confidence": 0.9277081300000001,
+                    "bbox": [
+                      334,
+                      2400,
+                      28,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "日",
+                    "confidence": 0.92230827,
+                    "bbox": [
+                      361,
+                      2400,
+                      24,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "起",
+                    "confidence": 0.96769287,
+                    "bbox": [
+                      385,
+                      2400,
+                      15,
+                      34
+                    ]
+                  }
+                ],
+                "confidence": 0.59810577
+              },
+              {
+                "text": "ep",
+                "words": [
+                  {
+                    "text": "ep",
+                    "confidence": 0.45589195,
+                    "bbox": [
+                      560,
+                      2193,
+                      127,
+                      36
+                    ]
+                  }
+                ],
+                "confidence": 0.45589195
+              },
+              {
+                "text": "线 上 投票 与 线 下 专家 评审",
+                "words": [
+                  {
+                    "text": "线",
+                    "confidence": 0.93237503,
+                    "bbox": [
+                      560,
+                      2242,
+                      21,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "上",
+                    "confidence": 0.9294870799999999,
+                    "bbox": [
+                      590,
+                      2242,
+                      14,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "投票",
+                    "confidence": 0.69913239,
+                    "bbox": [
+                      614,
+                      2242,
+                      52,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "与",
+                    "confidence": 0.8010161600000001,
+                    "bbox": [
+                      675,
+                      2242,
+                      12,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "线",
+                    "confidence": 0.9303195200000001,
+                    "bbox": [
+                      686,
+                      2224,
+                      22,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "下",
+                    "confidence": 0.96959869,
+                    "bbox": [
+                      707,
+                      2243,
+                      12,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "专家",
+                    "confidence": 0.96868752,
+                    "bbox": [
+                      727,
+                      2242,
+                      38,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "评审",
+                    "confidence": 0.9451490800000001,
+                    "bbox": [
+                      772,
+                      2242,
+                      39,
+                      22
+                    ]
+                  }
+                ],
+                "confidence": 0.69913239
+              },
+              {
+                "text": "相 结 合 ， 按 主题 、 专 业 规",
+                "words": [
+                  {
+                    "text": "相",
+                    "confidence": 0.92761116,
+                    "bbox": [
+                      560,
+                      2283,
+                      21,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "结",
+                    "confidence": 0.92953278,
+                    "bbox": [
+                      590,
+                      2283,
+                      28,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "合",
+                    "confidence": 0.93067688,
+                    "bbox": [
+                      631,
+                      2298,
+                      4,
+                      7
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.92285332,
+                    "bbox": [
+                      638,
+                      2265,
+                      22,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "按",
+                    "confidence": 0.92764404,
+                    "bbox": [
+                      659,
+                      2283,
+                      15,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "主题",
+                    "confidence": 0.8711565400000001,
+                    "bbox": [
+                      683,
+                      2283,
+                      44,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.93197823,
+                    "bbox": [
+                      734,
+                      2265,
+                      18,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "专",
+                    "confidence": 0.92334885,
+                    "bbox": [
+                      751,
+                      2283,
+                      15,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "业",
+                    "confidence": 0.87427284,
+                    "bbox": [
+                      776,
+                      2283,
+                      13,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "规",
+                    "confidence": 0.84065765,
+                    "bbox": [
+                      796,
+                      2283,
+                      15,
+                      22
+                    ]
+                  }
+                ],
+                "confidence": 0.84065765
+              },
+              {
+                "text": "范 性 、 创 意 程度 、 展 示 效",
+                "words": [
+                  {
+                    "text": "范",
+                    "confidence": 0.9132727800000001,
+                    "bbox": [
+                      560,
+                      2324,
+                      38,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "性",
+                    "confidence": 0.92800888,
+                    "bbox": [
+                      606,
+                      2339,
+                      6,
+                      6
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.9299220300000001,
+                    "bbox": [
+                      617,
+                      2306,
+                      19,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "创",
+                    "confidence": 0.91311188,
+                    "bbox": [
+                      635,
+                      2324,
+                      15,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "意",
+                    "confidence": 0.92942039,
+                    "bbox": [
+                      659,
+                      2324,
+                      28,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "程度",
+                    "confidence": 0.93132774,
+                    "bbox": [
+                      698,
+                      2324,
+                      29,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.92086304,
+                    "bbox": [
+                      731,
+                      2306,
+                      21,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "展",
+                    "confidence": 0.91369614,
+                    "bbox": [
+                      751,
+                      2325,
+                      14,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "示",
+                    "confidence": 0.9303054799999999,
+                    "bbox": [
+                      772,
+                      2325,
+                      16,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "效",
+                    "confidence": 0.90403305,
+                    "bbox": [
+                      796,
+                      2324,
+                      16,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.90403305
+              },
+              {
+                "text": "果 、 视 频 质量 综合 评分 ，",
+                "words": [
+                  {
+                    "text": "果",
+                    "confidence": 0.91369568,
+                    "bbox": [
+                      560,
+                      2365,
+                      21,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.9285701799999999,
+                    "bbox": [
+                      583,
+                      2380,
+                      6,
+                      6
+                    ]
+                  },
+                  {
+                    "text": "视",
+                    "confidence": 0.74802414,
+                    "bbox": [
+                      607,
+                      2365,
+                      19,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "频",
+                    "confidence": 0.93103691,
+                    "bbox": [
+                      635,
+                      2365,
+                      25,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "质量",
+                    "confidence": 0.96669075,
+                    "bbox": [
+                      659,
+                      2346,
+                      45,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "综合",
+                    "confidence": 0.96170235,
+                    "bbox": [
+                      716,
+                      2346,
+                      33,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "评分",
+                    "confidence": 0.72035439,
+                    "bbox": [
+                      748,
+                      2365,
+                      39,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.2433596,
+                    "bbox": [
+                      786,
+                      2346,
+                      8,
+                      55
+                    ]
+                  }
+                ],
+                "confidence": 0.2433596
+              },
+              {
+                "text": "Col",
+                "words": [
+                  {
+                    "text": "Col",
+                    "confidence": 0.2983592,
+                    "bbox": [
+                      836,
+                      125,
+                      50,
+                      19
+                    ]
+                  }
+                ],
+                "confidence": 0.2983592
+              },
+              {
+                "text": "Sri Wa S30",
+                "words": [
+                  {
+                    "text": "Sri",
+                    "confidence": 0.29677153,
+                    "bbox": [
+                      781,
+                      1528,
+                      151,
+                      73
+                    ]
+                  },
+                  {
+                    "text": "Wa",
+                    "confidence": 0.43639694,
+                    "bbox": [
+                      865,
+                      1524,
+                      54,
+                      106
+                    ]
+                  },
+                  {
+                    "text": "S30",
+                    "confidence": 0.22074829,
+                    "bbox": [
+                      935,
+                      1528,
+                      83,
+                      78
+                    ]
+                  }
+                ],
+                "confidence": 0.22074829
+              },
+              {
+                "text": "SEAS",
+                "words": [
+                  {
+                    "text": "SEAS",
+                    "confidence": 0.1898201,
+                    "bbox": [
+                      698,
+                      1641,
+                      311,
+                      96
+                    ]
+                  }
+                ],
+                "confidence": 0.1898201
+              },
+              {
+                "text": "中",
+                "words": [
+                  {
+                    "text": "中",
+                    "confidence": 0.45932243,
+                    "bbox": [
+                      869,
+                      2339,
+                      23,
+                      35
+                    ]
+                  }
+                ],
+                "confidence": 0.45932243
+              },
+              {
+                "text": "扫 码 查看 大 赛 资料 y",
+                "words": [
+                  {
+                    "text": "扫",
+                    "confidence": 0.8579142799999999,
+                    "bbox": [
+                      878,
+                      2405,
+                      13,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "码",
+                    "confidence": 0.87932167,
+                    "bbox": [
+                      895,
+                      2406,
+                      10,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "查看",
+                    "confidence": 0.96481186,
+                    "bbox": [
+                      912,
+                      2400,
+                      29,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.8922273300000001,
+                    "bbox": [
+                      940,
+                      2405,
+                      15,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "赛",
+                    "confidence": 0.9108161200000001,
+                    "bbox": [
+                      963,
+                      2405,
+                      8,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "资料",
+                    "confidence": 0.93503441,
+                    "bbox": [
+                      976,
+                      2400,
+                      17,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "y",
+                    "confidence": 0.48768173,
+                    "bbox": [
+                      1043,
+                      2412,
+                      6,
+                      16
+                    ]
+                  }
+                ],
+                "confidence": 0.48768173
+              },
+              {
+                "text": "12 月 6 日 18:00 前 ， 作 品 及 报名 表 扫 描 件",
+                "words": [
+                  {
+                    "text": "12",
+                    "confidence": 0.9231147,
+                    "bbox": [
+                      83,
+                      2548,
+                      82,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "月",
+                    "confidence": 0.93082558,
+                    "bbox": [
+                      116,
+                      2542,
+                      18,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "6",
+                    "confidence": 0.96949966,
+                    "bbox": [
+                      133,
+                      2548,
+                      23,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "日",
+                    "confidence": 0.96304382,
+                    "bbox": [
+                      155,
+                      2542,
+                      21,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "18:00",
+                    "confidence": 0.9277193499999999,
+                    "bbox": [
+                      176,
+                      2548,
+                      58,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "前",
+                    "confidence": 0.93260368,
+                    "bbox": [
+                      242,
+                      2547,
+                      29,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.91789131,
+                    "bbox": [
+                      273,
+                      2542,
+                      16,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "作",
+                    "confidence": 0.91257385,
+                    "bbox": [
+                      289,
+                      2547,
+                      19,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "品",
+                    "confidence": 0.92331482,
+                    "bbox": [
+                      315,
+                      2547,
+                      15,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "及",
+                    "confidence": 0.9306135600000001,
+                    "bbox": [
+                      337,
+                      2548,
+                      15,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "报名",
+                    "confidence": 0.9269480900000001,
+                    "bbox": [
+                      361,
+                      2546,
+                      35,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "表",
+                    "confidence": 0.8667375199999999,
+                    "bbox": [
+                      402,
+                      2547,
+                      21,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "扫",
+                    "confidence": 0.8986494399999999,
+                    "bbox": [
+                      422,
+                      2542,
+                      27,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "描",
+                    "confidence": 0.9209830499999999,
+                    "bbox": [
+                      448,
+                      2547,
+                      16,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "件",
+                    "confidence": 0.9308689099999999,
+                    "bbox": [
+                      472,
+                      2547,
+                      15,
+                      22
+                    ]
+                  }
+                ],
+                "confidence": 0.8667375199999999
+              },
+              {
+                "text": "RZ hgtw@xjtu.edu.cn",
+                "words": [
+                  {
+                    "text": "RZ",
+                    "confidence": 0.84684937,
+                    "bbox": [
+                      82,
+                      2580,
+                      44,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "hgtw@xjtu.edu.cn",
+                    "confidence": 0.91750443,
+                    "bbox": [
+                      134,
+                      2581,
+                      202,
+                      23
+                    ]
+                  }
+                ],
+                "confidence": 0.84684937
+              },
+              {
+                "text": "邮件 命名 : 视频 大 赛 + 单位 + 姓名 +",
+                "words": [
+                  {
+                    "text": "邮件",
+                    "confidence": 0.96308678,
+                    "bbox": [
+                      82,
+                      2613,
+                      57,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "命名",
+                    "confidence": 0.93207306,
+                    "bbox": [
+                      149,
+                      2609,
+                      24,
+                      36
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.93126755,
+                    "bbox": [
+                      174,
+                      2619,
+                      4,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "视频",
+                    "confidence": 0.96013351,
+                    "bbox": [
+                      199,
+                      2613,
+                      38,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.91139793,
+                    "bbox": [
+                      246,
+                      2613,
+                      26,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "赛",
+                    "confidence": 0.91730972,
+                    "bbox": [
+                      271,
+                      2609,
+                      19,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "+",
+                    "confidence": 0.80620766,
+                    "bbox": [
+                      296,
+                      2619,
+                      3,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "单位",
+                    "confidence": 0.80620766,
+                    "bbox": [
+                      305,
+                      2613,
+                      44,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "+",
+                    "confidence": 0.9634847999999999,
+                    "bbox": [
+                      355,
+                      2619,
+                      11,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "姓名",
+                    "confidence": 0.9634847999999999,
+                    "bbox": [
+                      372,
+                      2613,
+                      42,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "+",
+                    "confidence": 0.94606071,
+                    "bbox": [
+                      422,
+                      2619,
+                      11,
+                      11
+                    ]
+                  }
+                ],
+                "confidence": 0.80620766
+              },
+              {
+                "text": "学 号 / 工 号 + 联系 方式",
+                "words": [
+                  {
+                    "text": "学",
+                    "confidence": 0.9658918799999999,
+                    "bbox": [
+                      82,
+                      2646,
+                      99,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "号",
+                    "confidence": 0.9276674699999999,
+                    "bbox": [
+                      114,
+                      2642,
+                      16,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "/",
+                    "confidence": 0.93231804,
+                    "bbox": [
+                      129,
+                      2642,
+                      17,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "工",
+                    "confidence": 0.92912987,
+                    "bbox": [
+                      145,
+                      2646,
+                      26,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "号",
+                    "confidence": 0.9313211800000001,
+                    "bbox": [
+                      170,
+                      2642,
+                      19,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "+",
+                    "confidence": 0.84448586,
+                    "bbox": [
+                      187,
+                      2652,
+                      11,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "联系",
+                    "confidence": 0.95861046,
+                    "bbox": [
+                      204,
+                      2646,
+                      66,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "方式",
+                    "confidence": 0.9561141999999999,
+                    "bbox": [
+                      271,
+                      2646,
+                      21,
+                      22
+                    ]
+                  }
+                ],
+                "confidence": 0.84448586
+              },
+              {
+                "text": "Gans",
+                "words": [
+                  {
+                    "text": "Gans",
+                    "confidence": 0.34841079999999996,
+                    "bbox": [
+                      82,
+                      2696,
+                      127,
+                      37
+                    ]
+                  }
+                ],
+                "confidence": 0.34841079999999996
+              },
+              {
+                "text": "作品 须 原创 ， 与 实验 室 安全 相关 ， 可 采用 情",
+                "words": [
+                  {
+                    "text": "作品",
+                    "confidence": 0.93254532,
+                    "bbox": [
+                      82,
+                      2748,
+                      119,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "须",
+                    "confidence": 0.93026443,
+                    "bbox": [
+                      135,
+                      2742,
+                      24,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "原创",
+                    "confidence": 0.93285233,
+                    "bbox": [
+                      158,
+                      2748,
+                      43,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.93121582,
+                    "bbox": [
+                      203,
+                      2742,
+                      20,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "与",
+                    "confidence": 0.93224602,
+                    "bbox": [
+                      222,
+                      2748,
+                      16,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "实验",
+                    "confidence": 0.93282051,
+                    "bbox": [
+                      249,
+                      2748,
+                      35,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "室",
+                    "confidence": 0.9318099200000001,
+                    "bbox": [
+                      294,
+                      2748,
+                      12,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "安全",
+                    "confidence": 0.85569412,
+                    "bbox": [
+                      317,
+                      2748,
+                      34,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "相关",
+                    "confidence": 0.92891884,
+                    "bbox": [
+                      360,
+                      2748,
+                      44,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.9272628,
+                    "bbox": [
+                      403,
+                      2742,
+                      20,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.9041709899999999,
+                    "bbox": [
+                      422,
+                      2749,
+                      19,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "采用",
+                    "confidence": 0.93161713,
+                    "bbox": [
+                      446,
+                      2749,
+                      39,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "情",
+                    "confidence": 0.9205069,
+                    "bbox": [
+                      493,
+                      2748,
+                      16,
+                      22
+                    ]
+                  }
+                ],
+                "confidence": 0.85569412
+              },
+              {
+                "text": "景 剧 、 文 艺 表演 或 动漫 等 形式 ; 主题 明确 、",
+                "words": [
+                  {
+                    "text": "景",
+                    "confidence": 0.9285901599999999,
+                    "bbox": [
+                      82,
+                      2779,
+                      51,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "剧",
+                    "confidence": 0.92958832,
+                    "bbox": [
+                      118,
+                      2775,
+                      20,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.9292526999999999,
+                    "bbox": [
+                      137,
+                      2775,
+                      20,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "文",
+                    "confidence": 0.91931664,
+                    "bbox": [
+                      156,
+                      2779,
+                      15,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "艺",
+                    "confidence": 0.93121925,
+                    "bbox": [
+                      180,
+                      2779,
+                      13,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "表演",
+                    "confidence": 0.9683595300000001,
+                    "bbox": [
+                      201,
+                      2779,
+                      47,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "或",
+                    "confidence": 0.96905975,
+                    "bbox": [
+                      262,
+                      2779,
+                      12,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "动漫",
+                    "confidence": 0.9651601399999999,
+                    "bbox": [
+                      285,
+                      2779,
+                      34,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "等",
+                    "confidence": 0.96705246,
+                    "bbox": [
+                      318,
+                      2775,
+                      22,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "形式",
+                    "confidence": 0.93257172,
+                    "bbox": [
+                      339,
+                      2779,
+                      43,
+                      22
+                    ]
+                  },
+                  {
+                    "text": ";",
+                    "confidence": 0.9131613199999999,
+                    "bbox": [
+                      381,
+                      2775,
+                      10,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "主题",
+                    "confidence": 0.96554619,
+                    "bbox": [
+                      405,
+                      2779,
+                      36,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "明确",
+                    "confidence": 0.9318289900000001,
+                    "bbox": [
+                      452,
+                      2779,
+                      34,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.92801903,
+                    "bbox": [
+                      489,
+                      2794,
+                      5,
+                      6
+                    ]
+                  }
+                ],
+                "confidence": 0.9131613199999999
+              },
+              {
+                "text": "寓意 深刻 。 视 频 不 低 于 720P，MP4 等 常",
+                "words": [
+                  {
+                    "text": "寓意",
+                    "confidence": 0.65180374,
+                    "bbox": [
+                      82,
+                      2809,
+                      44,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "深刻",
+                    "confidence": 0.9304557,
+                    "bbox": [
+                      137,
+                      2809,
+                      44,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "。",
+                    "confidence": 0.9246787999999999,
+                    "bbox": [
+                      182,
+                      2803,
+                      22,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "视",
+                    "confidence": 0.93102959,
+                    "bbox": [
+                      203,
+                      2810,
+                      16,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "频",
+                    "confidence": 0.9323975400000001,
+                    "bbox": [
+                      230,
+                      2809,
+                      12,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.9322718000000001,
+                    "bbox": [
+                      253,
+                      2810,
+                      27,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "低",
+                    "confidence": 0.93014595,
+                    "bbox": [
+                      290,
+                      2810,
+                      14,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "于",
+                    "confidence": 0.66610931,
+                    "bbox": [
+                      303,
+                      2803,
+                      18,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "720P，MP4",
+                    "confidence": 0.9105388600000001,
+                    "bbox": [
+                      321,
+                      2810,
+                      135,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "等",
+                    "confidence": 0.9316722900000001,
+                    "bbox": [
+                      464,
+                      2809,
+                      45,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "常",
+                    "confidence": 0.93105011,
+                    "bbox": [
+                      498,
+                      2803,
+                      15,
+                      38
+                    ]
+                  }
+                ],
+                "confidence": 0.65180374
+              },
+              {
+                "text": "见 格式 ，16:9 横 屏 ， 时 长 2 一 5 分 钟 ; 附",
+                "words": [
+                  {
+                    "text": "见",
+                    "confidence": 0.9282418800000001,
+                    "bbox": [
+                      82,
+                      2841,
+                      21,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "格式",
+                    "confidence": 0.93173851,
+                    "bbox": [
+                      114,
+                      2840,
+                      43,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "，16:9",
+                    "confidence": 0.90878601,
+                    "bbox": [
+                      175,
+                      2841,
+                      46,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "横",
+                    "confidence": 0.91176552,
+                    "bbox": [
+                      230,
+                      2840,
+                      52,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "屏",
+                    "confidence": 0.92919197,
+                    "bbox": [
+                      264,
+                      2835,
+                      24,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.92222633,
+                    "bbox": [
+                      287,
+                      2835,
+                      16,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "时",
+                    "confidence": 0.92933449,
+                    "bbox": [
+                      299,
+                      2840,
+                      44,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "长",
+                    "confidence": 0.95630524,
+                    "bbox": [
+                      330,
+                      2835,
+                      21,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "2",
+                    "confidence": 0.95630524,
+                    "bbox": [
+                      357,
+                      2841,
+                      6,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "一",
+                    "confidence": 0.9689447,
+                    "bbox": [
+                      375,
+                      2851,
+                      15,
+                      3
+                    ]
+                  },
+                  {
+                    "text": "5",
+                    "confidence": 0.96954117,
+                    "bbox": [
+                      393,
+                      2841,
+                      9,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "分",
+                    "confidence": 0.93244514,
+                    "bbox": [
+                      412,
+                      2840,
+                      53,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "钟",
+                    "confidence": 0.9196037300000001,
+                    "bbox": [
+                      447,
+                      2835,
+                      21,
+                      36
+                    ]
+                  },
+                  {
+                    "text": ";",
+                    "confidence": 0.90017517,
+                    "bbox": [
+                      467,
+                      2835,
+                      7,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "附",
+                    "confidence": 0.90017517,
+                    "bbox": [
+                      481,
+                      2840,
+                      21,
+                      22
+                    ]
+                  }
+                ],
+                "confidence": 0.90017517
+              },
+              {
+                "text": "100 字 以 内 说 明 。",
+                "words": [
+                  {
+                    "text": "100",
+                    "confidence": 0.9272496,
+                    "bbox": [
+                      83,
+                      2872,
+                      39,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "字",
+                    "confidence": 0.921828,
+                    "bbox": [
+                      133,
+                      2871,
+                      18,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "以",
+                    "confidence": 0.91388832,
+                    "bbox": [
+                      157,
+                      2871,
+                      16,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "内",
+                    "confidence": 0.96705841,
+                    "bbox": [
+                      181,
+                      2870,
+                      14,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "说",
+                    "confidence": 0.92373741,
+                    "bbox": [
+                      203,
+                      2871,
+                      15,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "明",
+                    "confidence": 0.9267725400000001,
+                    "bbox": [
+                      225,
+                      2871,
+                      14,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "。",
+                    "confidence": 0.9172193900000001,
+                    "bbox": [
+                      242,
+                      2886,
+                      6,
+                      6
+                    ]
+                  }
+                ],
+                "confidence": 0.91388832
+              },
+              {
+                "text": "aa",
+                "words": [
+                  {
+                    "text": "aa",
+                    "confidence": 0.23915672000000002,
+                    "bbox": [
+                      32,
+                      2918,
+                      225,
+                      17
+                    ]
+                  }
+                ],
+                "confidence": 0.23915672000000002
+              },
+              {
+                "text": "2X1 DJI Osmo Pocket 4 (标准 版 )",
+                "words": [
+                  {
+                    "text": "2X1",
+                    "confidence": 0.30936098,
+                    "bbox": [
+                      577,
+                      2668,
+                      22,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "DJI",
+                    "confidence": 0.63960545,
+                    "bbox": [
+                      603,
+                      2668,
+                      17,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "Osmo",
+                    "confidence": 0.72523773,
+                    "bbox": [
+                      625,
+                      2668,
+                      33,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "Pocket",
+                    "confidence": 0.95903633,
+                    "bbox": [
+                      663,
+                      2668,
+                      38,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "4",
+                    "confidence": 0.91102913,
+                    "bbox": [
+                      705,
+                      2668,
+                      7,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "(标准",
+                    "confidence": 0.87782631,
+                    "bbox": [
+                      719,
+                      2668,
+                      43,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "版",
+                    "confidence": 0.38889458,
+                    "bbox": [
+                      753,
+                      2659,
+                      9,
+                      28
+                    ]
+                  },
+                  {
+                    "text": ")",
+                    "confidence": 0.93232796,
+                    "bbox": [
+                      762,
+                      2659,
+                      4,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.30936098
+              },
+              {
+                "text": "三 等 奖",
+                "words": [
+                  {
+                    "text": "三",
+                    "confidence": 0.9650181600000001,
+                    "bbox": [
+                      641,
+                      2715,
+                      21,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "等",
+                    "confidence": 0.93252701,
+                    "bbox": [
+                      670,
+                      2713,
+                      13,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "奖",
+                    "confidence": 0.9112234499999999,
+                    "bbox": [
+                      693,
+                      2714,
+                      12,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.9112234499999999
+              },
+              {
+                "text": "3 项",
+                "words": [
+                  {
+                    "text": "3",
+                    "confidence": 0.96067795,
+                    "bbox": [
+                      661,
+                      2751,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "项",
+                    "confidence": 0.94837112,
+                    "bbox": [
+                      673,
+                      2750,
+                      13,
+                      16
+                    ]
+                  }
+                ],
+                "confidence": 0.94837112
+              },
+              {
+                "text": "KW DJI Osmo Mobile 8 (Suh)",
+                "words": [
+                  {
+                    "text": "KW",
+                    "confidence": 0.37609138000000003,
+                    "bbox": [
+                      576,
+                      2872,
+                      22,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "DJI",
+                    "confidence": 0.53943375,
+                    "bbox": [
+                      603,
+                      2872,
+                      17,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "Osmo",
+                    "confidence": 0.88212387,
+                    "bbox": [
+                      624,
+                      2872,
+                      33,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "Mobile",
+                    "confidence": 0.91755081,
+                    "bbox": [
+                      662,
+                      2872,
+                      39,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "8",
+                    "confidence": 0.8649631499999999,
+                    "bbox": [
+                      706,
+                      2872,
+                      6,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "(Suh)",
+                    "confidence": 0.14610557999999998,
+                    "bbox": [
+                      720,
+                      2872,
+                      43,
+                      11
+                    ]
+                  }
+                ],
+                "confidence": 0.14610557999999998
+              },
+              {
+                "text": "二 等 奖 »",
+                "words": [
+                  {
+                    "text": "二",
+                    "confidence": 0.95106445,
+                    "bbox": [
+                      875,
+                      2512,
+                      21,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "等",
+                    "confidence": 0.92947014,
+                    "bbox": [
+                      903,
+                      2509,
+                      28,
+                      22
+                    ]
+                  },
+                  {
+                    "text": "奖",
+                    "confidence": 0.90808426,
+                    "bbox": [
+                      930,
+                      2505,
+                      14,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "»",
+                    "confidence": 0.62179585,
+                    "bbox": [
+                      1022,
+                      2492,
+                      26,
+                      33
+                    ]
+                  }
+                ],
+                "confidence": 0.62179585
+              },
+              {
+                "text": "影 石 Insta360 GO 3S (标准 版)",
+                "words": [
+                  {
+                    "text": "影",
+                    "confidence": 0.72861389,
+                    "bbox": [
+                      812,
+                      2668,
+                      24,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "石",
+                    "confidence": 0.93089493,
+                    "bbox": [
+                      830,
+                      2659,
+                      12,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "Insta360",
+                    "confidence": 0.91276093,
+                    "bbox": [
+                      841,
+                      2668,
+                      55,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "GO",
+                    "confidence": 0.9638963300000001,
+                    "bbox": [
+                      901,
+                      2668,
+                      19,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "3S",
+                    "confidence": 0.7837921099999999,
+                    "bbox": [
+                      925,
+                      2668,
+                      14,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "(标准",
+                    "confidence": 0.89545151,
+                    "bbox": [
+                      948,
+                      2668,
+                      47,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "版)",
+                    "confidence": 0.9691839600000001,
+                    "bbox": [
+                      984,
+                      2659,
+                      15,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.72861389
+              },
+              {
+                "text": "优秀 奖",
+                "words": [
+                  {
+                    "text": "优秀",
+                    "confidence": 0.92834885,
+                    "bbox": [
+                      875,
+                      2714,
+                      64,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "奖",
+                    "confidence": 0.9307707999999999,
+                    "bbox": [
+                      927,
+                      2710,
+                      16,
+                      36
+                    ]
+                  }
+                ],
+                "confidence": 0.92834885
+              },
+              {
+                "text": "若干",
+                "words": [
+                  {
+                    "text": "若干",
+                    "confidence": 0.80351845,
+                    "bbox": [
+                      891,
+                      2751,
+                      33,
+                      16
+                    ]
+                  }
+                ],
+                "confidence": 0.80351845
+              },
+              {
+                "text": "爹 士 驴 128G 双 接口 U 盘",
+                "words": [
+                  {
+                    "text": "爹",
+                    "confidence": 0.5740158799999999,
+                    "bbox": [
+                      836,
+                      2872,
+                      11,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "士",
+                    "confidence": 0.8179833200000001,
+                    "bbox": [
+                      856,
+                      2872,
+                      13,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "驴",
+                    "confidence": 0.1582962,
+                    "bbox": [
+                      868,
+                      2863,
+                      10,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "128G",
+                    "confidence": 0.87068504,
+                    "bbox": [
+                      879,
+                      2872,
+                      31,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "双",
+                    "confidence": 0.9294120800000001,
+                    "bbox": [
+                      917,
+                      2872,
+                      10,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "接口",
+                    "confidence": 0.93267464,
+                    "bbox": [
+                      933,
+                      2863,
+                      24,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "U",
+                    "confidence": 0.9089016,
+                    "bbox": [
+                      958,
+                      2872,
+                      21,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "盘",
+                    "confidence": 0.79457466,
+                    "bbox": [
+                      972,
+                      2863,
+                      11,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.1582962
+              },
+              {
+                "text": "Se Ta",
+                "words": [
+                  {
+                    "text": "Se",
+                    "confidence": 0.31522998999999996,
+                    "bbox": [
+                      840,
+                      2913,
+                      100,
+                      29
+                    ]
+                  },
+                  {
+                    "text": "Ta",
+                    "confidence": 0.32263942999999995,
+                    "bbox": [
+                      968,
+                      2913,
+                      83,
+                      29
+                    ]
+                  }
+                ],
+                "confidence": 0.31522998999999996
+              },
+              {
+                "text": "ee",
+                "words": [
+                  {
+                    "text": "ee",
+                    "confidence": 0.0,
+                    "bbox": [
+                      261,
+                      2931,
+                      581,
+                      31
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              }
+            ],
+            "text": "D> o. weornr sens\nTAU OSC\n“ (Gi se Ey Al ed\nPULP © HAE EEE RAL 加\n参赛对象\n面向西安交通大学全体在校师生\n时间安排 ]\n+ 作品征集 : 即日起至 12 月 6 日\n+ 作品评选 : 12 月 7 日至 12 月 13 日\nx * 获奖公示及展示 : 12 月 18 日起\nep\n线上投票与线下专家评审\n相结合 ， 按主题 、 专业规\n范性 、 创意程度 、 展示效\n果 、 视频质量综合评分 ，\nCol\nSri Wa S30\nSEAS\n中\n扫码查看大赛资料 y\n12 月 6 日 18:00 前 ， 作品及报名表扫描件\nRZ hgtw@xjtu.edu.cn\n邮件命名 : 视频大赛 + 单位 + 姓名 +\n学号 / 工号 + 联系方式\nGans\n作品须原创 ， 与实验室安全相关 ， 可采用情\n景剧 、 文艺表演或动漫等形式 ; 主题明确 、\n寓意深刻 。 视频不低于 720P，MP4 等常\n见格式 ，16:9 横屏 ， 时长 2 一 5 分钟 ; 附\n100 字以内说明 。\naa\n2X1 DJI Osmo Pocket 4 (标准版 )\n三等奖\n3 项\nKW DJI Osmo Mobile 8 (Suh)\n二等奖 »\n影石 Insta360 GO 3S (标准版)\n优秀奖\n若干\n爹士驴 128G 双接口 U 盘\nSe Ta\nee",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1080,
+            "height": 2999
+          },
+          "qr": [
+            {
+              "text": "https://qm.qq.com/q/kg3pFjmq76",
+              "format": "QR Code",
+              "position": "96x397 971x397 970x1273 96x1271"
+            },
+            {
+              "text": "https://m.tuwenfujian.com/w/788987751688183808",
+              "format": "QR Code",
+              "position": "869x2243 999x2243 999x2374 869x2374"
+            }
+          ],
+          "previewUrl": "media/2b19f194255b812077aab06fccbe0fa7208c918dfc02ce936a17c64806b78ebf.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/b3a0c462ac65eb665e0c4a84cf8da7bca9da1becdef99656ef49ad15e2c4d8c4.img",
+        "sha256": "b3a0c462ac65eb665e0c4a84cf8da7bca9da1becdef99656ef49ad15e2c4d8c4",
+        "bytes": 331973,
+        "filename": "1d6d0284-cf31-48f5-b6b1-3f84896a10bf.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261129/1d6d0284-cf31-48f5-b6b1-3f84896a10bf.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "5fc46a61f0e45e9cfc826b67d9dcab5b76c8150c74d0aa329c71b4394df403d1",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261130/cfdbb5b0-091d-4414-a4aa-035ad130fef5.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4809",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "57f8e6d1e744f358a43f6b7a81407a6954f480bd56d4d6d326568bea5666d93e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-11-30T08:34:13.658203+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/e449508a76e19f72cc86de320642e1b35f0ae9e32e3b9554d967031640b7f64d/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 984,
+            "height": 891
+          },
+          "qr": [],
+          "previewUrl": "media/3ed14e7387e8788a8408faff37f5d66aebef5c6fc23a8fd8bf239861d20a6aba.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/e449508a76e19f72cc86de320642e1b35f0ae9e32e3b9554d967031640b7f64d.img",
+        "sha256": "e449508a76e19f72cc86de320642e1b35f0ae9e32e3b9554d967031640b7f64d",
+        "bytes": 73987,
+        "filename": "cfdbb5b0-091d-4414-a4aa-035ad130fef5.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261130/cfdbb5b0-091d-4414-a4aa-035ad130fef5.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "2627bb7c59ba73fb8e185d23f200499780632e6c9a12f816183a68507c9c1a5a",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261130/eeafc1a1-5253-454d-8cb2-83ba9adc4a57.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "89268799a6ecb98d84c4a51960b5a9461a7cd6ddb223d68fa8180f6c2f862c0e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-11-30T08:34:16.482023+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/518aca0a46d5603ee51b82b3286a4d15281ed2cfeff060caf01102d57dd56355/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 583,
+            "height": 322
+          },
+          "qr": [],
+          "previewUrl": "media/48ba9cd7dfac2f1add1ef185c58c4f04b7530f6121eee5615c70cd7ca4988712.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/518aca0a46d5603ee51b82b3286a4d15281ed2cfeff060caf01102d57dd56355.img",
+        "sha256": "518aca0a46d5603ee51b82b3286a4d15281ed2cfeff060caf01102d57dd56355",
+        "bytes": 35935,
+        "filename": "eeafc1a1-5253-454d-8cb2-83ba9adc4a57.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261130/eeafc1a1-5253-454d-8cb2-83ba9adc4a57.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "71172c8f2beaf3886668317d3f645657a21cf6a9d233c2e9fd3381ed379bf7b9",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261130/5a4904bc-980e-4f0e-a4a0-28de8efdde92.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "89268799a6ecb98d84c4a51960b5a9461a7cd6ddb223d68fa8180f6c2f862c0e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-11-30T08:34:19.461210+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/17c785b008476dbdbaf00299b318a8364cb1e49de480f2339f0b515962ca9622/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1707,
+            "height": 1280
+          },
+          "qr": [],
+          "previewUrl": "media/97b4318a9f689fc5d2bb41b1a16b2feb2d57dda53e370c993f858eb32bf53ae3.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/17c785b008476dbdbaf00299b318a8364cb1e49de480f2339f0b515962ca9622.img",
+        "sha256": "17c785b008476dbdbaf00299b318a8364cb1e49de480f2339f0b515962ca9622",
+        "bytes": 256055,
+        "filename": "5a4904bc-980e-4f0e-a4a0-28de8efdde92.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261130/5a4904bc-980e-4f0e-a4a0-28de8efdde92.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "20b132062b5986dfbae5731c2469ac6c8e4bcec5b9d774dd69e29b96ace4f08f",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261130/d854643f-abe3-445a-9e07-d9def9da1c1a.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "89268799a6ecb98d84c4a51960b5a9461a7cd6ddb223d68fa8180f6c2f862c0e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-11-30T08:34:23.093816+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/4a812dc529850174838f33e49ec92a2a023d0091adc255a94100f61a8e6b9f3a/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1280,
+            "height": 853
+          },
+          "qr": [],
+          "previewUrl": "media/763dc6ad34b264beab4c4edf125b06026dafd936edde546853aa3b601a9373ca.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/4a812dc529850174838f33e49ec92a2a023d0091adc255a94100f61a8e6b9f3a.img",
+        "sha256": "4a812dc529850174838f33e49ec92a2a023d0091adc255a94100f61a8e6b9f3a",
+        "bytes": 149353,
+        "filename": "d854643f-abe3-445a-9e07-d9def9da1c1a.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261130/d854643f-abe3-445a-9e07-d9def9da1c1a.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "dc48a9513a10a2090cb34f37c75a153607ba505027faa8534a33b48999d27e06",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261130/cae382ec-c774-45dd-bae3-2a2ed1f27e00.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "89268799a6ecb98d84c4a51960b5a9461a7cd6ddb223d68fa8180f6c2f862c0e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-11-30T08:34:26.100207+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/b7d75369b7673da2356eacd4111260d11530d049363e4a1063ab67643cf8e624/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1180,
+            "height": 787
+          },
+          "qr": [],
+          "previewUrl": "media/aa8c226b0fc2d2575f0f6d589600854e1e703974d6266dad572b27160e16ae12.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/b7d75369b7673da2356eacd4111260d11530d049363e4a1063ab67643cf8e624.img",
+        "sha256": "b7d75369b7673da2356eacd4111260d11530d049363e4a1063ab67643cf8e624",
+        "bytes": 138296,
+        "filename": "cae382ec-c774-45dd-bae3-2a2ed1f27e00.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261130/cae382ec-c774-45dd-bae3-2a2ed1f27e00.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "f4afbfe5865958ea26eb812f8865e35f56667701763b42c94ee2c0e5c2998a6e",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261130/d7af58cc-4845-45e5-aa0b-3b57f6566812.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "89268799a6ecb98d84c4a51960b5a9461a7cd6ddb223d68fa8180f6c2f862c0e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-11-30T08:34:29.122259+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/abaed0e678ec262b0e60a1142c234075cf024bb2a53066ba4adc641589c46845/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1266,
+            "height": 452
+          },
+          "qr": [],
+          "previewUrl": "media/4e5d196108e62847e306c8e72f642df8d8fa0c3986a4ee2cf06d010a01a3619c.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/abaed0e678ec262b0e60a1142c234075cf024bb2a53066ba4adc641589c46845.img",
+        "sha256": "abaed0e678ec262b0e60a1142c234075cf024bb2a53066ba4adc641589c46845",
+        "bytes": 96937,
+        "filename": "d7af58cc-4845-45e5-aa0b-3b57f6566812.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261130/d7af58cc-4845-45e5-aa0b-3b57f6566812.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "26ac2d44997b0c215800a806cf2b017b4ca0a42a43ac04999007e8ac44382d6d",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261130/2207b575-3f47-4f26-a80f-c9a3d524e025.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "89268799a6ecb98d84c4a51960b5a9461a7cd6ddb223d68fa8180f6c2f862c0e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-11-30T08:34:31.833676+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "习近平给西厢交通大学全体师生的同信\nEWE II 3 I\nKERMA\nA He A NN aM NE, 7\nOMIT, EERE NMC ELIT AGB Ka\n3sRIr 4 =n",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/991b521b9750f74b191e4230f6ea2b35d91aabb02d3ccd2b9487503d02c16017/image.jpg",
+          "textHash": "5eb73f02200d13e04b91c4f64c21f0506d125c9f83ef4fd5b1b7e122b0e1badb",
+          "previewUrl": "media/5726fb7eca3124ed360257a9dda62d93030fc9b509b4bed0b30bbaf643d1b5f1.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/991b521b9750f74b191e4230f6ea2b35d91aabb02d3ccd2b9487503d02c16017/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "习近平 给 西 厢 交 通 大 学 全 体 师 生 的 同 信",
+                "words": [
+                  {
+                    "text": "习近平",
+                    "confidence": 0.9060614,
+                    "bbox": [
+                      488,
+                      284,
+                      41,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "给",
+                    "confidence": 0.9312867,
+                    "bbox": [
+                      543,
+                      286,
+                      17,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "西",
+                    "confidence": 0.9015083300000001,
+                    "bbox": [
+                      562,
+                      286,
+                      12,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "厢",
+                    "confidence": 0.0,
+                    "bbox": [
+                      581,
+                      285,
+                      3,
+                      1
+                    ]
+                  },
+                  {
+                    "text": "交",
+                    "confidence": 0.49612575999999997,
+                    "bbox": [
+                      589,
+                      285,
+                      28,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "通",
+                    "confidence": 0.92600639,
+                    "bbox": [
+                      610,
+                      278,
+                      16,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.9239520299999999,
+                    "bbox": [
+                      623,
+                      285,
+                      11,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.96671021,
+                    "bbox": [
+                      640,
+                      286,
+                      5,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "全",
+                    "confidence": 0.9321244,
+                    "bbox": [
+                      657,
+                      286,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "体",
+                    "confidence": 0.92670486,
+                    "bbox": [
+                      677,
+                      286,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "师",
+                    "confidence": 0.93061958,
+                    "bbox": [
+                      696,
+                      287,
+                      11,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "生",
+                    "confidence": 0.84121101,
+                    "bbox": [
+                      709,
+                      286,
+                      13,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "的",
+                    "confidence": 0.9265789,
+                    "bbox": [
+                      728,
+                      287,
+                      21,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "同",
+                    "confidence": 0.59922981,
+                    "bbox": [
+                      754,
+                      287,
+                      2,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.92564148,
+                    "bbox": [
+                      758,
+                      287,
+                      5,
+                      11
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "EWE II 3 I",
+                "words": [
+                  {
+                    "text": "EWE",
+                    "confidence": 0.22692679999999998,
+                    "bbox": [
+                      499,
+                      324,
+                      51,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "II",
+                    "confidence": 0.18639021,
+                    "bbox": [
+                      556,
+                      325,
+                      33,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "3",
+                    "confidence": 0.22998753,
+                    "bbox": [
+                      593,
+                      325,
+                      19,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "I",
+                    "confidence": 0.19510632,
+                    "bbox": [
+                      677,
+                      325,
+                      19,
+                      10
+                    ]
+                  }
+                ],
+                "confidence": 0.18639021
+              },
+              {
+                "text": "KERMA",
+                "words": [
+                  {
+                    "text": "KERMA",
+                    "confidence": 0.14346867,
+                    "bbox": [
+                      497,
+                      340,
+                      60,
+                      9
+                    ]
+                  }
+                ],
+                "confidence": 0.14346867
+              },
+              {
+                "text": "A He A NN aM NE, 7",
+                "words": [
+                  {
+                    "text": "A",
+                    "confidence": 0.33565025,
+                    "bbox": [
+                      525,
+                      362,
+                      2,
+                      2
+                    ]
+                  },
+                  {
+                    "text": "He",
+                    "confidence": 0.31896873,
+                    "bbox": [
+                      544,
+                      347,
+                      8,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "A",
+                    "confidence": 0.15348434,
+                    "bbox": [
+                      565,
+                      357,
+                      15,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "NN",
+                    "confidence": 0.29981556000000004,
+                    "bbox": [
+                      588,
+                      358,
+                      19,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "aM",
+                    "confidence": 0.29537907,
+                    "bbox": [
+                      619,
+                      358,
+                      36,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "NE,",
+                    "confidence": 0.34416267,
+                    "bbox": [
+                      672,
+                      359,
+                      23,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "7",
+                    "confidence": 0.13734417000000002,
+                    "bbox": [
+                      705,
+                      359,
+                      13,
+                      8
+                    ]
+                  }
+                ],
+                "confidence": 0.13734417000000002
+              },
+              {
+                "text": "OMIT, EERE NMC ELIT AGB Ka",
+                "words": [
+                  {
+                    "text": "OMIT,",
+                    "confidence": 0.25600957999999996,
+                    "bbox": [
+                      545,
+                      374,
+                      27,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "EERE",
+                    "confidence": 0.24961252,
+                    "bbox": [
+                      582,
+                      374,
+                      74,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "NMC",
+                    "confidence": 0.1949399,
+                    "bbox": [
+                      639,
+                      364,
+                      21,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "ELIT",
+                    "confidence": 0.31886415,
+                    "bbox": [
+                      662,
+                      375,
+                      34,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "AGB",
+                    "confidence": 0.27587347,
+                    "bbox": [
+                      704,
+                      375,
+                      12,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "Ka",
+                    "confidence": 0.30607586000000003,
+                    "bbox": [
+                      734,
+                      376,
+                      23,
+                      8
+                    ]
+                  }
+                ],
+                "confidence": 0.1949399
+              },
+              {
+                "text": "3sRIr 4 =n",
+                "words": [
+                  {
+                    "text": "3sRIr",
+                    "confidence": 0.19832239000000002,
+                    "bbox": [
+                      556,
+                      929,
+                      99,
+                      15
+                    ]
+                  },
+                  {
+                    "text": "4",
+                    "confidence": 0.49686034999999995,
+                    "bbox": [
+                      838,
+                      928,
+                      24,
+                      15
+                    ]
+                  },
+                  {
+                    "text": "=n",
+                    "confidence": 0.0,
+                    "bbox": [
+                      871,
+                      931,
+                      62,
+                      11
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              }
+            ],
+            "text": "习近平给西厢交通大学全体师生的同信\nEWE II 3 I\nKERMA\nA He A NN aM NE, 7\nOMIT, EERE NMC ELIT AGB Ka\n3sRIr 4 =n",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1268,
+            "height": 951
+          },
+          "qr": [],
+          "previewUrl": "media/5726fb7eca3124ed360257a9dda62d93030fc9b509b4bed0b30bbaf643d1b5f1.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/991b521b9750f74b191e4230f6ea2b35d91aabb02d3ccd2b9487503d02c16017.img",
+        "sha256": "991b521b9750f74b191e4230f6ea2b35d91aabb02d3ccd2b9487503d02c16017",
+        "bytes": 142966,
+        "filename": "2207b575-3f47-4f26-a80f-c9a3d524e025.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261130/2207b575-3f47-4f26-a80f-c9a3d524e025.jpg"
       },
       "pageCount": null,
       "truncated": false,
