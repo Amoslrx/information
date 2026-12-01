@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1299,
+  "count": 1308,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -428,6 +428,1073 @@
         "requiredMaterials": [],
         "timeline": [],
         "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16024.htm",
+      "title": "\"电气之光大讲堂\"第18期：Molecular simulation of Heat transport in low dimensionalstructures and electron transport in...",
+      "date": "2026-11-25",
+      "contentHash": "c9c23bff5ed4f3bd5749b4e79a935677cb86df571455c0aacf4fc9002681a30e",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "c9c23bff5ed4f3bd5749b4e79a935677cb86df571455c0aacf4fc9002681a30e",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16024.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "http://weixin.qq.com/r/mp/KRKnv6HEgvz9reXc90c7",
+            "raw": "http://weixin.qq.com/r/mp/KRKnv6HEgvz9reXc90c7",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "83ee82a77304165835416fdc58b3322e3ca5db9344a4d650cd7f811cbf511a12",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 46
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-11-27",
+            "raw": "i, | 2026/11/27",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "83ee82a77304165835416fdc58b3322e3ca5db9344a4d650cd7f811cbf511a12",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 1792,
+              "end": 1807
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026/11/27",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1382/16026.htm",
+      "title": "\"电气之光大讲堂\"第18期：Molecular simulation of Heat transport in low dimensionalstructures and electron transport in...",
+      "date": "2026-11-25",
+      "contentHash": "75955106848e5dea70d3402a847f51c4b167c7d7af51aef07b977876586f970a",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "75955106848e5dea70d3402a847f51c4b167c7d7af51aef07b977876586f970a",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1382/16026.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "http://weixin.qq.com/r/mp/KRKnv6HEgvz9reXc90c7",
+            "raw": "http://weixin.qq.com/r/mp/KRKnv6HEgvz9reXc90c7",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "e3752b9cf280af3e39e3168181cd8476f1a340397a5a5b11643f76922f0aa546",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 46
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-11-27",
+            "raw": "i, | 2026/11/27",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "e3752b9cf280af3e39e3168181cd8476f1a340397a5a5b11643f76922f0aa546",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 1792,
+              "end": 1807
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026/11/27",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16025.htm",
+      "title": "\"电气之光大讲堂\"第19期：50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investme...",
+      "date": "2026-11-27",
+      "contentHash": "7274d51613906cf96e6339b0c1cae757cb988c0c1de496f30e112436ebbb2925",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "7274d51613906cf96e6339b0c1cae757cb988c0c1de496f30e112436ebbb2925",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16025.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-02",
+            "raw": "站 | 2026/12/02",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/8/39/23/3D861C262728EFFEF9DB8610ED8_AECDF0ED_212FA6.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "3a22184b265f6c89eca5d16d86c9e9c2b1f025e6b30aa030baffe834f0bb9e12",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 1938,
+              "end": 1952
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026/12/02",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1382/16027.htm",
+      "title": "\"电气之光大讲堂\"第19期：50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investme...",
+      "date": "2026-11-27",
+      "contentHash": "64aa8492c3d554b41404cde74570d4f0d9f3f031de81d7c5162b600f627000dc",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "64aa8492c3d554b41404cde74570d4f0d9f3f031de81d7c5162b600f627000dc",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1382/16027.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-02",
+            "raw": "站 | 2026/12/02",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/8/39/23/3D861C262728EFFEF9DB8610ED8_AECDF0ED_212FA6.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "84c20f49069f32de29d1853369144ff3b6290456032777c2423447cd1a565ff4",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 1938,
+              "end": 1952
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026/12/02",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16028.htm",
+      "title": "\"电气之光大讲堂\"第20期：Capacity expansion modeling for future electricity markets",
+      "date": "2026-11-27",
+      "contentHash": "d8b0e84d055677814b3627567a472b859c0e9413669d630d80dd0048a0d282e8",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "d8b0e84d055677814b3627567a472b859c0e9413669d630d80dd0048a0d282e8",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16028.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-02",
+            "raw": "站 | 2026/12/02",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/A/76/40/7616231B75C5C8536E0C8FF0F84_123F80B7_E492E.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "cc9a25f84d76431e8aa982d93e5c9b7cffea035ddc0e9769088b1a26a5fcb63d",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 1710,
+              "end": 1724
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026/12/02",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1382/16029.htm",
+      "title": "\"电气之光大讲堂\"第20期：Capacity expansion modeling for future electricity markets",
+      "date": "2026-11-27",
+      "contentHash": "151c7604cb4fcc655f966772c2099708e0bcec4eef5bcb75eca6181f29ca14e0",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "151c7604cb4fcc655f966772c2099708e0bcec4eef5bcb75eca6181f29ca14e0",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1382/16029.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-02",
+            "raw": "站 | 2026/12/02",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/A/76/40/7616231B75C5C8536E0C8FF0F84_123F80B7_E492E.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "fd24e39247c786c027c722c04f12288ac24d7cd1dc08a42d91f67e29fa423d36",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 1710,
+              "end": 1724
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026/12/02",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+      "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+      "date": "2026-12-01",
+      "contentHash": "3a7ebd16216c9aa6e048a9bb6cd1245711a81ae4b343a509156dcbf7f1b0baeb",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "3a7ebd16216c9aa6e048a9bb6cd1245711a81ae4b343a509156dcbf7f1b0baeb",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+        "competitionNames": [
+          {
+            "value": "全国三维数字化创新设计大赛",
+            "raw": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 34
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [],
+        "audiences": [],
+        "tracks": [
+          {
+            "value": "支持赛项",
+            "raw": "二、支持赛项",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+            "location": {
+              "type": "body",
+              "start": 331,
+              "end": 337
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "id": "track-87142bd94c"
+          }
+        ],
+        "registrationMethods": [
+          {
+            "value": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+            "raw": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+            "location": {
+              "type": "body",
+              "start": 860,
+              "end": 917
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "registrationLinks": [
+          {
+            "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631068",
+            "raw": "附件1：19届3D大赛精英赛报名信息统计表.xlsx",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+            "location": {
+              "type": "link",
+              "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631068"
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "https://qm.qq.com/q/jc1xSK0TO8",
+            "raw": "https://qm.qq.com/q/jc1xSK0TO8",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "7363566b51c6c07fa993f26cb93ec1e58c177c2062cd1bca81c3a7e72a156536",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 30
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-31",
+            "raw": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+            "location": {
+              "type": "body",
+              "start": 860,
+              "end": 917
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "registration_deadline",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月31日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-01",
+            "raw": "2026年12月1日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+            "location": {
+              "type": "body",
+              "start": 1058,
+              "end": 1068
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月1日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "郭老师",
+              "raw": "机械工程学院 郭老师，联系邮箱：guoting924@xjtu.edu.cn",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+              "location": {
+                "type": "body",
+                "start": 963,
+                "end": 1001
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [
+              {
+                "value": "guoting924@xjtu.edu.cn",
+                "raw": "机械工程学院 郭老师，联系邮箱：guoting924@xjtu.edu.cn",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+                "location": {
+                  "type": "body",
+                  "start": 963,
+                  "end": 1001
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "张老师",
+              "raw": "实践教学中心 张老师，联系电话：82668901",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+              "location": {
+                "type": "body",
+                "start": 1002,
+                "end": 1026
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82668901",
+                "raw": "实践教学中心 张老师，联系电话：82668901",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1002,
+                  "end": 1026
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [
+          {
+            "kind": "qq",
+            "number": {
+              "value": "1108480231",
+              "raw": "赛事QQ交流群：1108480231",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+              "location": {
+                "type": "body",
+                "start": 1027,
+                "end": 1045
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          },
+          {
+            "kind": "qq",
+            "number": null,
+            "trackId": null,
+            "images": [
+              {
+                "value": "https://jwc.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png",
+                "raw": "赛事QQ交流群：1108480231",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+                "location": {
+                  "type": "image",
+                  "url": "https://jwc.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png"
+                },
+                "method": "rule",
+                "verification": "needs_review",
+                "flags": [
+                  "image_requires_review"
+                ],
+                "trackId": null
+              }
+            ]
+          }
+        ],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+      "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+      "date": "2026-12-01",
+      "contentHash": "7dd6a95a4009bdd318569a40a9bb257f6d325e485972f141eb3db4821c6df3be",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "7dd6a95a4009bdd318569a40a9bb257f6d325e485972f141eb3db4821c6df3be",
+        "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+        "competitionNames": [
+          {
+            "value": "全国三维数字化创新设计大赛",
+            "raw": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 34
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [],
+        "audiences": [],
+        "tracks": [
+          {
+            "value": "支持赛项",
+            "raw": "二、支持赛项",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+            "location": {
+              "type": "body",
+              "start": 331,
+              "end": 337
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "id": "track-87142bd94c"
+          }
+        ],
+        "registrationMethods": [
+          {
+            "value": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+            "raw": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+            "location": {
+              "type": "body",
+              "start": 860,
+              "end": 917
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "registrationLinks": [
+          {
+            "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631065",
+            "raw": "附件1：19届3D大赛精英赛报名信息统计表.xlsx",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+            "location": {
+              "type": "link",
+              "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631065"
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-31",
+            "raw": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+            "location": {
+              "type": "body",
+              "start": 860,
+              "end": 917
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "registration_deadline",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月31日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-01",
+            "raw": "2026年12月1日",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+            "location": {
+              "type": "body",
+              "start": 1058,
+              "end": 1068
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月1日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "郭老师",
+              "raw": "机械工程学院 郭老师，联系邮箱：guoting924@xjtu.edu.cn",
+              "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+              "location": {
+                "type": "body",
+                "start": 963,
+                "end": 1001
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [
+              {
+                "value": "guoting924@xjtu.edu.cn",
+                "raw": "机械工程学院 郭老师，联系邮箱：guoting924@xjtu.edu.cn",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+                "location": {
+                  "type": "body",
+                  "start": 963,
+                  "end": 1001
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "张老师",
+              "raw": "实践教学中心 张老师，联系电话：82668901",
+              "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+              "location": {
+                "type": "body",
+                "start": 1002,
+                "end": 1026
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82668901",
+                "raw": "实践教学中心 张老师，联系电话：82668901",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1002,
+                  "end": 1026
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [
+          {
+            "kind": "qq",
+            "number": {
+              "value": "1108480231",
+              "raw": "赛事QQ交流群：1108480231",
+              "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+              "location": {
+                "type": "body",
+                "start": 1027,
+                "end": 1045
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          },
+          {
+            "kind": "qq",
+            "number": null,
+            "trackId": null,
+            "images": [
+              {
+                "value": "http://pec.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png",
+                "raw": "赛事QQ交流群：1108480231",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+                "location": {
+                  "type": "image",
+                  "url": "http://pec.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png"
+                },
+                "method": "rule",
+                "verification": "needs_review",
+                "flags": [
+                  "image_requires_review"
+                ],
+                "trackId": null
+              }
+            ]
+          }
+        ],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+      "title": "关于西安交通大学“冯博琴奖教金”评选结果的公示",
+      "date": "2026-12-01",
+      "contentHash": "c95a038e569fe03e389aba9e98e5151307b6acc9f82d14c34aacbd921c9706dd",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "c95a038e569fe03e389aba9e98e5151307b6acc9f82d14c34aacbd921c9706dd",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-01",
+            "raw": "现对评选结果进行公示，公示时间：2026年12月1日-12月4日。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+            "location": {
+              "type": "body",
+              "start": 134,
+              "end": 167
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "date_range"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月1日",
+            "endDate": "2026-12-04",
+            "superseded": false
+          },
+          {
+            "value": "2026-12-04",
+            "raw": "现对评选结果进行公示，公示时间：2026年12月1日-12月4日。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+            "location": {
+              "type": "body",
+              "start": 134,
+              "end": 167
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "range_endpoint"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月4日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-01",
+            "raw": "2026年12月1日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+            "location": {
+              "type": "body",
+              "start": 463,
+              "end": 473
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月1日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": null,
+            "phones": [
+              {
+                "value": "82668178",
+                "raw": "联系电话：82668178",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+                "location": {
+                  "type": "body",
+                  "start": 215,
+                  "end": 228
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [
+              {
+                "value": "ting.lee@xjtu.edu.cn",
+                "raw": "联系邮箱：ting.lee@xjtu.edu.cn",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+                "location": {
+                  "type": "body",
+                  "start": 229,
+                  "end": 254
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": null,
+            "phones": [
+              {
+                "value": "82663980",
+                "raw": "联系电话：82663980",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+                "location": {
+                  "type": "body",
+                  "start": 281,
+                  "end": 294
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [
+              {
+                "value": "matao@xjtu.edu.cn",
+                "raw": "联系邮箱：matao@xjtu.edu.cn",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+                "location": {
+                  "type": "body",
+                  "start": 295,
+                  "end": 317
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": null,
+            "phones": [
+              {
+                "value": "88960169",
+                "raw": "联系电话：88960169",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+                "location": {
+                  "type": "body",
+                  "start": 348,
+                  "end": 361
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [
+              {
+                "value": "dwjsgzb@xjtu.edu.cn",
+                "raw": "联系邮箱：dwjsgzb@xjtu.edu.cn",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+                "location": {
+                  "type": "body",
+                  "start": 362,
+                  "end": 386
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
         "groups": [],
         "model": {
           "status": "disabled",

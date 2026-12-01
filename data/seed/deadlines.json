@@ -3,8 +3,8 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1299,
-  "with_deadline": 178,
+  "count": 1308,
+  "with_deadline": 180,
   "items": [
     {
       "url": "http://ee.xjtu.edu.cn/info/1124/14193.htm",
@@ -42960,6 +42960,79 @@
       "snippet": "新锐设计竞赛・华灿奖创办于 2014 年，由中国高等教育学会、中华中山文化交流协会主办，入选教育部直属单位 “三评一竞赛” 保留项目清单，列入全国普通高校学科竞赛排行榜。根据华灿奖官网公布的《2026新锐设计竞赛·华灿奖参赛办法》，现组织开展2026新锐设计竞赛·华灿奖（以下简称“华灿奖”）校内选拔赛。现将有关事项通知如下。 一、组织机构 主办单位：实践教学中心 承办单位：人居学院 二、参赛对象 我校在读本科生、研究生及在职青年教师，年龄不超过45周岁（1981年1月1日及以后出生）。可以个人或团队形式参赛； 团队由1名第一作者和不超过4名团队成员组成，高校学生组指导教师不超过2人。 每位选手最多参与5件创意赛道作品（含第一作者及团队成员），定向主题赛道作品数量不限。 三、报名与作品提交 请参赛者于2026年11月27日17:00前在华灿奖官网完成报名及作品上传。 竞赛赛道和报名操作等详情，请见赛事官网：www.huacanjiang.com 四、校赛评审 学校于2026年12月29日17:00前在官网系统内完成校赛评审。"
     },
     {
+      "url": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+      "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+      "noticeDate": "2026-12-01",
+      "contentHash": "7dd6a95a4009bdd318569a40a9bb257f6d325e485972f141eb3db4821c6df3be",
+      "schemaVersion": 2,
+      "deadline": "2026-12-31",
+      "score": 4,
+      "deadlineEvent": {
+        "value": "2026-12-31",
+        "raw": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+        "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+        "location": {
+          "type": "body",
+          "start": 860,
+          "end": 917
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null,
+        "kind": "registration_deadline",
+        "time": null,
+        "timezone": "Asia/Shanghai",
+        "dateRaw": "2026年12月31日",
+        "endDate": null,
+        "superseded": false
+      },
+      "timeline": [
+        {
+          "value": "2026-12-31",
+          "raw": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+          "location": {
+            "type": "body",
+            "start": 860,
+            "end": 917
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "registration_deadline",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月31日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-01",
+          "raw": "2026年12月1日",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+          "location": {
+            "type": "body",
+            "start": 1058,
+            "end": 1068
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月1日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1068,
+      "snippet": "各学院（部）、中心及有关单位： 全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。 一、大赛主题： Ai3D数实融合 全民共创 二、支持赛项 1、开放赛项，下设四大竞赛方向及评审赛项： 1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。"
+    },
+    {
       "url": "https://ee.xjtu.edu.cn/info/1382/13498.htm",
       "title": "第二十届全国大学生智能汽车竞赛报名通知",
       "noticeDate": "2025-03-05",
@@ -47302,6 +47375,123 @@
       ],
       "bodyLen": 347,
       "snippet": "各位老师、同学们： 第五届西安交通大学电力电子创新设计竞赛近日圆满落下帷幕，颁奖仪式定于2026年11月9日（星期一）下午在创新港举行。诚邀各位老师同学参加！具体事宜通知如下： 一、活动内容 1、为第五届西安交通大学电力电子创新设计竞赛获奖队伍颁奖。 2、第五届西安交通大学电力电子创新设计竞赛获奖队伍与第六届华为大学生电力电子创新设计大赛总决赛获奖队伍共同分享备赛经验与样机设计过程。 3、特邀华为公司专家作题为“AI辅助研发——华为数字能源解决方案的实践与探索”的专题报告。 二、活动时间 2026年11月9日（星期一）14:00 请参会人员提前到场，准时参加。 三、活动地点 中国西部科技创新港躬行楼3-2032 欢迎感兴趣的师生广泛参与！ 西安交通大学电气工程学院 2026年11月5日"
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1382/16026.htm",
+      "title": "\"电气之光大讲堂\"第18期：Molecular simulation of Heat transport in low dimensionalstructures and electron transport in...",
+      "noticeDate": "2026-11-25",
+      "contentHash": "75955106848e5dea70d3402a847f51c4b167c7d7af51aef07b977876586f970a",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-11-27",
+          "raw": "i, | 2026/11/27",
+          "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "e3752b9cf280af3e39e3168181cd8476f1a340397a5a5b11643f76922f0aa546",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 1792,
+            "end": 1807
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026/11/27",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 0,
+      "snippet": ""
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1382/16027.htm",
+      "title": "\"电气之光大讲堂\"第19期：50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investme...",
+      "noticeDate": "2026-11-27",
+      "contentHash": "64aa8492c3d554b41404cde74570d4f0d9f3f031de81d7c5162b600f627000dc",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-02",
+          "raw": "站 | 2026/12/02",
+          "sourceUrl": "https://ee.xjtu.edu.cn/__local/8/39/23/3D861C262728EFFEF9DB8610ED8_AECDF0ED_212FA6.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "84c20f49069f32de29d1853369144ff3b6290456032777c2423447cd1a565ff4",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 1938,
+            "end": 1952
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026/12/02",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 0,
+      "snippet": ""
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1382/16029.htm",
+      "title": "\"电气之光大讲堂\"第20期：Capacity expansion modeling for future electricity markets",
+      "noticeDate": "2026-11-27",
+      "contentHash": "151c7604cb4fcc655f966772c2099708e0bcec4eef5bcb75eca6181f29ca14e0",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-02",
+          "raw": "站 | 2026/12/02",
+          "sourceUrl": "https://ee.xjtu.edu.cn/__local/A/76/40/7616231B75C5C8536E0C8FF0F84_123F80B7_E492E.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "fd24e39247c786c027c722c04f12288ac24d7cd1dc08a42d91f67e29fa423d36",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 1710,
+            "end": 1724
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026/12/02",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 0,
+      "snippet": ""
     },
     {
       "url": "https://ee.xjtu.edu.cn/info/1383/13736.htm",
@@ -58260,6 +58450,123 @@
       ],
       "bodyLen": 76,
       "snippet": "《电磁场理论》考试安排如下： 考试时间: 12月1号(第12周的周二)下午2:00-4:30 考试地点：创新港3-4009 请同学们相互转告，切勿迟到！"
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16024.htm",
+      "title": "\"电气之光大讲堂\"第18期：Molecular simulation of Heat transport in low dimensionalstructures and electron transport in...",
+      "noticeDate": "2026-11-25",
+      "contentHash": "c9c23bff5ed4f3bd5749b4e79a935677cb86df571455c0aacf4fc9002681a30e",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-11-27",
+          "raw": "i, | 2026/11/27",
+          "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "83ee82a77304165835416fdc58b3322e3ca5db9344a4d650cd7f811cbf511a12",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 1792,
+            "end": 1807
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026/11/27",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 0,
+      "snippet": ""
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16025.htm",
+      "title": "\"电气之光大讲堂\"第19期：50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investme...",
+      "noticeDate": "2026-11-27",
+      "contentHash": "7274d51613906cf96e6339b0c1cae757cb988c0c1de496f30e112436ebbb2925",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-02",
+          "raw": "站 | 2026/12/02",
+          "sourceUrl": "https://ee.xjtu.edu.cn/__local/8/39/23/3D861C262728EFFEF9DB8610ED8_AECDF0ED_212FA6.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "3a22184b265f6c89eca5d16d86c9e9c2b1f025e6b30aa030baffe834f0bb9e12",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 1938,
+            "end": 1952
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026/12/02",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 0,
+      "snippet": ""
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16028.htm",
+      "title": "\"电气之光大讲堂\"第20期：Capacity expansion modeling for future electricity markets",
+      "noticeDate": "2026-11-27",
+      "contentHash": "d8b0e84d055677814b3627567a472b859c0e9413669d630d80dd0048a0d282e8",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-02",
+          "raw": "站 | 2026/12/02",
+          "sourceUrl": "https://ee.xjtu.edu.cn/__local/A/76/40/7616231B75C5C8536E0C8FF0F84_123F80B7_E492E.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "cc9a25f84d76431e8aa982d93e5c9b7cffea035ddc0e9769088b1a26a5fcb63d",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 1710,
+            "end": 1724
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026/12/02",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 0,
+      "snippet": ""
     },
     {
       "url": "https://ee.xjtu.edu.cn/info/1420/14652.htm",
@@ -77227,6 +77534,85 @@
       ],
       "bodyLen": 892,
       "snippet": "各学院（部、中心）及有关单位： 现将高校在线开放课程联盟联席会《关于征集“第七届全国智课教育创新大会暨高校在线开放课程联盟联席会2026年会”会议交流成果的通知》（附件3）转发给你们，请各学院做好动员、组织与指导，积极开展申报工作。 一、申报范围 聚焦智慧慕课与智慧课程、智慧教学、智慧教育创新发展深度融合的优秀实践案例。 二、申报要求 1.申报类别：本次可申报“智慧慕课新形态典型案例”“智慧课程建设/AI赋能课程建设典型案例”“智慧教学创新典型案例”和“智慧教育治理与共享典型案例”四种类别（各类别内容见附件3）。申报者（个人/团队）可根据案例内容选择最适合的方向进行申报。 2.同一个案例只能申报1个案例类别，不得重复申报；每位申报者在同一案例类别中限报1项；每位申报者申报案例类别总数不得超过2类。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+      "title": "关于西安交通大学“冯博琴奖教金”评选结果的公示",
+      "noticeDate": "2026-12-01",
+      "contentHash": "c95a038e569fe03e389aba9e98e5151307b6acc9f82d14c34aacbd921c9706dd",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-01",
+          "raw": "现对评选结果进行公示，公示时间：2026年12月1日-12月4日。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+          "location": {
+            "type": "body",
+            "start": 134,
+            "end": 167
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "date_range"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月1日",
+          "endDate": "2026-12-04",
+          "superseded": false
+        },
+        {
+          "value": "2026-12-04",
+          "raw": "现对评选结果进行公示，公示时间：2026年12月1日-12月4日。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+          "location": {
+            "type": "body",
+            "start": 134,
+            "end": 167
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "range_endpoint"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月4日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-01",
+          "raw": "2026年12月1日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+          "location": {
+            "type": "body",
+            "start": 463,
+            "end": 473
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月1日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 473,
+      "snippet": "各单位： 根据《关于开展西安交通大学2026年“冯博琴奖教金”评选工作的通知》（西交教〔2026〕69号），经教师申报、学院推荐、专家评审等环节，拟授予24位教师“冯博琴奖教金”育才奖，25位教师“冯博琴奖教金”创新奖，13位教师“冯博琴奖教金”服务奖，名单见附件。 现对评选结果进行公示，公示时间：2026年12月1日-12月4日。如有异议，请于公示期内实名向各联系人反映。 （一）育才奖联系方式 联 系 人：李柯廷（教务处） 联系电话：82668178 联系邮箱：ting.lee@xjtu.edu.cn （二）创新奖联系方式 联 系 人：马 涛（科研院） 联系电话：82663980 联系邮箱：matao@xjtu.edu.cn （三）服务奖联系方式 联 系 人：商 琛（党委教师工作部） 联系电话：88960169 联系邮箱：dwjsgzb@xjtu.edu.cn 师德师风监督邮箱:sdsfjd@xjtu.edu.cn 附件：西安交通大学“冯博琴奖教金”评选结果公示名单 教务处 科研院 党委教师工作部 教育基金会 2026年12月1日"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1092/10439.htm",
@@ -109360,6 +109746,79 @@
       ],
       "bodyLen": 562,
       "snippet": "新锐设计竞赛・华灿奖创办于 2014 年，由中国高等教育学会、中华中山文化交流协会主办，入选教育部直属单位 “三评一竞赛” 保留项目清单，列入全国普通高校学科竞赛排行榜。根据华灿奖官网公布的《2026新锐设计竞赛·华灿奖参赛办法》，现组织开展2026新锐设计竞赛·华灿奖（以下简称“华灿奖”）校内选拔赛。现将有关事项通知如下。 一、组织机构 主办单位：实践教学中心 承办单位：人居学院 二、参赛对象 我校在读本科生、研究生及在职青年教师，年龄不超过45周岁（1981年1月1日及以后出生）。可以个人或团队形式参赛； 团队由1名第一作者和不超过4名团队成员组成，高校学生组指导教师不超过2人。 每位选手最多参与5件创意赛道作品（含第一作者及团队成员），定向主题赛道作品数量不限。 三、报名与作品提交 请参赛者于2026年11月27日17:00前在华灿奖官网完成报名及作品上传。 竞赛赛道和报名操作等详情，请见赛事官网：www.huacanjiang.com 四、校赛评审 学校于2026年12月29日17:00前在官网系统内完成校赛评审。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+      "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+      "noticeDate": "2026-12-01",
+      "contentHash": "3a7ebd16216c9aa6e048a9bb6cd1245711a81ae4b343a509156dcbf7f1b0baeb",
+      "schemaVersion": 2,
+      "deadline": "2026-12-31",
+      "score": 4,
+      "deadlineEvent": {
+        "value": "2026-12-31",
+        "raw": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+        "location": {
+          "type": "body",
+          "start": 860,
+          "end": 917
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null,
+        "kind": "registration_deadline",
+        "time": null,
+        "timezone": "Asia/Shanghai",
+        "dateRaw": "2026年12月31日",
+        "endDate": null,
+        "superseded": false
+      },
+      "timeline": [
+        {
+          "value": "2026-12-31",
+          "raw": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+          "location": {
+            "type": "body",
+            "start": 860,
+            "end": 917
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "registration_deadline",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月31日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-01",
+          "raw": "2026年12月1日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+          "location": {
+            "type": "body",
+            "start": 1058,
+            "end": 1068
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月1日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1068,
+      "snippet": "各学院（部）、中心及有关单位： 全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。 一、大赛主题： Ai3D数实融合 全民共创 二、支持赛项 1、开放赛项，下设四大竞赛方向及评审赛项： 1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1172/6689.htm",

@@ -9,28 +9,48 @@
   "retries": 1,
   "targets": [
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1171/10684.htm",
-    "title": "2026年12月全国大学英语四、六级预测考试考生名单及考场安排通知",
+    "url": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+    "title": "关于西安交通大学“冯博琴奖教金”评选结果的公示",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4810",
-    "title": "金色梧桐节 | 金风梧桐 共赴雅集 | “梧桐雅集”文艺汇演节目单正式揭晓",
+    "url": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+    "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4811",
-    "title": "第四十一届“最佳团日”研究生团支部“最佳人气奖”评选",
+    "url": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+    "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4809",
-    "title": "团团帮推 | 快来参加西安交通大学“化”守安全，“工”筑防线·势也锐杯-“实验室安全我来拍” 短视频创作大赛",
+    "url": "https://ee.xjtu.edu.cn/info/1382/16029.htm",
+    "title": "\"电气之光大讲堂\"第20期：Capacity expansion modeling for future electricity markets",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4808",
-    "title": "团团帮推 | 快来参加西安交通大学·赛因杯-“实验室安全海报设计大赛”",
+    "url": "https://ee.xjtu.edu.cn/info/1383/16028.htm",
+    "title": "\"电气之光大讲堂\"第20期：Capacity expansion modeling for future electricity markets",
+    "priority": null
+   },
+   {
+    "url": "https://ee.xjtu.edu.cn/info/1382/16027.htm",
+    "title": "\"电气之光大讲堂\"第19期：50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investme...",
+    "priority": null
+   },
+   {
+    "url": "https://ee.xjtu.edu.cn/info/1383/16025.htm",
+    "title": "\"电气之光大讲堂\"第19期：50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investme...",
+    "priority": null
+   },
+   {
+    "url": "https://ee.xjtu.edu.cn/info/1382/16026.htm",
+    "title": "\"电气之光大讲堂\"第18期：Molecular simulation of Heat transport in low dimensionalstructures and electron transport in...",
+    "priority": null
+   },
+   {
+    "url": "https://ee.xjtu.edu.cn/info/1383/16024.htm",
+    "title": "\"电气之光大讲堂\"第18期：Molecular simulation of Heat transport in low dimensionalstructures and electron transport in...",
     "priority": null
    },
    {
@@ -115,19 +135,19 @@
    }
   ],
   "byStatus": {
-   "success": 5,
+   "success": 9,
    "empty": 1,
    "failed": 15,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1283,
+  "success": 1292,
   "empty": 1,
   "failed": 15
  },
- "count": 1299,
- "withBody": 1283,
+ "count": 1308,
+ "withBody": 1292,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -135,7 +155,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-11-30T08:33:49.212458+00:00",
+   "fetchedAt": "2026-12-01T16:14:59.213490+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -156,11 +176,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:25.682603+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -185,9 +200,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:49.212458+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:59.213490+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -195,7 +215,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-11-30T08:33:49.202926+00:00",
+   "fetchedAt": "2026-12-01T16:14:58.934846+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -216,11 +236,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-11-25T08:46:24.036919+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -245,9 +260,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-11-30T08:33:49.202926+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-01T16:14:58.934846+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -255,7 +275,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-11-30T08:33:47.941675+00:00",
+   "fetchedAt": "2026-12-01T16:14:57.830308+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -276,11 +296,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:23.685974+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -305,9 +320,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:47.941675+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:57.830308+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -315,7 +335,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-11-30T08:33:46.815376+00:00",
+   "fetchedAt": "2026-12-01T16:14:57.508050+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -336,11 +356,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:23.596148+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -365,9 +380,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:46.815376+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:57.508050+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -375,7 +395,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-11-30T08:33:46.796817+00:00",
+   "fetchedAt": "2026-12-01T16:14:57.145177+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -396,11 +416,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:21.263052+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -425,9 +440,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:46.796817+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:57.145177+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -435,7 +455,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-11-30T08:33:45.630140+00:00",
+   "fetchedAt": "2026-12-01T16:14:56.081923+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -456,11 +476,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:20.965716+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -485,9 +500,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:45.630140+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:56.081923+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -495,7 +515,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-11-30T08:33:44.494525+00:00",
+   "fetchedAt": "2026-12-01T16:14:55.788883+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -516,11 +536,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:19.452545+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -545,9 +560,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:44.494525+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:55.788883+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -555,7 +575,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-11-30T08:33:44.493990+00:00",
+   "fetchedAt": "2026-12-01T16:14:55.447593+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -576,11 +596,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:18.822064+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -605,9 +620,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:44.493990+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:55.447593+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -615,7 +635,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-11-30T08:33:43.408626+00:00",
+   "fetchedAt": "2026-12-01T16:14:54.926188+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -636,11 +656,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:18.361583+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -665,9 +680,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:43.408626+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:54.926188+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -675,7 +695,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-11-30T08:33:42.190204+00:00",
+   "fetchedAt": "2026-12-01T16:14:54.474936+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -696,11 +716,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-11-25T08:46:17.719523+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -725,9 +740,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-11-30T08:33:42.190204+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-01T16:14:54.474936+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -735,7 +755,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-11-30T08:33:42.188206+00:00",
+   "fetchedAt": "2026-12-01T16:14:54.474172+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -756,11 +776,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:16.735009+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -785,9 +800,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:42.188206+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:54.474172+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -795,7 +815,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-11-30T08:33:42.185247+00:00",
+   "fetchedAt": "2026-12-01T16:14:54.472892+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -816,11 +836,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:16.535957+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -845,9 +860,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:42.185247+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:54.472892+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -855,7 +875,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-11-30T08:33:41.680517+00:00",
+   "fetchedAt": "2026-12-01T16:14:53.867761+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -876,11 +896,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-11-25T08:46:16.513046+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -905,9 +920,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-11-30T08:33:41.680517+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-01T16:14:53.867761+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -915,7 +935,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-11-30T08:33:40.647169+00:00",
+   "fetchedAt": "2026-12-01T16:14:52.981491+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -936,11 +956,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:15.634954+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -965,9 +980,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:40.647169+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:52.981491+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -975,7 +995,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-11-30T08:33:40.319097+00:00",
+   "fetchedAt": "2026-12-01T16:14:52.970791+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -996,11 +1016,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:14.605212+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1025,9 +1040,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:40.319097+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:52.970791+00:00"
     }
    ],
-   "totalAttempts": 26
+   "totalAttempts": 27
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1035,7 +1055,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-11-30T08:33:40.303971+00:00",
+   "fetchedAt": "2026-12-01T16:14:52.958093+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1056,11 +1076,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-25T08:46:14.604297+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1085,9 +1100,779 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-11-30T08:33:40.303971+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-01T16:14:52.958093+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1383/16024.htm",
+   "title": "\"电气之光大讲堂\"第18期：Molecular simulation of Heat transport in low dimensionalstructures and electron transport in...",
+   "site": "电气学院",
+   "date": "2026-11-25",
+   "source": "ee_yjs",
+   "fetchedAt": "2026-12-01T16:14:52.766569+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "866b7e0dfb94fea9d60b0baa096bc5dc49dfa5aa2c63c06978cc872ba52e4d27",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: center\"><img src=\"https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png\" width=\"800\" vsbhref=\"vurl\" vurl=\"/_vsl/CAC3098DE9B5F3F02EE82F38892BCBA6/58E30088/BB2A6\" vheight=\"\" vwidth=\"800\" orisrc=\"https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png\" class=\"img_vsb_content\"></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [
+    {
+     "url": "https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-01T16:14:52.766569+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1382/16026.htm",
+   "title": "\"电气之光大讲堂\"第18期：Molecular simulation of Heat transport in low dimensionalstructures and electron transport in...",
+   "site": "电气学院",
+   "date": "2026-11-25",
+   "source": "ee_bks",
+   "fetchedAt": "2026-12-01T16:14:51.985013+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "866b7e0dfb94fea9d60b0baa096bc5dc49dfa5aa2c63c06978cc872ba52e4d27",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: center\"><img src=\"https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png\" width=\"800\" vsbhref=\"vurl\" vurl=\"/_vsl/CAC3098DE9B5F3F02EE82F38892BCBA6/58E30088/BB2A6\" vheight=\"\" vwidth=\"800\" orisrc=\"https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png\" class=\"img_vsb_content\"></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [
+    {
+     "url": "https://ee.xjtu.edu.cn/__local/C/AC/30/98DE9B5F3F02EE82F38892BCBA6_58E30088_BB2A6.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-01T16:14:51.985013+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1383/16025.htm",
+   "title": "\"电气之光大讲堂\"第19期：50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investme...",
+   "site": "电气学院",
+   "date": "2026-11-27",
+   "source": "ee_yjs",
+   "fetchedAt": "2026-12-01T16:14:51.978628+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "1abc8dcfc63afcb7e80d6c64555632476a300043e73a3ad89e99c8c8174bfae8",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: center\"><img src=\"https://ee.xjtu.edu.cn/__local/8/39/23/3D861C262728EFFEF9DB8610ED8_AECDF0ED_212FA6.png\" width=\"800\" vsbhref=\"vurl\" vurl=\"/_vsl/839233D861C262728EFFEF9DB8610ED8/AECDF0ED/212FA6\" vheight=\"\" vwidth=\"800\" orisrc=\"https://ee.xjtu.edu.cn/__local/8/39/23/3D861C262728EFFEF9DB8610ED8_AECDF0ED_212FA6.png\" class=\"img_vsb_content\"></p> \r\n   <p style=\"text-align: center;\"><br></p> \r\n  </div>",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [
+    {
+     "url": "https://ee.xjtu.edu.cn/__local/8/39/23/3D861C262728EFFEF9DB8610ED8_AECDF0ED_212FA6.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-01T16:14:51.978628+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1382/16027.htm",
+   "title": "\"电气之光大讲堂\"第19期：50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investme...",
+   "site": "电气学院",
+   "date": "2026-11-27",
+   "source": "ee_bks",
+   "fetchedAt": "2026-12-01T16:14:51.964595+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "1abc8dcfc63afcb7e80d6c64555632476a300043e73a3ad89e99c8c8174bfae8",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: center\"><img src=\"https://ee.xjtu.edu.cn/__local/8/39/23/3D861C262728EFFEF9DB8610ED8_AECDF0ED_212FA6.png\" width=\"800\" vsbhref=\"vurl\" vurl=\"/_vsl/839233D861C262728EFFEF9DB8610ED8/AECDF0ED/212FA6\" vheight=\"\" vwidth=\"800\" orisrc=\"https://ee.xjtu.edu.cn/__local/8/39/23/3D861C262728EFFEF9DB8610ED8_AECDF0ED_212FA6.png\" class=\"img_vsb_content\"></p> \r\n   <p style=\"text-align: center;\"><br></p> \r\n  </div>",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [
+    {
+     "url": "https://ee.xjtu.edu.cn/__local/8/39/23/3D861C262728EFFEF9DB8610ED8_AECDF0ED_212FA6.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-01T16:14:51.964595+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1383/16028.htm",
+   "title": "\"电气之光大讲堂\"第20期：Capacity expansion modeling for future electricity markets",
+   "site": "电气学院",
+   "date": "2026-11-27",
+   "source": "ee_yjs",
+   "fetchedAt": "2026-12-01T16:14:51.707639+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "ea2831b529e47234926720087f61edfca75e5b1850cd9c376e13a19474c15492",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: center\"><img src=\"https://ee.xjtu.edu.cn/__local/A/76/40/7616231B75C5C8536E0C8FF0F84_123F80B7_E492E.png\" width=\"800\" vsbhref=\"vurl\" vurl=\"/_vsl/A76407616231B75C5C8536E0C8FF0F84/123F80B7/E492E\" vheight=\"\" vwidth=\"800\" orisrc=\"https://ee.xjtu.edu.cn/__local/A/76/40/7616231B75C5C8536E0C8FF0F84_123F80B7_E492E.png\" class=\"img_vsb_content\"></p> \r\n   <p style=\"text-align: center;\"><br></p> \r\n  </div>",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [
+    {
+     "url": "https://ee.xjtu.edu.cn/__local/A/76/40/7616231B75C5C8536E0C8FF0F84_123F80B7_E492E.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-01T16:14:51.707639+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1382/16029.htm",
+   "title": "\"电气之光大讲堂\"第20期：Capacity expansion modeling for future electricity markets",
+   "site": "电气学院",
+   "date": "2026-11-27",
+   "source": "ee_bks",
+   "fetchedAt": "2026-12-01T16:14:50.937006+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "ea2831b529e47234926720087f61edfca75e5b1850cd9c376e13a19474c15492",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: center\"><img src=\"https://ee.xjtu.edu.cn/__local/A/76/40/7616231B75C5C8536E0C8FF0F84_123F80B7_E492E.png\" width=\"800\" vsbhref=\"vurl\" vurl=\"/_vsl/A76407616231B75C5C8536E0C8FF0F84/123F80B7/E492E\" vheight=\"\" vwidth=\"800\" orisrc=\"https://ee.xjtu.edu.cn/__local/A/76/40/7616231B75C5C8536E0C8FF0F84_123F80B7_E492E.png\" class=\"img_vsb_content\"></p> \r\n   <p style=\"text-align: center;\"><br></p> \r\n  </div>",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [
+    {
+     "url": "https://ee.xjtu.edu.cn/__local/A/76/40/7616231B75C5C8536E0C8FF0F84_123F80B7_E492E.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-01T16:14:50.937006+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+   "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+   "site": "教务处",
+   "date": "2026-12-01",
+   "source": "jwc_jsap",
+   "fetchedAt": "2026-12-01T16:14:50.936412+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "b27edf87f162a2b8a4c7df7c885007b8ac344701fdbb01d327336eca2a5d01e5",
+   "contentParserVersion": 2,
+   "body": "各学院（部）、中心及有关单位：\n全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。\n一、大赛主题：\nAi3D数实融合 全民共创\n二、支持赛项\n1、开放赛项，下设四大竞赛方向及评审赛项：\n1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。\n2）数字人居设计大赛：项目包含且不限于以下方向或环节：数字城市、美丽乡村、特色小镇，规划设计（城乡规划、建筑设计、居住区设计）、BIM设计、室内外设计、环境艺术设计、智能家居等，以及文化、空间、功能、视觉、可持续等要素。\n3）数字文化设计大赛：项目包含且不限于以下方向或环节：文化创意、工业设计、数字传媒、新媒体艺术、微电影与动漫、游戏设计、XR应用设计、数字文旅、数字文博等，引导文化、科技、艺术、视觉、交互、数字等要素的融合创新；鼓励弘扬中国优秀传统文化，鼓励多元文化融合创新。\n4）元宇宙创建大赛：项目包含且不限于以下方向或环节：数字人、工业模型与数据驱动、元宇宙概念建筑等。\n2、产业应用赛项，下设多个方向及评审赛项\n产业应用赛项动态滚动发布，命新题、出细则，请随时关注大赛官网动态通知。\n三、竞赛报名\n1.开放赛项以团队方式报名参赛：每个团队应由团队成员3-7人组成，包括指导教师1-2名，学生成员2-5名。\n2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。\n3.有意向的同学请加入赛事QQ交流群，后续发布校赛、复赛和国赛等重要通知。\n四、竞赛咨询\n机械工程学院 郭老师，联系邮箱：guoting924@xjtu.edu.cn\n实践教学中心 张老师，联系电话：82668901\n赛事QQ交流群：1108480231\n机械学院\n实践教学中心\n2026年12月1日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p class=\"vsbcontent_start\"><strong>各学院（部）、中心及有关单位：</strong></p> \r\n   <p>全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。</p> \r\n   <p>一、大赛主题：</p> \r\n   <p>Ai3D数实融合 全民共创</p> \r\n   <p>二、支持赛项</p> \r\n   <p><strong>1</strong><strong>、开放赛项，下设四大竞赛方向及评审赛项：</strong></p> \r\n   <p>1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。</p> \r\n   <p>2）数字人居设计大赛：项目包含且不限于以下方向或环节：数字城市、美丽乡村、特色小镇，规划设计（城乡规划、建筑设计、居住区设计）、BIM设计、室内外设计、环境艺术设计、智能家居等，以及文化、空间、功能、视觉、可持续等要素。</p> \r\n   <p>3）数字文化设计大赛：项目包含且不限于以下方向或环节：文化创意、工业设计、数字传媒、新媒体艺术、微电影与动漫、游戏设计、XR应用设计、数字文旅、数字文博等，引导文化、科技、艺术、视觉、交互、数字等要素的融合创新；鼓励弘扬中国优秀传统文化，鼓励多元文化融合创新。</p> \r\n   <p>4）元宇宙创建大赛：项目包含且不限于以下方向或环节：数字人、工业模型与数据驱动、元宇宙概念建筑等。</p> \r\n   <p>2、<strong>产业应用赛项，下设多个方向及评审赛项</strong></p> \r\n   <p>产业应用赛项动态滚动发布，命新题、出细则，请随时关注大赛官网动态通知。</p> \r\n   <p><strong>三、竞赛报名</strong></p> \r\n   <p>1.开放赛项以团队方式报名参赛：每个团队应由团队成员3-7人组成，包括指导教师1-2名，学生成员2-5名。</p> \r\n   <p>2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，<strong style=\"text-indent: 2em;\">截止到2026年12月31日</strong>。</p> \r\n   <p>3.有意向的同学请加入赛事QQ交流群，<strong>后续发布校赛、复赛和国赛等重要通知</strong>。</p> \r\n   <p><strong>四、竞赛咨询</strong></p> \r\n   <p>机械工程学院 郭老师，联系邮箱：guoting924@xjtu.edu.cn</p> \r\n   <p>实践教学中心 张老师，联系电话：82668901</p> \r\n   <p><strong>赛事QQ交流群：1108480231</strong></p> \r\n   <p></p> \r\n   <p class=\"vsbcontent_img\"><img src=\"https://jwc.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png\" width=\"158\" height=\"139\" vsbhref=\"vurl\" vurl=\"/_vsl/F4DD3713F14D5FC35AFF0805D8697035/7388D2EC/7CD1\" vheight=\" 139px\" vwidth=\" 158px\" orisrc=\"https://jwc.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png\" class=\"img_vsb_content\" style=\"width: 158px; height: 139px;\"></p> \r\n   <p style=\"text-align: right;\">机械学院</p> \r\n   <p style=\"text-align: right;\">实践教学中心</p> \r\n   <p class=\"vsbcontent_end\" style=\"text-align: right;\">2026年12月1日</p> \r\n   <p></p> \r\n  </div>",
+   "bodyLen": 1068,
+   "excerpt": "各学院（部）、中心及有关单位： 全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。 一、大赛主题： Ai3D数实融合 全民共创 二、支持赛项 1、开放赛项，下设四大竞赛方向及评审赛项： 1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。",
+   "paragraphs": [
+    "各学院（部）、中心及有关单位：",
+    "全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。",
+    "一、大赛主题：",
+    "Ai3D数实融合 全民共创",
+    "二、支持赛项",
+    "1、开放赛项，下设四大竞赛方向及评审赛项：",
+    "1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。",
+    "2）数字人居设计大赛：项目包含且不限于以下方向或环节：数字城市、美丽乡村、特色小镇，规划设计（城乡规划、建筑设计、居住区设计）、BIM设计、室内外设计、环境艺术设计、智能家居等，以及文化、空间、功能、视觉、可持续等要素。",
+    "3）数字文化设计大赛：项目包含且不限于以下方向或环节：文化创意、工业设计、数字传媒、新媒体艺术、微电影与动漫、游戏设计、XR应用设计、数字文旅、数字文博等，引导文化、科技、艺术、视觉、交互、数字等要素的融合创新；鼓励弘扬中国优秀传统文化，鼓励多元文化融合创新。",
+    "4）元宇宙创建大赛：项目包含且不限于以下方向或环节：数字人、工业模型与数据驱动、元宇宙概念建筑等。",
+    "2、产业应用赛项，下设多个方向及评审赛项",
+    "产业应用赛项动态滚动发布，命新题、出细则，请随时关注大赛官网动态通知。",
+    "三、竞赛报名",
+    "1.开放赛项以团队方式报名参赛：每个团队应由团队成员3-7人组成，包括指导教师1-2名，学生成员2-5名。",
+    "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+    "3.有意向的同学请加入赛事QQ交流群，后续发布校赛、复赛和国赛等重要通知。",
+    "四、竞赛咨询",
+    "机械工程学院 郭老师，联系邮箱：guoting924@xjtu.edu.cn",
+    "实践教学中心 张老师，联系电话：82668901",
+    "赛事QQ交流群：1108480231",
+    "机械学院",
+    "实践教学中心",
+    "2026年12月1日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    }
+   ],
+   "images": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png",
+     "alt": "",
+     "context": "赛事QQ交流群：1108480231"
+    }
+   ],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631068",
+     "text": "附件1：19届3D大赛精英赛报名信息统计表.xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631069",
+     "text": "附件2：大赛规则.pdf",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631068",
+     "text": "附件1：19届3D大赛精英赛报名信息统计表.xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631069",
+     "text": "附件2：大赛规则.pdf",
+     "kind": "file"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "guoting924@xjtu.edu.cn",
+   "qq": "1108480231",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-01T16:14:50.936412+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+   "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+   "site": "实践教学中心",
+   "date": "2026-12-01",
+   "source": "pec",
+   "fetchedAt": "2026-12-01T16:14:50.935849+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "dc3685144d468c71352832ca6f9640fe87727ce6323231996578c71efcb9126a",
+   "contentParserVersion": 2,
+   "body": "各学院（部）、中心及有关单位：\n全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。\n一、大赛主题：\nAi3D数实融合 全民共创\n二、支持赛项\n1、开放赛项，下设四大竞赛方向及评审赛项：\n1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。\n2）数字人居设计大赛：项目包含且不限于以下方向或环节：数字城市、美丽乡村、特色小镇，规划设计（城乡规划、建筑设计、居住区设计）、BIM设计、室内外设计、环境艺术设计、智能家居等，以及文化、空间、功能、视觉、可持续等要素。\n3）数字文化设计大赛：项目包含且不限于以下方向或环节：文化创意、工业设计、数字传媒、新媒体艺术、微电影与动漫、游戏设计、XR应用设计、数字文旅、数字文博等，引导文化、科技、艺术、视觉、交互、数字等要素的融合创新；鼓励弘扬中国优秀传统文化，鼓励多元文化融合创新。\n4）元宇宙创建大赛：项目包含且不限于以下方向或环节：数字人、工业模型与数据驱动、元宇宙概念建筑等。\n2、产业应用赛项，下设多个方向及评审赛项\n产业应用赛项动态滚动发布，命新题、出细则，请随时关注大赛官网动态通知。\n三、竞赛报名\n1.开放赛项以团队方式报名参赛：每个团队应由团队成员3-7人组成，包括指导教师1-2名，学生成员2-5名。\n2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。\n3.有意向的同学请加入赛事QQ交流群，后续发布校赛、复赛和国赛等重要通知。\n四、竞赛咨询\n机械工程学院 郭老师，联系邮箱：guoting924@xjtu.edu.cn\n实践教学中心 张老师，联系电话：82668901\n赛事QQ交流群：1108480231\n机械学院\n实践教学中心\n2026年12月1日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p class=\"vsbcontent_start\"><strong>各学院（部）、中心及有关单位：</strong></p> \r\n   <p>全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。</p> \r\n   <p>一、大赛主题：</p> \r\n   <p>Ai3D数实融合 全民共创</p> \r\n   <p>二、支持赛项</p> \r\n   <p><strong>1</strong><strong>、开放赛项，下设四大竞赛方向及评审赛项：</strong></p> \r\n   <p>1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。</p> \r\n   <p>2）数字人居设计大赛：项目包含且不限于以下方向或环节：数字城市、美丽乡村、特色小镇，规划设计（城乡规划、建筑设计、居住区设计）、BIM设计、室内外设计、环境艺术设计、智能家居等，以及文化、空间、功能、视觉、可持续等要素。</p> \r\n   <p>3）数字文化设计大赛：项目包含且不限于以下方向或环节：文化创意、工业设计、数字传媒、新媒体艺术、微电影与动漫、游戏设计、XR应用设计、数字文旅、数字文博等，引导文化、科技、艺术、视觉、交互、数字等要素的融合创新；鼓励弘扬中国优秀传统文化，鼓励多元文化融合创新。</p> \r\n   <p>4）元宇宙创建大赛：项目包含且不限于以下方向或环节：数字人、工业模型与数据驱动、元宇宙概念建筑等。</p> \r\n   <p>2、<strong>产业应用赛项，下设多个方向及评审赛项</strong></p> \r\n   <p>产业应用赛项动态滚动发布，命新题、出细则，请随时关注大赛官网动态通知。</p> \r\n   <p><strong>三、竞赛报名</strong></p> \r\n   <p>1.开放赛项以团队方式报名参赛：每个团队应由团队成员3-7人组成，包括指导教师1-2名，学生成员2-5名。</p> \r\n   <p>2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，<strong style=\"text-indent: 2em;\">截止到2026年12月31日</strong>。</p> \r\n   <p>3.有意向的同学请加入赛事QQ交流群，<strong>后续发布校赛、复赛和国赛等重要通知</strong>。</p> \r\n   <p><strong>四、竞赛咨询</strong></p> \r\n   <p>机械工程学院 郭老师，联系邮箱：guoting924@xjtu.edu.cn</p> \r\n   <p>实践教学中心 张老师，联系电话：82668901</p> \r\n   <p><strong>赛事QQ交流群：1108480231</strong></p> \r\n   <p></p> \r\n   <p class=\"vsbcontent_img\"><img src=\"http://pec.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png\" width=\"158\" height=\"139\" vsbhref=\"vurl\" vurl=\"/_vsl/F4DD3713F14D5FC35AFF0805D8697035/7388D2EC/7CD1\" vheight=\" 139px\" vwidth=\" 158px\" orisrc=\"http://pec.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png\" class=\"img_vsb_content\" style=\"width: 158px; height: 139px;\"></p> \r\n   <p style=\"text-align: right;\">机械学院</p> \r\n   <p style=\"text-align: right;\">实践教学中心</p> \r\n   <p class=\"vsbcontent_end\" style=\"text-align: right;\">2026年12月1日</p> \r\n   <p></p> \r\n  </div>",
+   "bodyLen": 1068,
+   "excerpt": "各学院（部）、中心及有关单位： 全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。 一、大赛主题： Ai3D数实融合 全民共创 二、支持赛项 1、开放赛项，下设四大竞赛方向及评审赛项： 1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。",
+   "paragraphs": [
+    "各学院（部）、中心及有关单位：",
+    "全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。",
+    "一、大赛主题：",
+    "Ai3D数实融合 全民共创",
+    "二、支持赛项",
+    "1、开放赛项，下设四大竞赛方向及评审赛项：",
+    "1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。",
+    "2）数字人居设计大赛：项目包含且不限于以下方向或环节：数字城市、美丽乡村、特色小镇，规划设计（城乡规划、建筑设计、居住区设计）、BIM设计、室内外设计、环境艺术设计、智能家居等，以及文化、空间、功能、视觉、可持续等要素。",
+    "3）数字文化设计大赛：项目包含且不限于以下方向或环节：文化创意、工业设计、数字传媒、新媒体艺术、微电影与动漫、游戏设计、XR应用设计、数字文旅、数字文博等，引导文化、科技、艺术、视觉、交互、数字等要素的融合创新；鼓励弘扬中国优秀传统文化，鼓励多元文化融合创新。",
+    "4）元宇宙创建大赛：项目包含且不限于以下方向或环节：数字人、工业模型与数据驱动、元宇宙概念建筑等。",
+    "2、产业应用赛项，下设多个方向及评审赛项",
+    "产业应用赛项动态滚动发布，命新题、出细则，请随时关注大赛官网动态通知。",
+    "三、竞赛报名",
+    "1.开放赛项以团队方式报名参赛：每个团队应由团队成员3-7人组成，包括指导教师1-2名，学生成员2-5名。",
+    "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+    "3.有意向的同学请加入赛事QQ交流群，后续发布校赛、复赛和国赛等重要通知。",
+    "四、竞赛咨询",
+    "机械工程学院 郭老师，联系邮箱：guoting924@xjtu.edu.cn",
+    "实践教学中心 张老师，联系电话：82668901",
+    "赛事QQ交流群：1108480231",
+    "机械学院",
+    "实践教学中心",
+    "2026年12月1日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    }
+   ],
+   "images": [
+    {
+     "url": "http://pec.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png",
+     "alt": "",
+     "context": "赛事QQ交流群：1108480231"
+    }
+   ],
+   "attachments": [
+    {
+     "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631065",
+     "text": "附件1：19届3D大赛精英赛报名信息统计表.xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631066",
+     "text": "附件2：大赛规则.pdf",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631065",
+     "text": "附件1：19届3D大赛精英赛报名信息统计表.xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631066",
+     "text": "附件2：大赛规则.pdf",
+     "kind": "file"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "guoting924@xjtu.edu.cn",
+   "qq": "1108480231",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-01T16:14:50.935849+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
+   "title": "关于西安交通大学“冯博琴奖教金”评选结果的公示",
+   "site": "教务处",
+   "date": "2026-12-01",
+   "source": "jwc",
+   "fetchedAt": "2026-12-01T16:14:50.934954+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "c95a038e569fe03e389aba9e98e5151307b6acc9f82d14c34aacbd921c9706dd",
+   "contentParserVersion": 2,
+   "body": "各单位：\n根据《关于开展西安交通大学2026年“冯博琴奖教金”评选工作的通知》（西交教〔2026〕69号），经教师申报、学院推荐、专家评审等环节，拟授予24位教师“冯博琴奖教金”育才奖，25位教师“冯博琴奖教金”创新奖，13位教师“冯博琴奖教金”服务奖，名单见附件。\n现对评选结果进行公示，公示时间：2026年12月1日-12月4日。如有异议，请于公示期内实名向各联系人反映。\n（一）育才奖联系方式\n联 系 人：李柯廷（教务处）\n联系电话：82668178\n联系邮箱：ting.lee@xjtu.edu.cn\n（二）创新奖联系方式\n联 系 人：马 涛（科研院）\n联系电话：82663980\n联系邮箱：matao@xjtu.edu.cn\n（三）服务奖联系方式\n联 系 人：商 琛（党委教师工作部）\n联系电话：88960169\n联系邮箱：dwjsgzb@xjtu.edu.cn\n师德师风监督邮箱:sdsfjd@xjtu.edu.cn\n附件：西安交通大学“冯博琴奖教金”评选结果公示名单\n教务处\n科研院\n党委教师工作部\n教育基金会\n2026年12月1日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-autospace:ideograph-numeric;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">各单位：</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">根据</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">《关于开展西安交通大学</span><span style=\"font-family:仿宋_GB2312\">2026年“冯博琴奖教金”评选工作的通知》（西交教〔202</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">6</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">〕</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">69</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">号）</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">，经教师申报、学院</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">推荐</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">、</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">专家评审等环节，拟授予</span><span style=\"font-family:仿宋_GB2312\">24位教师“冯博琴奖教金”育才奖，25位教师“冯博琴奖教金”创新奖，13位教师“冯博琴奖教金”服务奖，名单见附件</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">现对</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">评选结果进行公示，公示时间：</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">20</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">2</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">6</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">年</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">12</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">1</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">日</span>-</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">12</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">4</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px;background: rgb(255, 255, 255)\"><span style=\"font-family:仿宋_GB2312\">如有异议，请于公示期内实名向</span></span><span style=\"font-family: 仿宋_gb2312;font-size: 21px;background: rgb(255, 255, 255)\"><span style=\"font-family:仿宋_GB2312\">各联系人</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">反映。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">（</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">一</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">育才奖联系方式</span></strong></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">联</span> <span style=\"font-family:仿宋_gb2312;font-size:21px\">系</span> <span style=\"font-family:仿宋_gb2312;font-size:21px\">人：李柯廷</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">（</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">教务处</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">）</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">联系电话：</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">8266</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">8178</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">联系邮箱：</span><span style=\"font-family:仿宋_GB2312\">ting.lee@xjtu.edu.cn</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">（</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">二</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">创新奖联系方式</span></strong></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">联</span> <span style=\"font-family:仿宋_gb2312;font-size:21px\">系</span> <span style=\"font-family:仿宋_gb2312;font-size:21px\">人：马</span> <span style=\"font-family:仿宋_gb2312;font-size:21px\">涛</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">（</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">科研院</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">）</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">联系电话：</span><span style=\"font-family:仿宋_GB2312\">82663980</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">联系邮箱：</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">matao</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">@xjtu.edu.cn</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">（</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">三</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">服务奖联系方式</span></strong></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">联</span> <span style=\"font-family:仿宋_gb2312;font-size:21px\">系</span> <span style=\"font-family:仿宋_gb2312;font-size:21px\">人：商</span> <span style=\"font-family:仿宋_gb2312;font-size:21px\">琛</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">（</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">党委教师工作部</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">）</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">联系电话：</span><span style=\"font-family:仿宋_GB2312\">88960169</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">联系邮箱：</span><span style=\"font-family:仿宋_GB2312\">dwjsgzb@xjtu.edu.cn</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">师德师风监督邮箱</span><span style=\"font-family:仿宋_GB2312\">:sdsfjd@xjtu.edu.cn</span></span></p> \r\n   <p style=\"margin-left:106px;line-height:37px\"><br></p> \r\n   <p style=\"margin-left:106px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">附件：西安交通大学</span><span style=\"font-family:仿宋_GB2312\">“冯博琴奖教金”评选结果公示名单</span></span></p> \r\n   <p style=\"margin-left:106px;line-height:37px\"><br></p> \r\n   <p style=\"margin-left:106px;line-height:37px\"><br></p> \r\n   <p style=\"text-align:center;margin-left:106px;text-indent:225px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">教务处</span></p> \r\n   <p style=\"text-align:center;margin-left:106px;text-indent:225px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">科研院</span></p> \r\n   <p style=\"text-align:center;margin-left:106px;text-indent:225px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">党委教师工作部</span></p> \r\n   <p style=\"text-align:center;margin-left:106px;text-indent:225px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">教育基金会</span></p> \r\n   <p style=\"text-align:center;margin-left:106px;text-indent:225px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">2</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">0</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">2</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">6</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">年</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">12</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">1</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 473,
+   "excerpt": "各单位： 根据《关于开展西安交通大学2026年“冯博琴奖教金”评选工作的通知》（西交教〔2026〕69号），经教师申报、学院推荐、专家评审等环节，拟授予24位教师“冯博琴奖教金”育才奖，25位教师“冯博琴奖教金”创新奖，13位教师“冯博琴奖教金”服务奖，名单见附件。 现对评选结果进行公示，公示时间：2026年12月1日-12月4日。如有异议，请于公示期内实名向各联系人反映。 （一）育才奖联系方式 联 系 人：李柯廷（教务处） 联系电话：82668178 联系邮箱：ting.lee@xjtu.edu.cn （二）创新奖联系方式 联 系 人：马 涛（科研院） 联系电话：82663980 联系邮箱：matao@xjtu.edu.cn （三）服务奖联系方式 联 系 人：商 琛（党委教师工作部） 联系电话：88960169 联系邮箱：dwjsgzb@xjtu.edu.cn 师德师风监督邮箱:sdsfjd@xjtu.edu.cn 附件：西安交通大学“冯博琴奖教金”评选结果公示名单 教务处 科研院 党委教师工作部 教育基金会 2026年12月1日",
+   "paragraphs": [
+    "各单位：",
+    "根据《关于开展西安交通大学2026年“冯博琴奖教金”评选工作的通知》（西交教〔2026〕69号），经教师申报、学院推荐、专家评审等环节，拟授予24位教师“冯博琴奖教金”育才奖，25位教师“冯博琴奖教金”创新奖，13位教师“冯博琴奖教金”服务奖，名单见附件。",
+    "现对评选结果进行公示，公示时间：2026年12月1日-12月4日。如有异议，请于公示期内实名向各联系人反映。",
+    "（一）育才奖联系方式",
+    "联 系 人：李柯廷（教务处）",
+    "联系电话：82668178",
+    "联系邮箱：ting.lee@xjtu.edu.cn",
+    "（二）创新奖联系方式",
+    "联 系 人：马 涛（科研院）",
+    "联系电话：82663980",
+    "联系邮箱：matao@xjtu.edu.cn",
+    "（三）服务奖联系方式",
+    "联 系 人：商 琛（党委教师工作部）",
+    "联系电话：88960169",
+    "联系邮箱：dwjsgzb@xjtu.edu.cn",
+    "师德师风监督邮箱:sdsfjd@xjtu.edu.cn",
+    "附件：西安交通大学“冯博琴奖教金”评选结果公示名单",
+    "教务处",
+    "科研院",
+    "党委教师工作部",
+    "教育基金会",
+    "2026年12月1日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631040",
+     "text": "附件：西安交通大学“冯博琴奖教金”评选结果公示名单.pdf",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631040",
+     "text": "附件：西安交通大学“冯博琴奖教金”评选结果公示名单.pdf",
+     "kind": "file"
+    }
+   ],
+   "contact": "反映",
+   "phone": "",
+   "email": "ting.lee@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-01T16:14:50.934954+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4808",

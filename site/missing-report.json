@@ -49,13 +49,13 @@
     "conflict": 1
   },
   "relatedCoverage": {
-    "total": 535,
-    "success": 517,
+    "total": 537,
+    "success": 519,
     "failed": 13,
     "empty": 0,
     "pending": 5,
-    "withFields": 517,
-    "successRate": 0.9664
+    "withFields": 519,
+    "successRate": 0.9665
   },
   "currentCoverage": {
     "total": 105,
@@ -2718,7 +2718,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:43.408626+00:00",
+          "fetchedAt": "2026-12-01T16:14:54.926188+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13747,7 +13747,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:40.303971+00:00",
+          "fetchedAt": "2026-12-01T16:14:52.958093+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13761,7 +13761,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:40.319097+00:00",
+          "fetchedAt": "2026-12-01T16:14:52.970791+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13775,7 +13775,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:40.647169+00:00",
+          "fetchedAt": "2026-12-01T16:14:52.981491+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13789,7 +13789,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:42.185247+00:00",
+          "fetchedAt": "2026-12-01T16:14:54.472892+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -20408,7 +20408,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:49.212458+00:00",
+          "fetchedAt": "2026-12-01T16:14:59.213490+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -20794,7 +20794,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:42.188206+00:00",
+          "fetchedAt": "2026-12-01T16:14:54.474172+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -27721,13 +27721,257 @@
       ],
       "hasRelatedNotice": true,
       "hasCurrentNotice": false,
-      "noticeCount": 11,
+      "noticeCount": 13,
       "currentNoticeCount": 0,
       "noticeCounts": {
-        "confirmed": 11
+        "confirmed": 13
       },
       "currentNoticeCounts": {},
       "notices": [
+        {
+          "url": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+          "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+          "date": "2026-12-01",
+          "state": "confirmed",
+          "fetchStatus": "success",
+          "error": "",
+          "fetchedAt": "2026-12-01T16:14:50.935849+00:00",
+          "hasFields": true,
+          "resourceHints": [
+            {
+              "kind": "attachment",
+              "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631065",
+              "name": "附件1：19届3D大赛精英赛报名信息统计表.xlsx",
+              "state": "resource_pending",
+              "resourceStatus": "unsupported",
+              "error": "unsupported_format",
+              "fieldKeys": [
+                "registrationMethods",
+                "registrationLinks",
+                "deadline"
+              ],
+              "evidence": {
+                "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631065",
+                "raw": "附件1：19届3D大赛精英赛报名信息统计表.xlsx",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+                "location": {
+                  "type": "link",
+                  "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631065"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            },
+            {
+              "kind": "attachment",
+              "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631066",
+              "name": "附件2：大赛规则.pdf",
+              "state": "resource_pending",
+              "resourceStatus": "pending",
+              "error": "",
+              "fieldKeys": [
+                "deadline",
+                "audiences",
+                "registrationMethods",
+                "registrationLinks",
+                "requiredMaterials",
+                "contacts",
+                "groups"
+              ],
+              "evidence": {
+                "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631066",
+                "raw": "附件2：大赛规则.pdf",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+                "location": {
+                  "type": "link",
+                  "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631066"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            },
+            {
+              "kind": "image",
+              "url": "http://pec.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png",
+              "name": "图片原件",
+              "state": "resource_pending",
+              "resourceStatus": "pending",
+              "error": "",
+              "fieldKeys": [
+                "groups"
+              ],
+              "evidence": {
+                "value": "http://pec.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png",
+                "raw": "赛事QQ交流群：1108480231",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+                "location": {
+                  "type": "image",
+                  "url": "http://pec.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            },
+            {
+              "kind": "reference",
+              "url": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+              "name": "原网页中的附件／二维码提示",
+              "state": "resource_pending",
+              "resourceStatus": "reference",
+              "error": "",
+              "fieldKeys": [
+                "deadline",
+                "registrationMethods",
+                "registrationLinks"
+              ],
+              "evidence": {
+                "value": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+                "raw": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
+                "location": {
+                  "type": "body",
+                  "start": 860,
+                  "end": 917
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            }
+          ],
+          "identityConflicts": [],
+          "editionId": "ed7ea5ada6b6ac94",
+          "identityState": "needs_review"
+        },
+        {
+          "url": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+          "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+          "date": "2026-12-01",
+          "state": "confirmed",
+          "fetchStatus": "success",
+          "error": "",
+          "fetchedAt": "2026-12-01T16:14:50.936412+00:00",
+          "hasFields": true,
+          "resourceHints": [
+            {
+              "kind": "attachment",
+              "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631068",
+              "name": "附件1：19届3D大赛精英赛报名信息统计表.xlsx",
+              "state": "resource_failed",
+              "resourceStatus": "failed",
+              "error": "ValueError:captcha_required: open original link and import the downloaded file",
+              "fieldKeys": [
+                "registrationMethods",
+                "registrationLinks",
+                "deadline"
+              ],
+              "evidence": {
+                "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631068",
+                "raw": "附件1：19届3D大赛精英赛报名信息统计表.xlsx",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+                "location": {
+                  "type": "link",
+                  "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631068"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            },
+            {
+              "kind": "attachment",
+              "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631069",
+              "name": "附件2：大赛规则.pdf",
+              "state": "resource_failed",
+              "resourceStatus": "failed",
+              "error": "ValueError:captcha_required: open original link and import the downloaded file",
+              "fieldKeys": [
+                "deadline",
+                "audiences",
+                "registrationMethods",
+                "registrationLinks",
+                "requiredMaterials",
+                "contacts",
+                "groups"
+              ],
+              "evidence": {
+                "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631069",
+                "raw": "附件2：大赛规则.pdf",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+                "location": {
+                  "type": "link",
+                  "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631069"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            },
+            {
+              "kind": "image",
+              "url": "https://jwc.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png",
+              "name": "图片原件",
+              "state": "parsed",
+              "resourceStatus": "success",
+              "error": "",
+              "fieldKeys": [
+                "groups"
+              ],
+              "evidence": {
+                "value": "https://jwc.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png",
+                "raw": "赛事QQ交流群：1108480231",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+                "location": {
+                  "type": "image",
+                  "url": "https://jwc.xjtu.edu.cn/__local/F/4D/D3/713F14D5FC35AFF0805D8697035_7388D2EC_7CD1.png"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            },
+            {
+              "kind": "reference",
+              "url": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+              "name": "原网页中的附件／二维码提示",
+              "state": "resource_pending",
+              "resourceStatus": "reference",
+              "error": "",
+              "fieldKeys": [
+                "deadline",
+                "registrationMethods",
+                "registrationLinks"
+              ],
+              "evidence": {
+                "value": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+                "raw": "2.将报名信息统计表（见附件1）提交至guoting924@xjtu.edu.cn，截止到2026年12月31日。",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
+                "location": {
+                  "type": "body",
+                  "start": 860,
+                  "end": 917
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            }
+          ],
+          "identityConflicts": [],
+          "editionId": "c787b0a90a84a840",
+          "identityState": "needs_review"
+        },
         {
           "url": "http://pec.xjtu.edu.cn/info/1191/5291.htm",
           "title": "关于组织开展全国三维数字化创新设计大赛19周年年度赛报名工作的通知",
@@ -28498,6 +28742,42 @@
           },
           "reasons": [
             "resource_pending"
+          ]
+        },
+        {
+          "id": "ed7ea5ada6b6ac94",
+          "label": "届次待核实",
+          "current": false,
+          "fieldStates": {
+            "deadline": "confirmed",
+            "audiences": "resource_pending",
+            "registrationMethods": "confirmed",
+            "registrationLinks": "confirmed",
+            "requiredMaterials": "resource_pending",
+            "contacts": "confirmed",
+            "groups": "needs_review"
+          },
+          "reasons": [
+            "resource_pending",
+            "needs_review"
+          ]
+        },
+        {
+          "id": "c787b0a90a84a840",
+          "label": "届次待核实",
+          "current": false,
+          "fieldStates": {
+            "deadline": "confirmed",
+            "audiences": "resource_failed",
+            "registrationMethods": "confirmed",
+            "registrationLinks": "needs_review",
+            "requiredMaterials": "resource_failed",
+            "contacts": "confirmed",
+            "groups": "needs_review"
+          },
+          "reasons": [
+            "resource_failed",
+            "needs_review"
           ]
         },
         {
@@ -33283,7 +33563,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:44.493990+00:00",
+          "fetchedAt": "2026-12-01T16:14:55.447593+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -33297,7 +33577,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:44.494525+00:00",
+          "fetchedAt": "2026-12-01T16:14:55.788883+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -33619,7 +33899,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:45.630140+00:00",
+          "fetchedAt": "2026-12-01T16:14:56.081923+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -33633,7 +33913,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:46.796817+00:00",
+          "fetchedAt": "2026-12-01T16:14:57.145177+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34004,7 +34284,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:46.815376+00:00",
+          "fetchedAt": "2026-12-01T16:14:57.508050+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34626,7 +34906,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-11-30T08:33:47.941675+00:00",
+          "fetchedAt": "2026-12-01T16:14:57.830308+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -44886,9 +45166,9 @@
   "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 21,
+    "total": 25,
     "byStatus": {
-      "success": 5,
+      "success": 9,
       "empty": 1,
       "failed": 15,
       "pending": 0
