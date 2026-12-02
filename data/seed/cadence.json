@@ -7,7 +7,7 @@
     "coverage_threshold": 0.6
   },
   "schema_version": 1,
-  "count": 50,
+  "count": 51,
   "monthHistogram": {
     "1": 78,
     "2": 42,
@@ -20,7 +20,7 @@
     "9": 222,
     "10": 226,
     "11": 217,
-    "12": 163
+    "12": 169
   },
   "items": [
     {
@@ -433,7 +433,7 @@
         2025,
         2026
       ],
-      "noticeCount": 27,
+      "noticeCount": 28,
       "months": {
         "4": 2,
         "5": 4,
@@ -443,7 +443,7 @@
         "9": 3,
         "10": 8,
         "11": 1,
-        "12": 2
+        "12": 3
       },
       "stableMonths": [
         5,
@@ -451,20 +451,20 @@
         10,
         12
       ],
-      "windowStart": 6,
-      "windowEnd": 10,
-      "windowLabel": "六月–十月",
-      "coverage": 0.667,
+      "windowStart": 8,
+      "windowEnd": 12,
+      "windowLabel": "八月–十二月",
+      "coverage": 0.643,
       "confidence": "high",
       "evidence": [
+        "2026-12-02",
         "2026-11-03",
         "2026-10-22",
         "2026-10-15",
         "2026-09-18",
         "2026-09-09",
         "2026-08-17",
-        "2026-08-12",
-        "2026-08-07"
+        "2026-08-12"
       ]
     },
     {
@@ -1834,6 +1834,34 @@
       "evidence": [
         "2026-08-24",
         "2025-01-16"
+      ]
+    },
+    {
+      "competition": "高校电气电子工程创新大赛",
+      "ee": null,
+      "xjtuCat": "C类",
+      "url": "",
+      "dept": "电气学院",
+      "yearsObserved": 2,
+      "years": [
+        2025,
+        2026
+      ],
+      "noticeCount": 2,
+      "months": {
+        "12": 2
+      },
+      "stableMonths": [
+        12
+      ],
+      "windowStart": 12,
+      "windowEnd": 12,
+      "windowLabel": "十二月",
+      "coverage": 1.0,
+      "confidence": "low",
+      "evidence": [
+        "2026-12-01",
+        "2025-12-16"
       ]
     }
   ]

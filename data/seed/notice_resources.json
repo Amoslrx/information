@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 134,
+  "count": 138,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -36287,7 +36287,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-01T16:15:03.301880+00:00",
+      "fetchedAt": "2026-12-02T21:41:56.542158+00:00",
       "downloadStatus": "success",
       "status": "success",
       "error": "",
@@ -42511,7 +42511,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-01T16:15:13.302453+00:00",
+      "fetchedAt": "2026-12-02T21:42:00.855606+00:00",
       "downloadStatus": "success",
       "status": "success",
       "error": "",
@@ -49699,7 +49699,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-01T16:15:29.435156+00:00",
+      "fetchedAt": "2026-12-02T21:42:05.683647+00:00",
       "downloadStatus": "success",
       "status": "success",
       "error": "",
@@ -55663,6 +55663,86 @@
         "format": "unsupported",
         "finalUrl": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18631065"
       }
+    },
+    {
+      "id": "7796bb49a13597f23bbd2aba90437c5cc9b3d8998272c58fecb6e3f7c0fcb749",
+      "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18631212",
+      "noticeUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+      "kind": "attachment",
+      "name": "附件：“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记表.pdf",
+      "context": "",
+      "noticeBodyHash": "ae98f8b99a1c917afbb6186b81068a59d8b768a2aa3ed691cd18a2f21590748b",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-02T21:41:53.043839+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "c9c4e1ed36c39a9e02dfd2dbf202fe23ce252f89c479440d273f2aca7fca1476",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631164",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+      "kind": "attachment",
+      "name": "附件：2024年西安交通大学教改项目答辩安排.docx",
+      "context": "",
+      "noticeBodyHash": "f5bac0be0eed8940e64958c69e591eb1e964ff899aadde3a5435aab2713176a9",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-02T21:41:54.062819+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "b180ab28bcd75a6920d0d0155d73029ca2c7ef447b12896ac443f242a4cfbdc9",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631205",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+      "kind": "attachment",
+      "name": "附件：研究生助教工作量统计系统操作指南docx.docx",
+      "context": "",
+      "noticeBodyHash": "17dcafc8c5cd116cfcbb1a0cb3af99a4d1357e35b2ae185e33414365d8329159",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-02T21:41:54.881185+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "ad53a1b17dd791d0a7e2b2de8affda8272c767eb1c0ebe5adbe9fc7bf0041efc",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631202",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+      "kind": "attachment",
+      "name": "2026年度西安交通大学本科教学管理先进个人推荐表.docx",
+      "context": "",
+      "noticeBodyHash": "2a7969132a89bde724126aafebb94a836f244cfd174f8af609220b93bbda4ee7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-02T21:41:55.710730+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
     }
   ]
 }

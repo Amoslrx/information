@@ -9,48 +9,33 @@
   "retries": 1,
   "targets": [
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1091/10685.htm",
-    "title": "关于西安交通大学“冯博琴奖教金”评选结果的公示",
+    "url": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+    "title": "关于评选表彰2026年度西安交通大学本科教学管理先进个人的通知",
     "priority": null
    },
    {
-    "url": "http://pec.xjtu.edu.cn/info/1191/5633.htm",
-    "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+    "url": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+    "title": "关于2026-2027学年第一学期研究生助教工作量统计工作的通知",
     "priority": null
    },
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1172/10686.htm",
-    "title": "关于组织开展全国三维数字化创新设计大赛19周年精英联赛报名工作的通知",
+    "url": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+    "title": "关于2024年西安交通大学本科教学改革研究项目（常规项目）结题验收答辩安排的通知",
     "priority": null
    },
    {
-    "url": "https://ee.xjtu.edu.cn/info/1382/16029.htm",
-    "title": "\"电气之光大讲堂\"第20期：Capacity expansion modeling for future electricity markets",
+    "url": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+    "title": "“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记材料公示",
     "priority": null
    },
    {
-    "url": "https://ee.xjtu.edu.cn/info/1383/16028.htm",
-    "title": "\"电气之光大讲堂\"第20期：Capacity expansion modeling for future electricity markets",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+    "title": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
     "priority": null
    },
    {
-    "url": "https://ee.xjtu.edu.cn/info/1382/16027.htm",
-    "title": "\"电气之光大讲堂\"第19期：50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investme...",
-    "priority": null
-   },
-   {
-    "url": "https://ee.xjtu.edu.cn/info/1383/16025.htm",
-    "title": "\"电气之光大讲堂\"第19期：50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investme...",
-    "priority": null
-   },
-   {
-    "url": "https://ee.xjtu.edu.cn/info/1382/16026.htm",
-    "title": "\"电气之光大讲堂\"第18期：Molecular simulation of Heat transport in low dimensionalstructures and electron transport in...",
-    "priority": null
-   },
-   {
-    "url": "https://ee.xjtu.edu.cn/info/1383/16024.htm",
-    "title": "\"电气之光大讲堂\"第18期：Molecular simulation of Heat transport in low dimensionalstructures and electron transport in...",
+    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
+    "title": "关于举办第六届高校电气电子工程创新大赛的通知",
     "priority": null
    },
    {
@@ -135,19 +120,19 @@
    }
   ],
   "byStatus": {
-   "success": 9,
+   "success": 5,
    "empty": 1,
-   "failed": 15,
+   "failed": 16,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1292,
+  "success": 1297,
   "empty": 1,
-  "failed": 15
+  "failed": 16
  },
- "count": 1308,
- "withBody": 1292,
+ "count": 1314,
+ "withBody": 1297,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -155,7 +140,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-01T16:14:59.213490+00:00",
+   "fetchedAt": "2026-12-02T21:41:42.991506+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -176,11 +161,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:13.880258+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -205,9 +185,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:59.213490+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:42.991506+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -215,7 +200,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-01T16:14:58.934846+00:00",
+   "fetchedAt": "2026-12-02T21:41:42.598462+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -236,11 +221,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-11-26T08:29:13.695700+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -265,9 +245,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-01T16:14:58.934846+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-02T21:41:42.598462+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -275,7 +260,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-01T16:14:57.830308+00:00",
+   "fetchedAt": "2026-12-02T21:41:41.933049+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -296,11 +281,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:13.605507+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -325,9 +305,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:57.830308+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:41.933049+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -335,7 +320,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-01T16:14:57.508050+00:00",
+   "fetchedAt": "2026-12-02T21:41:41.482814+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -356,11 +341,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:12.027033+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -385,9 +365,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:57.508050+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:41.482814+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -395,7 +380,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-01T16:14:57.145177+00:00",
+   "fetchedAt": "2026-12-02T21:41:41.350025+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -416,11 +401,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:11.890009+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -445,9 +425,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:57.145177+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:41.350025+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -455,7 +440,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-01T16:14:56.081923+00:00",
+   "fetchedAt": "2026-12-02T21:41:40.686342+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -476,11 +461,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:11.804581+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -505,9 +485,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:56.081923+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:40.686342+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -515,7 +500,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-01T16:14:55.788883+00:00",
+   "fetchedAt": "2026-12-02T21:41:40.200843+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -536,11 +521,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:10.257059+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -565,9 +545,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:55.788883+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:40.200843+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -575,7 +560,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-01T16:14:55.447593+00:00",
+   "fetchedAt": "2026-12-02T21:41:39.860172+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -596,11 +581,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:10.090929+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -625,9 +605,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:55.447593+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:39.860172+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -635,7 +620,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-01T16:14:54.926188+00:00",
+   "fetchedAt": "2026-12-02T21:41:39.803424+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -656,11 +641,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:10.036833+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -685,9 +665,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:54.926188+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:39.803424+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -695,7 +680,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-01T16:14:54.474936+00:00",
+   "fetchedAt": "2026-12-02T21:41:39.570737+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -716,11 +701,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-11-26T08:29:08.629408+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -745,9 +725,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-01T16:14:54.474936+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-02T21:41:39.570737+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -755,7 +740,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-01T16:14:54.474172+00:00",
+   "fetchedAt": "2026-12-02T21:41:38.923178+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -776,11 +761,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:08.316551+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -805,9 +785,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:54.474172+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:38.923178+00:00"
     }
    ],
-   "totalAttempts": 28
+   "totalAttempts": 29
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -815,7 +800,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-01T16:14:54.472892+00:00",
+   "fetchedAt": "2026-12-02T21:41:38.921412+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -836,11 +821,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:05.035041+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -865,9 +845,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:54.472892+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:38.921412+00:00"
     }
    ],
-   "totalAttempts": 28
+   "totalAttempts": 29
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -875,7 +860,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-01T16:14:53.867761+00:00",
+   "fetchedAt": "2026-12-02T21:41:38.903188+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -896,11 +881,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-11-26T08:29:03.769215+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -925,9 +905,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-01T16:14:53.867761+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-02T21:41:38.903188+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -935,7 +920,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-01T16:14:52.981491+00:00",
+   "fetchedAt": "2026-12-02T21:41:38.717075+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -956,11 +941,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:03.766067+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -985,9 +965,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:52.981491+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:38.717075+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -995,7 +980,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-01T16:14:52.970791+00:00",
+   "fetchedAt": "2026-12-02T21:41:37.696838+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1016,11 +1001,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:03.741537+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1045,9 +1025,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:52.970791+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:37.696838+00:00"
     }
    ],
-   "totalAttempts": 27
+   "totalAttempts": 28
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1055,7 +1040,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-01T16:14:52.958093+00:00",
+   "fetchedAt": "2026-12-02T21:41:37.497815+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1076,11 +1061,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-11-26T08:29:02.629190+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1105,9 +1085,3733 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-01T16:14:52.958093+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:37.497815+00:00"
     }
    ],
-   "totalAttempts": 28
+   "totalAttempts": 29
+  },
+  {
+   "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
+   "title": "关于举办第六届高校电气电子工程创新大赛的通知",
+   "site": "中国电工技术学会",
+   "date": "2026-12-01",
+   "source": "ces",
+   "fetchedAt": "2026-12-02T21:41:37.489738+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-02T21:41:37.489738+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+   "title": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
+   "site": "RoboMaster官网",
+   "date": "2026-12-02",
+   "source": "robomaster",
+   "fetchedAt": "2026-12-02T21:41:37.475192+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "3f6e417ac0ca95527c6acb8e48f5879546fc51f76f20a734c96511a7eca10e5d",
+   "contentParserVersion": 2,
+   "body": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单\n2026-12-02\nRMUC 2027 赛季规划须知：https://bbs.robomaster.com/wiki/20204847/1970971?source=7\n一、最佳赛季规划奖申请\n最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。\n二、赛季规划通过名单\n学校 队伍名称 文档评级\n安徽信息工程学院 Artisans B\n澳门理工大学 九霄 C\n北方工业大学 DreamTeam C\n北京工业大学 PIP B\n北京航空航天大学 Transistor B\n北京化工大学 百花 C\n北京交通大学 BNGU B\n北京科技大学 Reborn B\n北京理工大学 追梦 B\n北京理工大学（珠海） 毅恒 C\n北京信息科技大学 星辰 B\n常州大学 Climber B\n成都大学 Ultra C\n成都信息工程大学 风信子 C\n大连理工大学 凌BUG C\n电子科技大学成都学院 微城市 B\n电子科技大学中山学院 RoboBraver B\n东北大学 TDT C\n东北大学秦皇岛分校 征龙凌沧 B\n东北林业大学 Ares B\n东莞理工学院 ACE B\n东华大学 DIODE B\n东南大学 3SE C\n佛山大学 醒狮 B\n福建理工大学 苍侠 B\n福建农林大学 零七一 B\n福建师范大学 PKA B\n福州大学 云起 C\n复旦大学 星云EGA B\n广东工商职业技术大学 Alistun B\n广东工业大学 DynamicX C\n广东轻工职业技术大学 Inventor B\n广西大学 ROBOTZ B\n广西工业学院 破浪笃行 B\n广州城市理工学院 野狼 C\n广州航海学院 ICBK破冰船 B\n广州铁路职业技术学院 IRONR C\n贵州师范大学 CEC C\n桂林电子科技大学 Evolution C\n桂林理工大学 群星 C\n桂林信息科技学院 GIRT B\n国防科技大学 军临 C\n哈尔滨工程大学 创梦之翼 C\n哈尔滨工业大学 I Hiter B\n哈尔滨工业大学（深圳） 南工骁鹰 B\n哈尔滨工业大学（威海） HERO B\n杭州电子科技大学 PHOENIX A\n合肥工业大学 苍穹 B\n合肥工业大学（宣城校区） WDR B\n河北工业大学 山海机甲 A\n河北工业职业技术大学 FEver C\n河北科技大学 Actor&Thinker C\n河北师范大学 金钢 C\n湖北第二师范学院 潜云DGE B\n湖北工业大学 力创RM B\n湖南大学 跃鹿 C\n华北理工大学 Horizon B\n华东理工大学 起源 B\n华南理工大学 华南虎 C\n华南农业大学 Taurus B\n华南师范大学 PIONEER B\n华南师范大学（佛山校区） VANGUARD B\n华中科技大学 狼牙 B\n火箭军工程大学 东风 C\n吉林大学 TARS Go A\n济宁学院 凌云 C\n江南大学霞客湾校区 SHARK B\n江苏大学 Aurora B\n江西理工大学 乘风 C\n辽宁科技大学 COD B\n辽宁石油化工大学 TCN C\n南昌大学 Passion B\n南昌航空大学 洪鹰 B\n南方科技大学 ARTINX B\n南华大学 MA C\n南京大学 鲸麟 C\n南京航空航天大学 长空御风 B\n南京航空航天大学金城学院 Born of Fire C\n南京理工大学 Alliance B\n南京理工大学江阴校区 Combat A\n南京邮电大学 Potential B\n内蒙古科技大学 雷霆 B\n宁波工程学院 New Legends B\n宁波诺丁汉大学&不列颠哥伦比亚大学 The Great Oceans B\n宁夏理工学院 聚变新星 C\n齐鲁工业大学 Adam B\n青岛大学 未来 B\n清华大学 青云 A\n厦门大学 RCS C\n厦门大学嘉庚学院 TCR C\n厦门理工学院 PFA C\n山东科技大学 SmartRobot B\n山东理工大学 齐奇 A\n上海大学 SRM B\n上海电机学院&常州工学院 F10 C\n上海电力大学 灵晔Lightning B\n上海工程技术大学 木鸢Birdiebot C\n上海交通大学 交龙 C\n上海科技大学 Magician B\n深圳大学 RobotPilots B\n深圳技术大学 悍匠 B\n深圳信息职业技术大学&深圳北理莫斯科大学 北极龙 B\n深圳职业技术大学 RCIA B\n沈阳工业大学 DTS C\n沈阳工业大学（辽阳校区） 赫兹矩阵 B\n沈阳航空航天大学 TUP B\n沈阳建筑大学 简锋 C\n沈阳理工大学 Ambition C\n石家庄铁道大学 铁道兵 C\n首都师范大学 PIE B\n四川大学 火锅 B\n台州学院 星驰 C\n太原工业学院 火线 A\n太原科技大学 NewMaker B\n太原理工大学 TRoMaC A\n天津大学 北洋机甲 B\n同济大学 SuperPower S\n文华学院 MSE STAR B\n五邑大学 IMCA C\n武汉大学 珞珈狐 B\n武汉工程大学 Nautilus B\n武汉科技大学 崇实 C\n武汉理工大学 PRIME B\n西安电子科技大学 IRobot C\n西安交通大学 笃行 C\n西安理工大学 NEXT E B\n西北工业大学 WMJ C\n西交利物浦大学 GMaster C\n西南交通大学 Helios C\n西浦创业家学院（太仓） OmniX B\n香港大学&香港中文大学（深圳） Trident B\n香港科技大学 ENTERPRIZE B\n香港科技大学（广州） PnX B\n湘潭大学 逐曦 A\n新疆大学 小白杨 B\n新疆工程学院 金胡杨 C\n新潟联合大学 Phoenix Robots B\n燕山大学 燕鹰 C\n应急管理大学 风暴 B\n长安大学 VGD B\n长沙理工大学 云嵌 B\n浙江大学 Hello World C\n浙江工业大学 DeusEXE C\n浙江理工大学 钱塘蛟 C\n中北大学 606 B\n中国科学技术大学 RoboWalker C\n中国矿业大学 CUBOT B\n中国民航大学 因特雷 B\n中国石油大学（北京） SPR C\n中国石油大学（华东） RPS B\n中南大学 FYT C\n仲恺农业工程学院 奇点 B\n重庆大学 千里 B\n重庆第二师范学院 扶光 B\n重庆理工大学 士继DREAMER B\n重庆三峡科技大学 LionHeart B\n珠海科技学院 征途Uprising C",
+   "bodyHtml": "<div class=\"main-content\"><p class=\"main-title\">RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单</p><p class=\"main-date\"><svg preserveaspectratio=\"none\" class=\"svg-icon svg-icon-clock\"><use xlink:href=\"#icon-clock\" href=\"https://www.robomaster.com/zh-CN/resource/pages/announcement/1955#icon-clock\"></use></svg><span class=\"article-time\">2026-12-02</span></p><div class=\"main-context\"><p><a href=\"https://bbs.robomaster.com/wiki/20204847/1970971?source=7\">RMUC 2027 赛季规划须知：<u><font color=\"#0000ff\">https://bbs.robomaster.com/wiki/20204847/1970971?source=7</font></u></a></p><p><br></p><p>一、最佳赛季规划奖申请</p><p>最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过<a href=\"https://bbs.robomaster.com/reg/prize-stages\"> </a><a href=\"http://bbs.robomaster.com/reg/prize-process-list\" target=\"_blank\"><u><font color=\"#0000ff\">RM奖项申请入口</font></u> </a>进行补申请。</p><p><br></p><p>二、赛季规划通过名单</p><p></p><table><colgroup><col> <col> <col> </colgroup><tbody><tr><td>学校</td><td>队伍名称</td><td>文档评级</td></tr><tr><td>安徽信息工程学院</td><td>Artisans</td><td>B</td></tr><tr><td>澳门理工大学</td><td>九霄</td><td>C</td></tr><tr><td>北方工业大学</td><td>DreamTeam</td><td>C</td></tr><tr><td>北京工业大学</td><td>PIP</td><td>B</td></tr><tr><td>北京航空航天大学</td><td>Transistor</td><td>B</td></tr><tr><td>北京化工大学</td><td>百花</td><td>C</td></tr><tr><td>北京交通大学</td><td>BNGU</td><td>B</td></tr><tr><td>北京科技大学</td><td>Reborn</td><td>B</td></tr><tr><td>北京理工大学</td><td>追梦</td><td>B</td></tr><tr><td>北京理工大学（珠海）</td><td>毅恒</td><td>C</td></tr><tr><td>北京信息科技大学</td><td>星辰</td><td>B</td></tr><tr><td>常州大学</td><td>Climber</td><td>B</td></tr><tr><td>成都大学</td><td>Ultra</td><td>C</td></tr><tr><td>成都信息工程大学</td><td>风信子</td><td>C</td></tr><tr><td>大连理工大学</td><td>凌BUG</td><td>C</td></tr><tr><td>电子科技大学成都学院</td><td>微城市</td><td>B</td></tr><tr><td>电子科技大学中山学院</td><td>RoboBraver</td><td>B</td></tr><tr><td>东北大学</td><td>TDT</td><td>C</td></tr><tr><td>东北大学秦皇岛分校</td><td>征龙凌沧</td><td>B</td></tr><tr><td>东北林业大学</td><td>Ares</td><td>B</td></tr><tr><td>东莞理工学院</td><td>ACE</td><td>B</td></tr><tr><td>东华大学</td><td>DIODE</td><td>B</td></tr><tr><td>东南大学</td><td>3SE</td><td>C</td></tr><tr><td>佛山大学</td><td>醒狮</td><td>B</td></tr><tr><td>福建理工大学</td><td>苍侠</td><td>B</td></tr><tr><td>福建农林大学</td><td>零七一</td><td>B</td></tr><tr><td>福建师范大学</td><td>PKA</td><td>B</td></tr><tr><td>福州大学</td><td>云起</td><td>C</td></tr><tr><td>复旦大学</td><td>星云EGA</td><td>B</td></tr><tr><td>广东工商职业技术大学</td><td>Alistun</td><td>B</td></tr><tr><td>广东工业大学</td><td>DynamicX</td><td>C</td></tr><tr><td>广东轻工职业技术大学</td><td>Inventor</td><td>B</td></tr><tr><td>广西大学</td><td>ROBOTZ</td><td>B</td></tr><tr><td>广西工业学院</td><td>破浪笃行</td><td>B</td></tr><tr><td>广州城市理工学院</td><td>野狼</td><td>C</td></tr><tr><td>广州航海学院</td><td>ICBK破冰船</td><td>B</td></tr><tr><td>广州铁路职业技术学院</td><td>IRONR</td><td>C</td></tr><tr><td>贵州师范大学</td><td>CEC</td><td>C</td></tr><tr><td>桂林电子科技大学</td><td>Evolution</td><td>C</td></tr><tr><td>桂林理工大学</td><td>群星</td><td>C</td></tr><tr><td>桂林信息科技学院</td><td>GIRT</td><td>B</td></tr><tr><td>国防科技大学</td><td>军临</td><td>C</td></tr><tr><td>哈尔滨工程大学</td><td>创梦之翼</td><td>C</td></tr><tr><td>哈尔滨工业大学</td><td>I Hiter</td><td>B</td></tr><tr><td>哈尔滨工业大学（深圳）</td><td>南工骁鹰</td><td>B</td></tr><tr><td>哈尔滨工业大学（威海）</td><td>HERO</td><td>B</td></tr><tr><td>杭州电子科技大学</td><td>PHOENIX</td><td>A</td></tr><tr><td>合肥工业大学</td><td>苍穹</td><td>B</td></tr><tr><td>合肥工业大学（宣城校区）</td><td>WDR</td><td>B</td></tr><tr><td>河北工业大学</td><td>山海机甲</td><td>A</td></tr><tr><td>河北工业职业技术大学</td><td>FEver</td><td>C</td></tr><tr><td>河北科技大学</td><td>Actor&amp;Thinker</td><td>C</td></tr><tr><td>河北师范大学</td><td>金钢</td><td>C</td></tr><tr><td>湖北第二师范学院</td><td>潜云DGE</td><td>B</td></tr><tr><td>湖北工业大学</td><td>力创RM</td><td>B</td></tr><tr><td>湖南大学</td><td>跃鹿</td><td>C</td></tr><tr><td>华北理工大学</td><td>Horizon</td><td>B</td></tr><tr><td>华东理工大学</td><td>起源</td><td>B</td></tr><tr><td>华南理工大学</td><td>华南虎</td><td>C</td></tr><tr><td>华南农业大学</td><td>Taurus</td><td>B</td></tr><tr><td>华南师范大学</td><td>PIONEER</td><td>B</td></tr><tr><td>华南师范大学（佛山校区）</td><td>VANGUARD</td><td>B</td></tr><tr><td>华中科技大学</td><td>狼牙</td><td>B</td></tr><tr><td>火箭军工程大学</td><td>东风</td><td>C</td></tr><tr><td>吉林大学</td><td>TARS Go</td><td>A</td></tr><tr><td>济宁学院</td><td>凌云</td><td>C</td></tr><tr><td>江南大学霞客湾校区</td><td>SHARK</td><td>B</td></tr><tr><td>江苏大学</td><td>Aurora</td><td>B</td></tr><tr><td>江西理工大学</td><td>乘风</td><td>C</td></tr><tr><td>辽宁科技大学</td><td>COD</td><td>B</td></tr><tr><td>辽宁石油化工大学</td><td>TCN</td><td>C</td></tr><tr><td>南昌大学</td><td>Passion</td><td>B</td></tr><tr><td>南昌航空大学</td><td>洪鹰</td><td>B</td></tr><tr><td>南方科技大学</td><td>ARTINX</td><td>B</td></tr><tr><td>南华大学</td><td>MA</td><td>C</td></tr><tr><td>南京大学</td><td>鲸麟</td><td>C</td></tr><tr><td>南京航空航天大学</td><td>长空御风</td><td>B</td></tr><tr><td>南京航空航天大学金城学院</td><td>Born of Fire</td><td>C</td></tr><tr><td>南京理工大学</td><td>Alliance</td><td>B</td></tr><tr><td>南京理工大学江阴校区</td><td>Combat</td><td>A</td></tr><tr><td>南京邮电大学</td><td>Potential</td><td>B</td></tr><tr><td>内蒙古科技大学</td><td>雷霆</td><td>B</td></tr><tr><td>宁波工程学院</td><td>New Legends</td><td>B</td></tr><tr><td>宁波诺丁汉大学&amp;不列颠哥伦比亚大学</td><td>The Great Oceans</td><td>B</td></tr><tr><td>宁夏理工学院</td><td>聚变新星</td><td>C</td></tr><tr><td>齐鲁工业大学</td><td>Adam</td><td>B</td></tr><tr><td>青岛大学</td><td>未来</td><td>B</td></tr><tr><td>清华大学</td><td>青云</td><td>A</td></tr><tr><td>厦门大学</td><td>RCS</td><td>C</td></tr><tr><td>厦门大学嘉庚学院</td><td>TCR</td><td>C</td></tr><tr><td>厦门理工学院</td><td>PFA</td><td>C</td></tr><tr><td>山东科技大学</td><td>SmartRobot</td><td>B</td></tr><tr><td>山东理工大学</td><td>齐奇</td><td>A</td></tr><tr><td>上海大学</td><td>SRM</td><td>B</td></tr><tr><td>上海电机学院&amp;常州工学院</td><td>F10</td><td>C</td></tr><tr><td>上海电力大学</td><td>灵晔Lightning</td><td>B</td></tr><tr><td>上海工程技术大学</td><td>木鸢Birdiebot</td><td>C</td></tr><tr><td>上海交通大学</td><td>交龙</td><td>C</td></tr><tr><td>上海科技大学</td><td>Magician</td><td>B</td></tr><tr><td>深圳大学</td><td>RobotPilots</td><td>B</td></tr><tr><td>深圳技术大学</td><td>悍匠</td><td>B</td></tr><tr><td>深圳信息职业技术大学&amp;深圳北理莫斯科大学</td><td>北极龙</td><td>B</td></tr><tr><td>深圳职业技术大学</td><td>RCIA</td><td>B</td></tr><tr><td>沈阳工业大学</td><td>DTS</td><td>C</td></tr><tr><td>沈阳工业大学（辽阳校区）</td><td>赫兹矩阵</td><td>B</td></tr><tr><td>沈阳航空航天大学</td><td>TUP</td><td>B</td></tr><tr><td>沈阳建筑大学</td><td>简锋</td><td>C</td></tr><tr><td>沈阳理工大学</td><td>Ambition</td><td>C</td></tr><tr><td>石家庄铁道大学</td><td>铁道兵</td><td>C</td></tr><tr><td>首都师范大学</td><td>PIE</td><td>B</td></tr><tr><td>四川大学</td><td>火锅</td><td>B</td></tr><tr><td>台州学院</td><td>星驰</td><td>C</td></tr><tr><td>太原工业学院</td><td>火线</td><td>A</td></tr><tr><td>太原科技大学</td><td>NewMaker</td><td>B</td></tr><tr><td>太原理工大学</td><td>TRoMaC</td><td>A</td></tr><tr><td>天津大学</td><td>北洋机甲</td><td>B</td></tr><tr><td>同济大学</td><td>SuperPower</td><td>S</td></tr><tr><td>文华学院</td><td>MSE STAR</td><td>B</td></tr><tr><td>五邑大学</td><td>IMCA</td><td>C</td></tr><tr><td>武汉大学</td><td>珞珈狐</td><td>B</td></tr><tr><td>武汉工程大学</td><td>Nautilus</td><td>B</td></tr><tr><td>武汉科技大学</td><td>崇实</td><td>C</td></tr><tr><td>武汉理工大学</td><td>PRIME</td><td>B</td></tr><tr><td>西安电子科技大学</td><td>IRobot</td><td>C</td></tr><tr><td>西安交通大学</td><td>笃行</td><td>C</td></tr><tr><td>西安理工大学</td><td>NEXT E</td><td>B</td></tr><tr><td>西北工业大学</td><td>WMJ</td><td>C</td></tr><tr><td>西交利物浦大学</td><td>GMaster</td><td>C</td></tr><tr><td>西南交通大学</td><td>Helios</td><td>C</td></tr><tr><td>西浦创业家学院（太仓）</td><td>OmniX</td><td>B</td></tr><tr><td>香港大学&amp;香港中文大学（深圳）</td><td>Trident</td><td>B</td></tr><tr><td>香港科技大学</td><td>ENTERPRIZE</td><td>B</td></tr><tr><td>香港科技大学（广州）</td><td>PnX</td><td>B</td></tr><tr><td>湘潭大学</td><td>逐曦</td><td>A</td></tr><tr><td>新疆大学</td><td>小白杨</td><td>B</td></tr><tr><td>新疆工程学院</td><td>金胡杨</td><td>C</td></tr><tr><td>新潟联合大学</td><td>Phoenix Robots</td><td>B</td></tr><tr><td>燕山大学</td><td>燕鹰</td><td>C</td></tr><tr><td>应急管理大学</td><td>风暴</td><td>B</td></tr><tr><td>长安大学</td><td>VGD</td><td>B</td></tr><tr><td>长沙理工大学</td><td>云嵌</td><td>B</td></tr><tr><td>浙江大学</td><td>Hello World</td><td>C</td></tr><tr><td>浙江工业大学</td><td>DeusEXE</td><td>C</td></tr><tr><td>浙江理工大学</td><td>钱塘蛟</td><td>C</td></tr><tr><td>中北大学</td><td>606</td><td>B</td></tr><tr><td>中国科学技术大学</td><td>RoboWalker</td><td>C</td></tr><tr><td>中国矿业大学</td><td>CUBOT</td><td>B</td></tr><tr><td>中国民航大学</td><td>因特雷</td><td>B</td></tr><tr><td>中国石油大学（北京）</td><td>SPR</td><td>C</td></tr><tr><td>中国石油大学（华东）</td><td>RPS</td><td>B</td></tr><tr><td>中南大学</td><td>FYT</td><td>C</td></tr><tr><td>仲恺农业工程学院</td><td>奇点</td><td>B</td></tr><tr><td>重庆大学</td><td>千里</td><td>B</td></tr><tr><td>重庆第二师范学院</td><td>扶光</td><td>B</td></tr><tr><td>重庆理工大学</td><td>士继DREAMER</td><td>B</td></tr><tr><td>重庆三峡科技大学</td><td>LionHeart</td><td>B</td></tr><tr><td>珠海科技学院</td><td>征途Uprising</td><td>C</td></tr></tbody></table><p><br></p></div></div>",
+   "bodyLen": 2644,
+   "excerpt": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单 2026-12-02 RMUC 2027 赛季规划须知：https://bbs.robomaster.com/wiki/20204847/1970971?source=7 一、最佳赛季规划奖申请 最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。 二、赛季规划通过名单 学校 队伍名称 文档评级 安徽信息工程学院 Artisans B 澳门理工大学 九霄 C 北方工业大学 DreamTeam C 北京工业大学 PIP B 北京航空航天大学 Transistor B 北京化工大学 百花 C 北京交通大学 BNGU B 北京科技大学 Reborn B 北京理工大学 追梦 B 北京理工大学（珠海） 毅恒 C 北京信息科技大学 星辰 B 常州大学 Climber B 成都大学 Ultra C 成都信息工程大学 风信子 C 大连理工大学 凌BUG C 电子科技大学成都学院 微城市 B 电子科技大学中山学院 RoboBraver…",
+   "paragraphs": [
+    "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
+    "2026-12-02",
+    "RMUC 2027 赛季规划须知：https://bbs.robomaster.com/wiki/20204847/1970971?source=7",
+    "一、最佳赛季规划奖申请",
+    "最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。",
+    "二、赛季规划通过名单"
+   ],
+   "tables": [
+    {
+     "rows": [
+      [
+       {
+        "text": "学校",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "队伍名称",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "文档评级",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "安徽信息工程学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Artisans",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "澳门理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "九霄",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "北方工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "DreamTeam",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "北京工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "PIP",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "北京航空航天大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Transistor",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "北京化工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "百花",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "北京交通大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "BNGU",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "北京科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Reborn",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "北京理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "追梦",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "北京理工大学（珠海）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "毅恒",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "北京信息科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "星辰",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "常州大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Climber",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "成都大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Ultra",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "成都信息工程大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "风信子",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "大连理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "凌BUG",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "电子科技大学成都学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "微城市",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "电子科技大学中山学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "RoboBraver",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "东北大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "TDT",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "东北大学秦皇岛分校",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "征龙凌沧",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "东北林业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Ares",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "东莞理工学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "ACE",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "东华大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "DIODE",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "东南大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "3SE",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "佛山大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "醒狮",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "福建理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "苍侠",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "福建农林大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "零七一",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "福建师范大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "PKA",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "福州大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "云起",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "复旦大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "星云EGA",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "广东工商职业技术大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Alistun",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "广东工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "DynamicX",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "广东轻工职业技术大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Inventor",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "广西大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "ROBOTZ",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "广西工业学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "破浪笃行",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "广州城市理工学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "野狼",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "广州航海学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "ICBK破冰船",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "广州铁路职业技术学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "IRONR",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "贵州师范大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "CEC",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "桂林电子科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Evolution",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "桂林理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "群星",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "桂林信息科技学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "GIRT",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "国防科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "军临",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "哈尔滨工程大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "创梦之翼",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "哈尔滨工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "I Hiter",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "哈尔滨工业大学（深圳）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "南工骁鹰",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "哈尔滨工业大学（威海）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "HERO",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "杭州电子科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "PHOENIX",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "A",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "合肥工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "苍穹",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "合肥工业大学（宣城校区）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "WDR",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "河北工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "山海机甲",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "A",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "河北工业职业技术大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "FEver",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "河北科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Actor&Thinker",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "河北师范大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "金钢",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "湖北第二师范学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "潜云DGE",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "湖北工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "力创RM",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "湖南大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "跃鹿",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "华北理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Horizon",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "华东理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "起源",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "华南理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "华南虎",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "华南农业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Taurus",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "华南师范大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "PIONEER",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "华南师范大学（佛山校区）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "VANGUARD",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "华中科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "狼牙",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "火箭军工程大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "东风",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "吉林大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "TARS Go",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "A",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "济宁学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "凌云",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "江南大学霞客湾校区",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "SHARK",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "江苏大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Aurora",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "江西理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "乘风",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "辽宁科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "COD",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "辽宁石油化工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "TCN",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "南昌大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Passion",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "南昌航空大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "洪鹰",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "南方科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "ARTINX",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "南华大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "MA",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "南京大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "鲸麟",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "南京航空航天大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "长空御风",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "南京航空航天大学金城学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Born of Fire",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "南京理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Alliance",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "南京理工大学江阴校区",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Combat",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "A",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "南京邮电大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Potential",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "内蒙古科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "雷霆",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "宁波工程学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "New Legends",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "宁波诺丁汉大学&不列颠哥伦比亚大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "The Great Oceans",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "宁夏理工学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "聚变新星",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "齐鲁工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Adam",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "青岛大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "未来",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "清华大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "青云",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "A",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "厦门大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "RCS",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "厦门大学嘉庚学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "TCR",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "厦门理工学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "PFA",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "山东科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "SmartRobot",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "山东理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "齐奇",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "A",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "上海大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "SRM",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "上海电机学院&常州工学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "F10",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "上海电力大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "灵晔Lightning",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "上海工程技术大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "木鸢Birdiebot",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "上海交通大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "交龙",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "上海科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Magician",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "深圳大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "RobotPilots",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "深圳技术大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "悍匠",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "深圳信息职业技术大学&深圳北理莫斯科大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "北极龙",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "深圳职业技术大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "RCIA",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "沈阳工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "DTS",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "沈阳工业大学（辽阳校区）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "赫兹矩阵",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "沈阳航空航天大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "TUP",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "沈阳建筑大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "简锋",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "沈阳理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Ambition",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "石家庄铁道大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "铁道兵",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "首都师范大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "PIE",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "四川大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "火锅",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "台州学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "星驰",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "太原工业学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "火线",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "A",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "太原科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "NewMaker",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "太原理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "TRoMaC",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "A",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "天津大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "北洋机甲",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "同济大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "SuperPower",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "S",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "文华学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "MSE STAR",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "五邑大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "IMCA",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "武汉大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "珞珈狐",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "武汉工程大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Nautilus",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "武汉科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "崇实",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "武汉理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "PRIME",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "西安电子科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "IRobot",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "西安交通大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "笃行",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "西安理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "NEXT E",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "西北工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "WMJ",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "西交利物浦大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "GMaster",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "西南交通大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Helios",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "西浦创业家学院（太仓）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "OmniX",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "香港大学&香港中文大学（深圳）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Trident",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "香港科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "ENTERPRIZE",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "香港科技大学（广州）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "PnX",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "湘潭大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "逐曦",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "A",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "新疆大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "小白杨",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "新疆工程学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "金胡杨",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "新潟联合大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Phoenix Robots",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "燕山大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "燕鹰",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "应急管理大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "风暴",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "长安大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "VGD",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "长沙理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "云嵌",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "浙江大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Hello World",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "浙江工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "DeusEXE",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "浙江理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "钱塘蛟",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "中北大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "606",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "中国科学技术大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "RoboWalker",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "中国矿业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "CUBOT",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "中国民航大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "因特雷",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "中国石油大学（北京）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "SPR",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "中国石油大学（华东）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "RPS",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "中南大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "FYT",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "仲恺农业工程学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "奇点",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "重庆大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "千里",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "重庆第二师范学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "扶光",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "重庆理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "士继DREAMER",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "重庆三峡科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "LionHeart",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "珠海科技学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "征途Uprising",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "C",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ]
+     ],
+     "html": "<table><colgroup><col> <col> <col> </colgroup><tbody><tr><td>学校</td><td>队伍名称</td><td>文档评级</td></tr><tr><td>安徽信息工程学院</td><td>Artisans</td><td>B</td></tr><tr><td>澳门理工大学</td><td>九霄</td><td>C</td></tr><tr><td>北方工业大学</td><td>DreamTeam</td><td>C</td></tr><tr><td>北京工业大学</td><td>PIP</td><td>B</td></tr><tr><td>北京航空航天大学</td><td>Transistor</td><td>B</td></tr><tr><td>北京化工大学</td><td>百花</td><td>C</td></tr><tr><td>北京交通大学</td><td>BNGU</td><td>B</td></tr><tr><td>北京科技大学</td><td>Reborn</td><td>B</td></tr><tr><td>北京理工大学</td><td>追梦</td><td>B</td></tr><tr><td>北京理工大学（珠海）</td><td>毅恒</td><td>C</td></tr><tr><td>北京信息科技大学</td><td>星辰</td><td>B</td></tr><tr><td>常州大学</td><td>Climber</td><td>B</td></tr><tr><td>成都大学</td><td>Ultra</td><td>C</td></tr><tr><td>成都信息工程大学</td><td>风信子</td><td>C</td></tr><tr><td>大连理工大学</td><td>凌BUG</td><td>C</td></tr><tr><td>电子科技大学成都学院</td><td>微城市</td><td>B</td></tr><tr><td>电子科技大学中山学院</td><td>RoboBraver</td><td>B</td></tr><tr><td>东北大学</td><td>TDT</td><td>C</td></tr><tr><td>东北大学秦皇岛分校</td><td>征龙凌沧</td><td>B</td></tr><tr><td>东北林业大学</td><td>Ares</td><td>B</td></tr><tr><td>东莞理工学院</td><td>ACE</td><td>B</td></tr><tr><td>东华大学</td><td>DIODE</td><td>B</td></tr><tr><td>东南大学</td><td>3SE</td><td>C</td></tr><tr><td>佛山大学</td><td>醒狮</td><td>B</td></tr><tr><td>福建理工大学</td><td>苍侠</td><td>B</td></tr><tr><td>福建农林大学</td><td>零七一</td><td>B</td></tr><tr><td>福建师范大学</td><td>PKA</td><td>B</td></tr><tr><td>福州大学</td><td>云起</td><td>C</td></tr><tr><td>复旦大学</td><td>星云EGA</td><td>B</td></tr><tr><td>广东工商职业技术大学</td><td>Alistun</td><td>B</td></tr><tr><td>广东工业大学</td><td>DynamicX</td><td>C</td></tr><tr><td>广东轻工职业技术大学</td><td>Inventor</td><td>B</td></tr><tr><td>广西大学</td><td>ROBOTZ</td><td>B</td></tr><tr><td>广西工业学院</td><td>破浪笃行</td><td>B</td></tr><tr><td>广州城市理工学院</td><td>野狼</td><td>C</td></tr><tr><td>广州航海学院</td><td>ICBK破冰船</td><td>B</td></tr><tr><td>广州铁路职业技术学院</td><td>IRONR</td><td>C</td></tr><tr><td>贵州师范大学</td><td>CEC</td><td>C</td></tr><tr><td>桂林电子科技大学</td><td>Evolution</td><td>C</td></tr><tr><td>桂林理工大学</td><td>群星</td><td>C</td></tr><tr><td>桂林信息科技学院</td><td>GIRT</td><td>B</td></tr><tr><td>国防科技大学</td><td>军临</td><td>C</td></tr><tr><td>哈尔滨工程大学</td><td>创梦之翼</td><td>C</td></tr><tr><td>哈尔滨工业大学</td><td>I Hiter</td><td>B</td></tr><tr><td>哈尔滨工业大学（深圳）</td><td>南工骁鹰</td><td>B</td></tr><tr><td>哈尔滨工业大学（威海）</td><td>HERO</td><td>B</td></tr><tr><td>杭州电子科技大学</td><td>PHOENIX</td><td>A</td></tr><tr><td>合肥工业大学</td><td>苍穹</td><td>B</td></tr><tr><td>合肥工业大学（宣城校区）</td><td>WDR</td><td>B</td></tr><tr><td>河北工业大学</td><td>山海机甲</td><td>A</td></tr><tr><td>河北工业职业技术大学</td><td>FEver</td><td>C</td></tr><tr><td>河北科技大学</td><td>Actor&amp;Thinker</td><td>C</td></tr><tr><td>河北师范大学</td><td>金钢</td><td>C</td></tr><tr><td>湖北第二师范学院</td><td>潜云DGE</td><td>B</td></tr><tr><td>湖北工业大学</td><td>力创RM</td><td>B</td></tr><tr><td>湖南大学</td><td>跃鹿</td><td>C</td></tr><tr><td>华北理工大学</td><td>Horizon</td><td>B</td></tr><tr><td>华东理工大学</td><td>起源</td><td>B</td></tr><tr><td>华南理工大学</td><td>华南虎</td><td>C</td></tr><tr><td>华南农业大学</td><td>Taurus</td><td>B</td></tr><tr><td>华南师范大学</td><td>PIONEER</td><td>B</td></tr><tr><td>华南师范大学（佛山校区）</td><td>VANGUARD</td><td>B</td></tr><tr><td>华中科技大学</td><td>狼牙</td><td>B</td></tr><tr><td>火箭军工程大学</td><td>东风</td><td>C</td></tr><tr><td>吉林大学</td><td>TARS Go</td><td>A</td></tr><tr><td>济宁学院</td><td>凌云</td><td>C</td></tr><tr><td>江南大学霞客湾校区</td><td>SHARK</td><td>B</td></tr><tr><td>江苏大学</td><td>Aurora</td><td>B</td></tr><tr><td>江西理工大学</td><td>乘风</td><td>C</td></tr><tr><td>辽宁科技大学</td><td>COD</td><td>B</td></tr><tr><td>辽宁石油化工大学</td><td>TCN</td><td>C</td></tr><tr><td>南昌大学</td><td>Passion</td><td>B</td></tr><tr><td>南昌航空大学</td><td>洪鹰</td><td>B</td></tr><tr><td>南方科技大学</td><td>ARTINX</td><td>B</td></tr><tr><td>南华大学</td><td>MA</td><td>C</td></tr><tr><td>南京大学</td><td>鲸麟</td><td>C</td></tr><tr><td>南京航空航天大学</td><td>长空御风</td><td>B</td></tr><tr><td>南京航空航天大学金城学院</td><td>Born of Fire</td><td>C</td></tr><tr><td>南京理工大学</td><td>Alliance</td><td>B</td></tr><tr><td>南京理工大学江阴校区</td><td>Combat</td><td>A</td></tr><tr><td>南京邮电大学</td><td>Potential</td><td>B</td></tr><tr><td>内蒙古科技大学</td><td>雷霆</td><td>B</td></tr><tr><td>宁波工程学院</td><td>New Legends</td><td>B</td></tr><tr><td>宁波诺丁汉大学&amp;不列颠哥伦比亚大学</td><td>The Great Oceans</td><td>B</td></tr><tr><td>宁夏理工学院</td><td>聚变新星</td><td>C</td></tr><tr><td>齐鲁工业大学</td><td>Adam</td><td>B</td></tr><tr><td>青岛大学</td><td>未来</td><td>B</td></tr><tr><td>清华大学</td><td>青云</td><td>A</td></tr><tr><td>厦门大学</td><td>RCS</td><td>C</td></tr><tr><td>厦门大学嘉庚学院</td><td>TCR</td><td>C</td></tr><tr><td>厦门理工学院</td><td>PFA</td><td>C</td></tr><tr><td>山东科技大学</td><td>SmartRobot</td><td>B</td></tr><tr><td>山东理工大学</td><td>齐奇</td><td>A</td></tr><tr><td>上海大学</td><td>SRM</td><td>B</td></tr><tr><td>上海电机学院&amp;常州工学院</td><td>F10</td><td>C</td></tr><tr><td>上海电力大学</td><td>灵晔Lightning</td><td>B</td></tr><tr><td>上海工程技术大学</td><td>木鸢Birdiebot</td><td>C</td></tr><tr><td>上海交通大学</td><td>交龙</td><td>C</td></tr><tr><td>上海科技大学</td><td>Magician</td><td>B</td></tr><tr><td>深圳大学</td><td>RobotPilots</td><td>B</td></tr><tr><td>深圳技术大学</td><td>悍匠</td><td>B</td></tr><tr><td>深圳信息职业技术大学&amp;深圳北理莫斯科大学</td><td>北极龙</td><td>B</td></tr><tr><td>深圳职业技术大学</td><td>RCIA</td><td>B</td></tr><tr><td>沈阳工业大学</td><td>DTS</td><td>C</td></tr><tr><td>沈阳工业大学（辽阳校区）</td><td>赫兹矩阵</td><td>B</td></tr><tr><td>沈阳航空航天大学</td><td>TUP</td><td>B</td></tr><tr><td>沈阳建筑大学</td><td>简锋</td><td>C</td></tr><tr><td>沈阳理工大学</td><td>Ambition</td><td>C</td></tr><tr><td>石家庄铁道大学</td><td>铁道兵</td><td>C</td></tr><tr><td>首都师范大学</td><td>PIE</td><td>B</td></tr><tr><td>四川大学</td><td>火锅</td><td>B</td></tr><tr><td>台州学院</td><td>星驰</td><td>C</td></tr><tr><td>太原工业学院</td><td>火线</td><td>A</td></tr><tr><td>太原科技大学</td><td>NewMaker</td><td>B</td></tr><tr><td>太原理工大学</td><td>TRoMaC</td><td>A</td></tr><tr><td>天津大学</td><td>北洋机甲</td><td>B</td></tr><tr><td>同济大学</td><td>SuperPower</td><td>S</td></tr><tr><td>文华学院</td><td>MSE STAR</td><td>B</td></tr><tr><td>五邑大学</td><td>IMCA</td><td>C</td></tr><tr><td>武汉大学</td><td>珞珈狐</td><td>B</td></tr><tr><td>武汉工程大学</td><td>Nautilus</td><td>B</td></tr><tr><td>武汉科技大学</td><td>崇实</td><td>C</td></tr><tr><td>武汉理工大学</td><td>PRIME</td><td>B</td></tr><tr><td>西安电子科技大学</td><td>IRobot</td><td>C</td></tr><tr><td>西安交通大学</td><td>笃行</td><td>C</td></tr><tr><td>西安理工大学</td><td>NEXT E</td><td>B</td></tr><tr><td>西北工业大学</td><td>WMJ</td><td>C</td></tr><tr><td>西交利物浦大学</td><td>GMaster</td><td>C</td></tr><tr><td>西南交通大学</td><td>Helios</td><td>C</td></tr><tr><td>西浦创业家学院（太仓）</td><td>OmniX</td><td>B</td></tr><tr><td>香港大学&amp;香港中文大学（深圳）</td><td>Trident</td><td>B</td></tr><tr><td>香港科技大学</td><td>ENTERPRIZE</td><td>B</td></tr><tr><td>香港科技大学（广州）</td><td>PnX</td><td>B</td></tr><tr><td>湘潭大学</td><td>逐曦</td><td>A</td></tr><tr><td>新疆大学</td><td>小白杨</td><td>B</td></tr><tr><td>新疆工程学院</td><td>金胡杨</td><td>C</td></tr><tr><td>新潟联合大学</td><td>Phoenix Robots</td><td>B</td></tr><tr><td>燕山大学</td><td>燕鹰</td><td>C</td></tr><tr><td>应急管理大学</td><td>风暴</td><td>B</td></tr><tr><td>长安大学</td><td>VGD</td><td>B</td></tr><tr><td>长沙理工大学</td><td>云嵌</td><td>B</td></tr><tr><td>浙江大学</td><td>Hello World</td><td>C</td></tr><tr><td>浙江工业大学</td><td>DeusEXE</td><td>C</td></tr><tr><td>浙江理工大学</td><td>钱塘蛟</td><td>C</td></tr><tr><td>中北大学</td><td>606</td><td>B</td></tr><tr><td>中国科学技术大学</td><td>RoboWalker</td><td>C</td></tr><tr><td>中国矿业大学</td><td>CUBOT</td><td>B</td></tr><tr><td>中国民航大学</td><td>因特雷</td><td>B</td></tr><tr><td>中国石油大学（北京）</td><td>SPR</td><td>C</td></tr><tr><td>中国石油大学（华东）</td><td>RPS</td><td>B</td></tr><tr><td>中南大学</td><td>FYT</td><td>C</td></tr><tr><td>仲恺农业工程学院</td><td>奇点</td><td>B</td></tr><tr><td>重庆大学</td><td>千里</td><td>B</td></tr><tr><td>重庆第二师范学院</td><td>扶光</td><td>B</td></tr><tr><td>重庆理工大学</td><td>士继DREAMER</td><td>B</td></tr><tr><td>重庆三峡科技大学</td><td>LionHeart</td><td>B</td></tr><tr><td>珠海科技学院</td><td>征途Uprising</td><td>C</td></tr></tbody></table>"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "table",
+     "index": 0
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [
+    {
+     "url": "https://bbs.robomaster.com/wiki/20204847/1970971?source=7",
+     "text": "RMUC 2027 赛季规划须知：https://bbs.robomaster.com/wiki/20204847/1970971?source=7",
+     "kind": "link"
+    },
+    {
+     "url": "https://bbs.robomaster.com/reg/prize-stages",
+     "text": "https://bbs.robomaster.com/reg/prize-stages",
+     "kind": "link"
+    },
+    {
+     "url": "http://bbs.robomaster.com/reg/prize-process-list",
+     "text": "RM奖项申请入口",
+     "kind": "link"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-02T21:41:37.475192+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+   "title": "“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记材料公示",
+   "site": "能动学院",
+   "date": "2026-12-02",
+   "source": "epe_notices",
+   "fetchedAt": "2026-12-02T21:41:36.602491+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "ae98f8b99a1c917afbb6186b81068a59d8b768a2aa3ed691cd18a2f21590748b",
+   "contentParserVersion": 2,
+   "body": "西安交通大学参与了中国特种设备检测研究院单位承担的国家重点研发计划课题“复杂条件典型燃烧设备能效评价NQI协同创新技术”（课题编号：2021YFF0600600），并于2026年4月17日完成了课题验收工作。按照《国家市场监督管理总局科技成果登记办法》相关要求，课题承担单位在课题验收后通过“国家市场监管总局科技管理信息系统”办理成果登记。现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。\n联系人：吕楠\n联系方式：029-82667871/88967871\n附件：“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记表\n能源与动力工程学院\n2026年12月2日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"line-height: 1.75em; text-align: justify; text-indent: 2em;\"><span style=\"font-family: 微软雅黑, &quot;Microsoft YaHei&quot;; font-size: 16px;\">西安交通大学参与了中国特种设备检测研究院单位承担的国家重点研发计划课题“复杂条件典型燃烧设备能效评价NQI协同创新技术”（课题编号：2021YFF0600600），并于2026年4月17日完成了课题验收工作。按照《国家市场监督管理总局科技成果登记办法》相关要求，课题承担单位在课题验收后通过“国家市场监管总局科技管理信息系统”办理成果登记。现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。</span></p> \r\n   <p style=\"line-height: 1.75em; text-align: justify; text-indent: 2em;\"><span style=\"font-family: 微软雅黑, &quot;Microsoft YaHei&quot;; font-size: 16px;\">联系人：吕楠</span></p> \r\n   <p style=\"line-height: 1.75em; text-align: justify; text-indent: 2em;\"><span style=\"font-family: 微软雅黑, &quot;Microsoft YaHei&quot;; font-size: 16px;\">联系方式：029-82667871/88967871</span></p> \r\n   <p><br></p> \r\n   <p><br></p> \r\n   <p style=\"line-height: 1.75em; text-align: justify; text-indent: 2em;\"><span style=\"font-family: 微软雅黑, &quot;Microsoft YaHei&quot;; font-size: 16px;\">附件：“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记表</span></p> \r\n   <p><br></p> \r\n   <p style=\"line-height: 1.75em; text-align: justify; text-indent: 2em;\"><span style=\"font-family: 微软雅黑, &quot;Microsoft YaHei&quot;; font-size: 16px;\">能源与动力工程学院</span></p> \r\n   <p style=\"line-height: 1.75em; text-align: justify; text-indent: 2em;\"><span style=\"font-family: 微软雅黑, &quot;Microsoft YaHei&quot;; font-size: 16px;\"> 2026年12月2日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 339,
+   "excerpt": "西安交通大学参与了中国特种设备检测研究院单位承担的国家重点研发计划课题“复杂条件典型燃烧设备能效评价NQI协同创新技术”（课题编号：2021YFF0600600），并于2026年4月17日完成了课题验收工作。按照《国家市场监督管理总局科技成果登记办法》相关要求，课题承担单位在课题验收后通过“国家市场监管总局科技管理信息系统”办理成果登记。现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。 联系人：吕楠 联系方式：029-82667871/88967871 附件：“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记表 能源与动力工程学院 2026年12月2日",
+   "paragraphs": [
+    "西安交通大学参与了中国特种设备检测研究院单位承担的国家重点研发计划课题“复杂条件典型燃烧设备能效评价NQI协同创新技术”（课题编号：2021YFF0600600），并于2026年4月17日完成了课题验收工作。按照《国家市场监督管理总局科技成果登记办法》相关要求，课题承担单位在课题验收后通过“国家市场监管总局科技管理信息系统”办理成果登记。现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。",
+    "联系人：吕楠",
+    "联系方式：029-82667871/88967871",
+    "附件：“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记表",
+    "能源与动力工程学院",
+    "2026年12月2日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18631212",
+     "text": "附件：“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记表.pdf",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18631212",
+     "text": "附件：“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记表.pdf",
+     "kind": "file"
+    }
+   ],
+   "contact": "吕楠",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-02T21:41:36.602491+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+   "title": "关于2024年西安交通大学本科教学改革研究项目（常规项目）结题验收答辩安排的通知",
+   "site": "教务处",
+   "date": "2026-12-02",
+   "source": "jwc",
+   "fetchedAt": "2026-12-02T21:41:36.601947+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "f5bac0be0eed8940e64958c69e591eb1e964ff899aadde3a5435aab2713176a9",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n学校将于12月9日（周三）下午开展“2024年西安交通大学本科教学改革研究项目（常规项目）”结题答辩，每组答辩地点详见附件。具体安排如下：\n1.每项答辩时间为6分钟，其中自述5分钟，专家提问1分钟。答辩应主要围绕项目的具体内容及主要特色、完成情况及成果（对应项目任务书完成情况）、实践运用情况及效果评价等内容进行陈述。\n2.答辩人原则上应为项目负责人，如负责人确有原因无法参加，请指定项目团队成员答辩。\n3.专家组根据项目建设及答辩总体情况分别给出优秀、通过和不通过三种结论，不通过的项目将延期重新验收。\n请各项目于12月8日下午16:00前将答辩PPT发至各组联络员邮箱（见附件），并按时参加答辩。拔尖人才培养专项、未来技术人才培养专项、中外合作办学专项、继续教育专项和国际教育专项分别由钱学森学院、未来技术学院、西交米兰学院、继续教育学院与国际教育学院另行组织。\n常规项目联系人：吴愿晶 电话：82668306\n附件：2024年西安交通大学本科教学改革研究项目答辩安排\n教务处\n2026年12月2日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p><span style=\"font-family:仿宋_gb2312;font-size:21px\">各学院（部、中心）及有关单位：</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">学校将于</span><span style=\"font-family:仿宋_GB2312\">12</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">9</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日（</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">周三</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">）</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">下午</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">开展</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">“</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">202</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">4</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">年西安交通大学本科教学改革研究项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">（常规项目）</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">”</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">结题答辩，</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">每组答辩地点详见附件。</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">具体安排如下：</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">1.每项答辩时间为6分钟，其中自述5分钟，专家提问1分钟。答辩应主要围绕项目的具体内容及主要特色、完成情况及成果</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">（</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">对应项目任务书完成情况</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">）</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">、实践运用情况及效果评价等内容进行陈述。</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">2.</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">答辩人原则上应为项目负责人，如负责人确有原因无法参加，</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">请</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">指定项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">团队</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">成员答辩。</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">3.专家组根据项目建设及答辩总体情况分别给出优秀、通过和不通过三种结论，不通过的项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">将</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">延期重新验收。</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">请各项目于</span><span style=\"font-family:仿宋_GB2312\">12</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">8</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">下</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">午</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">16</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">:00前将答辩PPT发至各组联络员邮箱（见附件），并按时参</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">加</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">答辩</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">拔尖人才培养专项、未来技术人才培养专项、中外合作办学专项、继续教育专项和国际教育专项</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">分别由钱学森学院、未来技术学院、</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">西交米兰</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">学院、继续教育学院与国际教育学院另行组织。</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><strong><span style=\"font-family:仿宋_gb2312;font-size:21px\">常规项目</span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\">联系人：</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">吴愿晶</span>  <span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">电话：</span><span style=\"font-family:仿宋_GB2312\">8266</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">8306</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><strong> </strong></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">附件：</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">202</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">4</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">年西安交通大学本科教学改革研究项目答辩安排</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><br></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><br></p> \r\n   <p style=\"margin-left: 321px;text-indent: 96px;line-height: 37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">                             教务处</span></p> \r\n   <p style=\"margin-left: 321px;text-indent: 43px;line-height: 37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">                               202</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">6</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">年</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">12</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">2</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 467,
+   "excerpt": "各学院（部、中心）及有关单位： 学校将于12月9日（周三）下午开展“2024年西安交通大学本科教学改革研究项目（常规项目）”结题答辩，每组答辩地点详见附件。具体安排如下： 1.每项答辩时间为6分钟，其中自述5分钟，专家提问1分钟。答辩应主要围绕项目的具体内容及主要特色、完成情况及成果（对应项目任务书完成情况）、实践运用情况及效果评价等内容进行陈述。 2.答辩人原则上应为项目负责人，如负责人确有原因无法参加，请指定项目团队成员答辩。 3.专家组根据项目建设及答辩总体情况分别给出优秀、通过和不通过三种结论，不通过的项目将延期重新验收。 请各项目于12月8日下午16:00前将答辩PPT发至各组联络员邮箱（见附件），并按时参加答辩。拔尖人才培养专项、未来技术人才培养专项、中外合作办学专项、继续教育专项和国际教育专项分别由钱学森学院、未来技术学院、西交米兰学院、继续教育学院与国际教育学院另行组织。 常规项目联系人：吴愿晶 电话：82668306 附件：2024年西安交通大学本科教学改革研究项目答辩安排 教务处 2026年12月2日",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "学校将于12月9日（周三）下午开展“2024年西安交通大学本科教学改革研究项目（常规项目）”结题答辩，每组答辩地点详见附件。具体安排如下：",
+    "1.每项答辩时间为6分钟，其中自述5分钟，专家提问1分钟。答辩应主要围绕项目的具体内容及主要特色、完成情况及成果（对应项目任务书完成情况）、实践运用情况及效果评价等内容进行陈述。",
+    "2.答辩人原则上应为项目负责人，如负责人确有原因无法参加，请指定项目团队成员答辩。",
+    "3.专家组根据项目建设及答辩总体情况分别给出优秀、通过和不通过三种结论，不通过的项目将延期重新验收。",
+    "请各项目于12月8日下午16:00前将答辩PPT发至各组联络员邮箱（见附件），并按时参加答辩。拔尖人才培养专项、未来技术人才培养专项、中外合作办学专项、继续教育专项和国际教育专项分别由钱学森学院、未来技术学院、西交米兰学院、继续教育学院与国际教育学院另行组织。",
+    "常规项目联系人：吴愿晶 电话：82668306",
+    "附件：2024年西安交通大学本科教学改革研究项目答辩安排",
+    "教务处",
+    "2026年12月2日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631164",
+     "text": "附件：2024年西安交通大学教改项目答辩安排.docx",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631164",
+     "text": "附件：2024年西安交通大学教改项目答辩安排.docx",
+     "kind": "file"
+    }
+   ],
+   "contact": "吴愿晶",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-02T21:41:36.601947+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+   "title": "关于2026-2027学年第一学期研究生助教工作量统计工作的通知",
+   "site": "教务处",
+   "date": "2026-12-02",
+   "source": "jwc",
+   "fetchedAt": "2026-12-02T21:41:36.601456+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "17dcafc8c5cd116cfcbb1a0cb3af99a4d1357e35b2ae185e33414365d8329159",
+   "contentParserVersion": 2,
+   "body": "各相关学院（部、中心）：\n依据《关于开展2026-2027学年第一学期本科课程研究生助教聘任工作通知》，学校将一次性发放助教津贴，请各单位将研究生助教2026-2027学年第一学期的全部完成工作情况进行统计，于2026年12月12日前在系统中录入。\n学校“三助一辅”信息系统网址http://gmis.xjtu.edu.cn，具体系统操作指南见附件。\n说明：系统中选择批次年度“2026秋”，批次“2026-2027第一学期”，年度：2026年，月份：12月。\n联系人：薛莹莹\n电话：82668306\n附件：研究生助教工作量统计系统操作指南\n教务处\n2026年12月2日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"line-height: 37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">各相关学院（部、中心）：</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">依据《关于</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">开展</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">202</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">6</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">-202</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">7</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">学年第一学期本科课程研究生助教聘任工作通知》，学校将一次性发放</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">助教</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">津贴，请各单位将研究生助教</span><span style=\"font-family:仿宋_GB2312\">202</span></span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">6</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">-202</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">7学</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">年第一学期的全部完成工作情况进行统计，于</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">202</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">6</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">年</span><span style=\"font-family:仿宋_GB2312\">12月</span></span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">1</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">2</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">日前在系统中录入。</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">学校</span><span style=\"font-family:仿宋_GB2312\">“三助一辅”信息系统网址</span></span><span style=\"font-family: 仿宋_gb2312;letter-spacing: -1px;font-size: 21px\">http://gmis.xjtu.edu.cn，</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">具体系统操作指南见附件。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><strong> </strong></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">说明：</span></strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\"><span style=\"font-family:楷体_GB2312\">系统中选择批次年度</span><span style=\"font-family:楷体_GB2312\">“</span></span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">202</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">6</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">秋</span><span style=\"font-family: 楷体_gb2312;font-size: 21px\">”，批次“</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">202</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">6</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">-202</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">7第一</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">学期</span><span style=\"font-family: 楷体_gb2312;font-size: 21px\">”，</span><span style=\"font-family:楷体_gb2312;font-size:21px\">年度：</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">2</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">02</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">6</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">年</span><span style=\"font-family:楷体_gb2312;font-size:21px\">，月份：</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">12</span><span style=\"font-family:楷体_gb2312;color:rgb(255,0,0);font-size:21px\">月</span><span style=\"font-family: 楷体_gb2312;font-size: 21px\">。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><br></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">联系人：</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">薛莹莹</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">电话：</span><span style=\"font-family:仿宋_GB2312\">8266</span></span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">8306</span></p> \r\n   <p style=\"text-indent: 43px;line-height: 37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">附件：研究生助教工作量统计系统操作指南</span></p> \r\n   <p style=\"text-align:center;line-height:37px\"><br></p> \r\n   <p style=\"text-align:center;line-height:37px\"><br></p> \r\n   <p style=\"text-align:center;text-indent:368px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教务处</span></p> \r\n   <p style=\"text-align:center;text-indent:368px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">202</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">6</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">年</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">12</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">月</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">2</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 285,
+   "excerpt": "各相关学院（部、中心）： 依据《关于开展2026-2027学年第一学期本科课程研究生助教聘任工作通知》，学校将一次性发放助教津贴，请各单位将研究生助教2026-2027学年第一学期的全部完成工作情况进行统计，于2026年12月12日前在系统中录入。 学校“三助一辅”信息系统网址http://gmis.xjtu.edu.cn，具体系统操作指南见附件。 说明：系统中选择批次年度“2026秋”，批次“2026-2027第一学期”，年度：2026年，月份：12月。 联系人：薛莹莹 电话：82668306 附件：研究生助教工作量统计系统操作指南 教务处 2026年12月2日",
+   "paragraphs": [
+    "各相关学院（部、中心）：",
+    "依据《关于开展2026-2027学年第一学期本科课程研究生助教聘任工作通知》，学校将一次性发放助教津贴，请各单位将研究生助教2026-2027学年第一学期的全部完成工作情况进行统计，于2026年12月12日前在系统中录入。",
+    "学校“三助一辅”信息系统网址http://gmis.xjtu.edu.cn，具体系统操作指南见附件。",
+    "说明：系统中选择批次年度“2026秋”，批次“2026-2027第一学期”，年度：2026年，月份：12月。",
+    "联系人：薛莹莹",
+    "电话：82668306",
+    "附件：研究生助教工作量统计系统操作指南",
+    "教务处",
+    "2026年12月2日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631205",
+     "text": "附件：研究生助教工作量统计系统操作指南docx.docx",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631205",
+     "text": "附件：研究生助教工作量统计系统操作指南docx.docx",
+     "kind": "file"
+    }
+   ],
+   "contact": "薛莹莹",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-02T21:41:36.601456+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+   "title": "关于评选表彰2026年度西安交通大学本科教学管理先进个人的通知",
+   "site": "教务处",
+   "date": "2026-12-02",
+   "source": "jwc",
+   "fetchedAt": "2026-12-02T21:41:36.600456+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "2a7969132a89bde724126aafebb94a836f244cfd174f8af609220b93bbda4ee7",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心），有关单位：\n为进一步加强本科教学管理队伍建设，调动教学管理工作者管理育人、服务育人的积极性，增强其荣誉感和责任感，提升本科教学管理水平，本科生院决定评选表彰2026年度西安交通大学本科教学管理先进个人。现将相关事宜通知如下。\n一、评选范围\n从事普通本科教学管理工作的各学院（部、中心）、有关单位的本科教学管理人员。\n二、评选条件\n1.具有坚定正确的政治方向和过硬的思想政治素质，全面贯彻党的教育方针，在思想上、政治上、行动上同党中央保持高度一致。\n2.自觉践行学校优良传统，弘扬“西迁精神”，爱岗敬业，奋发有为，全心全意为本科教学工作服务，具有强烈的事业心和责任感。\n3.积极主动配合学校本科教学管理部门工作，业务能力强，高质量完成教学管理工作任务。\n4.工作质量高，服务态度好，主动热情，礼貌待人，办事规范，细致周到，师生满意。\n5.严格执行学校本科教学管理相关规定，近两年未出现教学管理事故。\n6.从事本科教学管理工作两年及以上。\n三、评选程序\n1.评选按照以下程序进行：（1）单位推荐；（2）综合评议（业务相关部门评价、现场问辩）；（3）结果公示。\n2.请本科生院下属单位及各学院（部、中心）做好宣传动员和初步人选的推荐工作。推荐人数不超过本单位本科教学管理人员在岗人数的50%，不足1人的按1人推荐。\n3.综合评议后确定拟表彰人选，公示三天结果无异议的，予以表彰奖励。\n四、评选时间\n1.请本科生院下属单位及各学院（部、中心）于2026年12月21日下班前将《推荐表》（见附件）及个人自述材料（包含2026年教学管理工作突出成绩，字数1000字左右）报教务处张瑶老师，电子版请发zhangyao1994123@xjtu.edu.cn。\n2.请被推荐人准备不超过6分钟的述评材料(PPT)，述评时间另行通知。\n五、表彰奖励\n根据综合评议情况，最终确定表彰人员名单，授予2026年度西安交通大学本科教学管理先进个人称号。\n本科生院\n2026年12月2日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align:justify;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">各学院（部、中心），有关单位：</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">为进一步加强本科教学管理队伍建设，调动教学管理工作者管理育人、服务育人的积极性，增强其荣誉感和责任感，提升本科教学管理水平，本科生院决定评选表彰</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">202</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">6</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">年度西安交通大学本科教学管理先进个人。现将相关事宜通知如下。</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family: 黑体;font-size: 21px\">一、评选范围</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">从事普通本科教学管理工作的各学院（部、中心）、有关单位的本科教学管理人员。</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family: 黑体;font-size: 21px\">二、评选条件</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">1.<span style=\"font-family:仿宋_GB2312\">具有坚定正确的政治方向和过硬的思想政治素质，全面贯彻党的教育方针，在思想上、政治上、行动上同党中央保持高度一致。</span></span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">2.<span style=\"font-family:仿宋_GB2312\">自觉践行学校优良传统，弘扬</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">“</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">西迁精神</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">”</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">，爱岗敬业，奋发有为，全心全意为本科教学工作服务，具有强烈的事业心和责任感。</span></span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">3.<span style=\"font-family:仿宋_GB2312\">积极主动配合学校本科教学管理部门工作，业务能力强，高质量完成教学管理工作任务。</span></span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">4.<span style=\"font-family:仿宋_GB2312\">工作质量高，服务态度好，主动热情，礼貌待人，办事规范，细致周到，师生满意。</span></span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">5.<span style=\"font-family:仿宋_GB2312\">严格执行学校本科教学管理相关规定，近两年未出现教学管理事故。</span></span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">6.<span style=\"font-family:仿宋_GB2312\">从事本科教学管理工作两年及以上</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family: 黑体;font-size: 21px\">三、评选程序</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">1.<span style=\"font-family:仿宋_GB2312\">评选按照以下程序进行：（</span><span style=\"font-family:Times New Roman\">1</span><span style=\"font-family:仿宋_GB2312\">）单位推荐；（</span><span style=\"font-family:Times New Roman\">2</span><span style=\"font-family:仿宋_GB2312\">）综合评议</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">（业务相关部门评价、现场问辩）</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">；（</span>3<span style=\"font-family:仿宋_GB2312\">）结果公示。</span></span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">2.<span style=\"font-family:仿宋_GB2312\">请本科生院下属单位及各学院（部、中心）做好宣传动员和初步人选的推荐工作。推荐人数不超过本单位本科教学管理人员在岗人数的</span><span style=\"font-family:Times New Roman\">50%</span><span style=\"font-family:仿宋_GB2312\">，不足</span><span style=\"font-family:Times New Roman\">1</span><span style=\"font-family:仿宋_GB2312\">人的按</span><span style=\"font-family:Times New Roman\">1</span><span style=\"font-family:仿宋_GB2312\">人推荐。</span></span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">3.<span style=\"font-family:仿宋_GB2312\">综合评议后确定拟表彰人选，公示三天结果无异议的，予以表彰奖励。</span></span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family: 黑体;font-size: 21px\">四、评选时间</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">1.<span style=\"font-family:仿宋_GB2312\">请本科生院下属单位及各学院（部、中心）于</span><span style=\"font-family:Times New Roman\">202</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">6</span></span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">年</span>12<span style=\"font-family:仿宋_GB2312\">月</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">21</span></span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">日下班前将《推荐表》</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">（见附件）</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">及个人自述材料（包含</span>202</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">6</span></span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">年教学管理工作突出成绩，字数</span>1000<span style=\"font-family:仿宋_GB2312\">字左右）报教务处</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">张瑶</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">老师，电子版请发</span>zhangyao1994123@xjtu.edu.cn<span style=\"font-family:仿宋_GB2312\">。</span></span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">2.<span style=\"font-family:仿宋_GB2312\">请被推荐人准备不超过</span><span style=\"font-family:Times New Roman\">6</span><span style=\"font-family:仿宋_GB2312\">分钟的述评材料</span><span style=\"font-family:Times New Roman\">(PPT)</span><span style=\"font-family:仿宋_GB2312\">，述评时间另行通知。</span></span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family: 黑体;font-size: 21px\">五、表彰奖励</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">根据综合评议情况，最终确定表彰人员名单，授予</span>202</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">6</span></span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">年度西安交通大学本科教学管理先进个人称号。</span></span></p> \r\n   <p style=\"text-align:justify;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><br></p> \r\n   <p style=\"text-align:justify;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:39px\"><br></p> \r\n   <p style=\"text-align: right; line-height: 39px;\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">                                    <span style=\"font-family:仿宋_GB2312\">本科生院</span></span></p> \r\n   <p style=\"text-align: right;\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\">                                         202</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">6</span></span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">年</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">12</span></span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">月</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">2</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 838,
+   "excerpt": "各学院（部、中心），有关单位： 为进一步加强本科教学管理队伍建设，调动教学管理工作者管理育人、服务育人的积极性，增强其荣誉感和责任感，提升本科教学管理水平，本科生院决定评选表彰2026年度西安交通大学本科教学管理先进个人。现将相关事宜通知如下。 一、评选范围 从事普通本科教学管理工作的各学院（部、中心）、有关单位的本科教学管理人员。 二、评选条件 1.具有坚定正确的政治方向和过硬的思想政治素质，全面贯彻党的教育方针，在思想上、政治上、行动上同党中央保持高度一致。 2.自觉践行学校优良传统，弘扬“西迁精神”，爱岗敬业，奋发有为，全心全意为本科教学工作服务，具有强烈的事业心和责任感。 3.积极主动配合学校本科教学管理部门工作，业务能力强，高质量完成教学管理工作任务。 4.工作质量高，服务态度好，主动热情，礼貌待人，办事规范，细致周到，师生满意。 5.严格执行学校本科教学管理相关规定，近两年未出现教学管理事故。 6.从事本科教学管理工作两年及以上。",
+   "paragraphs": [
+    "各学院（部、中心），有关单位：",
+    "为进一步加强本科教学管理队伍建设，调动教学管理工作者管理育人、服务育人的积极性，增强其荣誉感和责任感，提升本科教学管理水平，本科生院决定评选表彰2026年度西安交通大学本科教学管理先进个人。现将相关事宜通知如下。",
+    "一、评选范围",
+    "从事普通本科教学管理工作的各学院（部、中心）、有关单位的本科教学管理人员。",
+    "二、评选条件",
+    "1.具有坚定正确的政治方向和过硬的思想政治素质，全面贯彻党的教育方针，在思想上、政治上、行动上同党中央保持高度一致。",
+    "2.自觉践行学校优良传统，弘扬“西迁精神”，爱岗敬业，奋发有为，全心全意为本科教学工作服务，具有强烈的事业心和责任感。",
+    "3.积极主动配合学校本科教学管理部门工作，业务能力强，高质量完成教学管理工作任务。",
+    "4.工作质量高，服务态度好，主动热情，礼貌待人，办事规范，细致周到，师生满意。",
+    "5.严格执行学校本科教学管理相关规定，近两年未出现教学管理事故。",
+    "6.从事本科教学管理工作两年及以上。",
+    "三、评选程序",
+    "1.评选按照以下程序进行：（1）单位推荐；（2）综合评议（业务相关部门评价、现场问辩）；（3）结果公示。",
+    "2.请本科生院下属单位及各学院（部、中心）做好宣传动员和初步人选的推荐工作。推荐人数不超过本单位本科教学管理人员在岗人数的50%，不足1人的按1人推荐。",
+    "3.综合评议后确定拟表彰人选，公示三天结果无异议的，予以表彰奖励。",
+    "四、评选时间",
+    "1.请本科生院下属单位及各学院（部、中心）于2026年12月21日下班前将《推荐表》（见附件）及个人自述材料（包含2026年教学管理工作突出成绩，字数1000字左右）报教务处张瑶老师，电子版请发zhangyao1994123@xjtu.edu.cn。",
+    "2.请被推荐人准备不超过6分钟的述评材料(PPT)，述评时间另行通知。",
+    "五、表彰奖励",
+    "根据综合评议情况，最终确定表彰人员名单，授予2026年度西安交通大学本科教学管理先进个人称号。",
+    "本科生院",
+    "2026年12月2日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631202",
+     "text": "2026年度西安交通大学本科教学管理先进个人推荐表.docx",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631202",
+     "text": "2026年度西安交通大学本科教学管理先进个人推荐表.docx",
+     "kind": "file"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "zhangyao1994123@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-02T21:41:36.600456+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://ee.xjtu.edu.cn/info/1383/16024.htm",

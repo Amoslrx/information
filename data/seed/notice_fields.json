@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1308,
+  "count": 1314,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -427,6 +427,563 @@
         "registrationLinks": [],
         "requiredMaterials": [],
         "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
+      "title": "关于举办第六届高校电气电子工程创新大赛的通知",
+      "date": "2026-12-01",
+      "contentHash": "",
+      "status": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "",
+        "sourceUrl": "https://www.ces.org.cn/html/report/26120083-1.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+      "title": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
+      "date": "2026-12-02",
+      "contentHash": "3f6e417ac0ca95527c6acb8e48f5879546fc51f76f20a734c96511a7eca10e5d",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "3f6e417ac0ca95527c6acb8e48f5879546fc51f76f20a734c96511a7eca10e5d",
+        "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-02",
+            "raw": "2026-12-02",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+            "location": {
+              "type": "body",
+              "start": 34,
+              "end": 44
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026-12-02",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-04",
+            "raw": "最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+            "location": {
+              "type": "body",
+              "start": 132,
+              "end": 189
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "postponed"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": "15:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月4日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+      "title": "“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记材料公示",
+      "date": "2026-12-02",
+      "contentHash": "213f6a81e613aca0b5abe8cbbf67c6326eb6126c0eefe462cebd2e524c5e099e",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "213f6a81e613aca0b5abe8cbbf67c6326eb6126c0eefe462cebd2e524c5e099e",
+        "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18631212",
+            "raw": "附件：“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记表.pdf",
+            "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+            "location": {
+              "type": "link",
+              "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18631212"
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-04-17",
+            "raw": "西安交通大学参与了中国特种设备检测研究院单位承担的国家重点研发计划课题“复杂条件典型燃烧设备能效评价NQI协同创新技术”（课题编号：2021YFF0600600），并于2026年4月17日完成了课题验收工作。",
+            "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+            "location": {
+              "type": "body",
+              "start": 0,
+              "end": 104
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年4月17日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-02",
+            "raw": "现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。",
+            "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+            "location": {
+              "type": "body",
+              "start": 170,
+              "end": 248
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "registration_start",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月2日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-08",
+            "raw": "现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。",
+            "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+            "location": {
+              "type": "body",
+              "start": 170,
+              "end": 248
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "registration_deadline",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月8日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-02",
+            "raw": "2026年12月2日",
+            "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+            "location": {
+              "type": "body",
+              "start": 329,
+              "end": 339
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月2日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "吕楠",
+              "raw": "联系人：吕楠",
+              "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+              "location": {
+                "type": "body",
+                "start": 249,
+                "end": 255
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+      "title": "关于2024年西安交通大学本科教学改革研究项目（常规项目）结题验收答辩安排的通知",
+      "date": "2026-12-02",
+      "contentHash": "d322db0fe793fa8c4ab2e7b4f5e84d3e6a8f3b4dad30457cae64adccb41587bb",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "d322db0fe793fa8c4ab2e7b4f5e84d3e6a8f3b4dad30457cae64adccb41587bb",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-09",
+            "raw": "学校将于12月9日（周三）下午开展“2024年西安交通大学本科教学改革研究项目（常规项目）”结题答辩，每组答辩地点详见附件。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+            "location": {
+              "type": "body",
+              "start": 16,
+              "end": 78
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月9日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-08",
+            "raw": "请各项目于12月8日下午16:00前将答辩PPT发至各组联络员邮箱（见附件），并按时参加答辩。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+            "location": {
+              "type": "body",
+              "start": 269,
+              "end": 316
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "submission",
+            "time": "16:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月8日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-02",
+            "raw": "2026年12月2日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+            "location": {
+              "type": "body",
+              "start": 457,
+              "end": 467
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月2日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "吴愿晶",
+              "raw": "常规项目联系人：吴愿晶 电话：82668306",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+              "location": {
+                "type": "body",
+                "start": 400,
+                "end": 423
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82668306",
+                "raw": "常规项目联系人：吴愿晶 电话：82668306",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+                "location": {
+                  "type": "body",
+                  "start": 400,
+                  "end": 423
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+      "title": "关于2026-2027学年第一学期研究生助教工作量统计工作的通知",
+      "date": "2026-12-02",
+      "contentHash": "7f6138222ad05b7126b3f4a1d599c0fecc7dece6312668b077614beef1b235df",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "7f6138222ad05b7126b3f4a1d599c0fecc7dece6312668b077614beef1b235df",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-12",
+            "raw": "依据《关于开展2026-2027学年第一学期本科课程研究生助教聘任工作通知》，学校将一次性发放助教津贴，请各单位将研究生助教2026-2027学年第一学期的全部完成工作情况进行统计，于2026年12月12日前在系统中录入。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+            "location": {
+              "type": "body",
+              "start": 13,
+              "end": 124
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月12日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-02",
+            "raw": "2026年12月2日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+            "location": {
+              "type": "body",
+              "start": 275,
+              "end": 285
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月2日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "薛莹莹",
+              "raw": "联系人：薛莹莹",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+              "location": {
+                "type": "body",
+                "start": 231,
+                "end": 238
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82668306",
+                "raw": "电话：82668306",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+                "location": {
+                  "type": "body",
+                  "start": 239,
+                  "end": 250
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+      "title": "关于评选表彰2026年度西安交通大学本科教学管理先进个人的通知",
+      "date": "2026-12-02",
+      "contentHash": "8b7a496dafd1ccc9996cc397b967ff596923ad5d540d3a8603d4052d7a22088f",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "8b7a496dafd1ccc9996cc397b967ff596923ad5d540d3a8603d4052d7a22088f",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [
+          {
+            "value": "2.请被推荐人准备不超过6分钟的述评材料(PPT)，述评时间另行通知。",
+            "raw": "2.请被推荐人准备不超过6分钟的述评材料(PPT)，述评时间另行通知。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+            "location": {
+              "type": "body",
+              "start": 732,
+              "end": 767
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2026-12-21",
+            "raw": "1.请本科生院下属单位及各学院（部、中心）于2026年12月21日下班前将《推荐表》（见附件）及个人自述材料（包含2026年教学管理工作突出成绩，字数1000字左右）报教务处张瑶老师，电子版请发zhangyao1994123@xjtu.edu.cn。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+            "location": {
+              "type": "body",
+              "start": 606,
+              "end": 731
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "submission",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月21日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-02",
+            "raw": "2026年12月2日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+            "location": {
+              "type": "body",
+              "start": 828,
+              "end": 838
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月2日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
         "contacts": [],
         "groups": [],
         "model": {

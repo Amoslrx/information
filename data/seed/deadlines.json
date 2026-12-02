@@ -3,8 +3,8 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1308,
-  "with_deadline": 180,
+  "count": 1314,
+  "with_deadline": 181,
   "items": [
     {
       "url": "http://ee.xjtu.edu.cn/info/1124/14193.htm",
@@ -65080,6 +65080,121 @@
       "snippet": "一、申请条件 一般应为2025级本校全日制非定向在读的学术学位硕士研究生及专业学位硕士研究生，应满足基本条件如下： 1.拥护中国共产党的领导，品德良好，遵纪守法； 2.身体和心理健康符合国家和学校规定的体检要求； 3.应完成规定培养计划中的课程学习并合格，具有强烈科研意愿，已开展一定的科研工作。 二、网上报名 时间：2026年11月10日-11月17日 网址：https://yzbm.xjtu.edu.cn（报名时间开始后方可注册报名），注册批次选择“2027年春季资格考核”，请使用谷歌或IE10及以上浏览器登陆报名系统报考。 报名事项详见研招网“西安交通大学2026-2027学年第一学期博士资格考核选拔工作的通知”，链接：https://yz.xjtu.edu.cn/info/1084/4443.htm。"
     },
     {
+      "url": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+      "title": "“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记材料公示",
+      "noticeDate": "2026-12-02",
+      "contentHash": "213f6a81e613aca0b5abe8cbbf67c6326eb6126c0eefe462cebd2e524c5e099e",
+      "schemaVersion": 2,
+      "deadline": "2026-12-08",
+      "score": 4,
+      "deadlineEvent": {
+        "value": "2026-12-08",
+        "raw": "现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。",
+        "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+        "location": {
+          "type": "body",
+          "start": 170,
+          "end": 248
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null,
+        "kind": "registration_deadline",
+        "time": null,
+        "timezone": "Asia/Shanghai",
+        "dateRaw": "2026年12月8日",
+        "endDate": null,
+        "superseded": false
+      },
+      "timeline": [
+        {
+          "value": "2026-04-17",
+          "raw": "西安交通大学参与了中国特种设备检测研究院单位承担的国家重点研发计划课题“复杂条件典型燃烧设备能效评价NQI协同创新技术”（课题编号：2021YFF0600600），并于2026年4月17日完成了课题验收工作。",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+          "location": {
+            "type": "body",
+            "start": 0,
+            "end": 104
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年4月17日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-02",
+          "raw": "现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+          "location": {
+            "type": "body",
+            "start": 170,
+            "end": 248
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "registration_start",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月2日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-08",
+          "raw": "现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+          "location": {
+            "type": "body",
+            "start": 170,
+            "end": 248
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "registration_deadline",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-02",
+          "raw": "2026年12月2日",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+          "location": {
+            "type": "body",
+            "start": 329,
+            "end": 339
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月2日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 339,
+      "snippet": "西安交通大学参与了中国特种设备检测研究院单位承担的国家重点研发计划课题“复杂条件典型燃烧设备能效评价NQI协同创新技术”（课题编号：2021YFF0600600），并于2026年4月17日完成了课题验收工作。按照《国家市场监督管理总局科技成果登记办法》相关要求，课题承担单位在课题验收后通过“国家市场监管总局科技管理信息系统”办理成果登记。现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。 联系人：吕楠 联系方式：029-82667871/88967871 附件：“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记表 能源与动力工程学院 2026年12月2日"
+    },
+    {
       "url": "https://epe.xjtu.edu.cn/info/1518/2933.htm",
       "title": "第十届全国大学生节能减排大赛校内赛评审通知",
       "noticeDate": "2017-05-09",
@@ -77900,6 +78015,60 @@
       ],
       "bodyLen": 466,
       "snippet": "根据《关于举办西安交通大学2026年本科教学秘书素质能力大赛的通知》要求，经单位推荐、笔试考核、现场展示及专家评审等环节，本次大赛共评出一等奖3名，二等奖5名，三等奖7名，优秀奖5名（名单详见下表），现予以公示。 公示期间，如有异议，请以书面形式实名向教务处反映，并提供必要证明材料。逾期或匿名异议不予受理。 公示时间：2026年11月25日－11月29日 联系人：张瑶 联系电话：029-82668373 邮箱：zhangyao1994123@xjtu.edu.cn 奖项 姓名 学院 一等奖 闫安楠 能动学院 吴 敏 生命学院 来丽君 航天学院 二等奖 俞程成 外国语学院 杨 艳 化工学院 吕雨桐 人文学院 李 俊 电信学部 董宸辰 米兰理工联合学院 三等奖 郑曼琦 经金学院 周 宁 米兰理工联合学院 闫新辉 材料学院 那聪秀 仪器学院 王亚莉 航天学院 马樱支 新媒体学院 李田甜 管理学院 优秀奖 罗文成 数学学院 张峰瑞 人居学院 周志英 化学学院 侯迎曦 未来技术学院 贾绎冉 医学部 教务处 2026年11月25日"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+      "title": "关于评选表彰2026年度西安交通大学本科教学管理先进个人的通知",
+      "noticeDate": "2026-12-02",
+      "contentHash": "8b7a496dafd1ccc9996cc397b967ff596923ad5d540d3a8603d4052d7a22088f",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-21",
+          "raw": "1.请本科生院下属单位及各学院（部、中心）于2026年12月21日下班前将《推荐表》（见附件）及个人自述材料（包含2026年教学管理工作突出成绩，字数1000字左右）报教务处张瑶老师，电子版请发zhangyao1994123@xjtu.edu.cn。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+          "location": {
+            "type": "body",
+            "start": 606,
+            "end": 731
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月21日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-02",
+          "raw": "2026年12月2日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+          "location": {
+            "type": "body",
+            "start": 828,
+            "end": 838
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月2日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 838,
+      "snippet": "各学院（部、中心），有关单位： 为进一步加强本科教学管理队伍建设，调动教学管理工作者管理育人、服务育人的积极性，增强其荣誉感和责任感，提升本科教学管理水平，本科生院决定评选表彰2026年度西安交通大学本科教学管理先进个人。现将相关事宜通知如下。 一、评选范围 从事普通本科教学管理工作的各学院（部、中心）、有关单位的本科教学管理人员。 二、评选条件 1.具有坚定正确的政治方向和过硬的思想政治素质，全面贯彻党的教育方针，在思想上、政治上、行动上同党中央保持高度一致。 2.自觉践行学校优良传统，弘扬“西迁精神”，爱岗敬业，奋发有为，全心全意为本科教学工作服务，具有强烈的事业心和责任感。 3.积极主动配合学校本科教学管理部门工作，业务能力强，高质量完成教学管理工作任务。 4.工作质量高，服务态度好，主动热情，礼貌待人，办事规范，细致周到，师生满意。 5.严格执行学校本科教学管理相关规定，近两年未出现教学管理事故。 6.从事本科教学管理工作两年及以上。"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1093/10042.htm",
@@ -94269,6 +94438,84 @@
       ],
       "bodyLen": 2073,
       "snippet": "各学院（部、中心）及有关单位： 为贯彻落实国务院《教育发展“十五五”规划》（国发〔2026〕19号）关于“鼓励高校推广‘项目制’育人培养方式”及教育部“人工智能+教育”相关部署，促进人工智能助力教育教学改革创新，推动课程教学从“知识传授”向“能力培养”变革，推动实现学生“一人一题”，让学生在课题项目实践中学习成长，学校决定开展首批项目制教学改革专题研究项目立项工作。现将有关安排通知如下： 一、建设目标 人工智能时代，知识生产与获取方式深刻变化，学习资源泛在化，传统“知识讲授”教学模式难以满足复杂问题求解和创新人才培养的现实需要。项目制教学以“问题牵引、学生探索、教师引导、AI赋能”为理念，重构课程内容、组织模式与评价方式，提升学生创新思维和问题解决能力。 （一）课程目标由“知识掌握”转向“能力提升”。建立“能力目标—项目实践—知识支撑”对应关系，使知识学习服务于问题解决和创新实践能力提升。 （二）教学模式由“讲授为主”转向“项目实践”。以项目牵引教学组织，让学生在项目实践过程中完成学习，推动教师创造性地教、学生主动地学。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+      "title": "关于2024年西安交通大学本科教学改革研究项目（常规项目）结题验收答辩安排的通知",
+      "noticeDate": "2026-12-02",
+      "contentHash": "d322db0fe793fa8c4ab2e7b4f5e84d3e6a8f3b4dad30457cae64adccb41587bb",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-09",
+          "raw": "学校将于12月9日（周三）下午开展“2024年西安交通大学本科教学改革研究项目（常规项目）”结题答辩，每组答辩地点详见附件。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+          "location": {
+            "type": "body",
+            "start": 16,
+            "end": 78
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月9日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-08",
+          "raw": "请各项目于12月8日下午16:00前将答辩PPT发至各组联络员邮箱（见附件），并按时参加答辩。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+          "location": {
+            "type": "body",
+            "start": 269,
+            "end": 316
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": "16:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-02",
+          "raw": "2026年12月2日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+          "location": {
+            "type": "body",
+            "start": 457,
+            "end": 467
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月2日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 467,
+      "snippet": "各学院（部、中心）及有关单位： 学校将于12月9日（周三）下午开展“2024年西安交通大学本科教学改革研究项目（常规项目）”结题答辩，每组答辩地点详见附件。具体安排如下： 1.每项答辩时间为6分钟，其中自述5分钟，专家提问1分钟。答辩应主要围绕项目的具体内容及主要特色、完成情况及成果（对应项目任务书完成情况）、实践运用情况及效果评价等内容进行陈述。 2.答辩人原则上应为项目负责人，如负责人确有原因无法参加，请指定项目团队成员答辩。 3.专家组根据项目建设及答辩总体情况分别给出优秀、通过和不通过三种结论，不通过的项目将延期重新验收。 请各项目于12月8日下午16:00前将答辩PPT发至各组联络员邮箱（见附件），并按时参加答辩。拔尖人才培养专项、未来技术人才培养专项、中外合作办学专项、继续教育专项和国际教育专项分别由钱学森学院、未来技术学院、西交米兰学院、继续教育学院与国际教育学院另行组织。 常规项目联系人：吴愿晶 电话：82668306 附件：2024年西安交通大学本科教学改革研究项目答辩安排 教务处 2026年12月2日"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1171/10141.htm",
@@ -116171,6 +116418,60 @@
       ],
       "bodyLen": 1022,
       "snippet": "各学院（部、中心）、处及有关单位： 根据《西安交通大学研究生助教工作实施细则》（西交研〔2017〕88号），现对2025-2026学年第二学期本科“优秀研究生助教”评选工作的安排如下： 一、参评对象 2025-2026学年第二学期担任本科课程助教工作的研究生（包含担任助教的“优本计划”的本科生）。 二、申请条件 申请“优秀研究生助教”应满足以下条件： 1.热爱社会主义祖国，拥护中国共产党的领导； 2.遵守宪法和法律，遵守学校规章制度； 3.诚实守信，道德品质优良，品学兼优，学风端正； 4.认真完成助教培训的全部内容，圆满完成助教岗位的工作任务，能有效协助老师进行教育技术及教学方法改革； 5.能较好地处理学习与工作的关系，学习成绩优秀。 在岗期间有下列情况之一者不能被评为优秀助教： 1.受到通报批评或警告及以上处分的； 2.课程考试有不及格的； 3.岗位考核不合格的； 4.不服从工作安排、与老师和同学发生冲突的，或者工作中出现重大失误造成严重后果的。 三、评审安排 1.学生申请。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+      "title": "关于2026-2027学年第一学期研究生助教工作量统计工作的通知",
+      "noticeDate": "2026-12-02",
+      "contentHash": "7f6138222ad05b7126b3f4a1d599c0fecc7dece6312668b077614beef1b235df",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-12",
+          "raw": "依据《关于开展2026-2027学年第一学期本科课程研究生助教聘任工作通知》，学校将一次性发放助教津贴，请各单位将研究生助教2026-2027学年第一学期的全部完成工作情况进行统计，于2026年12月12日前在系统中录入。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+          "location": {
+            "type": "body",
+            "start": 13,
+            "end": 124
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月12日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-02",
+          "raw": "2026年12月2日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+          "location": {
+            "type": "body",
+            "start": 275,
+            "end": 285
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月2日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 285,
+      "snippet": "各相关学院（部、中心）： 依据《关于开展2026-2027学年第一学期本科课程研究生助教聘任工作通知》，学校将一次性发放助教津贴，请各单位将研究生助教2026-2027学年第一学期的全部完成工作情况进行统计，于2026年12月12日前在系统中录入。 学校“三助一辅”信息系统网址http://gmis.xjtu.edu.cn，具体系统操作指南见附件。 说明：系统中选择批次年度“2026秋”，批次“2026-2027第一学期”，年度：2026年，月份：12月。 联系人：薛莹莹 电话：82668306 附件：研究生助教工作量统计系统操作指南 教务处 2026年12月2日"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1176/10236.htm",
@@ -146704,6 +147005,13 @@
       "schemaVersion": 2
     },
     {
+      "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
+      "deadline": null,
+      "score": 0,
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "schemaVersion": 2
+    },
+    {
       "url": "https://www.ces.org.cn/xhtml/report/250112528-1.htm",
       "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮）",
       "noticeDate": "2025-01-16",
@@ -156564,6 +156872,62 @@
       ],
       "bodyLen": 11009,
       "snippet": "RoboMaster 2027机甲大师高校系列赛报名名单公示 2026-11-03 一、超级对抗赛（RMUC） 序号 学校名称 队伍名称 1 安徽信息工程学院 Artisans 2 澳门理工大学 九霄 3 北方工业大学 DreamTeam 4 北京工业大学 PIP 5 北京航空航天大学 Transistor 6 北京化工大学 百花 7 北京交通大学 BNGU 8 北京科技大学 Reborn 9 北京理工大学 追梦 10 北京理工大学（珠海） 毅恒 11 北京信息科技大学 星辰 12 常州大学 Climber 13 成都大学 Ultra 14 成都信息工程大学 风信子 15 大连理工大学 凌BUG 16 电子科技大学成都学院 微城市 17 电子科技大学中山学院 RoboBraver 18 东北大学 TDT 19 东北大学秦皇岛分校 征龙凌沧 20 东北林业大学 Ares 21 东莞理工学院 ACE 22 东华大学 DIODE 23 东南大学 3SE 24 佛山大学 醒狮 25 福建理工大学 苍侠 26 福建农林大学 零七一 27 福建师范大学 PK…"
+    },
+    {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+      "title": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
+      "noticeDate": "2026-12-02",
+      "contentHash": "3f6e417ac0ca95527c6acb8e48f5879546fc51f76f20a734c96511a7eca10e5d",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-02",
+          "raw": "2026-12-02",
+          "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+          "location": {
+            "type": "body",
+            "start": 34,
+            "end": 44
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026-12-02",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-04",
+          "raw": "最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。",
+          "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+          "location": {
+            "type": "body",
+            "start": 132,
+            "end": 189
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "postponed"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "15:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月4日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 2644,
+      "snippet": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单 2026-12-02 RMUC 2027 赛季规划须知：https://bbs.robomaster.com/wiki/20204847/1970971?source=7 一、最佳赛季规划奖申请 最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。 二、赛季规划通过名单 学校 队伍名称 文档评级 安徽信息工程学院 Artisans B 澳门理工大学 九霄 C 北方工业大学 DreamTeam C 北京工业大学 PIP B 北京航空航天大学 Transistor B 北京化工大学 百花 C 北京交通大学 BNGU B 北京科技大学 Reborn B 北京理工大学 追梦 B 北京理工大学（珠海） 毅恒 C 北京信息科技大学 星辰 B 常州大学 Climber B 成都大学 Ultra C 成都信息工程大学 风信子 C 大连理工大学 凌BUG C 电子科技大学成都学院 微城市 B 电子科技大学中山学院 RoboBraver…"
     },
     {
       "url": "https://xjefy.cn/defsyy/info/5881/260321.htm",

@@ -180,22 +180,22 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2445,
-  "matched_count": 537,
-  "competition_related_count": 893,
+  "count": 2451,
+  "matched_count": 539,
+  "competition_related_count": 894,
   "by_site": {
-    "教务处": 536,
+    "教务处": 539,
+    "能动学院": 70,
+    "RoboMaster官网": 27,
     "实践教学中心": 403,
+    "中国电工技术学会": 3,
     "校团委": 1049,
     "电气学院": 233,
-    "能动学院": 69,
-    "RoboMaster官网": 26,
     "ROBOCON官网": 14,
     "研究生院": 76,
     "西交新闻网": 3,
     "电工数学建模赛事官网": 20,
     "中国机器人大赛组委会": 10,
-    "中国电工技术学会": 2,
     "ROBOCON组委会": 2,
     "西交二附院": 1,
     "西交ACM校队（VJudge）": 1
@@ -203,6 +203,7 @@
   "by_site_competition": {
     "实践教学中心": 333,
     "教务处": 180,
+    "中国电工技术学会": 2,
     "校团委": 208,
     "电气学院": 22,
     "RoboMaster官网": 10,
@@ -212,11 +213,68 @@
     "西交新闻网": 2,
     "电工数学建模赛事官网": 18,
     "中国机器人大赛组委会": 9,
-    "中国电工技术学会": 1,
     "西交二附院": 1,
     "西交ACM校队（VJudge）": 1
   },
   "items": [
+    {
+      "date": "2026-12-02",
+      "title": "关于评选表彰2026年度西安交通大学本科教学管理先进个人的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": "关于2026-2027学年第一学期研究生助教工作量统计工作的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10690.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": "关于2024年西安交通大学本科教学改革研究项目（常规项目）结题验收答辩安排的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10687.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "title": "“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记材料公示",
+      "date": "2026-12-02",
+      "url": "https://epe.xjtu.edu.cn/info/1483/6059.htm",
+      "site": "能动学院",
+      "source": "epe_notices",
+      "sourceLabel": "能动学院 · 通知公告",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "title": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
+      "date": "2026-12-02",
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+      "site": "RoboMaster官网",
+      "source": "robomaster",
+      "sourceLabel": "RoboMaster · 官方公告",
+      "competition_hint": "Robomasters全国大学生机器人大赛",
+      "competition": "Robomasters全国大学生机器人大赛",
+      "moe_no": "",
+      "matched_keyword": "RoboMaster",
+      "is_competition": false
+    },
     {
       "date": "2026-12-01",
       "title": "关于西安交通大学“冯博琴奖教金”评选结果的公示",
@@ -248,6 +306,18 @@
       "competition": "全国三维数字化创新设计大赛",
       "moe_no": "22",
       "matched_keyword": "全国三维数字化创新设计大赛",
+      "is_competition": true
+    },
+    {
+      "title": "关于举办第六届高校电气电子工程创新大赛的通知",
+      "date": "2026-12-01",
+      "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
+      "site": "中国电工技术学会",
+      "source": "ces",
+      "sourceLabel": "中国电工技术学会 · 通知公告",
+      "competition": "高校电气电子工程创新大赛",
+      "moe_no": "",
+      "matched_keyword": "高校电气电子工程创新大赛",
       "is_competition": true
     },
     {
