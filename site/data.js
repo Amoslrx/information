@@ -1,20 +1,20 @@
 // 由 scripts/build_site_data.py 自动生成, 请勿手工编辑
-// 生成时间: 2026-12-03 05:43
+// 生成时间: 2026-12-04 09:15
 window.SITE_DATA = {
- "generatedAt": "2026-12-03 05:43",
+ "generatedAt": "2026-12-04 09:15",
  "stats": {
   "competitions": 94,
-  "notices": 2451,
+  "notices": 2452,
   "noticesMatched": 539,
-  "noticesCompetition": 894,
+  "noticesCompetition": 895,
   "noticesCampus": 148,
   "noticesWithDeadline": 181,
   "competitionsOpen": 0,
   "competitionsSelecting": 0,
   "competitionsRecruiting": 0,
-  "today": "2026-12-03",
+  "today": "2026-12-04",
   "noticeFrom": "2003-12-19",
-  "noticeTo": "2026-12-02",
+  "noticeTo": "2026-12-03",
   "eeDist": {
    "5": 10,
    "4": 10,
@@ -30,18 +30,18 @@ window.SITE_DATA = {
    "C类": 8
   },
   "noticeCat": {
+   "学科竞赛": 817,
    "教学信息": 300,
    "其他": 888,
-   "学科竞赛": 816,
    "等级考试": 66,
    "文体竞赛": 65,
    "思政学习": 108,
    "社会实践": 208
   },
   "noticeGroup": {
+   "学科竞赛": 883,
    "教学信息": 300,
    "其他": 888,
-   "学科竞赛": 882,
    "文体竞赛": 65,
    "思政学习": 108,
    "社会实践": 208
@@ -50,7 +50,7 @@ window.SITE_DATA = {
   "xjtuKnown": 27,
   "crawledPages": 106,
   "bySite": {
-   "教务处": 539,
+   "教务处": 540,
    "能动学院": 70,
    "RoboMaster官网": 27,
    "实践教学中心": 403,
@@ -137,9 +137,9 @@ window.SITE_DATA = {
    "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 22,
+    "total": 18,
     "byStatus": {
-     "success": 5,
+     "success": 1,
      "empty": 1,
      "failed": 16,
      "pending": 0
@@ -7760,7 +7760,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:39.803424+00:00",
+        "fetchedAt": "2026-12-04T01:12:16.829953+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -13255,7 +13255,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:39.803424+00:00",
+      "fetchedAt": "2026-12-04T01:12:16.829953+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -63527,7 +63527,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:37.497815+00:00",
+        "fetchedAt": "2026-12-04T01:12:14.033502+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63541,7 +63541,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:37.696838+00:00",
+        "fetchedAt": "2026-12-04T01:12:14.034126+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63555,7 +63555,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:38.717075+00:00",
+        "fetchedAt": "2026-12-04T01:12:15.383079+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63569,7 +63569,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:38.921412+00:00",
+        "fetchedAt": "2026-12-04T01:12:15.428376+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -64910,7 +64910,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:37.497815+00:00",
+      "fetchedAt": "2026-12-04T01:12:14.033502+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -64924,7 +64924,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:37.696838+00:00",
+      "fetchedAt": "2026-12-04T01:12:14.034126+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -64938,7 +64938,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:38.717075+00:00",
+      "fetchedAt": "2026-12-04T01:12:15.383079+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -64952,7 +64952,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:38.921412+00:00",
+      "fetchedAt": "2026-12-04T01:12:15.428376+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65861,7 +65861,7 @@ window.SITE_DATA = {
     "group": "其他",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-02T21:41:37.497815+00:00",
+    "fetchedAt": "2026-12-04T01:12:14.033502+00:00",
     "association": {
      "year": 2027,
      "yearEnd": 2027,
@@ -92093,7 +92093,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:42.991506+00:00",
+        "fetchedAt": "2026-12-04T01:12:22.540948+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -92912,7 +92912,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:42.991506+00:00",
+      "fetchedAt": "2026-12-04T01:12:22.540948+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -97288,7 +97288,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:38.923178+00:00",
+        "fetchedAt": "2026-12-04T01:12:15.900130+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -98591,7 +98591,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:38.923178+00:00",
+      "fetchedAt": "2026-12-04T01:12:15.900130+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -167093,7 +167093,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:40.200843+00:00",
+        "fetchedAt": "2026-12-04T01:12:18.363380+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168258,7 +168258,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:41.482814+00:00",
+        "fetchedAt": "2026-12-04T01:12:20.293318+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168627,7 +168627,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:41.933049+00:00",
+        "fetchedAt": "2026-12-04T01:12:20.315266+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -174786,7 +174786,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:39.860172+00:00",
+        "fetchedAt": "2026-12-04T01:12:17.006686+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -181607,7 +181607,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:40.686342+00:00",
+        "fetchedAt": "2026-12-04T01:12:18.392045+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -184072,7 +184072,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:41.350025+00:00",
+        "fetchedAt": "2026-12-04T01:12:19.196244+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -186481,7 +186481,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:39.860172+00:00",
+      "fetchedAt": "2026-12-04T01:12:17.006686+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186495,7 +186495,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:40.200843+00:00",
+      "fetchedAt": "2026-12-04T01:12:18.363380+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186817,7 +186817,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:40.686342+00:00",
+      "fetchedAt": "2026-12-04T01:12:18.392045+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186831,7 +186831,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:41.350025+00:00",
+      "fetchedAt": "2026-12-04T01:12:19.196244+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187202,7 +187202,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:41.482814+00:00",
+      "fetchedAt": "2026-12-04T01:12:20.293318+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187824,7 +187824,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:41.933049+00:00",
+      "fetchedAt": "2026-12-04T01:12:20.315266+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240114,7 +240114,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-02T21:41:37.489738+00:00",
+        "fetchedAt": "2026-12-04T01:12:14.033017+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240160,7 +240160,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-02T21:41:37.489738+00:00",
+      "fetchedAt": "2026-12-04T01:12:14.033017+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240392,7 +240392,7 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-02T21:41:37.489738+00:00",
+    "fetchedAt": "2026-12-04T01:12:14.033017+00:00",
     "association": {
      "year": null,
      "yearEnd": null,
@@ -240475,6 +240475,604 @@ window.SITE_DATA = {
   }
  ],
  "notices": [
+  {
+   "title": "西安交通大学举行首届AI赋能教学改革大赛暨冯博琴奖教金育才奖决赛及颁奖仪式",
+   "date": "2026-12-03",
+   "url": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "教务处",
+   "sourceLabel": "教务处",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "学科竞赛",
+   "group": "学科竞赛",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-04T01:12:14.031982+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/6/F2/A7/EADAC9168E6A660F7BC69A1F673_0E6C1FCF_25A9E9.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/6/F2/A7/EADAC9168E6A660F7BC69A1F673_0E6C1FCF_25A9E9.png",
+      "raw": "上午的初赛按学科分为理工组（2组）、文科组和医学组，现场抽签确定分组及答辩顺序，专家通过评分系统现场打分。经评审，各组前2名共8个项目晋级下午决赛。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/6/F2/A7/EADAC9168E6A660F7BC69A1F673_0E6C1FCF_25A9E9.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/F/C2/90/F19642F51A5E9E400765D0B4230_061104A2_25A9E9.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "empty",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/F/C2/90/F19642F51A5E9E400765D0B4230_061104A2_25A9E9.png",
+      "raw": "现场赛项目经学院推选、学校函评、会评并公示后产生，覆盖基础课、专业课、实验课和通识课等多种类型课程，展现出AI与不同学科、不同特点教学深度融合的多样路径，为学校AI赋能教学改革提供了实施模板和探索方向。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/F/C2/90/F19642F51A5E9E400765D0B4230_061104A2_25A9E9.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/0/00/71/DB5200AE23EFFD2F219C9015592_7305F120_7756F.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "empty",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/0/00/71/DB5200AE23EFFD2F219C9015592_7305F120_7756F.png",
+      "raw": "决赛结束后对所有获奖选手现场颁奖。张立群校长在颁奖致辞中向获奖教师表示祝贺，向冯博琴教授和吴振海校友致以感谢和敬意。他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。本届大赛突出“以赛促教、以赛促改、以赛促建”，旨在树立鲜明导向，鼓励教职工把人工智能技术融入教育教学全过程，让好课程被看见、好教师被推崇、好经验可复制、好模式可推广。他勉励教师坚守立德树人初心，大胆探索、乐于分享，薪火相传、守正创新，做有理想的教育者、教学改革的开拓者、西迁精神的新传人，推动学校事业更好发展。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/0/00/71/DB5200AE23EFFD2F219C9015592_7305F120_7756F.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/9/B1/08/30E4706A0E476753DA57796F5EA_FDBCDA15_8F730.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "empty",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/9/B1/08/30E4706A0E476753DA57796F5EA_FDBCDA15_8F730.png",
+      "raw": "决赛结束后对所有获奖选手现场颁奖。张立群校长在颁奖致辞中向获奖教师表示祝贺，向冯博琴教授和吴振海校友致以感谢和敬意。他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。本届大赛突出“以赛促教、以赛促改、以赛促建”，旨在树立鲜明导向，鼓励教职工把人工智能技术融入教育教学全过程，让好课程被看见、好教师被推崇、好经验可复制、好模式可推广。他勉励教师坚守立德树人初心，大胆探索、乐于分享，薪火相传、守正创新，做有理想的教育者、教学改革的开拓者、西迁精神的新传人，推动学校事业更好发展。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/9/B1/08/30E4706A0E476753DA57796F5EA_FDBCDA15_8F730.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/0/33/35/46B972F46584A82105642AA5A3C_6599142E_AC944.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "empty",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/0/33/35/46B972F46584A82105642AA5A3C_6599142E_AC944.png",
+      "raw": "决赛结束后对所有获奖选手现场颁奖。张立群校长在颁奖致辞中向获奖教师表示祝贺，向冯博琴教授和吴振海校友致以感谢和敬意。他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。本届大赛突出“以赛促教、以赛促改、以赛促建”，旨在树立鲜明导向，鼓励教职工把人工智能技术融入教育教学全过程，让好课程被看见、好教师被推崇、好经验可复制、好模式可推广。他勉励教师坚守立德树人初心，大胆探索、乐于分享，薪火相传、守正创新，做有理想的教育者、教学改革的开拓者、西迁精神的新传人，推动学校事业更好发展。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/0/33/35/46B972F46584A82105642AA5A3C_6599142E_AC944.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/3/BD/DD/F2E853E65880624711D48193FEF_8D4693DE_9C116.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "empty",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/3/BD/DD/F2E853E65880624711D48193FEF_8D4693DE_9C116.png",
+      "raw": "决赛结束后对所有获奖选手现场颁奖。张立群校长在颁奖致辞中向获奖教师表示祝贺，向冯博琴教授和吴振海校友致以感谢和敬意。他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。本届大赛突出“以赛促教、以赛促改、以赛促建”，旨在树立鲜明导向，鼓励教职工把人工智能技术融入教育教学全过程，让好课程被看见、好教师被推崇、好经验可复制、好模式可推广。他勉励教师坚守立德树人初心，大胆探索、乐于分享，薪火相传、守正创新，做有理想的教育者、教学改革的开拓者、西迁精神的新传人，推动学校事业更好发展。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/3/BD/DD/F2E853E65880624711D48193FEF_8D4693DE_9C116.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/B/B4/56/771858176B8AF1D1F21566743A0_E2AA8E7A_A3D50.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "empty",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/B/B4/56/771858176B8AF1D1F21566743A0_E2AA8E7A_A3D50.png",
+      "raw": "决赛结束后对所有获奖选手现场颁奖。张立群校长在颁奖致辞中向获奖教师表示祝贺，向冯博琴教授和吴振海校友致以感谢和敬意。他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。本届大赛突出“以赛促教、以赛促改、以赛促建”，旨在树立鲜明导向，鼓励教职工把人工智能技术融入教育教学全过程，让好课程被看见、好教师被推崇、好经验可复制、好模式可推广。他勉励教师坚守立德树人初心，大胆探索、乐于分享，薪火相传、守正创新，做有理想的教育者、教学改革的开拓者、西迁精神的新传人，推动学校事业更好发展。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/B/B4/56/771858176B8AF1D1F21566743A0_E2AA8E7A_A3D50.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/A/98/F0/F984FE04826BB6CD70E27BC788D_EFFC8FDF_8E041.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "empty",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/A/98/F0/F984FE04826BB6CD70E27BC788D_EFFC8FDF_8E041.png",
+      "raw": "冯博琴教授在讲话中表示，人工智能正深刻改变知识生产、传播和学习方式，教育教学改革要坚守立德树人根本任务，推动教学理念、模式和评价方式系统性重塑，积极探索师生机三元协同新形态，把AI真正融入课程建设和学生成长全过程。他谈到，设立奖教金旨在奖励扎根课堂、勇于改革、育人成效突出的教师，鼓励青年教师主动拥抱AI变革，传承学校重视教学、崇尚育人的传统。他寄语参赛教师以比赛为新起点，在赛中练、练中建，把改革成果落到课堂和学生成长上；也希望学校多方协同，完善支持保障和激励机制，搭建交流平台，推动AI深度融入教学全流程，为“人工智能先导计划”未来教学综改项目建设储备力量。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/A/98/F0/F984FE04826BB6CD70E27BC788D_EFFC8FDF_8E041.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/E/F6/8C/50E83ECADDDF63731F07691467A_A4DBBCFF_83A48.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "empty",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/E/F6/8C/50E83ECADDDF63731F07691467A_A4DBBCFF_83A48.png",
+      "raw": "颁奖仪式前，张立群校长实地考察了“未来学堂”教学改革探索空间，了解“未来学堂”在推动AI赋能教学、促进课堂形态革新方面的建设进展。张校长指出，教务处要聚焦AI时代人才培养特点，围绕立德树人核心统筹空间设计，优化智慧教学设施与功能布局，让教学空间的设计更好地服务教师教学和学生学习，推动教学质量不断提升。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/E/F6/8C/50E83ECADDDF63731F07691467A_A4DBBCFF_83A48.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/C/F3/D6/DE22DA049F8B7ABD6AC0B3E5F23_E94A3BCD_2990E5.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/C/F3/D6/DE22DA049F8B7ABD6AC0B3E5F23_E94A3BCD_2990E5.png",
+      "raw": "颁奖仪式前，张立群校长实地考察了“未来学堂”教学改革探索空间，了解“未来学堂”在推动AI赋能教学、促进课堂形态革新方面的建设进展。张校长指出，教务处要聚焦AI时代人才培养特点，围绕立德树人核心统筹空间设计，优化智慧教学设施与功能布局，让教学空间的设计更好地服务教师教学和学生学习，推动教学质量不断提升。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/C/F3/D6/DE22DA049F8B7ABD6AC0B3E5F23_E94A3BCD_2990E5.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "11月29日，西安交通大学首届AI赋能教学改革大赛暨冯博琴奖教金育才奖现场赛及颁奖仪式在兴庆校区外文楼“未来学堂”举行。校长张立群、国家级教学名师冯博琴出席颁奖仪式并为获奖教师颁发荣誉证书。现场赛分初赛、决赛两个阶段，决赛答辩及颁奖环节通过思源直播平台面向校内全程直播。活动由教务处处长王秋旺主持。\n为深入贯彻落实国家教育数字化战略行动，积极响应学校“人工智能先导计划”部署，教务处创办首届AI赋能教学改革大赛暨冯博琴奖教金育才奖评选。大赛以立德树人为根本，聚焦未来教师与未来课堂，探索师生机三元协同的教学新形态，旨在发掘培育一批AI深度融入教学全流程的优秀课程，营造“人人学AI、处处用AI”的浓厚氛围，助力学校在AI+高等教育领域形成可复制、可推广的改革经验。\n上午的初赛按学科分为理工组（2组）、文科组和医学组，现场抽签确定分组及答辩顺序，专家通过评分系统现场打分。经评审，各组前2名共8个项目晋级下午决赛。\n决赛项目由大众评审和专家评审共同打分，全程直播。专家评审占总成绩90%，大众评审投票占10%。经综合评议，共评出一等奖3项、二等奖20项、三等奖…",
+   "excerptEvidence": {
+    "value": "11月29日，西安交通大学首届AI赋能教学改革大赛暨冯博琴奖教金育才奖现场赛及颁奖仪式在兴庆校区外文楼“未来学堂”举行。校长张立群、国家级教学名师冯博琴出席颁奖仪式并为获奖教师颁发荣誉证书。现场赛分初赛、决赛两个阶段，决赛答辩及颁奖环节通过思源直播平台面向校内全程直播。活动由教务处处长王秋旺主持。\n为深入贯彻落实国家教育数字化战略行动，积极响应学校“人工智能先导计划”部署，教务处创办首届AI赋能教学改革大赛暨冯博琴奖教金育才奖评选。大赛以立德树人为根本，聚焦未来教师与未来课堂，探索师生机三元协同的教学新形态，旨在发掘培育一批AI深度融入教学全流程的优秀课程，营造“人人学AI、处处用AI”的浓厚氛围，助力学校在AI+高等教育领域形成可复制、可推广的改革经验。\n上午的初赛按学科分为理工组（2组）、文科组和医学组，现场抽签确定分组及答辩顺序，专家通过评分系统现场打分。经评审，各组前2名共8个项目晋级下午决赛。\n决赛项目由大众评审和专家评审共同打分，全程直播。专家评审占总成绩90%，大众评审投票占10%。经综合评议，共评出一等奖3项、二等奖20项、三等奖",
+    "raw": "11月29日，西安交通大学首届AI赋能教学改革大赛暨冯博琴奖教金育才奖现场赛及颁奖仪式在兴庆校区外文楼“未来学堂”举行。校长张立群、国家级教学名师冯博琴出席颁奖仪式并为获奖教师颁发荣誉证书。现场赛分初赛、决赛两个阶段，决赛答辩及颁奖环节通过思源直播平台面向校内全程直播。活动由教务处处长王秋旺主持。\n为深入贯彻落实国家教育数字化战略行动，积极响应学校“人工智能先导计划”部署，教务处创办首届AI赋能教学改革大赛暨冯博琴奖教金育才奖评选。大赛以立德树人为根本，聚焦未来教师与未来课堂，探索师生机三元协同的教学新形态，旨在发掘培育一批AI深度融入教学全流程的优秀课程，营造“人人学AI、处处用AI”的浓厚氛围，助力学校在AI+高等教育领域形成可复制、可推广的改革经验。\n上午的初赛按学科分为理工组（2组）、文科组和医学组，现场抽签确定分组及答辩顺序，专家通过评分系统现场打分。经评审，各组前2名共8个项目晋级下午决赛。\n决赛项目由大众评审和专家评审共同打分，全程直播。专家评审占总成绩90%，大众评审投票占10%。经综合评议，共评出一等奖3项、二等奖20项、三等奖",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "cc416674f19ba0d34eed4656bb4e2cbe2e912b8f25d859fe8d48c3bfd37a3223",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+    "competitionNames": [
+     {
+      "value": "西安交通大学举行首届AI赋能教学改革大赛",
+      "raw": "西安交通大学举行首届AI赋能教学改革大赛暨冯博琴奖教金育才奖决赛及颁奖仪式",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 37
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-11-29",
+      "raw": "11月29日，西安交通大学首届AI赋能教学改革大赛暨冯博琴奖教金育才奖现场赛及颁奖仪式在兴庆校区外文楼“未来学堂”举行。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "body",
+       "start": 0,
+       "end": 60
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "before_publication",
+       "possible_cross_year"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "11月29日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-11-28",
+      "raw": "他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "location": {
+       "type": "body",
+       "start": 660,
+       "end": 772
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "before_publication",
+       "possible_cross_year"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "11月28日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "9fba16273ebf84ffa8955a7948b392c98216c23321f9aae77194bfd94309395f",
+     "url": "https://jwc.xjtu.edu.cn/__local/6/F2/A7/EADAC9168E6A660F7BC69A1F673_0E6C1FCF_25A9E9.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/ac0d28aa91bb92b401a08948cfc43e0aaae46c78d24909930aa19b207eae6a21.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "8d2135eb0840b18feda2a1e9f993eaec2775f1d9077da84d93f5a28d5ac0a6cd",
+     "url": "https://jwc.xjtu.edu.cn/__local/F/C2/90/F19642F51A5E9E400765D0B4230_061104A2_25A9E9.png",
+     "kind": "image",
+     "name": "",
+     "status": "empty",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/d6ade5980601db631ef9572ebb5ae8bc9a96b32dde0b9b47c023f579a1b4083e.jpg",
+       "ocrStatus": "empty",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "efac6b9ed2c0622e6cb47b7d10119e530202dfa152da312cef65ea2eba3dbe98",
+     "url": "https://jwc.xjtu.edu.cn/__local/0/00/71/DB5200AE23EFFD2F219C9015592_7305F120_7756F.png",
+     "kind": "image",
+     "name": "",
+     "status": "empty",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/85de9e0e16b19b615d97272fd4500efddf67f832b0852b620b931d0f65081c6a.jpg",
+       "ocrStatus": "empty",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "8779247e45f3de3c2c1a6558eb7ea4504fd36f90997a90b9f961bf9c8ccad46c",
+     "url": "https://jwc.xjtu.edu.cn/__local/9/B1/08/30E4706A0E476753DA57796F5EA_FDBCDA15_8F730.png",
+     "kind": "image",
+     "name": "",
+     "status": "empty",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/880208fa0caa25cdc373cf432d02a7f3263b062132d3645d833a89d0497ad698.jpg",
+       "ocrStatus": "empty",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "9edd387f00983b287808be7728208906395e5f1fdcdbb39399e8cc7d20604e9b",
+     "url": "https://jwc.xjtu.edu.cn/__local/0/33/35/46B972F46584A82105642AA5A3C_6599142E_AC944.png",
+     "kind": "image",
+     "name": "",
+     "status": "empty",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/7199050c0cca6d637c46543e8b73878007a601604aedfcab6ff58ea8ecbb224f.jpg",
+       "ocrStatus": "empty",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "61801abdebd06591df01c8809988cba6bd2eafee72d3abade80877355e79d658",
+     "url": "https://jwc.xjtu.edu.cn/__local/3/BD/DD/F2E853E65880624711D48193FEF_8D4693DE_9C116.png",
+     "kind": "image",
+     "name": "",
+     "status": "empty",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/7db7a9612dfaebc8c97e577ec316e0911bbe00dd2e0719ceccd83df0c20860a4.jpg",
+       "ocrStatus": "empty",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "680b2d392f4894ad52121b91cc3c044c0d01c361b245f04cfd858018002b04da",
+     "url": "https://jwc.xjtu.edu.cn/__local/B/B4/56/771858176B8AF1D1F21566743A0_E2AA8E7A_A3D50.png",
+     "kind": "image",
+     "name": "",
+     "status": "empty",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/7e52761996665754b4358760a31ae77e4570d8c2a947a4597ac03ef2f5348e89.jpg",
+       "ocrStatus": "empty",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "219d15922465aed29125f4884b2acafa3c28e510df2207a9c8aace64bdcf64e6",
+     "url": "https://jwc.xjtu.edu.cn/__local/A/98/F0/F984FE04826BB6CD70E27BC788D_EFFC8FDF_8E041.png",
+     "kind": "image",
+     "name": "",
+     "status": "empty",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/cbbf59e9049b9d1111a8679a409e669d252a46409bff6cf7d1170d107f9280e5.jpg",
+       "ocrStatus": "empty",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "a5eda179ef927c7b65e6924debf7ba1418977d873eab197ad75c823ca9e28457",
+     "url": "https://jwc.xjtu.edu.cn/__local/E/F6/8C/50E83ECADDDF63731F07691467A_A4DBBCFF_83A48.png",
+     "kind": "image",
+     "name": "",
+     "status": "empty",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/6c6f0bb9f1f002b3d24bb19f64bf463986840c04fbc96b6cac11126ced821dea.jpg",
+       "ocrStatus": "empty",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "382df420b6aedf14d8f2033644ee3878b3743781b3db34d682d845fa548ca49f",
+     "url": "https://jwc.xjtu.edu.cn/__local/C/F3/D6/DE22DA049F8B7ABD6AC0B3E5F23_E94A3BCD_2990E5.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/933fa16dda923aaba45fa6f2cad1aa3ac26d5ba899ee444b6eba03609b5f1dad.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+   "repostSources": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+     "date": "2026-12-03",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
   {
    "title": "关于评选表彰2026年度西安交通大学本科教学管理先进个人的通知",
    "date": "2026-12-02",
@@ -243138,7 +243736,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:37.489738+00:00",
+   "fetchedAt": "2026-12-04T01:12:14.033017+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -269465,7 +270063,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:37.497815+00:00",
+   "fetchedAt": "2026-12-04T01:12:14.033502+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -271735,7 +272333,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:37.696838+00:00",
+   "fetchedAt": "2026-12-04T01:12:14.034126+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -274589,7 +275187,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:38.717075+00:00",
+   "fetchedAt": "2026-12-04T01:12:15.383079+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -290603,7 +291201,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-02T21:41:38.903188+00:00",
+   "fetchedAt": "2026-12-04T01:12:15.422072+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -295484,7 +296082,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:38.921412+00:00",
+   "fetchedAt": "2026-12-04T01:12:15.428376+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -451509,7 +452107,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:38.923178+00:00",
+   "fetchedAt": "2026-12-04T01:12:15.900130+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -545118,7 +545716,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-02T21:41:39.570737+00:00",
+   "fetchedAt": "2026-12-04T01:12:16.829460+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -574214,7 +574812,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:39.803424+00:00",
+   "fetchedAt": "2026-12-04T01:12:16.829953+00:00",
    "association": {
     "year": 2025,
     "yearEnd": 2025,
@@ -674053,7 +674651,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:39.860172+00:00",
+   "fetchedAt": "2026-12-04T01:12:17.006686+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -683073,7 +683671,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:40.200843+00:00",
+   "fetchedAt": "2026-12-04T01:12:18.363380+00:00",
    "association": {
     "year": 2021,
     "yearEnd": 2021,
@@ -709425,7 +710023,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:40.686342+00:00",
+   "fetchedAt": "2026-12-04T01:12:18.392045+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -714642,7 +715240,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:41.350025+00:00",
+   "fetchedAt": "2026-12-04T01:12:19.196244+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -717715,7 +718313,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:41.482814+00:00",
+   "fetchedAt": "2026-12-04T01:12:20.293318+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -732193,7 +732791,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:41.933049+00:00",
+   "fetchedAt": "2026-12-04T01:12:20.315266+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -816591,7 +817189,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "empty",
    "fetchError": "empty_content",
-   "fetchedAt": "2026-12-02T21:41:42.598462+00:00",
+   "fetchedAt": "2026-12-04T01:12:21.086988+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -817732,7 +818330,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-02T21:41:42.991506+00:00",
+   "fetchedAt": "2026-12-04T01:12:22.540948+00:00",
    "association": {
     "year": 2026,
     "yearEnd": 2026,
@@ -817804,7 +818402,7 @@ window.SITE_DATA = {
   "9": 222,
   "10": 226,
   "11": 217,
-  "12": 169
+  "12": 170
  },
  "cadenceCount": 51,
  "quickLinks": [

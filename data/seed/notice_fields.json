@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1314,
+  "count": 1315,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -454,6 +454,97 @@
         "registrationLinks": [],
         "requiredMaterials": [],
         "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "title": "西安交通大学举行首届AI赋能教学改革大赛暨冯博琴奖教金育才奖决赛及颁奖仪式",
+      "date": "2026-12-03",
+      "contentHash": "cc416674f19ba0d34eed4656bb4e2cbe2e912b8f25d859fe8d48c3bfd37a3223",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "cc416674f19ba0d34eed4656bb4e2cbe2e912b8f25d859fe8d48c3bfd37a3223",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+        "competitionNames": [
+          {
+            "value": "西安交通大学举行首届AI赋能教学改革大赛",
+            "raw": "西安交通大学举行首届AI赋能教学改革大赛暨冯博琴奖教金育才奖决赛及颁奖仪式",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 37
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-11-29",
+            "raw": "11月29日，西安交通大学首届AI赋能教学改革大赛暨冯博琴奖教金育才奖现场赛及颁奖仪式在兴庆校区外文楼“未来学堂”举行。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+            "location": {
+              "type": "body",
+              "start": 0,
+              "end": 60
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "11月29日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-11-28",
+            "raw": "他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+            "location": {
+              "type": "body",
+              "start": 660,
+              "end": 772
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "11月28日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
         "contacts": [],
         "groups": [],
         "model": {

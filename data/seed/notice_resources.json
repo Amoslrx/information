@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 138,
+  "count": 148,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -55743,6 +55743,624 @@
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
       "chunks": [],
       "images": []
+    },
+    {
+      "id": "9fba16273ebf84ffa8955a7948b392c98216c23321f9aae77194bfd94309395f",
+      "url": "https://jwc.xjtu.edu.cn/__local/6/F2/A7/EADAC9168E6A660F7BC69A1F673_0E6C1FCF_25A9E9.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "kind": "image",
+      "name": "",
+      "context": "上午的初赛按学科分为理工组（2组）、文科组和医学组，现场抽签确定分组及答辩顺序，专家通过评分系统现场打分。经评审，各组前2名共8个项目晋级下午决赛。",
+      "noticeBodyHash": "54184e2dbf0e73c3d5647a081fbbe6f69bb8902776906d8528d1b6ddae4982b7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-04T01:12:28.120065+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "5",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/b3adb6d01bcac8d8c1b9f1c1a24d6f0f26a3e47719e83140f5ac571f9a4d277c/image.jpg",
+          "textHash": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+          "previewUrl": "media/ac0d28aa91bb92b401a08948cfc43e0aaae46c78d24909930aa19b207eae6a21.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/b3adb6d01bcac8d8c1b9f1c1a24d6f0f26a3e47719e83140f5ac571f9a4d277c/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "5",
+                "words": [
+                  {
+                    "text": "5",
+                    "confidence": 0.40171677,
+                    "bbox": [
+                      336,
+                      373,
+                      74,
+                      17
+                    ]
+                  }
+                ],
+                "confidence": 0.40171677
+              }
+            ],
+            "text": "5",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1196,
+            "height": 515
+          },
+          "qr": [],
+          "previewUrl": "media/ac0d28aa91bb92b401a08948cfc43e0aaae46c78d24909930aa19b207eae6a21.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/b3adb6d01bcac8d8c1b9f1c1a24d6f0f26a3e47719e83140f5ac571f9a4d277c.img",
+        "sha256": "b3adb6d01bcac8d8c1b9f1c1a24d6f0f26a3e47719e83140f5ac571f9a4d277c",
+        "bytes": 2468329,
+        "filename": "EADAC9168E6A660F7BC69A1F673_0E6C1FCF_25A9E9.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/6/F2/A7/EADAC9168E6A660F7BC69A1F673_0E6C1FCF_25A9E9.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "8d2135eb0840b18feda2a1e9f993eaec2775f1d9077da84d93f5a28d5ac0a6cd",
+      "url": "https://jwc.xjtu.edu.cn/__local/F/C2/90/F19642F51A5E9E400765D0B4230_061104A2_25A9E9.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "kind": "image",
+      "name": "",
+      "context": "现场赛项目经学院推选、学校函评、会评并公示后产生，覆盖基础课、专业课、实验课和通识课等多种类型课程，展现出AI与不同学科、不同特点教学深度融合的多样路径，为学校AI赋能教学改革提供了实施模板和探索方向。",
+      "noticeBodyHash": "54184e2dbf0e73c3d5647a081fbbe6f69bb8902776906d8528d1b6ddae4982b7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-04T01:12:32.024800+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/facfb7d39cc9c5509718f3c3bee66f1b78bc9e690f285c3992104597a374eee5/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1196,
+            "height": 515
+          },
+          "qr": [],
+          "previewUrl": "media/d6ade5980601db631ef9572ebb5ae8bc9a96b32dde0b9b47c023f579a1b4083e.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/facfb7d39cc9c5509718f3c3bee66f1b78bc9e690f285c3992104597a374eee5.img",
+        "sha256": "facfb7d39cc9c5509718f3c3bee66f1b78bc9e690f285c3992104597a374eee5",
+        "bytes": 2468329,
+        "filename": "F19642F51A5E9E400765D0B4230_061104A2_25A9E9.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/F/C2/90/F19642F51A5E9E400765D0B4230_061104A2_25A9E9.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "efac6b9ed2c0622e6cb47b7d10119e530202dfa152da312cef65ea2eba3dbe98",
+      "url": "https://jwc.xjtu.edu.cn/__local/0/00/71/DB5200AE23EFFD2F219C9015592_7305F120_7756F.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "kind": "image",
+      "name": "",
+      "context": "决赛结束后对所有获奖选手现场颁奖。张立群校长在颁奖致辞中向获奖教师表示祝贺，向冯博琴教授和吴振海校友致以感谢和敬意。他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。本届大赛突出“以赛促教、以赛促改、以赛促建”，旨在树立鲜明导向，鼓励教职工把人工智能技术融入教育教学全过程，让好课程被看见、好教师被推崇、好经验可复制、好模式可推广。他勉励教师坚守立德树人初心，大胆探索、乐于分享，薪火相传、守正创新，做有理想的教育者、教学改革的开拓者、西迁精神的新传人，推动学校事业更好发展。",
+      "noticeBodyHash": "54184e2dbf0e73c3d5647a081fbbe6f69bb8902776906d8528d1b6ddae4982b7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-04T01:12:35.431719+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/a463dc03a69f0aee097cf4360db275919b7e5da72e3ea6d224e55e47b59c4917/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 891,
+            "height": 558
+          },
+          "qr": [],
+          "previewUrl": "media/85de9e0e16b19b615d97272fd4500efddf67f832b0852b620b931d0f65081c6a.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/a463dc03a69f0aee097cf4360db275919b7e5da72e3ea6d224e55e47b59c4917.img",
+        "sha256": "a463dc03a69f0aee097cf4360db275919b7e5da72e3ea6d224e55e47b59c4917",
+        "bytes": 488815,
+        "filename": "DB5200AE23EFFD2F219C9015592_7305F120_7756F.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/0/00/71/DB5200AE23EFFD2F219C9015592_7305F120_7756F.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "8779247e45f3de3c2c1a6558eb7ea4504fd36f90997a90b9f961bf9c8ccad46c",
+      "url": "https://jwc.xjtu.edu.cn/__local/9/B1/08/30E4706A0E476753DA57796F5EA_FDBCDA15_8F730.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "kind": "image",
+      "name": "",
+      "context": "决赛结束后对所有获奖选手现场颁奖。张立群校长在颁奖致辞中向获奖教师表示祝贺，向冯博琴教授和吴振海校友致以感谢和敬意。他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。本届大赛突出“以赛促教、以赛促改、以赛促建”，旨在树立鲜明导向，鼓励教职工把人工智能技术融入教育教学全过程，让好课程被看见、好教师被推崇、好经验可复制、好模式可推广。他勉励教师坚守立德树人初心，大胆探索、乐于分享，薪火相传、守正创新，做有理想的教育者、教学改革的开拓者、西迁精神的新传人，推动学校事业更好发展。",
+      "noticeBodyHash": "54184e2dbf0e73c3d5647a081fbbe6f69bb8902776906d8528d1b6ddae4982b7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-04T01:12:39.109137+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/eb0b7e81544be04cb3a7e7e326d12abd4e3bf5038c5669c7afc144d65d4bfcc7/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 795,
+            "height": 567
+          },
+          "qr": [],
+          "previewUrl": "media/880208fa0caa25cdc373cf432d02a7f3263b062132d3645d833a89d0497ad698.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/eb0b7e81544be04cb3a7e7e326d12abd4e3bf5038c5669c7afc144d65d4bfcc7.img",
+        "sha256": "eb0b7e81544be04cb3a7e7e326d12abd4e3bf5038c5669c7afc144d65d4bfcc7",
+        "bytes": 587568,
+        "filename": "30E4706A0E476753DA57796F5EA_FDBCDA15_8F730.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/9/B1/08/30E4706A0E476753DA57796F5EA_FDBCDA15_8F730.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "9edd387f00983b287808be7728208906395e5f1fdcdbb39399e8cc7d20604e9b",
+      "url": "https://jwc.xjtu.edu.cn/__local/0/33/35/46B972F46584A82105642AA5A3C_6599142E_AC944.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "kind": "image",
+      "name": "",
+      "context": "决赛结束后对所有获奖选手现场颁奖。张立群校长在颁奖致辞中向获奖教师表示祝贺，向冯博琴教授和吴振海校友致以感谢和敬意。他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。本届大赛突出“以赛促教、以赛促改、以赛促建”，旨在树立鲜明导向，鼓励教职工把人工智能技术融入教育教学全过程，让好课程被看见、好教师被推崇、好经验可复制、好模式可推广。他勉励教师坚守立德树人初心，大胆探索、乐于分享，薪火相传、守正创新，做有理想的教育者、教学改革的开拓者、西迁精神的新传人，推动学校事业更好发展。",
+      "noticeBodyHash": "54184e2dbf0e73c3d5647a081fbbe6f69bb8902776906d8528d1b6ddae4982b7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-04T01:12:43.197211+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/2572fd18b9e53e80f212240a648ce8d4b604769564114967d3c48a347996e36d/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 890,
+            "height": 593
+          },
+          "qr": [],
+          "previewUrl": "media/7199050c0cca6d637c46543e8b73878007a601604aedfcab6ff58ea8ecbb224f.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/2572fd18b9e53e80f212240a648ce8d4b604769564114967d3c48a347996e36d.img",
+        "sha256": "2572fd18b9e53e80f212240a648ce8d4b604769564114967d3c48a347996e36d",
+        "bytes": 706884,
+        "filename": "46B972F46584A82105642AA5A3C_6599142E_AC944.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/0/33/35/46B972F46584A82105642AA5A3C_6599142E_AC944.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "61801abdebd06591df01c8809988cba6bd2eafee72d3abade80877355e79d658",
+      "url": "https://jwc.xjtu.edu.cn/__local/3/BD/DD/F2E853E65880624711D48193FEF_8D4693DE_9C116.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "kind": "image",
+      "name": "",
+      "context": "决赛结束后对所有获奖选手现场颁奖。张立群校长在颁奖致辞中向获奖教师表示祝贺，向冯博琴教授和吴振海校友致以感谢和敬意。他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。本届大赛突出“以赛促教、以赛促改、以赛促建”，旨在树立鲜明导向，鼓励教职工把人工智能技术融入教育教学全过程，让好课程被看见、好教师被推崇、好经验可复制、好模式可推广。他勉励教师坚守立德树人初心，大胆探索、乐于分享，薪火相传、守正创新，做有理想的教育者、教学改革的开拓者、西迁精神的新传人，推动学校事业更好发展。",
+      "noticeBodyHash": "54184e2dbf0e73c3d5647a081fbbe6f69bb8902776906d8528d1b6ddae4982b7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-04T01:12:47.485533+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/5748f8f9f2233839a3b3cb3ed55174d60b1b98c847ee0e1f04bd8c6a9f032b6f/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 851,
+            "height": 589
+          },
+          "qr": [],
+          "previewUrl": "media/7db7a9612dfaebc8c97e577ec316e0911bbe00dd2e0719ceccd83df0c20860a4.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/5748f8f9f2233839a3b3cb3ed55174d60b1b98c847ee0e1f04bd8c6a9f032b6f.img",
+        "sha256": "5748f8f9f2233839a3b3cb3ed55174d60b1b98c847ee0e1f04bd8c6a9f032b6f",
+        "bytes": 639254,
+        "filename": "F2E853E65880624711D48193FEF_8D4693DE_9C116.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/3/BD/DD/F2E853E65880624711D48193FEF_8D4693DE_9C116.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "680b2d392f4894ad52121b91cc3c044c0d01c361b245f04cfd858018002b04da",
+      "url": "https://jwc.xjtu.edu.cn/__local/B/B4/56/771858176B8AF1D1F21566743A0_E2AA8E7A_A3D50.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "kind": "image",
+      "name": "",
+      "context": "决赛结束后对所有获奖选手现场颁奖。张立群校长在颁奖致辞中向获奖教师表示祝贺，向冯博琴教授和吴振海校友致以感谢和敬意。他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。本届大赛突出“以赛促教、以赛促改、以赛促建”，旨在树立鲜明导向，鼓励教职工把人工智能技术融入教育教学全过程，让好课程被看见、好教师被推崇、好经验可复制、好模式可推广。他勉励教师坚守立德树人初心，大胆探索、乐于分享，薪火相传、守正创新，做有理想的教育者、教学改革的开拓者、西迁精神的新传人，推动学校事业更好发展。",
+      "noticeBodyHash": "54184e2dbf0e73c3d5647a081fbbe6f69bb8902776906d8528d1b6ddae4982b7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-04T01:12:51.802896+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/9bc52ea08c0c9593fcc558f274e045413c68892074497894bd50b3f53cc73d24/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 869,
+            "height": 605
+          },
+          "qr": [],
+          "previewUrl": "media/7e52761996665754b4358760a31ae77e4570d8c2a947a4597ac03ef2f5348e89.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/9bc52ea08c0c9593fcc558f274e045413c68892074497894bd50b3f53cc73d24.img",
+        "sha256": "9bc52ea08c0c9593fcc558f274e045413c68892074497894bd50b3f53cc73d24",
+        "bytes": 671056,
+        "filename": "771858176B8AF1D1F21566743A0_E2AA8E7A_A3D50.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/B/B4/56/771858176B8AF1D1F21566743A0_E2AA8E7A_A3D50.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "219d15922465aed29125f4884b2acafa3c28e510df2207a9c8aace64bdcf64e6",
+      "url": "https://jwc.xjtu.edu.cn/__local/A/98/F0/F984FE04826BB6CD70E27BC788D_EFFC8FDF_8E041.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "kind": "image",
+      "name": "",
+      "context": "冯博琴教授在讲话中表示，人工智能正深刻改变知识生产、传播和学习方式，教育教学改革要坚守立德树人根本任务，推动教学理念、模式和评价方式系统性重塑，积极探索师生机三元协同新形态，把AI真正融入课程建设和学生成长全过程。他谈到，设立奖教金旨在奖励扎根课堂、勇于改革、育人成效突出的教师，鼓励青年教师主动拥抱AI变革，传承学校重视教学、崇尚育人的传统。他寄语参赛教师以比赛为新起点，在赛中练、练中建，把改革成果落到课堂和学生成长上；也希望学校多方协同，完善支持保障和激励机制，搭建交流平台，推动AI深度融入教学全流程，为“人工智能先导计划”未来教学综改项目建设储备力量。",
+      "noticeBodyHash": "54184e2dbf0e73c3d5647a081fbbe6f69bb8902776906d8528d1b6ddae4982b7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-04T01:12:56.300643+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/f22d324920c7401671eb399d0faea25668c52fa295e1f6320c20a1ef5aa1453e/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 958,
+            "height": 639
+          },
+          "qr": [],
+          "previewUrl": "media/cbbf59e9049b9d1111a8679a409e669d252a46409bff6cf7d1170d107f9280e5.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/f22d324920c7401671eb399d0faea25668c52fa295e1f6320c20a1ef5aa1453e.img",
+        "sha256": "f22d324920c7401671eb399d0faea25668c52fa295e1f6320c20a1ef5aa1453e",
+        "bytes": 581697,
+        "filename": "F984FE04826BB6CD70E27BC788D_EFFC8FDF_8E041.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/A/98/F0/F984FE04826BB6CD70E27BC788D_EFFC8FDF_8E041.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "a5eda179ef927c7b65e6924debf7ba1418977d873eab197ad75c823ca9e28457",
+      "url": "https://jwc.xjtu.edu.cn/__local/E/F6/8C/50E83ECADDDF63731F07691467A_A4DBBCFF_83A48.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "kind": "image",
+      "name": "",
+      "context": "颁奖仪式前，张立群校长实地考察了“未来学堂”教学改革探索空间，了解“未来学堂”在推动AI赋能教学、促进课堂形态革新方面的建设进展。张校长指出，教务处要聚焦AI时代人才培养特点，围绕立德树人核心统筹空间设计，优化智慧教学设施与功能布局，让教学空间的设计更好地服务教师教学和学生学习，推动教学质量不断提升。",
+      "noticeBodyHash": "54184e2dbf0e73c3d5647a081fbbe6f69bb8902776906d8528d1b6ddae4982b7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-04T01:13:01.163411+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/bb4c7ea48d5aebe8eaeed266951b10c08ce01437ca1aedf0af5da9c40ea20a0c/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 950,
+            "height": 633
+          },
+          "qr": [],
+          "previewUrl": "media/6c6f0bb9f1f002b3d24bb19f64bf463986840c04fbc96b6cac11126ced821dea.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/bb4c7ea48d5aebe8eaeed266951b10c08ce01437ca1aedf0af5da9c40ea20a0c.img",
+        "sha256": "bb4c7ea48d5aebe8eaeed266951b10c08ce01437ca1aedf0af5da9c40ea20a0c",
+        "bytes": 539208,
+        "filename": "50E83ECADDDF63731F07691467A_A4DBBCFF_83A48.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/E/F6/8C/50E83ECADDDF63731F07691467A_A4DBBCFF_83A48.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "382df420b6aedf14d8f2033644ee3878b3743781b3db34d682d845fa548ca49f",
+      "url": "https://jwc.xjtu.edu.cn/__local/C/F3/D6/DE22DA049F8B7ABD6AC0B3E5F23_E94A3BCD_2990E5.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "kind": "image",
+      "name": "",
+      "context": "颁奖仪式前，张立群校长实地考察了“未来学堂”教学改革探索空间，了解“未来学堂”在推动AI赋能教学、促进课堂形态革新方面的建设进展。张校长指出，教务处要聚焦AI时代人才培养特点，围绕立德树人核心统筹空间设计，优化智慧教学设施与功能布局，让教学空间的设计更好地服务教师教学和学生学习，推动教学质量不断提升。",
+      "noticeBodyHash": "54184e2dbf0e73c3d5647a081fbbe6f69bb8902776906d8528d1b6ddae4982b7",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-04T01:13:05.536488+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "Oj,\nil tea\nKK",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/84606c62664e89cc1eba7e338748227ea62fcd57162ec213dc13148a4af1b955/image.jpg",
+          "textHash": "9637ca2af8fa508c93d8f419264b3fa2a8f12a9d92c8f0c63616d47a14fa4d8d",
+          "previewUrl": "media/933fa16dda923aaba45fa6f2cad1aa3ac26d5ba899ee444b6eba03609b5f1dad.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/84606c62664e89cc1eba7e338748227ea62fcd57162ec213dc13148a4af1b955/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "Oj,",
+                "words": [
+                  {
+                    "text": "Oj,",
+                    "confidence": 0.60933777,
+                    "bbox": [
+                      227,
+                      11,
+                      49,
+                      26
+                    ]
+                  }
+                ],
+                "confidence": 0.60933777
+              },
+              {
+                "text": "il tea",
+                "words": [
+                  {
+                    "text": "il",
+                    "confidence": 0.57939991,
+                    "bbox": [
+                      84,
+                      28,
+                      137,
+                      95
+                    ]
+                  },
+                  {
+                    "text": "tea",
+                    "confidence": 0.65851448,
+                    "bbox": [
+                      249,
+                      47,
+                      41,
+                      14
+                    ]
+                  }
+                ],
+                "confidence": 0.57939991
+              },
+              {
+                "text": "KK",
+                "words": [
+                  {
+                    "text": "KK",
+                    "confidence": 0.47771641000000004,
+                    "bbox": [
+                      0,
+                      0,
+                      82,
+                      157
+                    ]
+                  }
+                ],
+                "confidence": 0.47771641000000004
+              }
+            ],
+            "text": "Oj,\nil tea\nKK",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1160,
+            "height": 586
+          },
+          "qr": [],
+          "previewUrl": "media/933fa16dda923aaba45fa6f2cad1aa3ac26d5ba899ee444b6eba03609b5f1dad.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/84606c62664e89cc1eba7e338748227ea62fcd57162ec213dc13148a4af1b955.img",
+        "sha256": "84606c62664e89cc1eba7e338748227ea62fcd57162ec213dc13148a4af1b955",
+        "bytes": 2724069,
+        "filename": "DE22DA049F8B7ABD6AC0B3E5F23_E94A3BCD_2990E5.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/C/F3/D6/DE22DA049F8B7ABD6AC0B3E5F23_E94A3BCD_2990E5.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
     }
   ]
 }

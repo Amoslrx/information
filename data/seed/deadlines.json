@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1314,
+  "count": 1315,
   "with_deadline": 181,
   "items": [
     {
@@ -78069,6 +78069,68 @@
       ],
       "bodyLen": 838,
       "snippet": "各学院（部、中心），有关单位： 为进一步加强本科教学管理队伍建设，调动教学管理工作者管理育人、服务育人的积极性，增强其荣誉感和责任感，提升本科教学管理水平，本科生院决定评选表彰2026年度西安交通大学本科教学管理先进个人。现将相关事宜通知如下。 一、评选范围 从事普通本科教学管理工作的各学院（部、中心）、有关单位的本科教学管理人员。 二、评选条件 1.具有坚定正确的政治方向和过硬的思想政治素质，全面贯彻党的教育方针，在思想上、政治上、行动上同党中央保持高度一致。 2.自觉践行学校优良传统，弘扬“西迁精神”，爱岗敬业，奋发有为，全心全意为本科教学工作服务，具有强烈的事业心和责任感。 3.积极主动配合学校本科教学管理部门工作，业务能力强，高质量完成教学管理工作任务。 4.工作质量高，服务态度好，主动热情，礼貌待人，办事规范，细致周到，师生满意。 5.严格执行学校本科教学管理相关规定，近两年未出现教学管理事故。 6.从事本科教学管理工作两年及以上。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+      "title": "西安交通大学举行首届AI赋能教学改革大赛暨冯博琴奖教金育才奖决赛及颁奖仪式",
+      "noticeDate": "2026-12-03",
+      "contentHash": "cc416674f19ba0d34eed4656bb4e2cbe2e912b8f25d859fe8d48c3bfd37a3223",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-11-29",
+          "raw": "11月29日，西安交通大学首届AI赋能教学改革大赛暨冯博琴奖教金育才奖现场赛及颁奖仪式在兴庆校区外文楼“未来学堂”举行。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+          "location": {
+            "type": "body",
+            "start": 0,
+            "end": 60
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "11月29日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-11-28",
+          "raw": "他指出，面对人工智能浪潮，学校全面实施“人工智能先导计划”，于11月28日举行了人工智能创新发展大会，发布人工智能创新发展行动计划，揭牌数据科学研究院，启动算力创新生态共建计划，着力构建“人工智能+高等教育”的“交大模式”。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
+          "location": {
+            "type": "body",
+            "start": 660,
+            "end": 772
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "11月28日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1603,
+      "snippet": "11月29日，西安交通大学首届AI赋能教学改革大赛暨冯博琴奖教金育才奖现场赛及颁奖仪式在兴庆校区外文楼“未来学堂”举行。校长张立群、国家级教学名师冯博琴出席颁奖仪式并为获奖教师颁发荣誉证书。现场赛分初赛、决赛两个阶段，决赛答辩及颁奖环节通过思源直播平台面向校内全程直播。活动由教务处处长王秋旺主持。 为深入贯彻落实国家教育数字化战略行动，积极响应学校“人工智能先导计划”部署，教务处创办首届AI赋能教学改革大赛暨冯博琴奖教金育才奖评选。大赛以立德树人为根本，聚焦未来教师与未来课堂，探索师生机三元协同的教学新形态，旨在发掘培育一批AI深度融入教学全流程的优秀课程，营造“人人学AI、处处用AI”的浓厚氛围，助力学校在AI+高等教育领域形成可复制、可推广的改革经验。 上午的初赛按学科分为理工组（2组）、文科组和医学组，现场抽签确定分组及答辩顺序，专家通过评分系统现场打分。经评审，各组前2名共8个项目晋级下午决赛。 决赛项目由大众评审和专家评审共同打分，全程直播。专家评审占总成绩90%，大众评审投票占10%。"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1093/10042.htm",
