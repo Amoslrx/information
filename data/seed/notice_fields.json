@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1315,
+  "count": 1320,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -456,6 +456,778 @@
         "timeline": [],
         "contacts": [],
         "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "title": "西安交通大学“思创力”青年创业者俱乐部招募及立项扶持",
+      "date": "2026-12-02",
+      "contentHash": "c0aaa11ea7bd500b12033148c5127b1b5bb26f67ce9c11ac7ed786d9e9c2538b",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "c0aaa11ea7bd500b12033148c5127b1b5bb26f67ce9c11ac7ed786d9e9c2538b",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [
+          {
+            "value": "面向西安交通大学全日制在校真实创业学生，遴选20个青年创业项目进入“思创力”青年创业者俱乐部；",
+            "raw": "面向西安交通大学全日制在校真实创业学生，遴选20个青年创业项目进入“思创力”青年创业者俱乐部；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+            "location": {
+              "type": "body",
+              "start": 343,
+              "end": 390
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "https://mp.weixin.qq.com/s?__biz=MzIyMzgyNTk5OQ==&mid=2247820790&idx=1&sn=00b84081e32fab0a2822aa1df98d5384&chksm=e91c5cab4d25ddf503c3416f2eefeaafa44074dad506aa7ff4093d8bf057cd7dfa8d5a97b356&mpshare=1&scene=1&srcid=1206IA3bgWJofbT6updAJppX&sharer_shareinfo=ca9adb063da3b5fc72e0753916a5248b&sharer_shareinfo_first=ca9adb063da3b5fc72e0753916a5248b&key=daf9bdc5abc4e8d0d0215907066f172f5ff7cb0a0529ce1772340f8d13d1fe07d1c6f70d87cbb9eb714bc065ce0712d5c2e3bec1d18b45d6c2c980434a779a7e19a9a31ef7fde4ad496811033ac0995e058f4200154d2cb721d0e70d4522145d4adfcb8d3517ae34cd95027f15fa1f2c2d83de561720457cbd89f548f070bbe7&ascene=0&uin=MTY0NTU5MTgyNw%3D%3D&devicetype=UnifiedPCMac&version=f2642050&lang=zh_CN&countrycode=GB&exportkey=n_ChQIAhIQLQ1FO5DGsQ%2F%2BZS84xMoE3BL5AQIE97dBBAEAAAAAAEYZLMf%2BV%2BoAAAAOpnltbLcz9gKNyK89dVj092QwpIB%2BsuBdl%2F0LyHUQq1eMsPBFNiK2crSbbO%2FyC8Vkw%2Fgqc18onHsdDeqM%2FjWRg3oSzh7A2MNueGxSbBgQdORA9Bwzsfv%2FqANVOB9A2ledwaQKdDoxY0fIEPNsyOF6TCk7akY5SnwUxZpLJNYQ0YSrfdircXODEntAC608NM7Xd554t6quHPMdeGVmQcNDMPwuYMQ9ziR4xuisvXuxDe64MCugcHVW0jlgkjQUIzHRCB6ipcm8Ts05eVBAKV3XqC%2B8s5s%2Fk%2FC33jF8aMt81ZESng%3D%3D&acctmode=0&pass_ticket=9JU%2FZbCEcsmT3xwiSAlsiH6FOx6r9X6YzhdpR4VwP%2BxU2SYxL%2BawiQuso9QtUmh6x1%2BSchtvDdRMylS7lBqNhg%3D%3D&wx_header=0",
+            "raw": "附件1 西安交通大学青年创业者俱乐部成员遴选报名表.docx",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+            "location": {
+              "type": "body",
+              "start": 2315,
+              "end": 2345
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [
+          {
+            "value": "（2）纸质材料（PPT除外）经所在二级单位团组织审核、签字盖章后，报送至兴庆校区主E-512或创新港校区涵英楼5-8074。",
+            "raw": "（2）纸质材料（PPT除外）经所在二级单位团组织审核、签字盖章后，报送至兴庆校区主E-512或创新港校区涵英楼5-8074。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+            "location": {
+              "type": "body",
+              "start": 1793,
+              "end": 1855
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "（2）项目材料（项目PPT、商业计划书）；",
+            "raw": "（2）项目材料（项目PPT、商业计划书）；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+            "location": {
+              "type": "body",
+              "start": 1889,
+              "end": 1910
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "1.材料初评：审核报名表、学籍证明、项目计划书与PPT及创业证明材料；",
+            "raw": "1.材料初评：审核报名表、学籍证明、项目计划书与PPT及创业证明材料；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+            "location": {
+              "type": "body",
+              "start": 2237,
+              "end": 2272
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2026-12-04",
+            "raw": "3.截止时间：2026年12月4日17:00。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+            "location": {
+              "type": "body",
+              "start": 2062,
+              "end": 2085
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": "17:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月4日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [
+          {
+            "kind": "qq",
+            "number": {
+              "value": "869568956",
+              "raw": "4.咨询通知：报名人员请务必加入QQ群：869568956，本群为咨询答疑、面试及评审结果等重要事项的唯一通知渠道，请及时关注群内消息。",
+              "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+              "location": {
+                "type": "body",
+                "start": 2119,
+                "end": 2187
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          }
+        ],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "title": "青春志愿同行，关怀不止于学业",
+      "date": "2026-12-04",
+      "contentHash": "908377cda3323bb72bd73f0cabcdffdbe57c87b7b0b0e82fe22fecbb01bd1025",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "908377cda3323bb72bd73f0cabcdffdbe57c87b7b0b0e82fe22fecbb01bd1025",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-05",
+            "raw": "12月5日是国际志愿者日。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+            "location": {
+              "type": "body",
+              "start": 57,
+              "end": 70
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月5日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+      "title": "星航说 | 肖毕凯：以志愿微光，赴青春山海，在实践中读懂交大",
+      "date": "2026-12-05",
+      "contentHash": "b42dc7d4492c40cab15fe2c95c3d28f84d4bc2288679b3bbfadd3eb4ecfb00f5",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "b42dc7d4492c40cab15fe2c95c3d28f84d4bc2288679b3bbfadd3eb4ecfb00f5",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+        "competitionNames": [],
+        "editions": [
+          {
+            "value": "第八届",
+            "raw": "把实践成果带上赛场，肖毕凯代表助老团队站上第八届“公益之星”大赛的答辩舞台，将助老实践的所思所行娓娓道来，讲好交大青年的公益故事。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+            "location": {
+              "type": "body",
+              "start": 1048,
+              "end": 1113
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "第十一届",
+            "raw": "走出校园，他参与第十一届思源学子源动力训练营北京实践，走出象牙塔向外看世界，在社会实践开阔眼界，淬炼综合素养。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+            "location": {
+              "type": "body",
+              "start": 1649,
+              "end": 1704
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+      "title": "关于2026年12月全国大学外语四六级考试期间停课的通知",
+      "date": "2026-12-07",
+      "contentHash": "9cbada8a422ff267f9465fe697ff075862d57b8523c1a60a5e16cf175e5f2d56",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "9cbada8a422ff267f9465fe697ff075862d57b8523c1a60a5e16cf175e5f2d56",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-12",
+            "raw": "根据国家统一安排，2026年全国大学外语四六级考试于12月12日（第13周周六）举行。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+            "location": {
+              "type": "body",
+              "start": 16,
+              "end": 59
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月12日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-12",
+            "raw": "因多数学生需参加考试，安排在12月12日第1-8节的本科生课程停课。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+            "location": {
+              "type": "body",
+              "start": 122,
+              "end": 156
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月12日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-12",
+            "raw": "安排在12月12日的研究生课程原则上不停课，教室被用作四六级考场的课程由研究生院主动联系涉及学院，协助更换授课地点。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+            "location": {
+              "type": "body",
+              "start": 165,
+              "end": 223
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月12日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-07",
+            "raw": "2026年12月7日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+            "location": {
+              "type": "body",
+              "start": 539,
+              "end": 549
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月7日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "title": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+      "date": "2026-12-07",
+      "contentHash": "191b147fd3e234f949996b789a796210f227937826ec764d691925f2596c3851",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "191b147fd3e234f949996b789a796210f227937826ec764d691925f2596c3851",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+        "competitionNames": [
+          {
+            "value": "创新创业大赛",
+            "raw": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 43
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [
+          {
+            "value": "第38届",
+            "raw": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 43
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [
+          {
+            "value": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+            "raw": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 242,
+              "end": 311
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "tracks": [
+          {
+            "value": "（一）科创实践赛道",
+            "raw": "（一）科创实践赛道",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 766,
+              "end": 775
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "id": "track-b3c21fbd76"
+          },
+          {
+            "value": "（二）自然科学类学术论文赛道",
+            "raw": "（二）自然科学类学术论文赛道",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 1111,
+              "end": 1125
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "id": "track-e65bd7635d"
+          },
+          {
+            "value": "（三）哲学社会科学类社会调查报告赛道",
+            "raw": "（三）哲学社会科学类社会调查报告赛道",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 1222,
+              "end": 1240
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "id": "track-8534ccd410"
+          }
+        ],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [
+          {
+            "value": "各院可推选本院参赛作品的前80%至校级赛事（各院提交作品总数以系统信息为准），其中前50%将参与校级更高奖项的争夺，其余30%拟授校级优秀奖。",
+            "raw": "各院可推选本院参赛作品的前80%至校级赛事（各院提交作品总数以系统信息为准），其中前50%将参与校级更高奖项的争夺，其余30%拟授校级优秀奖。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 2258,
+              "end": 2329
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2027-06-01",
+            "raw": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 242,
+              "end": 311
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年6月1日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2025-06-01",
+            "raw": "申报参赛的作品必须是2025年6月1日以后完成的学生主导的创新创业成果，参赛项目应有较高立意，应符合国家相关法律法规规定、政策导向。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 548,
+              "end": 614
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication"
+            ],
+            "trackId": null,
+            "kind": "submission",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2025年6月1日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-06-01",
+            "raw": "硕博连读生若在2027年6月1日以前未通过博士资格考试的，可以按硕士生学历申报作品。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 1721,
+              "end": 1763
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年6月1日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-16",
+            "raw": "各院成立院级工作组，并将竞赛工作组信息于2026年12月16日前通过如下链接填写上报。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 1958,
+              "end": 2001
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月16日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-01-08",
+            "raw": "1.参赛报名（2027年1月8日前）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 2044,
+              "end": 2062
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年1月8日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-02-22",
+            "raw": "2.作品申报（2027年2月22日前）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 2116,
+              "end": 2135
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "submission",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年2月22日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-03-08",
+            "raw": "3.院级选推（2027年3月8日前）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 2206,
+              "end": 2224
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月8日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-03-15",
+            "raw": "4.校级初赛（2027年3月15日前）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 2330,
+              "end": 2349
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月15日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-03-31",
+            "raw": "5.校级决赛（2027年3月31日前）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 2392,
+              "end": 2411
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月31日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-07",
+            "raw": "2026年12月7日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+            "location": {
+              "type": "body",
+              "start": 4120,
+              "end": 4130
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月7日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "边老师",
+              "raw": "校团委：边老师 82668261",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+              "location": {
+                "type": "body",
+                "start": 3865,
+                "end": 3881
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82668261",
+                "raw": "校团委：边老师 82668261",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+                "location": {
+                  "type": "body",
+                  "start": 3865,
+                  "end": 3881
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [
+          {
+            "kind": "unknown",
+            "number": {
+              "value": "1106159003",
+              "raw": "XJTU第38届“腾飞杯”，群号1106159003、1106452408（注：两群通知相同，加任一群均可，加群申请备注：学号+姓名+班级）",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+              "location": {
+                "type": "body",
+                "start": 3957,
+                "end": 4027
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          },
+          {
+            "kind": "unknown",
+            "number": {
+              "value": "1106452408",
+              "raw": "XJTU第38届“腾飞杯”，群号1106159003、1106452408（注：两群通知相同，加任一群均可，加群申请备注：学号+姓名+班级）",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+              "location": {
+                "type": "body",
+                "start": 3957,
+                "end": 4027
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          }
+        ],
         "model": {
           "status": "disabled",
           "error": ""

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 148,
+  "count": 158,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -56357,6 +56357,2526 @@
         "mime": "image/png",
         "format": "image",
         "finalUrl": "https://jwc.xjtu.edu.cn/__local/C/F3/D6/DE22DA049F8B7ABD6AC0B3E5F23_E94A3BCD_2990E5.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "164ced12e578480070f6f6b31d1ba0554581588eb4cf329213931fa35a968366",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpicWuEBwoQA9qe3FsaW0Cqv1pwMXMCvdPrAWoiae5fDuCLS0QxtSv6Tuicl2VvNOjTegUh8XWWlsAgexvxmFGQracDyGW7Uq3ySeA/640?from=appmsg#imgIndex=8",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "kind": "image",
+      "name": "图片",
+      "context": "图片",
+      "noticeBodyHash": "3984677c029a27cb6e5f107ee149feda4a8f119d1a9d7a13d1ec587feba8fd8a",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-07T08:25:19.758121+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "textHash": "86058e4523c715fd41a359a1d8f96f4880b2782654121c237a9d9cf1aada3a5d",
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "&",
+                "words": [
+                  {
+                    "text": "&",
+                    "confidence": 0.72616974,
+                    "bbox": [
+                      59,
+                      32,
+                      26,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.72616974
+              },
+              {
+                "text": "此 图 片 来 自 微 信 公 众 平台",
+                "words": [
+                  {
+                    "text": "此",
+                    "confidence": 0.89757919,
+                    "bbox": [
+                      4,
+                      79,
+                      12,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "图",
+                    "confidence": 0.40428387,
+                    "bbox": [
+                      19,
+                      80,
+                      9,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "片",
+                    "confidence": 0.8829679899999999,
+                    "bbox": [
+                      33,
+                      80,
+                      15,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "来",
+                    "confidence": 0.39164635,
+                    "bbox": [
+                      47,
+                      72,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "自",
+                    "confidence": 0.8659451300000001,
+                    "bbox": [
+                      57,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.68141205,
+                    "bbox": [
+                      70,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.91445618,
+                    "bbox": [
+                      80,
+                      80,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.92880562,
+                    "bbox": [
+                      91,
+                      80,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "众",
+                    "confidence": 0.9305548899999999,
+                    "bbox": [
+                      112,
+                      80,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "平台",
+                    "confidence": 0.7468248,
+                    "bbox": [
+                      119,
+                      72,
+                      17,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.39164635
+              },
+              {
+                "text": "未 经 允许 不 可 引用",
+                "words": [
+                  {
+                    "text": "未",
+                    "confidence": 0.95926277,
+                    "bbox": [
+                      22,
+                      101,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "经",
+                    "confidence": 0.58085602,
+                    "bbox": [
+                      39,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "允许",
+                    "confidence": 0.83437691,
+                    "bbox": [
+                      46,
+                      100,
+                      55,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.96766731,
+                    "bbox": [
+                      75,
+                      93,
+                      13,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.902817,
+                    "bbox": [
+                      88,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "引用",
+                    "confidence": 0.91661896,
+                    "bbox": [
+                      103,
+                      100,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.58085602
+              }
+            ],
+            "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+            "normalization": "join_cjk_word_spaces",
+            "width": 140,
+            "height": 140
+          },
+          "qr": [],
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8.img",
+        "sha256": "74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8",
+        "bytes": 2090,
+        "filename": "640",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpicWuEBwoQA9qe3FsaW0Cqv1pwMXMCvdPrAWoiae5fDuCLS0QxtSv6Tuicl2VvNOjTegUh8XWWlsAgexvxmFGQracDyGW7Uq3ySeA/640?from=appmsg#imgIndex=8"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "56aa8a7dcb8982c996d71bf5f3c6231be65fd7d7d650c28b71fe06a203688ca5",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9Az4L9NNA7licw5qxgSLuVaeianHUAhXGsV7wXxgjAF56rT1VOej8YX86afnzl2eKAMziaZEdoyYmB9UjsD2o29kcvn06icicibwWrc/640?from=appmsg#imgIndex=6",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "kind": "image",
+      "name": "图片",
+      "context": "图片",
+      "noticeBodyHash": "c47d0f3dcb02c8ea54d4b70b82121901de1208807e1874ababa2e9f9505c23c9",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-07T08:25:21.161855+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "textHash": "86058e4523c715fd41a359a1d8f96f4880b2782654121c237a9d9cf1aada3a5d",
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "&",
+                "words": [
+                  {
+                    "text": "&",
+                    "confidence": 0.72616974,
+                    "bbox": [
+                      59,
+                      32,
+                      26,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.72616974
+              },
+              {
+                "text": "此 图 片 来 自 微 信 公 众 平台",
+                "words": [
+                  {
+                    "text": "此",
+                    "confidence": 0.89757919,
+                    "bbox": [
+                      4,
+                      79,
+                      12,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "图",
+                    "confidence": 0.40428387,
+                    "bbox": [
+                      19,
+                      80,
+                      9,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "片",
+                    "confidence": 0.8829679899999999,
+                    "bbox": [
+                      33,
+                      80,
+                      15,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "来",
+                    "confidence": 0.39164635,
+                    "bbox": [
+                      47,
+                      72,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "自",
+                    "confidence": 0.8659451300000001,
+                    "bbox": [
+                      57,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.68141205,
+                    "bbox": [
+                      70,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.91445618,
+                    "bbox": [
+                      80,
+                      80,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.92880562,
+                    "bbox": [
+                      91,
+                      80,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "众",
+                    "confidence": 0.9305548899999999,
+                    "bbox": [
+                      112,
+                      80,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "平台",
+                    "confidence": 0.7468248,
+                    "bbox": [
+                      119,
+                      72,
+                      17,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.39164635
+              },
+              {
+                "text": "未 经 允许 不 可 引用",
+                "words": [
+                  {
+                    "text": "未",
+                    "confidence": 0.95926277,
+                    "bbox": [
+                      22,
+                      101,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "经",
+                    "confidence": 0.58085602,
+                    "bbox": [
+                      39,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "允许",
+                    "confidence": 0.83437691,
+                    "bbox": [
+                      46,
+                      100,
+                      55,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.96766731,
+                    "bbox": [
+                      75,
+                      93,
+                      13,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.902817,
+                    "bbox": [
+                      88,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "引用",
+                    "confidence": 0.91661896,
+                    "bbox": [
+                      103,
+                      100,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.58085602
+              }
+            ],
+            "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+            "normalization": "join_cjk_word_spaces",
+            "width": 140,
+            "height": 140
+          },
+          "qr": [],
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8.img",
+        "sha256": "74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8",
+        "bytes": 2090,
+        "filename": "640",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9Az4L9NNA7licw5qxgSLuVaeianHUAhXGsV7wXxgjAF56rT1VOej8YX86afnzl2eKAMziaZEdoyYmB9UjsD2o29kcvn06icicibwWrc/640?from=appmsg#imgIndex=6"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "ea4b9df3f7217c4bf2e62e68e8f09212512e20f58c32850baf6b7178ba135647",
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpibSxic85u7SPoBlsEZfG6mj7BRvWk8QebCqM5afSqjZbq3oGibwWXUqkWYvyBQSKZvvPT16ia6hC42usm9URicauibEicVJw8BUUgx74/640?from=appmsg#imgIndex=9",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "kind": "image",
+      "name": "图片",
+      "context": "图片",
+      "noticeBodyHash": "c47d0f3dcb02c8ea54d4b70b82121901de1208807e1874ababa2e9f9505c23c9",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-07T08:25:22.055006+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "textHash": "86058e4523c715fd41a359a1d8f96f4880b2782654121c237a9d9cf1aada3a5d",
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "&",
+                "words": [
+                  {
+                    "text": "&",
+                    "confidence": 0.72616974,
+                    "bbox": [
+                      59,
+                      32,
+                      26,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.72616974
+              },
+              {
+                "text": "此 图 片 来 自 微 信 公 众 平台",
+                "words": [
+                  {
+                    "text": "此",
+                    "confidence": 0.89757919,
+                    "bbox": [
+                      4,
+                      79,
+                      12,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "图",
+                    "confidence": 0.40428387,
+                    "bbox": [
+                      19,
+                      80,
+                      9,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "片",
+                    "confidence": 0.8829679899999999,
+                    "bbox": [
+                      33,
+                      80,
+                      15,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "来",
+                    "confidence": 0.39164635,
+                    "bbox": [
+                      47,
+                      72,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "自",
+                    "confidence": 0.8659451300000001,
+                    "bbox": [
+                      57,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.68141205,
+                    "bbox": [
+                      70,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.91445618,
+                    "bbox": [
+                      80,
+                      80,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.92880562,
+                    "bbox": [
+                      91,
+                      80,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "众",
+                    "confidence": 0.9305548899999999,
+                    "bbox": [
+                      112,
+                      80,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "平台",
+                    "confidence": 0.7468248,
+                    "bbox": [
+                      119,
+                      72,
+                      17,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.39164635
+              },
+              {
+                "text": "未 经 允许 不 可 引用",
+                "words": [
+                  {
+                    "text": "未",
+                    "confidence": 0.95926277,
+                    "bbox": [
+                      22,
+                      101,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "经",
+                    "confidence": 0.58085602,
+                    "bbox": [
+                      39,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "允许",
+                    "confidence": 0.83437691,
+                    "bbox": [
+                      46,
+                      100,
+                      55,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.96766731,
+                    "bbox": [
+                      75,
+                      93,
+                      13,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.902817,
+                    "bbox": [
+                      88,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "引用",
+                    "confidence": 0.91661896,
+                    "bbox": [
+                      103,
+                      100,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.58085602
+              }
+            ],
+            "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+            "normalization": "join_cjk_word_spaces",
+            "width": 140,
+            "height": 140
+          },
+          "qr": [],
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8.img",
+        "sha256": "74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8",
+        "bytes": 2090,
+        "filename": "640",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpibSxic85u7SPoBlsEZfG6mj7BRvWk8QebCqM5afSqjZbq3oGibwWXUqkWYvyBQSKZvvPT16ia6hC42usm9URicauibEicVJw8BUUgx74/640?from=appmsg#imgIndex=9"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "efeddb15fb89e8ebdaace8c739b599fa8b581aea9dcc97894fee77241c44f54a",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9EamicI3jNVZn2Y4oHj4sxbevHmhEliawiawelxiajeQtg5HyTShZC4k2W7ClABB8O3TTLkxF0U8eXXyWMxkiaJETnibbb3VUvpD0K8/640?from=appmsg#imgIndex=12",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "kind": "image",
+      "name": "图片",
+      "context": "图片",
+      "noticeBodyHash": "c47d0f3dcb02c8ea54d4b70b82121901de1208807e1874ababa2e9f9505c23c9",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-07T08:25:23.182841+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "textHash": "86058e4523c715fd41a359a1d8f96f4880b2782654121c237a9d9cf1aada3a5d",
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "&",
+                "words": [
+                  {
+                    "text": "&",
+                    "confidence": 0.72616974,
+                    "bbox": [
+                      59,
+                      32,
+                      26,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.72616974
+              },
+              {
+                "text": "此 图 片 来 自 微 信 公 众 平台",
+                "words": [
+                  {
+                    "text": "此",
+                    "confidence": 0.89757919,
+                    "bbox": [
+                      4,
+                      79,
+                      12,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "图",
+                    "confidence": 0.40428387,
+                    "bbox": [
+                      19,
+                      80,
+                      9,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "片",
+                    "confidence": 0.8829679899999999,
+                    "bbox": [
+                      33,
+                      80,
+                      15,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "来",
+                    "confidence": 0.39164635,
+                    "bbox": [
+                      47,
+                      72,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "自",
+                    "confidence": 0.8659451300000001,
+                    "bbox": [
+                      57,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.68141205,
+                    "bbox": [
+                      70,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.91445618,
+                    "bbox": [
+                      80,
+                      80,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.92880562,
+                    "bbox": [
+                      91,
+                      80,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "众",
+                    "confidence": 0.9305548899999999,
+                    "bbox": [
+                      112,
+                      80,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "平台",
+                    "confidence": 0.7468248,
+                    "bbox": [
+                      119,
+                      72,
+                      17,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.39164635
+              },
+              {
+                "text": "未 经 允许 不 可 引用",
+                "words": [
+                  {
+                    "text": "未",
+                    "confidence": 0.95926277,
+                    "bbox": [
+                      22,
+                      101,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "经",
+                    "confidence": 0.58085602,
+                    "bbox": [
+                      39,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "允许",
+                    "confidence": 0.83437691,
+                    "bbox": [
+                      46,
+                      100,
+                      55,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.96766731,
+                    "bbox": [
+                      75,
+                      93,
+                      13,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.902817,
+                    "bbox": [
+                      88,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "引用",
+                    "confidence": 0.91661896,
+                    "bbox": [
+                      103,
+                      100,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.58085602
+              }
+            ],
+            "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+            "normalization": "join_cjk_word_spaces",
+            "width": 140,
+            "height": 140
+          },
+          "qr": [],
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8.img",
+        "sha256": "74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8",
+        "bytes": 2090,
+        "filename": "640",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9EamicI3jNVZn2Y4oHj4sxbevHmhEliawiawelxiajeQtg5HyTShZC4k2W7ClABB8O3TTLkxF0U8eXXyWMxkiaJETnibbb3VUvpD0K8/640?from=appmsg#imgIndex=12"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "93b169f18e86859fe7408d5fda45ed6ad61977ae9d9ef8217c6f4d1963496789",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9XpTnPvSwWkQtdmzicKMmFJk37EaVxRy4Fk9icyibyILSb190wsc2nDzl1icicBPNib6wCaSKOdibWrfryFd8IMP8fOht3H39pYEFVYc/640?from=appmsg#imgIndex=13",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "kind": "image",
+      "name": "图片",
+      "context": "图片",
+      "noticeBodyHash": "c47d0f3dcb02c8ea54d4b70b82121901de1208807e1874ababa2e9f9505c23c9",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-07T08:25:24.034688+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "textHash": "86058e4523c715fd41a359a1d8f96f4880b2782654121c237a9d9cf1aada3a5d",
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "&",
+                "words": [
+                  {
+                    "text": "&",
+                    "confidence": 0.72616974,
+                    "bbox": [
+                      59,
+                      32,
+                      26,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.72616974
+              },
+              {
+                "text": "此 图 片 来 自 微 信 公 众 平台",
+                "words": [
+                  {
+                    "text": "此",
+                    "confidence": 0.89757919,
+                    "bbox": [
+                      4,
+                      79,
+                      12,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "图",
+                    "confidence": 0.40428387,
+                    "bbox": [
+                      19,
+                      80,
+                      9,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "片",
+                    "confidence": 0.8829679899999999,
+                    "bbox": [
+                      33,
+                      80,
+                      15,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "来",
+                    "confidence": 0.39164635,
+                    "bbox": [
+                      47,
+                      72,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "自",
+                    "confidence": 0.8659451300000001,
+                    "bbox": [
+                      57,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.68141205,
+                    "bbox": [
+                      70,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.91445618,
+                    "bbox": [
+                      80,
+                      80,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.92880562,
+                    "bbox": [
+                      91,
+                      80,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "众",
+                    "confidence": 0.9305548899999999,
+                    "bbox": [
+                      112,
+                      80,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "平台",
+                    "confidence": 0.7468248,
+                    "bbox": [
+                      119,
+                      72,
+                      17,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.39164635
+              },
+              {
+                "text": "未 经 允许 不 可 引用",
+                "words": [
+                  {
+                    "text": "未",
+                    "confidence": 0.95926277,
+                    "bbox": [
+                      22,
+                      101,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "经",
+                    "confidence": 0.58085602,
+                    "bbox": [
+                      39,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "允许",
+                    "confidence": 0.83437691,
+                    "bbox": [
+                      46,
+                      100,
+                      55,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.96766731,
+                    "bbox": [
+                      75,
+                      93,
+                      13,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.902817,
+                    "bbox": [
+                      88,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "引用",
+                    "confidence": 0.91661896,
+                    "bbox": [
+                      103,
+                      100,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.58085602
+              }
+            ],
+            "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+            "normalization": "join_cjk_word_spaces",
+            "width": 140,
+            "height": 140
+          },
+          "qr": [],
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8.img",
+        "sha256": "74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8",
+        "bytes": 2090,
+        "filename": "640",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9XpTnPvSwWkQtdmzicKMmFJk37EaVxRy4Fk9icyibyILSb190wsc2nDzl1icicBPNib6wCaSKOdibWrfryFd8IMP8fOht3H39pYEFVYc/640?from=appmsg#imgIndex=13"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "1c6974035ec569138d511ae6eff417323ed7b6f41fd5c79239aa87567006b20c",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibECv3pS116Q8jKryZPH4wUEiasQjAdfkMj5SMcjza8rLy2LibQfdlkkXiaiaFW02X6u4NhUlJhkYYA0Y2EAuL6ESOQRwxjmCNvDWk/640?from=appmsg#imgIndex=16",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "kind": "image",
+      "name": "图片",
+      "context": "图片",
+      "noticeBodyHash": "c47d0f3dcb02c8ea54d4b70b82121901de1208807e1874ababa2e9f9505c23c9",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-07T08:25:25.122068+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "textHash": "86058e4523c715fd41a359a1d8f96f4880b2782654121c237a9d9cf1aada3a5d",
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "&",
+                "words": [
+                  {
+                    "text": "&",
+                    "confidence": 0.72616974,
+                    "bbox": [
+                      59,
+                      32,
+                      26,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.72616974
+              },
+              {
+                "text": "此 图 片 来 自 微 信 公 众 平台",
+                "words": [
+                  {
+                    "text": "此",
+                    "confidence": 0.89757919,
+                    "bbox": [
+                      4,
+                      79,
+                      12,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "图",
+                    "confidence": 0.40428387,
+                    "bbox": [
+                      19,
+                      80,
+                      9,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "片",
+                    "confidence": 0.8829679899999999,
+                    "bbox": [
+                      33,
+                      80,
+                      15,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "来",
+                    "confidence": 0.39164635,
+                    "bbox": [
+                      47,
+                      72,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "自",
+                    "confidence": 0.8659451300000001,
+                    "bbox": [
+                      57,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.68141205,
+                    "bbox": [
+                      70,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.91445618,
+                    "bbox": [
+                      80,
+                      80,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.92880562,
+                    "bbox": [
+                      91,
+                      80,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "众",
+                    "confidence": 0.9305548899999999,
+                    "bbox": [
+                      112,
+                      80,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "平台",
+                    "confidence": 0.7468248,
+                    "bbox": [
+                      119,
+                      72,
+                      17,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.39164635
+              },
+              {
+                "text": "未 经 允许 不 可 引用",
+                "words": [
+                  {
+                    "text": "未",
+                    "confidence": 0.95926277,
+                    "bbox": [
+                      22,
+                      101,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "经",
+                    "confidence": 0.58085602,
+                    "bbox": [
+                      39,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "允许",
+                    "confidence": 0.83437691,
+                    "bbox": [
+                      46,
+                      100,
+                      55,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.96766731,
+                    "bbox": [
+                      75,
+                      93,
+                      13,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.902817,
+                    "bbox": [
+                      88,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "引用",
+                    "confidence": 0.91661896,
+                    "bbox": [
+                      103,
+                      100,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.58085602
+              }
+            ],
+            "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+            "normalization": "join_cjk_word_spaces",
+            "width": 140,
+            "height": 140
+          },
+          "qr": [],
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8.img",
+        "sha256": "74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8",
+        "bytes": 2090,
+        "filename": "640",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibECv3pS116Q8jKryZPH4wUEiasQjAdfkMj5SMcjza8rLy2LibQfdlkkXiaiaFW02X6u4NhUlJhkYYA0Y2EAuL6ESOQRwxjmCNvDWk/640?from=appmsg#imgIndex=16"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "15a05f91e73ba04044ce99169e12dbe8d8506d2682e3aa3681083f149b905fc2",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8fIy2IbToRGwiaWcHW9421yUogib38kYiavbfogHK5ic6zcY999LQWvoFjANmqZic5ECQGt8aZibEPW2YsJWLqLSXMfHl1F1GoQfh2s/640?from=appmsg#imgIndex=17",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "kind": "image",
+      "name": "图片",
+      "context": "图片",
+      "noticeBodyHash": "c47d0f3dcb02c8ea54d4b70b82121901de1208807e1874ababa2e9f9505c23c9",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-07T08:25:26.159704+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "textHash": "86058e4523c715fd41a359a1d8f96f4880b2782654121c237a9d9cf1aada3a5d",
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "&",
+                "words": [
+                  {
+                    "text": "&",
+                    "confidence": 0.72616974,
+                    "bbox": [
+                      59,
+                      32,
+                      26,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.72616974
+              },
+              {
+                "text": "此 图 片 来 自 微 信 公 众 平台",
+                "words": [
+                  {
+                    "text": "此",
+                    "confidence": 0.89757919,
+                    "bbox": [
+                      4,
+                      79,
+                      12,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "图",
+                    "confidence": 0.40428387,
+                    "bbox": [
+                      19,
+                      80,
+                      9,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "片",
+                    "confidence": 0.8829679899999999,
+                    "bbox": [
+                      33,
+                      80,
+                      15,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "来",
+                    "confidence": 0.39164635,
+                    "bbox": [
+                      47,
+                      72,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "自",
+                    "confidence": 0.8659451300000001,
+                    "bbox": [
+                      57,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.68141205,
+                    "bbox": [
+                      70,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.91445618,
+                    "bbox": [
+                      80,
+                      80,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.92880562,
+                    "bbox": [
+                      91,
+                      80,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "众",
+                    "confidence": 0.9305548899999999,
+                    "bbox": [
+                      112,
+                      80,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "平台",
+                    "confidence": 0.7468248,
+                    "bbox": [
+                      119,
+                      72,
+                      17,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.39164635
+              },
+              {
+                "text": "未 经 允许 不 可 引用",
+                "words": [
+                  {
+                    "text": "未",
+                    "confidence": 0.95926277,
+                    "bbox": [
+                      22,
+                      101,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "经",
+                    "confidence": 0.58085602,
+                    "bbox": [
+                      39,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "允许",
+                    "confidence": 0.83437691,
+                    "bbox": [
+                      46,
+                      100,
+                      55,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.96766731,
+                    "bbox": [
+                      75,
+                      93,
+                      13,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.902817,
+                    "bbox": [
+                      88,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "引用",
+                    "confidence": 0.91661896,
+                    "bbox": [
+                      103,
+                      100,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.58085602
+              }
+            ],
+            "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+            "normalization": "join_cjk_word_spaces",
+            "width": 140,
+            "height": 140
+          },
+          "qr": [],
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8.img",
+        "sha256": "74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8",
+        "bytes": 2090,
+        "filename": "640",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8fIy2IbToRGwiaWcHW9421yUogib38kYiavbfogHK5ic6zcY999LQWvoFjANmqZic5ECQGt8aZibEPW2YsJWLqLSXMfHl1F1GoQfh2s/640?from=appmsg#imgIndex=17"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "d42500b8c2019ef460ef46e5d349d55cfd84afc9b4d0f1825a423e636e4fbe77",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibQ5OxOLfvic5xGzZsh1mIjjNTVCc2tLj5IbOzAS3PsT0QDu3zVLAF0rjnot6fD9iaqU3Ym25GOKhMn9t1RUaic4MTgUBMxRloPkU/640?from=appmsg#imgIndex=20",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "kind": "image",
+      "name": "图片",
+      "context": "图片",
+      "noticeBodyHash": "c47d0f3dcb02c8ea54d4b70b82121901de1208807e1874ababa2e9f9505c23c9",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-07T08:25:27.009935+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "textHash": "86058e4523c715fd41a359a1d8f96f4880b2782654121c237a9d9cf1aada3a5d",
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "&",
+                "words": [
+                  {
+                    "text": "&",
+                    "confidence": 0.72616974,
+                    "bbox": [
+                      59,
+                      32,
+                      26,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.72616974
+              },
+              {
+                "text": "此 图 片 来 自 微 信 公 众 平台",
+                "words": [
+                  {
+                    "text": "此",
+                    "confidence": 0.89757919,
+                    "bbox": [
+                      4,
+                      79,
+                      12,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "图",
+                    "confidence": 0.40428387,
+                    "bbox": [
+                      19,
+                      80,
+                      9,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "片",
+                    "confidence": 0.8829679899999999,
+                    "bbox": [
+                      33,
+                      80,
+                      15,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "来",
+                    "confidence": 0.39164635,
+                    "bbox": [
+                      47,
+                      72,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "自",
+                    "confidence": 0.8659451300000001,
+                    "bbox": [
+                      57,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.68141205,
+                    "bbox": [
+                      70,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.91445618,
+                    "bbox": [
+                      80,
+                      80,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.92880562,
+                    "bbox": [
+                      91,
+                      80,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "众",
+                    "confidence": 0.9305548899999999,
+                    "bbox": [
+                      112,
+                      80,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "平台",
+                    "confidence": 0.7468248,
+                    "bbox": [
+                      119,
+                      72,
+                      17,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.39164635
+              },
+              {
+                "text": "未 经 允许 不 可 引用",
+                "words": [
+                  {
+                    "text": "未",
+                    "confidence": 0.95926277,
+                    "bbox": [
+                      22,
+                      101,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "经",
+                    "confidence": 0.58085602,
+                    "bbox": [
+                      39,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "允许",
+                    "confidence": 0.83437691,
+                    "bbox": [
+                      46,
+                      100,
+                      55,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.96766731,
+                    "bbox": [
+                      75,
+                      93,
+                      13,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.902817,
+                    "bbox": [
+                      88,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "引用",
+                    "confidence": 0.91661896,
+                    "bbox": [
+                      103,
+                      100,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.58085602
+              }
+            ],
+            "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+            "normalization": "join_cjk_word_spaces",
+            "width": 140,
+            "height": 140
+          },
+          "qr": [],
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8.img",
+        "sha256": "74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8",
+        "bytes": 2090,
+        "filename": "640",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibQ5OxOLfvic5xGzZsh1mIjjNTVCc2tLj5IbOzAS3PsT0QDu3zVLAF0rjnot6fD9iaqU3Ym25GOKhMn9t1RUaic4MTgUBMxRloPkU/640?from=appmsg#imgIndex=20"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "9a56dc19ccf8f23737256048df157a653067a84754c8be57142ba2663e80eff4",
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpiciay9jYjJdPNMoJjiatSTBOlQeuAZ53vegDoadFsB9raIx32SS4UBTzTZGibZHO42ne2r1tbNAticmeEIfNe3NrXTK5qf28PwsbTw/640?from=appmsg#imgIndex=23",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "kind": "image",
+      "name": "图片",
+      "context": "图片",
+      "noticeBodyHash": "c47d0f3dcb02c8ea54d4b70b82121901de1208807e1874ababa2e9f9505c23c9",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-07T08:25:28.048967+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "textHash": "86058e4523c715fd41a359a1d8f96f4880b2782654121c237a9d9cf1aada3a5d",
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "&",
+                "words": [
+                  {
+                    "text": "&",
+                    "confidence": 0.72616974,
+                    "bbox": [
+                      59,
+                      32,
+                      26,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.72616974
+              },
+              {
+                "text": "此 图 片 来 自 微 信 公 众 平台",
+                "words": [
+                  {
+                    "text": "此",
+                    "confidence": 0.89757919,
+                    "bbox": [
+                      4,
+                      79,
+                      12,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "图",
+                    "confidence": 0.40428387,
+                    "bbox": [
+                      19,
+                      80,
+                      9,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "片",
+                    "confidence": 0.8829679899999999,
+                    "bbox": [
+                      33,
+                      80,
+                      15,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "来",
+                    "confidence": 0.39164635,
+                    "bbox": [
+                      47,
+                      72,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "自",
+                    "confidence": 0.8659451300000001,
+                    "bbox": [
+                      57,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.68141205,
+                    "bbox": [
+                      70,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.91445618,
+                    "bbox": [
+                      80,
+                      80,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.92880562,
+                    "bbox": [
+                      91,
+                      80,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "众",
+                    "confidence": 0.9305548899999999,
+                    "bbox": [
+                      112,
+                      80,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "平台",
+                    "confidence": 0.7468248,
+                    "bbox": [
+                      119,
+                      72,
+                      17,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.39164635
+              },
+              {
+                "text": "未 经 允许 不 可 引用",
+                "words": [
+                  {
+                    "text": "未",
+                    "confidence": 0.95926277,
+                    "bbox": [
+                      22,
+                      101,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "经",
+                    "confidence": 0.58085602,
+                    "bbox": [
+                      39,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "允许",
+                    "confidence": 0.83437691,
+                    "bbox": [
+                      46,
+                      100,
+                      55,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.96766731,
+                    "bbox": [
+                      75,
+                      93,
+                      13,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.902817,
+                    "bbox": [
+                      88,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "引用",
+                    "confidence": 0.91661896,
+                    "bbox": [
+                      103,
+                      100,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.58085602
+              }
+            ],
+            "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+            "normalization": "join_cjk_word_spaces",
+            "width": 140,
+            "height": 140
+          },
+          "qr": [],
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8.img",
+        "sha256": "74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8",
+        "bytes": 2090,
+        "filename": "640",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpiciay9jYjJdPNMoJjiatSTBOlQeuAZ53vegDoadFsB9raIx32SS4UBTzTZGibZHO42ne2r1tbNAticmeEIfNe3NrXTK5qf28PwsbTw/640?from=appmsg#imgIndex=23"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "00437330265b4e9d1f5934f0ad7c5e82034d59300eaa0f0372abdf1cc25eb255",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8W0nVztuznuuUHbAucCrF2K7WHw4cGb2ibqg7RicjIibaqco2ribruL55KHhjARMhZfuHPq4kFK7mva35MuLibfjXAWZfe1JslbHgc/640?from=appmsg#imgIndex=26",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "kind": "image",
+      "name": "图片",
+      "context": "图片",
+      "noticeBodyHash": "c47d0f3dcb02c8ea54d4b70b82121901de1208807e1874ababa2e9f9505c23c9",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-07T08:25:28.898212+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "textHash": "86058e4523c715fd41a359a1d8f96f4880b2782654121c237a9d9cf1aada3a5d",
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "&",
+                "words": [
+                  {
+                    "text": "&",
+                    "confidence": 0.72616974,
+                    "bbox": [
+                      59,
+                      32,
+                      26,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.72616974
+              },
+              {
+                "text": "此 图 片 来 自 微 信 公 众 平台",
+                "words": [
+                  {
+                    "text": "此",
+                    "confidence": 0.89757919,
+                    "bbox": [
+                      4,
+                      79,
+                      12,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "图",
+                    "confidence": 0.40428387,
+                    "bbox": [
+                      19,
+                      80,
+                      9,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "片",
+                    "confidence": 0.8829679899999999,
+                    "bbox": [
+                      33,
+                      80,
+                      15,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "来",
+                    "confidence": 0.39164635,
+                    "bbox": [
+                      47,
+                      72,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "自",
+                    "confidence": 0.8659451300000001,
+                    "bbox": [
+                      57,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.68141205,
+                    "bbox": [
+                      70,
+                      80,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "信",
+                    "confidence": 0.91445618,
+                    "bbox": [
+                      80,
+                      80,
+                      8,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.92880562,
+                    "bbox": [
+                      91,
+                      80,
+                      14,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "众",
+                    "confidence": 0.9305548899999999,
+                    "bbox": [
+                      112,
+                      80,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "平台",
+                    "confidence": 0.7468248,
+                    "bbox": [
+                      119,
+                      72,
+                      17,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.39164635
+              },
+              {
+                "text": "未 经 允许 不 可 引用",
+                "words": [
+                  {
+                    "text": "未",
+                    "confidence": 0.95926277,
+                    "bbox": [
+                      22,
+                      101,
+                      17,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "经",
+                    "confidence": 0.58085602,
+                    "bbox": [
+                      39,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "允许",
+                    "confidence": 0.83437691,
+                    "bbox": [
+                      46,
+                      100,
+                      55,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "不",
+                    "confidence": 0.96766731,
+                    "bbox": [
+                      75,
+                      93,
+                      13,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "可",
+                    "confidence": 0.902817,
+                    "bbox": [
+                      88,
+                      93,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "引用",
+                    "confidence": 0.91661896,
+                    "bbox": [
+                      103,
+                      100,
+                      14,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.58085602
+              }
+            ],
+            "text": "&\n此图片来自微信公众平台\n未经允许不可引用",
+            "normalization": "join_cjk_word_spaces",
+            "width": 140,
+            "height": 140
+          },
+          "qr": [],
+          "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8.img",
+        "sha256": "74c10f869f038762324b47d31ddfb8b1622dd6cff59ed4006fab8c57691970b8",
+        "bytes": 2090,
+        "filename": "640",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8W0nVztuznuuUHbAucCrF2K7WHw4cGb2ibqg7RicjIibaqco2ribruL55KHhjARMhZfuHPq4kFK7mva35MuLibfjXAWZfe1JslbHgc/640?from=appmsg#imgIndex=26"
       },
       "pageCount": null,
       "truncated": false,

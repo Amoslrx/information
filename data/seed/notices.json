@@ -180,16 +180,16 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2452,
+  "count": 2457,
   "matched_count": 539,
-  "competition_related_count": 895,
+  "competition_related_count": 896,
   "by_site": {
-    "教务处": 540,
+    "教务处": 542,
+    "校团委": 1052,
     "能动学院": 70,
     "RoboMaster官网": 27,
     "实践教学中心": 403,
     "中国电工技术学会": 3,
-    "校团委": 1049,
     "电气学院": 233,
     "ROBOCON官网": 14,
     "研究生院": 76,
@@ -201,7 +201,7 @@
     "西交ACM校队（VJudge）": 1
   },
   "by_site_competition": {
-    "教务处": 181,
+    "教务处": 182,
     "实践教学中心": 333,
     "中国电工技术学会": 2,
     "校团委": 208,
@@ -218,6 +218,50 @@
   },
   "items": [
     {
+      "date": "2026-12-07",
+      "title": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": true
+    },
+    {
+      "date": "2026-12-07",
+      "title": "关于2026年12月全国大学外语四六级考试期间停课的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+      "source": "jwc_kcap",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-05",
+      "title": "星航说 | 肖毕凯：以志愿微光，赴青春山海，在实践中读懂交大",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+      "source": "tuanwei_news",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-04",
+      "title": "青春志愿同行，关怀不止于学业",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "source": "tuanwei_news",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
       "date": "2026-12-03",
       "title": "西安交通大学举行首届AI赋能教学改革大赛暨冯博琴奖教金育才奖决赛及颁奖仪式",
       "url": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
@@ -227,6 +271,17 @@
       "moe_no": "",
       "matched_keyword": "",
       "is_competition": true
+    },
+    {
+      "date": "2026-12-02",
+      "title": "西安交通大学“思创力”青年创业者俱乐部招募及立项扶持",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
     },
     {
       "date": "2026-12-02",

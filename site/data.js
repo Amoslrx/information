@@ -1,20 +1,20 @@
 // 由 scripts/build_site_data.py 自动生成, 请勿手工编辑
-// 生成时间: 2026-12-06 15:45
+// 生成时间: 2026-12-07 16:27
 window.SITE_DATA = {
- "generatedAt": "2026-12-06 15:45",
+ "generatedAt": "2026-12-07 16:27",
  "stats": {
   "competitions": 94,
-  "notices": 2452,
+  "notices": 2457,
   "noticesMatched": 539,
-  "noticesCompetition": 895,
+  "noticesCompetition": 896,
   "noticesCampus": 148,
   "noticesWithDeadline": 181,
   "competitionsOpen": 0,
   "competitionsSelecting": 0,
   "competitionsRecruiting": 0,
-  "today": "2026-12-06",
+  "today": "2026-12-07",
   "noticeFrom": "2003-12-19",
-  "noticeTo": "2026-12-03",
+  "noticeTo": "2026-12-07",
   "eeDist": {
    "5": 10,
    "4": 10,
@@ -30,32 +30,32 @@ window.SITE_DATA = {
    "C类": 8
   },
   "noticeCat": {
-   "学科竞赛": 817,
+   "学科竞赛": 818,
+   "等级考试": 67,
+   "思政学习": 109,
+   "社会实践": 209,
+   "其他": 889,
    "教学信息": 300,
-   "其他": 888,
-   "等级考试": 66,
-   "文体竞赛": 65,
-   "思政学习": 108,
-   "社会实践": 208
+   "文体竞赛": 65
   },
   "noticeGroup": {
-   "学科竞赛": 883,
+   "学科竞赛": 885,
+   "思政学习": 109,
+   "社会实践": 209,
+   "其他": 889,
    "教学信息": 300,
-   "其他": 888,
-   "文体竞赛": 65,
-   "思政学习": 108,
-   "社会实践": 208
+   "文体竞赛": 65
   },
   "withUrl": 83,
   "xjtuKnown": 27,
   "crawledPages": 106,
   "bySite": {
-   "教务处": 540,
+   "教务处": 542,
+   "校团委": 1052,
    "能动学院": 70,
    "RoboMaster官网": 27,
    "实践教学中心": 403,
    "中国电工技术学会": 3,
-   "校团委": 1049,
    "电气学院": 233,
    "ROBOCON官网": 14,
    "研究生院": 76,
@@ -137,9 +137,9 @@ window.SITE_DATA = {
    "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 17,
+    "total": 22,
     "byStatus": {
-     "success": 0,
+     "success": 5,
      "empty": 1,
      "failed": 16,
      "pending": 0
@@ -7760,7 +7760,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:41.345387+00:00",
+        "fetchedAt": "2026-12-07T08:25:08.206704+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -13255,7 +13255,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:41.345387+00:00",
+      "fetchedAt": "2026-12-07T08:25:08.206704+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -63527,7 +63527,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:37.904941+00:00",
+        "fetchedAt": "2026-12-07T08:25:05.389211+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63541,7 +63541,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:37.905586+00:00",
+        "fetchedAt": "2026-12-07T08:25:05.716280+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63555,7 +63555,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:37.906040+00:00",
+        "fetchedAt": "2026-12-07T08:25:06.798306+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63569,7 +63569,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:40.226052+00:00",
+        "fetchedAt": "2026-12-07T08:25:07.173797+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -64910,7 +64910,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:37.904941+00:00",
+      "fetchedAt": "2026-12-07T08:25:05.389211+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -64924,7 +64924,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:37.905586+00:00",
+      "fetchedAt": "2026-12-07T08:25:05.716280+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -64938,7 +64938,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:37.906040+00:00",
+      "fetchedAt": "2026-12-07T08:25:06.798306+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -64952,7 +64952,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:40.226052+00:00",
+      "fetchedAt": "2026-12-07T08:25:07.173797+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65861,7 +65861,7 @@ window.SITE_DATA = {
     "group": "其他",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-06T07:42:37.904941+00:00",
+    "fetchedAt": "2026-12-07T08:25:05.389211+00:00",
     "association": {
      "year": 2027,
      "yearEnd": 2027,
@@ -92093,7 +92093,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:45.595985+00:00",
+        "fetchedAt": "2026-12-07T08:25:14.664261+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -92912,7 +92912,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:45.595985+00:00",
+      "fetchedAt": "2026-12-07T08:25:14.664261+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -97288,7 +97288,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:40.230173+00:00",
+        "fetchedAt": "2026-12-07T08:25:07.187710+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -98591,7 +98591,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:40.230173+00:00",
+      "fetchedAt": "2026-12-07T08:25:07.187710+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -167093,7 +167093,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:41.995550+00:00",
+        "fetchedAt": "2026-12-07T08:25:09.853027+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168258,7 +168258,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:43.825402+00:00",
+        "fetchedAt": "2026-12-07T08:25:12.050474+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168627,7 +168627,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:43.835394+00:00",
+        "fetchedAt": "2026-12-07T08:25:12.077629+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -174786,7 +174786,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:41.389286+00:00",
+        "fetchedAt": "2026-12-07T08:25:09.654486+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -181607,7 +181607,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:42.030995+00:00",
+        "fetchedAt": "2026-12-07T08:25:10.190606+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -184072,7 +184072,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:43.209824+00:00",
+        "fetchedAt": "2026-12-07T08:25:11.642787+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -186481,7 +186481,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:41.389286+00:00",
+      "fetchedAt": "2026-12-07T08:25:09.654486+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186495,7 +186495,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:41.995550+00:00",
+      "fetchedAt": "2026-12-07T08:25:09.853027+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186817,7 +186817,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:42.030995+00:00",
+      "fetchedAt": "2026-12-07T08:25:10.190606+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186831,7 +186831,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:43.209824+00:00",
+      "fetchedAt": "2026-12-07T08:25:11.642787+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187202,7 +187202,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:43.825402+00:00",
+      "fetchedAt": "2026-12-07T08:25:12.050474+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187824,7 +187824,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:43.835394+00:00",
+      "fetchedAt": "2026-12-07T08:25:12.077629+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240114,7 +240114,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-06T07:42:37.902846+00:00",
+        "fetchedAt": "2026-12-07T08:25:05.383151+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240160,7 +240160,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-06T07:42:37.902846+00:00",
+      "fetchedAt": "2026-12-07T08:25:05.383151+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240392,7 +240392,7 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-06T07:42:37.902846+00:00",
+    "fetchedAt": "2026-12-07T08:25:05.383151+00:00",
     "association": {
      "year": null,
      "yearEnd": null,
@@ -240475,6 +240475,1807 @@ window.SITE_DATA = {
   }
  ],
  "notices": [
+  {
+   "title": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+   "date": "2026-12-07",
+   "url": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "教务处",
+   "sourceLabel": "教务处",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "学科竞赛",
+   "group": "学科竞赛",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-07T08:25:03.728791+00:00",
+   "identitySources": [
+    {
+     "raw": "为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。",
+     "location": {
+      "type": "body",
+      "start": 14,
+      "end": 227
+     }
+    },
+    {
+     "raw": "学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。",
+     "location": {
+      "type": "body",
+      "start": 319,
+      "end": 408
+     }
+    },
+    {
+     "raw": "4.鼓励2026年立项的、符合“挑战杯”竞赛要求的省级与国家级大学生创新创业训练计划项目，2026年假期“三下乡”“返家乡”社会实践活动中立项并开展社会调查的项目参赛。",
+     "location": {
+      "type": "body",
+      "start": 1806,
+      "end": 1890
+     }
+    },
+    {
+     "raw": "各院成立院级工作组，并将竞赛工作组信息于2026年12月16日前通过如下链接填写上报。",
+     "location": {
+      "type": "body",
+      "start": 1958,
+      "end": 2001
+     }
+    },
+    {
+     "raw": "本届大赛依托专用赛事系统开展，需在截止日期前登录西安交通大学第38届“腾飞杯”创新创业大赛赛事系统报名。",
+     "location": {
+      "type": "body",
+      "start": 2063,
+      "end": 2115
+     }
+    },
+    {
+     "raw": "4.在“腾飞杯”取得优异成绩的参赛团队可推荐至2027年中国国际大学生创新大赛、全国大学生节能减排社会实践与科技竞赛等A类竞赛校内选拔。",
+     "location": {
+      "type": "body",
+      "start": 2899,
+      "end": 2967
+     }
+    },
+    {
+     "raw": "西安交通大学第38届“腾飞杯”大赛组委会",
+     "location": {
+      "type": "body",
+      "start": 4099,
+      "end": 4119
+     }
+    }
+   ],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631815",
+     "name": "附件一：作品文本模板-自然科学类学术论文、哲学社科类调查报告、科创实践类创新组.doc",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631815",
+      "raw": "附件一：作品文本模板-自然科学类学术论文、哲学社科类调查报告、科创实践类创新组.doc",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631815"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631814",
+     "name": "附件二：作品文本模板-科创实践类创业组.docx",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631814",
+      "raw": "附件二：作品文本模板-科创实践类创业组.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631814"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631816",
+     "name": "附件三：支撑材料模板.docx",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "requiredMaterials"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631816",
+      "raw": "附件三：支撑材料模板.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631816"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/2/4E/C7/48AB5646CE477810433CD1B8BB4_EE571127_341D5.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/2/4E/C7/48AB5646CE477810433CD1B8BB4_EE571127_341D5.png",
+      "raw": "XJTU第38届“腾飞杯”，群号1106159003、1106452408（注：两群通知相同，加任一群均可，加群申请备注：学号+姓名+班级）",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/2/4E/C7/48AB5646CE477810433CD1B8BB4_EE571127_341D5.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://jwc.xjtu.edu.cn/__local/D/CD/9D/BE1094D647613BCFEEA2B561C55_278A6F66_341D5.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/__local/D/CD/9D/BE1094D647613BCFEEA2B561C55_278A6F66_341D5.png",
+      "raw": "XJTU第38届“腾飞杯”，群号1106159003、1106452408（注：两群通知相同，加任一群均可，加群申请备注：学号+姓名+班级）",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "image",
+       "url": "https://jwc.xjtu.edu.cn/__local/D/CD/9D/BE1094D647613BCFEEA2B561C55_278A6F66_341D5.png"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "reference",
+     "url": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+     "name": "原网页中的附件／二维码提示",
+     "state": "resource_pending",
+     "resourceStatus": "reference",
+     "error": "",
+     "fieldKeys": [
+      "requiredMaterials"
+     ],
+     "evidence": {
+      "value": "1.科创实践赛道、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道申报参赛作品包含项目介绍PPT、作品文本、附件支撑材料，模板详见附件1、附件2、附件3。",
+      "raw": "1.科创实践赛道、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道申报参赛作品包含项目介绍PPT、作品文本、附件支撑材料，模板详见附件1、附件2、附件3。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 1450,
+       "end": 1530
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "各书院、学院（部、中心）：\n为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下：\n一、参赛对象\n2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。\n二、工作机构\n学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。\n三、竞赛内容及要求\n竞赛设主体赛和企业专项赛。其中主体赛设科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛…",
+   "excerptEvidence": {
+    "value": "各书院、学院（部、中心）：\n为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下：\n一、参赛对象\n2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。\n二、工作机构\n学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。\n三、竞赛内容及要求\n竞赛设主体赛和企业专项赛。其中主体赛设科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛",
+    "raw": "各书院、学院（部、中心）：\n为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下：\n一、参赛对象\n2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。\n二、工作机构\n学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。\n三、竞赛内容及要求\n竞赛设主体赛和企业专项赛。其中主体赛设科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631815",
+     "text": "附件一：作品文本模板-自然科学类学术论文、哲学社科类调查报告、科创实践类创新组.doc",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631815",
+      "raw": "附件一：作品文本模板-自然科学类学术论文、哲学社科类调查报告、科创实践类创新组.doc",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631815"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631814",
+     "text": "附件二：作品文本模板-科创实践类创业组.docx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631814",
+      "raw": "附件二：作品文本模板-科创实践类创业组.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631814"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631816",
+     "text": "附件三：支撑材料模板.docx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631816",
+      "raw": "附件三：支撑材料模板.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631816"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "191b147fd3e234f949996b789a796210f227937826ec764d691925f2596c3851",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+    "competitionNames": [
+     {
+      "value": "创新创业大赛",
+      "raw": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 43
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editions": [
+     {
+      "value": "第38届",
+      "raw": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 43
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "audiences": [
+     {
+      "value": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+      "raw": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 242,
+       "end": 311
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "tracks": [
+     {
+      "value": "（一）科创实践赛道",
+      "raw": "（一）科创实践赛道",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 766,
+       "end": 775
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "id": "track-b3c21fbd76"
+     },
+     {
+      "value": "（二）自然科学类学术论文赛道",
+      "raw": "（二）自然科学类学术论文赛道",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 1111,
+       "end": 1125
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "id": "track-e65bd7635d"
+     },
+     {
+      "value": "（三）哲学社会科学类社会调查报告赛道",
+      "raw": "（三）哲学社会科学类社会调查报告赛道",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 1222,
+       "end": 1240
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "id": "track-8534ccd410"
+     }
+    ],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [
+     {
+      "value": "各院可推选本院参赛作品的前80%至校级赛事（各院提交作品总数以系统信息为准），其中前50%将参与校级更高奖项的争夺，其余30%拟授校级优秀奖。",
+      "raw": "各院可推选本院参赛作品的前80%至校级赛事（各院提交作品总数以系统信息为准），其中前50%将参与校级更高奖项的争夺，其余30%拟授校级优秀奖。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 2258,
+       "end": 2329
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "timeline": [
+     {
+      "value": "2027-06-01",
+      "raw": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 242,
+       "end": 311
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年6月1日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2025-06-01",
+      "raw": "申报参赛的作品必须是2025年6月1日以后完成的学生主导的创新创业成果，参赛项目应有较高立意，应符合国家相关法律法规规定、政策导向。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 548,
+       "end": 614
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "before_publication"
+      ],
+      "trackId": null,
+      "kind": "submission",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2025年6月1日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2027-06-01",
+      "raw": "硕博连读生若在2027年6月1日以前未通过博士资格考试的，可以按硕士生学历申报作品。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 1721,
+       "end": 1763
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年6月1日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-16",
+      "raw": "各院成立院级工作组，并将竞赛工作组信息于2026年12月16日前通过如下链接填写上报。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 1958,
+       "end": 2001
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月16日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2027-01-08",
+      "raw": "1.参赛报名（2027年1月8日前）",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 2044,
+       "end": 2062
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年1月8日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2027-02-22",
+      "raw": "2.作品申报（2027年2月22日前）",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 2116,
+       "end": 2135
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "submission",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年2月22日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2027-03-08",
+      "raw": "3.院级选推（2027年3月8日前）",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 2206,
+       "end": 2224
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年3月8日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2027-03-15",
+      "raw": "4.校级初赛（2027年3月15日前）",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 2330,
+       "end": 2349
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年3月15日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2027-03-31",
+      "raw": "5.校级决赛（2027年3月31日前）",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 2392,
+       "end": 2411
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年3月31日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-07",
+      "raw": "2026年12月7日",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "location": {
+       "type": "body",
+       "start": 4120,
+       "end": 4130
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月7日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [
+     {
+      "name": {
+       "value": "边老师",
+       "raw": "校团委：边老师 82668261",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+       "location": {
+        "type": "body",
+        "start": 3865,
+        "end": 3881
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [
+       {
+        "value": "82668261",
+        "raw": "校团委：边老师 82668261",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+        "location": {
+         "type": "body",
+         "start": 3865,
+         "end": 3881
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "emails": [],
+      "qq": [],
+      "trackId": null
+     }
+    ],
+    "groups": [
+     {
+      "kind": "unknown",
+      "number": {
+       "value": "1106159003",
+       "raw": "XJTU第38届“腾飞杯”，群号1106159003、1106452408（注：两群通知相同，加任一群均可，加群申请备注：学号+姓名+班级）",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+       "location": {
+        "type": "body",
+        "start": 3957,
+        "end": 4027
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "images": [],
+      "trackId": null
+     },
+     {
+      "kind": "unknown",
+      "number": {
+       "value": "1106452408",
+       "raw": "XJTU第38届“腾飞杯”，群号1106159003、1106452408（注：两群通知相同，加任一群均可，加群申请备注：学号+姓名+班级）",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+       "location": {
+        "type": "body",
+        "start": 3957,
+        "end": 4027
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "images": [],
+      "trackId": null
+     }
+    ],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+   "repostSources": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+     "date": "2026-12-07",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "关于2026年12月全国大学外语四六级考试期间停课的通知",
+   "date": "2026-12-07",
+   "url": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "教务处",
+   "sourceLabel": "教务处",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "等级考试",
+   "group": "学科竞赛",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-07T08:25:03.730152+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [],
+   "excerpt": "各学院（部、中心），有关单位：\n根据国家统一安排，2026年全国大学外语四六级考试于12月12日（第13周周六）举行。我校兴庆、雁塔、创新港部分教室用为考场。现将此期间本科生、研究生教学有关工作安排如下：\n一、考试期间停课安排\n1.本科生课程\n因多数学生需参加考试，安排在12月12日第1-8节的本科生课程停课。\n2.研究生课程\n安排在12月12日的研究生课程原则上不停课，教室被用作四六级考场的课程由研究生院主动联系涉及学院，协助更换授课地点。如有需要，授课教师可选择停课一次，后期进行补课。\n二、调补课手续办理\n停课所缺课时数，教师如需补课，按以下办法处理（此类补课申请不占调改课次数）：\n1.本科生课程\n请在教务处“综合教学服务平台”(https://jwxt.xjtu.edu.cn)的“调课管理”模块申请。经开课单位、教务处审核通过后，方可生效。\n2.研究生课程\n请在“研究生信息管理系统（https://gs.xjtu.edu.cn/yjsywxgxtrk.htm）”的“调改课申请”模块申请，改课原因注明“四六级补课”。经开课单位、研究生院审核通…",
+   "excerptEvidence": {
+    "value": "各学院（部、中心），有关单位：\n根据国家统一安排，2026年全国大学外语四六级考试于12月12日（第13周周六）举行。我校兴庆、雁塔、创新港部分教室用为考场。现将此期间本科生、研究生教学有关工作安排如下：\n一、考试期间停课安排\n1.本科生课程\n因多数学生需参加考试，安排在12月12日第1-8节的本科生课程停课。\n2.研究生课程\n安排在12月12日的研究生课程原则上不停课，教室被用作四六级考场的课程由研究生院主动联系涉及学院，协助更换授课地点。如有需要，授课教师可选择停课一次，后期进行补课。\n二、调补课手续办理\n停课所缺课时数，教师如需补课，按以下办法处理（此类补课申请不占调改课次数）：\n1.本科生课程\n请在教务处“综合教学服务平台”(https://jwxt.xjtu.edu.cn)的“调课管理”模块申请。经开课单位、教务处审核通过后，方可生效。\n2.研究生课程\n请在“研究生信息管理系统（https://gs.xjtu.edu.cn/yjsywxgxtrk.htm）”的“调改课申请”模块申请，改课原因注明“四六级补课”。经开课单位、研究生院审核通",
+    "raw": "各学院（部、中心），有关单位：\n根据国家统一安排，2026年全国大学外语四六级考试于12月12日（第13周周六）举行。我校兴庆、雁塔、创新港部分教室用为考场。现将此期间本科生、研究生教学有关工作安排如下：\n一、考试期间停课安排\n1.本科生课程\n因多数学生需参加考试，安排在12月12日第1-8节的本科生课程停课。\n2.研究生课程\n安排在12月12日的研究生课程原则上不停课，教室被用作四六级考场的课程由研究生院主动联系涉及学院，协助更换授课地点。如有需要，授课教师可选择停课一次，后期进行补课。\n二、调补课手续办理\n停课所缺课时数，教师如需补课，按以下办法处理（此类补课申请不占调改课次数）：\n1.本科生课程\n请在教务处“综合教学服务平台”(https://jwxt.xjtu.edu.cn)的“调课管理”模块申请。经开课单位、教务处审核通过后，方可生效。\n2.研究生课程\n请在“研究生信息管理系统（https://gs.xjtu.edu.cn/yjsywxgxtrk.htm）”的“调改课申请”模块申请，改课原因注明“四六级补课”。经开课单位、研究生院审核通",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "9cbada8a422ff267f9465fe697ff075862d57b8523c1a60a5e16cf175e5f2d56",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-12",
+      "raw": "根据国家统一安排，2026年全国大学外语四六级考试于12月12日（第13周周六）举行。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+      "location": {
+       "type": "body",
+       "start": 16,
+       "end": 59
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "12月12日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-12",
+      "raw": "因多数学生需参加考试，安排在12月12日第1-8节的本科生课程停课。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+      "location": {
+       "type": "body",
+       "start": 122,
+       "end": 156
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "12月12日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-12",
+      "raw": "安排在12月12日的研究生课程原则上不停课，教室被用作四六级考场的课程由研究生院主动联系涉及学院，协助更换授课地点。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+      "location": {
+       "type": "body",
+       "start": 165,
+       "end": 223
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "12月12日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-07",
+      "raw": "2026年12月7日",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+      "location": {
+       "type": "body",
+       "start": 539,
+       "end": 549
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月7日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+   "repostSources": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+     "date": "2026-12-07",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "星航说 | 肖毕凯：以志愿微光，赴青春山海，在实践中读懂交大",
+   "date": "2026-12-05",
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+   "competition": "",
+   "moeNo": null,
+   "site": "校团委",
+   "sourceLabel": "校团委",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "思政学习",
+   "group": "思政学习",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-07T08:25:03.730841+00:00",
+   "identitySources": [
+    {
+     "raw": "把实践成果带上赛场，肖毕凯代表助老团队站上第八届“公益之星”大赛的答辩舞台，将助老实践的所思所行娓娓道来，讲好交大青年的公益故事。",
+     "location": {
+      "type": "body",
+      "start": 1048,
+      "end": 1113
+     }
+    }
+   ],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261206/3d53a983-f269-4ed6-9ce0-c3f74cd9c3d2.jpg",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261206/6db60df7-a243-41be-81ad-342eaac6ed56.jpg",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261206/892dad3d-879f-47f1-8fa7-f8373a1996ee.jpg",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261206/c29a4dbc-7513-4561-9b8c-d68dae5e5300.jpg",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261206/02b7512f-1e35-4699-82a4-213e773745d2.jpg",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261206/da6fe983-74db-4344-a0ce-0aa848fba8d6.jpg",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261206/31ddcf21-8110-4b42-83ba-3b0b02fee464.jpg",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261206/631e2706-1a2b-4663-80bb-d0e948ee95a4.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibgK9vDMALMuZeBWng10doev4hHRFH1O7s9CQ6ed8AJPMH1iaxutx1bo1XuKOiatXFd3CgUcKDRnsWTfibSjzBhUia4icbNoXbumfias/640?from=appmsg#imgIndex=20",
+     "name": "图片",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibgK9vDMALMuZeBWng10doev4hHRFH1O7s9CQ6ed8AJPMH1iaxutx1bo1XuKOiatXFd3CgUcKDRnsWTfibSjzBhUia4icbNoXbumfias/640?from=appmsg#imgIndex=20",
+      "raw": "2",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibgK9vDMALMuZeBWng10doev4hHRFH1O7s9CQ6ed8AJPMH1iaxutx1bo1XuKOiatXFd3CgUcKDRnsWTfibSjzBhUia4icbNoXbumfias/640?from=appmsg#imgIndex=20"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpibhqqFTAQKUWnK6ibDTyibQ8kSo3VCFWZoSNt9VXCJ603YaaxHOGJAfZvNHUoFqicxwksn29ZpUXry3Um0UlzzVXicCpRNqaX3z4Ns/640?from=appmsg#imgIndex=22",
+     "name": "图片",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpibhqqFTAQKUWnK6ibDTyibQ8kSo3VCFWZoSNt9VXCJ603YaaxHOGJAfZvNHUoFqicxwksn29ZpUXry3Um0UlzzVXicCpRNqaX3z4Ns/640?from=appmsg#imgIndex=22",
+      "raw": "3",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpibhqqFTAQKUWnK6ibDTyibQ8kSo3VCFWZoSNt9VXCJ603YaaxHOGJAfZvNHUoFqicxwksn29ZpUXry3Um0UlzzVXicCpRNqaX3z4Ns/640?from=appmsg#imgIndex=22"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9xTeHDkMPiaPkMu0PMlk6nsGHPaM4KLLfAw7DFLiaiar5Co1WjSfibEDAdObfIbf7TlGN4XMaU5JicL08BDZa5M853oM17wqNDiblCA/640?from=appmsg#imgIndex=24",
+     "name": "图片",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9xTeHDkMPiaPkMu0PMlk6nsGHPaM4KLLfAw7DFLiaiar5Co1WjSfibEDAdObfIbf7TlGN4XMaU5JicL08BDZa5M853oM17wqNDiblCA/640?from=appmsg#imgIndex=24",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9xTeHDkMPiaPkMu0PMlk6nsGHPaM4KLLfAw7DFLiaiar5Co1WjSfibEDAdObfIbf7TlGN4XMaU5JicL08BDZa5M853oM17wqNDiblCA/640?from=appmsg#imgIndex=24"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpicnLxYh8liat45eJJla8G400Iic7XVvoV3TiaPWLvUz3cibwfiaCJn1qgwUY41IibsYAOLZDQ7CmicpXjJDstiaICDFQicYiccNFfjqe6kok/640?from=appmsg#imgIndex=25",
+     "name": "图片",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpicnLxYh8liat45eJJla8G400Iic7XVvoV3TiaPWLvUz3cibwfiaCJn1qgwUY41IibsYAOLZDQ7CmicpXjJDstiaICDFQicYiccNFfjqe6kok/640?from=appmsg#imgIndex=25",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpicnLxYh8liat45eJJla8G400Iic7XVvoV3TiaPWLvUz3cibwfiaCJn1qgwUY41IibsYAOLZDQ7CmicpXjJDstiaICDFQicYiccNFfjqe6kok/640?from=appmsg#imgIndex=25"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/mmbiz_png/mHc4yZiajnp8EKiaqSeLwRYmcXTnDQCzDRo1qCib1AKicJIasx1MAuFsze4x804PoXm4g39pV8vHCTOvdobrkp7sXTkh5DjSPYibPpOxDdDNO8gg/640?from=appmsg#imgIndex=27",
+     "name": "图片",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/mmbiz_png/mHc4yZiajnp8EKiaqSeLwRYmcXTnDQCzDRo1qCib1AKicJIasx1MAuFsze4x804PoXm4g39pV8vHCTOvdobrkp7sXTkh5DjSPYibPpOxDdDNO8gg/640?from=appmsg#imgIndex=27",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/mmbiz_png/mHc4yZiajnp8EKiaqSeLwRYmcXTnDQCzDRo1qCib1AKicJIasx1MAuFsze4x804PoXm4g39pV8vHCTOvdobrkp7sXTkh5DjSPYibPpOxDdDNO8gg/640?from=appmsg#imgIndex=27"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "星航说 | 肖毕凯：以志愿微光，赴青春山海，在实践中读懂交大\n“星航计划”启动以来，西安交通大学各校区积极响应，星航志愿服务团的骨干成员们如繁星闪耀，照亮校园安全之路。\n“揽星筑暖，笃行护航；心有光亮，自在远航”。本期“星航说”，让我们走进兴庆校区星航志愿服务团副团长肖毕凯的故事。\n肖毕凯，马克思主义学院崇实书院马理论2402班本科生，共青团员，现任星航志愿服务团副团长、马克思主义学院2026级新生朋辈辅导员。曾获校级二等奖学金、优秀学生干部、优秀学生、优秀宿舍长、优秀共青团员等荣誉，累计志愿时长530余小时。\n当志愿初心遇见西迁沃土，当青年热忱融入交大岁月。肖毕凯将课堂所学延伸到校园各处、实践一线，从日常巡楼的细微坚守，到助老服务的温情陪伴；从寻访西迁前辈的红色实践，到深耕星航计划的责任担当。五百余小时志愿时光，一步一履，书写奉献答卷。\n始于点滴:\n于巡楼值守与助老服务间\n传递温度\n巡楼值守\n1 志愿之路，始于平凡日常。在入校加入星航志愿服务团后，肖毕凯从校园巡楼排查做起，夜色之中穿梭教学楼，细致检查门窗设施、排查校园安全隐患，以点滴行动守护校…",
+   "excerptEvidence": {
+    "value": "星航说 | 肖毕凯：以志愿微光，赴青春山海，在实践中读懂交大\n“星航计划”启动以来，西安交通大学各校区积极响应，星航志愿服务团的骨干成员们如繁星闪耀，照亮校园安全之路。\n“揽星筑暖，笃行护航；心有光亮，自在远航”。本期“星航说”，让我们走进兴庆校区星航志愿服务团副团长肖毕凯的故事。\n肖毕凯，马克思主义学院崇实书院马理论2402班本科生，共青团员，现任星航志愿服务团副团长、马克思主义学院2026级新生朋辈辅导员。曾获校级二等奖学金、优秀学生干部、优秀学生、优秀宿舍长、优秀共青团员等荣誉，累计志愿时长530余小时。\n当志愿初心遇见西迁沃土，当青年热忱融入交大岁月。肖毕凯将课堂所学延伸到校园各处、实践一线，从日常巡楼的细微坚守，到助老服务的温情陪伴；从寻访西迁前辈的红色实践，到深耕星航计划的责任担当。五百余小时志愿时光，一步一履，书写奉献答卷。\n始于点滴:\n于巡楼值守与助老服务间\n传递温度\n巡楼值守\n1 志愿之路，始于平凡日常。在入校加入星航志愿服务团后，肖毕凯从校园巡楼排查做起，夜色之中穿梭教学楼，细致检查门窗设施、排查校园安全隐患，以点滴行动守护校",
+    "raw": "星航说 | 肖毕凯：以志愿微光，赴青春山海，在实践中读懂交大\n“星航计划”启动以来，西安交通大学各校区积极响应，星航志愿服务团的骨干成员们如繁星闪耀，照亮校园安全之路。\n“揽星筑暖，笃行护航；心有光亮，自在远航”。本期“星航说”，让我们走进兴庆校区星航志愿服务团副团长肖毕凯的故事。\n肖毕凯，马克思主义学院崇实书院马理论2402班本科生，共青团员，现任星航志愿服务团副团长、马克思主义学院2026级新生朋辈辅导员。曾获校级二等奖学金、优秀学生干部、优秀学生、优秀宿舍长、优秀共青团员等荣誉，累计志愿时长530余小时。\n当志愿初心遇见西迁沃土，当青年热忱融入交大岁月。肖毕凯将课堂所学延伸到校园各处、实践一线，从日常巡楼的细微坚守，到助老服务的温情陪伴；从寻访西迁前辈的红色实践，到深耕星航计划的责任担当。五百余小时志愿时光，一步一履，书写奉献答卷。\n始于点滴:\n于巡楼值守与助老服务间\n传递温度\n巡楼值守\n1 志愿之路，始于平凡日常。在入校加入星航志愿服务团后，肖毕凯从校园巡楼排查做起，夜色之中穿梭教学楼，细致检查门窗设施、排查校园安全隐患，以点滴行动守护校",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "b42dc7d4492c40cab15fe2c95c3d28f84d4bc2288679b3bbfadd3eb4ecfb00f5",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+    "competitionNames": [],
+    "editions": [
+     {
+      "value": "第八届",
+      "raw": "把实践成果带上赛场，肖毕凯代表助老团队站上第八届“公益之星”大赛的答辩舞台，将助老实践的所思所行娓娓道来，讲好交大青年的公益故事。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+      "location": {
+       "type": "body",
+       "start": 1048,
+       "end": 1113
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "第十一届",
+      "raw": "走出校园，他参与第十一届思源学子源动力训练营北京实践，走出象牙塔向外看世界，在社会实践开阔眼界，淬炼综合素养。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+      "location": {
+       "type": "body",
+       "start": 1649,
+       "end": 1704
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+   "repostSources": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+     "date": "2026-12-05",
+     "sourceLabel": "校团委"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "青春志愿同行，关怀不止于学业",
+   "date": "2026-12-04",
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+   "competition": "",
+   "moeNo": null,
+   "site": "校团委",
+   "sourceLabel": "校团委",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "社会实践",
+   "group": "社会实践",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-07T08:25:03.731710+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9Az4L9NNA7licw5qxgSLuVaeianHUAhXGsV7wXxgjAF56rT1VOej8YX86afnzl2eKAMziaZEdoyYmB9UjsD2o29kcvn06icicibwWrc/640?from=appmsg#imgIndex=6",
+     "name": "图片",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9Az4L9NNA7licw5qxgSLuVaeianHUAhXGsV7wXxgjAF56rT1VOej8YX86afnzl2eKAMziaZEdoyYmB9UjsD2o29kcvn06icicibwWrc/640?from=appmsg#imgIndex=6",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9Az4L9NNA7licw5qxgSLuVaeianHUAhXGsV7wXxgjAF56rT1VOej8YX86afnzl2eKAMziaZEdoyYmB9UjsD2o29kcvn06icicibwWrc/640?from=appmsg#imgIndex=6"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpibSxic85u7SPoBlsEZfG6mj7BRvWk8QebCqM5afSqjZbq3oGibwWXUqkWYvyBQSKZvvPT16ia6hC42usm9URicauibEicVJw8BUUgx74/640?from=appmsg#imgIndex=9",
+     "name": "图片",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpibSxic85u7SPoBlsEZfG6mj7BRvWk8QebCqM5afSqjZbq3oGibwWXUqkWYvyBQSKZvvPT16ia6hC42usm9URicauibEicVJw8BUUgx74/640?from=appmsg#imgIndex=9",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpibSxic85u7SPoBlsEZfG6mj7BRvWk8QebCqM5afSqjZbq3oGibwWXUqkWYvyBQSKZvvPT16ia6hC42usm9URicauibEicVJw8BUUgx74/640?from=appmsg#imgIndex=9"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9EamicI3jNVZn2Y4oHj4sxbevHmhEliawiawelxiajeQtg5HyTShZC4k2W7ClABB8O3TTLkxF0U8eXXyWMxkiaJETnibbb3VUvpD0K8/640?from=appmsg#imgIndex=12",
+     "name": "图片",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9EamicI3jNVZn2Y4oHj4sxbevHmhEliawiawelxiajeQtg5HyTShZC4k2W7ClABB8O3TTLkxF0U8eXXyWMxkiaJETnibbb3VUvpD0K8/640?from=appmsg#imgIndex=12",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9EamicI3jNVZn2Y4oHj4sxbevHmhEliawiawelxiajeQtg5HyTShZC4k2W7ClABB8O3TTLkxF0U8eXXyWMxkiaJETnibbb3VUvpD0K8/640?from=appmsg#imgIndex=12"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9XpTnPvSwWkQtdmzicKMmFJk37EaVxRy4Fk9icyibyILSb190wsc2nDzl1icicBPNib6wCaSKOdibWrfryFd8IMP8fOht3H39pYEFVYc/640?from=appmsg#imgIndex=13",
+     "name": "图片",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9XpTnPvSwWkQtdmzicKMmFJk37EaVxRy4Fk9icyibyILSb190wsc2nDzl1icicBPNib6wCaSKOdibWrfryFd8IMP8fOht3H39pYEFVYc/640?from=appmsg#imgIndex=13",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9XpTnPvSwWkQtdmzicKMmFJk37EaVxRy4Fk9icyibyILSb190wsc2nDzl1icicBPNib6wCaSKOdibWrfryFd8IMP8fOht3H39pYEFVYc/640?from=appmsg#imgIndex=13"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibECv3pS116Q8jKryZPH4wUEiasQjAdfkMj5SMcjza8rLy2LibQfdlkkXiaiaFW02X6u4NhUlJhkYYA0Y2EAuL6ESOQRwxjmCNvDWk/640?from=appmsg#imgIndex=16",
+     "name": "图片",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibECv3pS116Q8jKryZPH4wUEiasQjAdfkMj5SMcjza8rLy2LibQfdlkkXiaiaFW02X6u4NhUlJhkYYA0Y2EAuL6ESOQRwxjmCNvDWk/640?from=appmsg#imgIndex=16",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibECv3pS116Q8jKryZPH4wUEiasQjAdfkMj5SMcjza8rLy2LibQfdlkkXiaiaFW02X6u4NhUlJhkYYA0Y2EAuL6ESOQRwxjmCNvDWk/640?from=appmsg#imgIndex=16"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8fIy2IbToRGwiaWcHW9421yUogib38kYiavbfogHK5ic6zcY999LQWvoFjANmqZic5ECQGt8aZibEPW2YsJWLqLSXMfHl1F1GoQfh2s/640?from=appmsg#imgIndex=17",
+     "name": "图片",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8fIy2IbToRGwiaWcHW9421yUogib38kYiavbfogHK5ic6zcY999LQWvoFjANmqZic5ECQGt8aZibEPW2YsJWLqLSXMfHl1F1GoQfh2s/640?from=appmsg#imgIndex=17",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8fIy2IbToRGwiaWcHW9421yUogib38kYiavbfogHK5ic6zcY999LQWvoFjANmqZic5ECQGt8aZibEPW2YsJWLqLSXMfHl1F1GoQfh2s/640?from=appmsg#imgIndex=17"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibQ5OxOLfvic5xGzZsh1mIjjNTVCc2tLj5IbOzAS3PsT0QDu3zVLAF0rjnot6fD9iaqU3Ym25GOKhMn9t1RUaic4MTgUBMxRloPkU/640?from=appmsg#imgIndex=20",
+     "name": "图片",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibQ5OxOLfvic5xGzZsh1mIjjNTVCc2tLj5IbOzAS3PsT0QDu3zVLAF0rjnot6fD9iaqU3Ym25GOKhMn9t1RUaic4MTgUBMxRloPkU/640?from=appmsg#imgIndex=20",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibQ5OxOLfvic5xGzZsh1mIjjNTVCc2tLj5IbOzAS3PsT0QDu3zVLAF0rjnot6fD9iaqU3Ym25GOKhMn9t1RUaic4MTgUBMxRloPkU/640?from=appmsg#imgIndex=20"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpiciay9jYjJdPNMoJjiatSTBOlQeuAZ53vegDoadFsB9raIx32SS4UBTzTZGibZHO42ne2r1tbNAticmeEIfNe3NrXTK5qf28PwsbTw/640?from=appmsg#imgIndex=23",
+     "name": "图片",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpiciay9jYjJdPNMoJjiatSTBOlQeuAZ53vegDoadFsB9raIx32SS4UBTzTZGibZHO42ne2r1tbNAticmeEIfNe3NrXTK5qf28PwsbTw/640?from=appmsg#imgIndex=23",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpiciay9jYjJdPNMoJjiatSTBOlQeuAZ53vegDoadFsB9raIx32SS4UBTzTZGibZHO42ne2r1tbNAticmeEIfNe3NrXTK5qf28PwsbTw/640?from=appmsg#imgIndex=23"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8W0nVztuznuuUHbAucCrF2K7WHw4cGb2ibqg7RicjIibaqco2ribruL55KHhjARMhZfuHPq4kFK7mva35MuLibfjXAWZfe1JslbHgc/640?from=appmsg#imgIndex=26",
+     "name": "图片",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8W0nVztuznuuUHbAucCrF2K7WHw4cGb2ibqg7RicjIibaqco2ribruL55KHhjARMhZfuHPq4kFK7mva35MuLibfjXAWZfe1JslbHgc/640?from=appmsg#imgIndex=26",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8W0nVztuznuuUHbAucCrF2K7WHw4cGb2ibqg7RicjIibaqco2ribruL55KHhjARMhZfuHPq4kFK7mva35MuLibfjXAWZfe1JslbHgc/640?from=appmsg#imgIndex=26"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "青春志愿同行，关怀不止于学业\n青春志愿同行\n关怀不止于学业\n基础学科辅导团国际志愿者日心理健康主题活动纪实\n导语\n12月5日是国际志愿者日。志愿服务的温度，不仅体现在奔赴远方的脚步中，也蕴藏于校园里的一次倾听、一份理解、一段真诚的陪伴。\n临近期末，面对繁重的学业任务与考试压力，西安交通大学基础学科辅导团志愿者在东六星空间开展“考前减压充电站——焦虑也可以被看见”主题活动，以朋辈陪伴传递关怀，用实际行动诠释志愿精神。\n从学业答疑到心理关怀，从前期培训到自主实践，基础学科辅导团不断拓展朋辈互助的服务内容。近期，多名志愿者陆续自主组织心理健康主题活动，将所学知识转化为服务同伴的具体行动，让志愿服务在青春同行中焕发新的温度。\n#01\n看见情绪，让压力有处安放\n临近期末，课程作业、结课汇报、四六级考试、期末复习等任务接踵而至，学业压力也随之增加。活动伊始，志愿者首先引导参与者建立团体约定，强调尊重彼此感受、保护个人隐私，营造安全、友善的交流氛围。\n在“姓名卡·情绪天气”破冰环节，同学们以晴天、阴天、细雨等天气意象描述近期的情绪状态，让抽象的感受变得具体可见…",
+   "excerptEvidence": {
+    "value": "青春志愿同行，关怀不止于学业\n青春志愿同行\n关怀不止于学业\n基础学科辅导团国际志愿者日心理健康主题活动纪实\n导语\n12月5日是国际志愿者日。志愿服务的温度，不仅体现在奔赴远方的脚步中，也蕴藏于校园里的一次倾听、一份理解、一段真诚的陪伴。\n临近期末，面对繁重的学业任务与考试压力，西安交通大学基础学科辅导团志愿者在东六星空间开展“考前减压充电站——焦虑也可以被看见”主题活动，以朋辈陪伴传递关怀，用实际行动诠释志愿精神。\n从学业答疑到心理关怀，从前期培训到自主实践，基础学科辅导团不断拓展朋辈互助的服务内容。近期，多名志愿者陆续自主组织心理健康主题活动，将所学知识转化为服务同伴的具体行动，让志愿服务在青春同行中焕发新的温度。\n#01\n看见情绪，让压力有处安放\n临近期末，课程作业、结课汇报、四六级考试、期末复习等任务接踵而至，学业压力也随之增加。活动伊始，志愿者首先引导参与者建立团体约定，强调尊重彼此感受、保护个人隐私，营造安全、友善的交流氛围。\n在“姓名卡·情绪天气”破冰环节，同学们以晴天、阴天、细雨等天气意象描述近期的情绪状态，让抽象的感受变得具体可见",
+    "raw": "青春志愿同行，关怀不止于学业\n青春志愿同行\n关怀不止于学业\n基础学科辅导团国际志愿者日心理健康主题活动纪实\n导语\n12月5日是国际志愿者日。志愿服务的温度，不仅体现在奔赴远方的脚步中，也蕴藏于校园里的一次倾听、一份理解、一段真诚的陪伴。\n临近期末，面对繁重的学业任务与考试压力，西安交通大学基础学科辅导团志愿者在东六星空间开展“考前减压充电站——焦虑也可以被看见”主题活动，以朋辈陪伴传递关怀，用实际行动诠释志愿精神。\n从学业答疑到心理关怀，从前期培训到自主实践，基础学科辅导团不断拓展朋辈互助的服务内容。近期，多名志愿者陆续自主组织心理健康主题活动，将所学知识转化为服务同伴的具体行动，让志愿服务在青春同行中焕发新的温度。\n#01\n看见情绪，让压力有处安放\n临近期末，课程作业、结课汇报、四六级考试、期末复习等任务接踵而至，学业压力也随之增加。活动伊始，志愿者首先引导参与者建立团体约定，强调尊重彼此感受、保护个人隐私，营造安全、友善的交流氛围。\n在“姓名卡·情绪天气”破冰环节，同学们以晴天、阴天、细雨等天气意象描述近期的情绪状态，让抽象的感受变得具体可见",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "908377cda3323bb72bd73f0cabcdffdbe57c87b7b0b0e82fe22fecbb01bd1025",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-05",
+      "raw": "12月5日是国际志愿者日。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "location": {
+       "type": "body",
+       "start": 57,
+       "end": 70
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "12月5日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "56aa8a7dcb8982c996d71bf5f3c6231be65fd7d7d650c28b71fe06a203688ca5",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9Az4L9NNA7licw5qxgSLuVaeianHUAhXGsV7wXxgjAF56rT1VOej8YX86afnzl2eKAMziaZEdoyYmB9UjsD2o29kcvn06icicibwWrc/640?from=appmsg#imgIndex=6",
+     "kind": "image",
+     "name": "图片",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "ea4b9df3f7217c4bf2e62e68e8f09212512e20f58c32850baf6b7178ba135647",
+     "url": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpibSxic85u7SPoBlsEZfG6mj7BRvWk8QebCqM5afSqjZbq3oGibwWXUqkWYvyBQSKZvvPT16ia6hC42usm9URicauibEicVJw8BUUgx74/640?from=appmsg#imgIndex=9",
+     "kind": "image",
+     "name": "图片",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "efeddb15fb89e8ebdaace8c739b599fa8b581aea9dcc97894fee77241c44f54a",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9EamicI3jNVZn2Y4oHj4sxbevHmhEliawiawelxiajeQtg5HyTShZC4k2W7ClABB8O3TTLkxF0U8eXXyWMxkiaJETnibbb3VUvpD0K8/640?from=appmsg#imgIndex=12",
+     "kind": "image",
+     "name": "图片",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "93b169f18e86859fe7408d5fda45ed6ad61977ae9d9ef8217c6f4d1963496789",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp9XpTnPvSwWkQtdmzicKMmFJk37EaVxRy4Fk9icyibyILSb190wsc2nDzl1icicBPNib6wCaSKOdibWrfryFd8IMP8fOht3H39pYEFVYc/640?from=appmsg#imgIndex=13",
+     "kind": "image",
+     "name": "图片",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "1c6974035ec569138d511ae6eff417323ed7b6f41fd5c79239aa87567006b20c",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibECv3pS116Q8jKryZPH4wUEiasQjAdfkMj5SMcjza8rLy2LibQfdlkkXiaiaFW02X6u4NhUlJhkYYA0Y2EAuL6ESOQRwxjmCNvDWk/640?from=appmsg#imgIndex=16",
+     "kind": "image",
+     "name": "图片",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "15a05f91e73ba04044ce99169e12dbe8d8506d2682e3aa3681083f149b905fc2",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8fIy2IbToRGwiaWcHW9421yUogib38kYiavbfogHK5ic6zcY999LQWvoFjANmqZic5ECQGt8aZibEPW2YsJWLqLSXMfHl1F1GoQfh2s/640?from=appmsg#imgIndex=17",
+     "kind": "image",
+     "name": "图片",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "d42500b8c2019ef460ef46e5d349d55cfd84afc9b4d0f1825a423e636e4fbe77",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpibQ5OxOLfvic5xGzZsh1mIjjNTVCc2tLj5IbOzAS3PsT0QDu3zVLAF0rjnot6fD9iaqU3Ym25GOKhMn9t1RUaic4MTgUBMxRloPkU/640?from=appmsg#imgIndex=20",
+     "kind": "image",
+     "name": "图片",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "9a56dc19ccf8f23737256048df157a653067a84754c8be57142ba2663e80eff4",
+     "url": "https://mmbiz.qpic.cn/mmbiz_jpg/mHc4yZiajnpiciay9jYjJdPNMoJjiatSTBOlQeuAZ53vegDoadFsB9raIx32SS4UBTzTZGibZHO42ne2r1tbNAticmeEIfNe3NrXTK5qf28PwsbTw/640?from=appmsg#imgIndex=23",
+     "kind": "image",
+     "name": "图片",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "00437330265b4e9d1f5934f0ad7c5e82034d59300eaa0f0372abdf1cc25eb255",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnp8W0nVztuznuuUHbAucCrF2K7WHw4cGb2ibqg7RicjIibaqco2ribruL55KHhjARMhZfuHPq4kFK7mva35MuLibfjXAWZfe1JslbHgc/640?from=appmsg#imgIndex=26",
+     "kind": "image",
+     "name": "图片",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+   "repostSources": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+     "date": "2026-12-04",
+     "sourceLabel": "校团委"
+    }
+   ],
+   "revisionLinks": []
+  },
   {
    "title": "西安交通大学举行首届AI赋能教学改革大赛暨冯博琴奖教金育才奖决赛及颁奖仪式",
    "date": "2026-12-03",
@@ -241069,6 +242870,274 @@ window.SITE_DATA = {
      "url": "https://jwc.xjtu.edu.cn/info/1092/10692.htm",
      "date": "2026-12-03",
      "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "西安交通大学“思创力”青年创业者俱乐部招募及立项扶持",
+   "date": "2026-12-02",
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+   "competition": "",
+   "moeNo": null,
+   "site": "校团委",
+   "sourceLabel": "校团委",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "其他",
+   "group": "其他",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-07T08:25:05.365769+00:00",
+   "identitySources": [],
+   "noticeReferences": [
+    {
+     "value": "https://mp.weixin.qq.com/s?__biz=MzIyMzgyNTk5OQ==&mid=2247820790&idx=1&sn=00b84081e32fab0a2822aa1df98d5384&chksm=e91c5cab4d25ddf503c3416f2eefeaafa44074dad506aa7ff4093d8bf057cd7dfa8d5a97b356&mpshare=1&scene=1&srcid=1206IA3bgWJofbT6updAJppX&sharer_shareinfo=ca9adb063da3b5fc72e0753916a5248b&sharer_shareinfo_first=ca9adb063da3b5fc72e0753916a5248b&key=daf9bdc5abc4e8d0d0215907066f172f5ff7cb0a0529ce1772340f8d13d1fe07d1c6f70d87cbb9eb714bc065ce0712d5c2e3bec1d18b45d6c2c980434a779a7e19a9a31ef7fde4ad496811033ac0995e058f4200154d2cb721d0e70d4522145d4adfcb8d3517ae34cd95027f15fa1f2c2d83de561720457cbd89f548f070bbe7&ascene=0&uin=MTY0NTU5MTgyNw%3D%3D&devicetype=UnifiedPCMac&version=f2642050&lang=zh_CN&countrycode=GB&exportkey=n_ChQIAhIQLQ1FO5DGsQ%2F%2BZS84xMoE3BL5AQIE97dBBAEAAAAAAEYZLMf%2BV%2BoAAAAOpnltbLcz9gKNyK89dVj092QwpIB%2BsuBdl%2F0LyHUQq1eMsPBFNiK2crSbbO%2FyC8Vkw%2Fgqc18onHsdDeqM%2FjWRg3oSzh7A2MNueGxSbBgQdORA9Bwzsfv%2FqANVOB9A2ledwaQKdDoxY0fIEPNsyOF6TCk7akY5SnwUxZpLJNYQ0YSrfdircXODEntAC608NM7Xd554t6quHPMdeGVmQcNDMPwuYMQ9ziR4xuisvXuxDe64MCugcHVW0jlgkjQUIzHRCB6ipcm8Ts05eVBAKV3XqC%2B8s5s%2Fk%2FC33jF8aMt81ZESng%3D%3D&acctmode=0&pass_ticket=9JU%2FZbCEcsmT3xwiSAlsiH6FOx6r9X6YzhdpR4VwP%2BxU2SYxL%2BawiQuso9QtUmh6x1%2BSchtvDdRMylS7lBqNhg%3D%3D&wx_header=0",
+     "raw": "附件1 西安交通大学青年创业者俱乐部成员遴选报名表.docx",
+     "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+     "location": {
+      "type": "link",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzgyNTk5OQ==&mid=2247820790&idx=1&sn=00b84081e32fab0a2822aa1df98d5384&chksm=e91c5cab4d25ddf503c3416f2eefeaafa44074dad506aa7ff4093d8bf057cd7dfa8d5a97b356&mpshare=1&scene=1&srcid=1206IA3bgWJofbT6updAJppX&sharer_shareinfo=ca9adb063da3b5fc72e0753916a5248b&sharer_shareinfo_first=ca9adb063da3b5fc72e0753916a5248b&key=daf9bdc5abc4e8d0d0215907066f172f5ff7cb0a0529ce1772340f8d13d1fe07d1c6f70d87cbb9eb714bc065ce0712d5c2e3bec1d18b45d6c2c980434a779a7e19a9a31ef7fde4ad496811033ac0995e058f4200154d2cb721d0e70d4522145d4adfcb8d3517ae34cd95027f15fa1f2c2d83de561720457cbd89f548f070bbe7&ascene=0&uin=MTY0NTU5MTgyNw%3D%3D&devicetype=UnifiedPCMac&version=f2642050&lang=zh_CN&countrycode=GB&exportkey=n_ChQIAhIQLQ1FO5DGsQ%2F%2BZS84xMoE3BL5AQIE97dBBAEAAAAAAEYZLMf%2BV%2BoAAAAOpnltbLcz9gKNyK89dVj092QwpIB%2BsuBdl%2F0LyHUQq1eMsPBFNiK2crSbbO%2FyC8Vkw%2Fgqc18onHsdDeqM%2FjWRg3oSzh7A2MNueGxSbBgQdORA9Bwzsfv%2FqANVOB9A2ledwaQKdDoxY0fIEPNsyOF6TCk7akY5SnwUxZpLJNYQ0YSrfdircXODEntAC608NM7Xd554t6quHPMdeGVmQcNDMPwuYMQ9ziR4xuisvXuxDe64MCugcHVW0jlgkjQUIzHRCB6ipcm8Ts05eVBAKV3XqC%2B8s5s%2Fk%2FC33jF8aMt81ZESng%3D%3D&acctmode=0&pass_ticket=9JU%2FZbCEcsmT3xwiSAlsiH6FOx6r9X6YzhdpR4VwP%2BxU2SYxL%2BawiQuso9QtUmh6x1%2BSchtvDdRMylS7lBqNhg%3D%3D&wx_header=0"
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    }
+   ],
+   "resourceHints": [
+    {
+     "kind": "image",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpicWuEBwoQA9qe3FsaW0Cqv1pwMXMCvdPrAWoiae5fDuCLS0QxtSv6Tuicl2VvNOjTegUh8XWWlsAgexvxmFGQracDyGW7Uq3ySeA/640?from=appmsg#imgIndex=8",
+     "name": "图片",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpicWuEBwoQA9qe3FsaW0Cqv1pwMXMCvdPrAWoiae5fDuCLS0QxtSv6Tuicl2VvNOjTegUh8XWWlsAgexvxmFGQracDyGW7Uq3ySeA/640?from=appmsg#imgIndex=8",
+      "raw": "图片",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "location": {
+       "type": "image",
+       "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpicWuEBwoQA9qe3FsaW0Cqv1pwMXMCvdPrAWoiae5fDuCLS0QxtSv6Tuicl2VvNOjTegUh8XWWlsAgexvxmFGQracDyGW7Uq3ySeA/640?from=appmsg#imgIndex=8"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "报名即将截止 | 西安交通大学“思创力”青年创业者俱乐部招募及立项扶持的通知\n关于开展西安交通大学“思创力”青年创业者俱乐部成员招募的通知\n一、活动主题\n思创聚力·青创致远\n二、活动目的\n为深入贯彻落实创新创业驱动发展战略，坚持立德树人根本任务，将思想政治引领全面融入青年创业实践，共青团西安交通大学委员会、马克思主义学院联合发起，西安交通大学国家大学科技园支持共建“思创力”青年创业者俱乐部。俱乐部挂靠团委学生科技创新指导中心独立运行，依托创业校友捐资设立的西安交通大学思创力发展基金，以“思政铸魂、创业赋能、价值引领、实践育人”为宗旨，汇聚在校创业青年，搭建实践交流平台，强化价值引导，培育兼具家国情怀、商业能力与社会担当的新时代青年创业者。\n三、活动内容\n1.遴选成员并立项扶持\n面向西安交通大学全日制在校真实创业学生，遴选20个青年创业项目进入“思创力”青年创业者俱乐部；同步立项扶持20个创业项目，扶持资金总额20万元。\nA类扶持项目4个：每个扶持3万元，用于研发与产品迭代、市场与渠道拓展、设备与生产条件升级、合规财税与知识产权建设等经营发展支出。…",
+   "excerptEvidence": {
+    "value": "报名即将截止 | 西安交通大学“思创力”青年创业者俱乐部招募及立项扶持的通知\n关于开展西安交通大学“思创力”青年创业者俱乐部成员招募的通知\n一、活动主题\n思创聚力·青创致远\n二、活动目的\n为深入贯彻落实创新创业驱动发展战略，坚持立德树人根本任务，将思想政治引领全面融入青年创业实践，共青团西安交通大学委员会、马克思主义学院联合发起，西安交通大学国家大学科技园支持共建“思创力”青年创业者俱乐部。俱乐部挂靠团委学生科技创新指导中心独立运行，依托创业校友捐资设立的西安交通大学思创力发展基金，以“思政铸魂、创业赋能、价值引领、实践育人”为宗旨，汇聚在校创业青年，搭建实践交流平台，强化价值引导，培育兼具家国情怀、商业能力与社会担当的新时代青年创业者。\n三、活动内容\n1.遴选成员并立项扶持\n面向西安交通大学全日制在校真实创业学生，遴选20个青年创业项目进入“思创力”青年创业者俱乐部；同步立项扶持20个创业项目，扶持资金总额20万元。\nA类扶持项目4个：每个扶持3万元，用于研发与产品迭代、市场与渠道拓展、设备与生产条件升级、合规财税与知识产权建设等经营发展支出。",
+    "raw": "报名即将截止 | 西安交通大学“思创力”青年创业者俱乐部招募及立项扶持的通知\n关于开展西安交通大学“思创力”青年创业者俱乐部成员招募的通知\n一、活动主题\n思创聚力·青创致远\n二、活动目的\n为深入贯彻落实创新创业驱动发展战略，坚持立德树人根本任务，将思想政治引领全面融入青年创业实践，共青团西安交通大学委员会、马克思主义学院联合发起，西安交通大学国家大学科技园支持共建“思创力”青年创业者俱乐部。俱乐部挂靠团委学生科技创新指导中心独立运行，依托创业校友捐资设立的西安交通大学思创力发展基金，以“思政铸魂、创业赋能、价值引领、实践育人”为宗旨，汇聚在校创业青年，搭建实践交流平台，强化价值引导，培育兼具家国情怀、商业能力与社会担当的新时代青年创业者。\n三、活动内容\n1.遴选成员并立项扶持\n面向西安交通大学全日制在校真实创业学生，遴选20个青年创业项目进入“思创力”青年创业者俱乐部；同步立项扶持20个创业项目，扶持资金总额20万元。\nA类扶持项目4个：每个扶持3万元，用于研发与产品迭代、市场与渠道拓展、设备与生产条件升级、合规财税与知识产权建设等经营发展支出。",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzgyNTk5OQ==&mid=2247820790&idx=1&sn=00b84081e32fab0a2822aa1df98d5384&chksm=e91c5cab4d25ddf503c3416f2eefeaafa44074dad506aa7ff4093d8bf057cd7dfa8d5a97b356&mpshare=1&scene=1&srcid=1206IA3bgWJofbT6updAJppX&sharer_shareinfo=ca9adb063da3b5fc72e0753916a5248b&sharer_shareinfo_first=ca9adb063da3b5fc72e0753916a5248b&key=daf9bdc5abc4e8d0d0215907066f172f5ff7cb0a0529ce1772340f8d13d1fe07d1c6f70d87cbb9eb714bc065ce0712d5c2e3bec1d18b45d6c2c980434a779a7e19a9a31ef7fde4ad496811033ac0995e058f4200154d2cb721d0e70d4522145d4adfcb8d3517ae34cd95027f15fa1f2c2d83de561720457cbd89f548f070bbe7&ascene=0&uin=MTY0NTU5MTgyNw%3D%3D&devicetype=UnifiedPCMac&version=f2642050&lang=zh_CN&countrycode=GB&exportkey=n_ChQIAhIQLQ1FO5DGsQ%2F%2BZS84xMoE3BL5AQIE97dBBAEAAAAAAEYZLMf%2BV%2BoAAAAOpnltbLcz9gKNyK89dVj092QwpIB%2BsuBdl%2F0LyHUQq1eMsPBFNiK2crSbbO%2FyC8Vkw%2Fgqc18onHsdDeqM%2FjWRg3oSzh7A2MNueGxSbBgQdORA9Bwzsfv%2FqANVOB9A2ledwaQKdDoxY0fIEPNsyOF6TCk7akY5SnwUxZpLJNYQ0YSrfdircXODEntAC608NM7Xd554t6quHPMdeGVmQcNDMPwuYMQ9ziR4xuisvXuxDe64MCugcHVW0jlgkjQUIzHRCB6ipcm8Ts05eVBAKV3XqC%2B8s5s%2Fk%2FC33jF8aMt81ZESng%3D%3D&acctmode=0&pass_ticket=9JU%2FZbCEcsmT3xwiSAlsiH6FOx6r9X6YzhdpR4VwP%2BxU2SYxL%2BawiQuso9QtUmh6x1%2BSchtvDdRMylS7lBqNhg%3D%3D&wx_header=0",
+     "text": "附件1 西安交通大学青年创业者俱乐部成员遴选报名表.docx",
+     "kind": "form",
+     "evidence": {
+      "value": "https://mp.weixin.qq.com/s?__biz=MzIyMzgyNTk5OQ==&mid=2247820790&idx=1&sn=00b84081e32fab0a2822aa1df98d5384&chksm=e91c5cab4d25ddf503c3416f2eefeaafa44074dad506aa7ff4093d8bf057cd7dfa8d5a97b356&mpshare=1&scene=1&srcid=1206IA3bgWJofbT6updAJppX&sharer_shareinfo=ca9adb063da3b5fc72e0753916a5248b&sharer_shareinfo_first=ca9adb063da3b5fc72e0753916a5248b&key=daf9bdc5abc4e8d0d0215907066f172f5ff7cb0a0529ce1772340f8d13d1fe07d1c6f70d87cbb9eb714bc065ce0712d5c2e3bec1d18b45d6c2c980434a779a7e19a9a31ef7fde4ad496811033ac0995e058f4200154d2cb721d0e70d4522145d4adfcb8d3517ae34cd95027f15fa1f2c2d83de561720457cbd89f548f070bbe7&ascene=0&uin=MTY0NTU5MTgyNw%3D%3D&devicetype=UnifiedPCMac&version=f2642050&lang=zh_CN&countrycode=GB&exportkey=n_ChQIAhIQLQ1FO5DGsQ%2F%2BZS84xMoE3BL5AQIE97dBBAEAAAAAAEYZLMf%2BV%2BoAAAAOpnltbLcz9gKNyK89dVj092QwpIB%2BsuBdl%2F0LyHUQq1eMsPBFNiK2crSbbO%2FyC8Vkw%2Fgqc18onHsdDeqM%2FjWRg3oSzh7A2MNueGxSbBgQdORA9Bwzsfv%2FqANVOB9A2ledwaQKdDoxY0fIEPNsyOF6TCk7akY5SnwUxZpLJNYQ0YSrfdircXODEntAC608NM7Xd554t6quHPMdeGVmQcNDMPwuYMQ9ziR4xuisvXuxDe64MCugcHVW0jlgkjQUIzHRCB6ipcm8Ts05eVBAKV3XqC%2B8s5s%2Fk%2FC33jF8aMt81ZESng%3D%3D&acctmode=0&pass_ticket=9JU%2FZbCEcsmT3xwiSAlsiH6FOx6r9X6YzhdpR4VwP%2BxU2SYxL%2BawiQuso9QtUmh6x1%2BSchtvDdRMylS7lBqNhg%3D%3D&wx_header=0",
+      "raw": "附件1 西安交通大学青年创业者俱乐部成员遴选报名表.docx",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "location": {
+       "type": "body",
+       "start": 2315,
+       "end": 2345
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "c0aaa11ea7bd500b12033148c5127b1b5bb26f67ce9c11ac7ed786d9e9c2538b",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [
+     {
+      "value": "面向西安交通大学全日制在校真实创业学生，遴选20个青年创业项目进入“思创力”青年创业者俱乐部；",
+      "raw": "面向西安交通大学全日制在校真实创业学生，遴选20个青年创业项目进入“思创力”青年创业者俱乐部；",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "location": {
+       "type": "body",
+       "start": 343,
+       "end": 390
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [
+     {
+      "value": "https://mp.weixin.qq.com/s?__biz=MzIyMzgyNTk5OQ==&mid=2247820790&idx=1&sn=00b84081e32fab0a2822aa1df98d5384&chksm=e91c5cab4d25ddf503c3416f2eefeaafa44074dad506aa7ff4093d8bf057cd7dfa8d5a97b356&mpshare=1&scene=1&srcid=1206IA3bgWJofbT6updAJppX&sharer_shareinfo=ca9adb063da3b5fc72e0753916a5248b&sharer_shareinfo_first=ca9adb063da3b5fc72e0753916a5248b&key=daf9bdc5abc4e8d0d0215907066f172f5ff7cb0a0529ce1772340f8d13d1fe07d1c6f70d87cbb9eb714bc065ce0712d5c2e3bec1d18b45d6c2c980434a779a7e19a9a31ef7fde4ad496811033ac0995e058f4200154d2cb721d0e70d4522145d4adfcb8d3517ae34cd95027f15fa1f2c2d83de561720457cbd89f548f070bbe7&ascene=0&uin=MTY0NTU5MTgyNw%3D%3D&devicetype=UnifiedPCMac&version=f2642050&lang=zh_CN&countrycode=GB&exportkey=n_ChQIAhIQLQ1FO5DGsQ%2F%2BZS84xMoE3BL5AQIE97dBBAEAAAAAAEYZLMf%2BV%2BoAAAAOpnltbLcz9gKNyK89dVj092QwpIB%2BsuBdl%2F0LyHUQq1eMsPBFNiK2crSbbO%2FyC8Vkw%2Fgqc18onHsdDeqM%2FjWRg3oSzh7A2MNueGxSbBgQdORA9Bwzsfv%2FqANVOB9A2ledwaQKdDoxY0fIEPNsyOF6TCk7akY5SnwUxZpLJNYQ0YSrfdircXODEntAC608NM7Xd554t6quHPMdeGVmQcNDMPwuYMQ9ziR4xuisvXuxDe64MCugcHVW0jlgkjQUIzHRCB6ipcm8Ts05eVBAKV3XqC%2B8s5s%2Fk%2FC33jF8aMt81ZESng%3D%3D&acctmode=0&pass_ticket=9JU%2FZbCEcsmT3xwiSAlsiH6FOx6r9X6YzhdpR4VwP%2BxU2SYxL%2BawiQuso9QtUmh6x1%2BSchtvDdRMylS7lBqNhg%3D%3D&wx_header=0",
+      "raw": "附件1 西安交通大学青年创业者俱乐部成员遴选报名表.docx",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "location": {
+       "type": "body",
+       "start": 2315,
+       "end": 2345
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "requiredMaterials": [
+     {
+      "value": "（2）纸质材料（PPT除外）经所在二级单位团组织审核、签字盖章后，报送至兴庆校区主E-512或创新港校区涵英楼5-8074。",
+      "raw": "（2）纸质材料（PPT除外）经所在二级单位团组织审核、签字盖章后，报送至兴庆校区主E-512或创新港校区涵英楼5-8074。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "location": {
+       "type": "body",
+       "start": 1793,
+       "end": 1855
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "（2）项目材料（项目PPT、商业计划书）；",
+      "raw": "（2）项目材料（项目PPT、商业计划书）；",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "location": {
+       "type": "body",
+       "start": 1889,
+       "end": 1910
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "1.材料初评：审核报名表、学籍证明、项目计划书与PPT及创业证明材料；",
+      "raw": "1.材料初评：审核报名表、学籍证明、项目计划书与PPT及创业证明材料；",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "location": {
+       "type": "body",
+       "start": 2237,
+       "end": 2272
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "timeline": [
+     {
+      "value": "2026-12-04",
+      "raw": "3.截止时间：2026年12月4日17:00。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "location": {
+       "type": "body",
+       "start": 2062,
+       "end": 2085
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": "17:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月4日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [
+     {
+      "kind": "qq",
+      "number": {
+       "value": "869568956",
+       "raw": "4.咨询通知：报名人员请务必加入QQ群：869568956，本群为咨询答疑、面试及评审结果等重要事项的唯一通知渠道，请及时关注群内消息。",
+       "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+       "location": {
+        "type": "body",
+        "start": 2119,
+        "end": 2187
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "images": [],
+      "trackId": null
+     }
+    ],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "164ced12e578480070f6f6b31d1ba0554581588eb4cf329213931fa35a968366",
+     "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/mHc4yZiajnpicWuEBwoQA9qe3FsaW0Cqv1pwMXMCvdPrAWoiae5fDuCLS0QxtSv6Tuicl2VvNOjTegUh8XWWlsAgexvxmFGQracDyGW7Uq3ySeA/640?from=appmsg#imgIndex=8",
+     "kind": "image",
+     "name": "图片",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/e7af92fe6f8f1876077f4bb6a92860f5cdefb20ed2deb1f4232b1731e1a4c489.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+   "repostSources": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+     "date": "2026-12-02",
+     "sourceLabel": "校团委"
     }
    ],
    "revisionLinks": []
@@ -243736,7 +245805,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:37.902846+00:00",
+   "fetchedAt": "2026-12-07T08:25:05.383151+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -270063,7 +272132,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:37.904941+00:00",
+   "fetchedAt": "2026-12-07T08:25:05.389211+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -272333,7 +274402,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:37.905586+00:00",
+   "fetchedAt": "2026-12-07T08:25:05.716280+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -275187,7 +277256,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:37.906040+00:00",
+   "fetchedAt": "2026-12-07T08:25:06.798306+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -291201,7 +293270,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-06T07:42:40.224041+00:00",
+   "fetchedAt": "2026-12-07T08:25:06.995583+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -296082,7 +298151,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:40.226052+00:00",
+   "fetchedAt": "2026-12-07T08:25:07.173797+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -452107,7 +454176,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:40.230173+00:00",
+   "fetchedAt": "2026-12-07T08:25:07.187710+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -545716,7 +547785,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-06T07:42:40.511291+00:00",
+   "fetchedAt": "2026-12-07T08:25:07.892419+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -574812,7 +576881,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:41.345387+00:00",
+   "fetchedAt": "2026-12-07T08:25:08.206704+00:00",
    "association": {
     "year": 2025,
     "yearEnd": 2025,
@@ -674651,7 +676720,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:41.389286+00:00",
+   "fetchedAt": "2026-12-07T08:25:09.654486+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -683671,7 +685740,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:41.995550+00:00",
+   "fetchedAt": "2026-12-07T08:25:09.853027+00:00",
    "association": {
     "year": 2021,
     "yearEnd": 2021,
@@ -710023,7 +712092,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:42.030995+00:00",
+   "fetchedAt": "2026-12-07T08:25:10.190606+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -715240,7 +717309,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:43.209824+00:00",
+   "fetchedAt": "2026-12-07T08:25:11.642787+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -718313,7 +720382,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:43.825402+00:00",
+   "fetchedAt": "2026-12-07T08:25:12.050474+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -732791,7 +734860,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:43.835394+00:00",
+   "fetchedAt": "2026-12-07T08:25:12.077629+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -817189,7 +819258,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "empty",
    "fetchError": "empty_content",
-   "fetchedAt": "2026-12-06T07:42:45.024561+00:00",
+   "fetchedAt": "2026-12-07T08:25:14.349704+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -818330,7 +820399,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-06T07:42:45.595985+00:00",
+   "fetchedAt": "2026-12-07T08:25:14.664261+00:00",
    "association": {
     "year": 2026,
     "yearEnd": 2026,
@@ -818402,7 +820471,7 @@ window.SITE_DATA = {
   "9": 222,
   "10": 226,
   "11": 217,
-  "12": 170
+  "12": 175
  },
  "cadenceCount": 51,
  "quickLinks": [

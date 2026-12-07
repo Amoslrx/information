@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1315,
+  "count": 1320,
   "with_deadline": 181,
   "items": [
     {
@@ -77730,6 +77730,222 @@
       "snippet": "各单位： 根据《关于开展西安交通大学2026年“冯博琴奖教金”评选工作的通知》（西交教〔2026〕69号），经教师申报、学院推荐、专家评审等环节，拟授予24位教师“冯博琴奖教金”育才奖，25位教师“冯博琴奖教金”创新奖，13位教师“冯博琴奖教金”服务奖，名单见附件。 现对评选结果进行公示，公示时间：2026年12月1日-12月4日。如有异议，请于公示期内实名向各联系人反映。 （一）育才奖联系方式 联 系 人：李柯廷（教务处） 联系电话：82668178 联系邮箱：ting.lee@xjtu.edu.cn （二）创新奖联系方式 联 系 人：马 涛（科研院） 联系电话：82663980 联系邮箱：matao@xjtu.edu.cn （三）服务奖联系方式 联 系 人：商 琛（党委教师工作部） 联系电话：88960169 联系邮箱：dwjsgzb@xjtu.edu.cn 师德师风监督邮箱:sdsfjd@xjtu.edu.cn 附件：西安交通大学“冯博琴奖教金”评选结果公示名单 教务处 科研院 党委教师工作部 教育基金会 2026年12月1日"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+      "title": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+      "noticeDate": "2026-12-07",
+      "contentHash": "191b147fd3e234f949996b789a796210f227937826ec764d691925f2596c3851",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-06-01",
+          "raw": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+          "location": {
+            "type": "body",
+            "start": 242,
+            "end": 311
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年6月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2025-06-01",
+          "raw": "申报参赛的作品必须是2025年6月1日以后完成的学生主导的创新创业成果，参赛项目应有较高立意，应符合国家相关法律法规规定、政策导向。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+          "location": {
+            "type": "body",
+            "start": 548,
+            "end": 614
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2025年6月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-06-01",
+          "raw": "硕博连读生若在2027年6月1日以前未通过博士资格考试的，可以按硕士生学历申报作品。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+          "location": {
+            "type": "body",
+            "start": 1721,
+            "end": 1763
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年6月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-16",
+          "raw": "各院成立院级工作组，并将竞赛工作组信息于2026年12月16日前通过如下链接填写上报。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+          "location": {
+            "type": "body",
+            "start": 1958,
+            "end": 2001
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月16日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-01-08",
+          "raw": "1.参赛报名（2027年1月8日前）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+          "location": {
+            "type": "body",
+            "start": 2044,
+            "end": 2062
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-02-22",
+          "raw": "2.作品申报（2027年2月22日前）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+          "location": {
+            "type": "body",
+            "start": 2116,
+            "end": 2135
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年2月22日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-03-08",
+          "raw": "3.院级选推（2027年3月8日前）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+          "location": {
+            "type": "body",
+            "start": 2206,
+            "end": 2224
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-03-15",
+          "raw": "4.校级初赛（2027年3月15日前）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+          "location": {
+            "type": "body",
+            "start": 2330,
+            "end": 2349
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月15日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-03-31",
+          "raw": "5.校级决赛（2027年3月31日前）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+          "location": {
+            "type": "body",
+            "start": 2392,
+            "end": 2411
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月31日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-07",
+          "raw": "2026年12月7日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
+          "location": {
+            "type": "body",
+            "start": 4120,
+            "end": 4130
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月7日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 4130,
+      "snippet": "各书院、学院（部、中心）： 为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下： 一、参赛对象 2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。 二、工作机构 学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。 三、竞赛内容及要求 竞赛设主体赛和企业专项赛。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1092/10439.htm",
       "title": "关于组建中国青年志愿者西安交通大学第29届研究生支教团的通知",
       "noticeDate": "2026-08-29",
@@ -83201,6 +83417,106 @@
       ],
       "bodyLen": 422,
       "snippet": "2025级本科生： 你们好！ 2026-2027学年第一学期2025级本科生《形势与政策》第1轮选课已结束，下列课程选课人数少于规定要求，予以停开。 请落选或未选到课程的学生参加第2轮选课，选课时间为2026年11月19日10:00至2026年11月20日10:00。该轮次依然为正选，可选可退，即选即得。(注：时间截止后不再处理相关事宜，请务必在选课期间完成选、退课） 答疑方式：请同学们仔细阅读“2026-2027学年第一学期2025级本科生“形势与政策”开课、选课通知”（网址：https://jwc.xjtu.edu.cn/info/1093/10645.htm）。如还有疑惑，请添加QQ群咨询。请注意群资源有限，没有疑惑的同学不必加群；加群后已完成答疑的同学务必及时退出群聊：一群：619057588；二群：681195160；三群：162737850。 马克思主义学院思想政治教育研究所 《形势与政策》课程组 2026年11月18日"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+      "title": "关于2026年12月全国大学外语四六级考试期间停课的通知",
+      "noticeDate": "2026-12-07",
+      "contentHash": "9cbada8a422ff267f9465fe697ff075862d57b8523c1a60a5e16cf175e5f2d56",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-12",
+          "raw": "根据国家统一安排，2026年全国大学外语四六级考试于12月12日（第13周周六）举行。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+          "location": {
+            "type": "body",
+            "start": 16,
+            "end": 59
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月12日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-12",
+          "raw": "因多数学生需参加考试，安排在12月12日第1-8节的本科生课程停课。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+          "location": {
+            "type": "body",
+            "start": 122,
+            "end": 156
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月12日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-12",
+          "raw": "安排在12月12日的研究生课程原则上不停课，教室被用作四六级考场的课程由研究生院主动联系涉及学院，协助更换授课地点。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+          "location": {
+            "type": "body",
+            "start": 165,
+            "end": 223
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月12日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-07",
+          "raw": "2026年12月7日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
+          "location": {
+            "type": "body",
+            "start": 539,
+            "end": 549
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月7日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 549,
+      "snippet": "各学院（部、中心），有关单位： 根据国家统一安排，2026年全国大学外语四六级考试于12月12日（第13周周六）举行。我校兴庆、雁塔、创新港部分教室用为考场。现将此期间本科生、研究生教学有关工作安排如下： 一、考试期间停课安排 1.本科生课程 因多数学生需参加考试，安排在12月12日第1-8节的本科生课程停课。 2.研究生课程 安排在12月12日的研究生课程原则上不停课，教室被用作四六级考场的课程由研究生院主动联系涉及学院，协助更换授课地点。如有需要，授课教师可选择停课一次，后期进行补课。 二、调补课手续办理 停课所缺课时数，教师如需补课，按以下办法处理（此类补课申请不占调改课次数）： 1.本科生课程 请在教务处“综合教学服务平台”(https://jwxt.xjtu.edu.cn)的“调课管理”模块申请。经开课单位、教务处审核通过后，方可生效。 2.研究生课程 请在“研究生信息管理系统（https://gs.xjtu.edu.cn/yjsywxgxtrk.htm）”的“调改课申请”模块申请，改课原因注明“四六级补课”。"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1093/9594.htm",
@@ -146847,6 +147163,89 @@
       ],
       "bodyLen": 8120,
       "snippet": "百卅薪火相传，青春挺膺担当。自西安交通大学第四十一届\"最佳团日\"评选活动启动以来，2026级研究生各团支部积极响应、主动作为，立足时代脉搏与学校发展大局，紧扣\"赓续百卅西迁薪火，青春建功挺膺新程\"主题，结合学科优势与科研实践，凝心聚智、守正创新，精心筹备并开展了一系列有深度、有温度、有活力的主题团日活动，以实干实绩诠释西迁初心，彰显了交大研究生青年投身强国建设的使命意识与奋进姿态。 现将入围最佳人气奖评选的30个研究生团支部活动风采集中展示如下，快来为你心仪的团支部投出宝贵一票吧！ ★ 01 ★ 数学与统计学院 硕6095班团支部 数统学院硕6095班团支部以\"学思践悟承薪火，青春力行担使命\"为旗帜，开展一系列的团日活动，贯通理论学习、精神传承、文化浸润与实践锻炼。 支部组织原著研读、读书分享和网上团课，筑牢思想根基；观看西迁影像、走进高等工程教育博物馆研学，感悟先辈报国初心；重温长征故事、传唱红色经典，砥砺使命担当；体验非遗文化，增强文化自信，投身科研实践与志愿服务，锤炼本领。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+      "title": "西安交通大学“思创力”青年创业者俱乐部招募及立项扶持",
+      "noticeDate": "2026-12-02",
+      "contentHash": "c0aaa11ea7bd500b12033148c5127b1b5bb26f67ce9c11ac7ed786d9e9c2538b",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-04",
+          "raw": "3.截止时间：2026年12月4日17:00。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
+          "location": {
+            "type": "body",
+            "start": 2062,
+            "end": 2085
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": "17:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月4日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 2345,
+      "snippet": "报名即将截止 | 西安交通大学“思创力”青年创业者俱乐部招募及立项扶持的通知 关于开展西安交通大学“思创力”青年创业者俱乐部成员招募的通知 一、活动主题 思创聚力·青创致远 二、活动目的 为深入贯彻落实创新创业驱动发展战略，坚持立德树人根本任务，将思想政治引领全面融入青年创业实践，共青团西安交通大学委员会、马克思主义学院联合发起，西安交通大学国家大学科技园支持共建“思创力”青年创业者俱乐部。俱乐部挂靠团委学生科技创新指导中心独立运行，依托创业校友捐资设立的西安交通大学思创力发展基金，以“思政铸魂、创业赋能、价值引领、实践育人”为宗旨，汇聚在校创业青年，搭建实践交流平台，强化价值引导，培育兼具家国情怀、商业能力与社会担当的新时代青年创业者。 三、活动内容 1.遴选成员并立项扶持 面向西安交通大学全日制在校真实创业学生，遴选20个青年创业项目进入“思创力”青年创业者俱乐部；同步立项扶持20个创业项目，扶持资金总额20万元。 A类扶持项目4个：每个扶持3万元，用于研发与产品迭代、市场与渠道拓展、设备与生产条件升级、合规财税与知识产权建设等经营发展支出。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+      "title": "青春志愿同行，关怀不止于学业",
+      "noticeDate": "2026-12-04",
+      "contentHash": "908377cda3323bb72bd73f0cabcdffdbe57c87b7b0b0e82fe22fecbb01bd1025",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-05",
+          "raw": "12月5日是国际志愿者日。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
+          "location": {
+            "type": "body",
+            "start": 57,
+            "end": 70
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月5日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1569,
+      "snippet": "青春志愿同行，关怀不止于学业 青春志愿同行 关怀不止于学业 基础学科辅导团国际志愿者日心理健康主题活动纪实 导语 12月5日是国际志愿者日。志愿服务的温度，不仅体现在奔赴远方的脚步中，也蕴藏于校园里的一次倾听、一份理解、一段真诚的陪伴。 临近期末，面对繁重的学业任务与考试压力，西安交通大学基础学科辅导团志愿者在东六星空间开展“考前减压充电站——焦虑也可以被看见”主题活动，以朋辈陪伴传递关怀，用实际行动诠释志愿精神。 从学业答疑到心理关怀，从前期培训到自主实践，基础学科辅导团不断拓展朋辈互助的服务内容。近期，多名志愿者陆续自主组织心理健康主题活动，将所学知识转化为服务同伴的具体行动，让志愿服务在青春同行中焕发新的温度。 #01 看见情绪，让压力有处安放 临近期末，课程作业、结课汇报、四六级考试、期末复习等任务接踵而至，学业压力也随之增加。活动伊始，志愿者首先引导参与者建立团体约定，强调尊重彼此感受、保护个人隐私，营造安全、友善的交流氛围。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
+      "title": "星航说 | 肖毕凯：以志愿微光，赴青春山海，在实践中读懂交大",
+      "noticeDate": "2026-12-05",
+      "contentHash": "b42dc7d4492c40cab15fe2c95c3d28f84d4bc2288679b3bbfadd3eb4ecfb00f5",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [],
+      "bodyLen": 1882,
+      "snippet": "星航说 | 肖毕凯：以志愿微光，赴青春山海，在实践中读懂交大 “星航计划”启动以来，西安交通大学各校区积极响应，星航志愿服务团的骨干成员们如繁星闪耀，照亮校园安全之路。 “揽星筑暖，笃行护航；心有光亮，自在远航”。本期“星航说”，让我们走进兴庆校区星航志愿服务团副团长肖毕凯的故事。 肖毕凯，马克思主义学院崇实书院马理论2402班本科生，共青团员，现任星航志愿服务团副团长、马克思主义学院2026级新生朋辈辅导员。曾获校级二等奖学金、优秀学生干部、优秀学生、优秀宿舍长、优秀共青团员等荣誉，累计志愿时长530余小时。 当志愿初心遇见西迁沃土，当青年热忱融入交大岁月。肖毕凯将课堂所学延伸到校园各处、实践一线，从日常巡楼的细微坚守，到助老服务的温情陪伴；从寻访西迁前辈的红色实践，到深耕星航计划的责任担当。五百余小时志愿时光，一步一履，书写奉献答卷。 始于点滴: 于巡楼值守与助老服务间 传递温度 巡楼值守 1 志愿之路，始于平凡日常。"
     },
     {
       "url": "https://tuanwei.xjtu.edu.cn/passage?id=51",
