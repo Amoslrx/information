@@ -180,14 +180,14 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2457,
-  "matched_count": 539,
-  "competition_related_count": 896,
+  "count": 2463,
+  "matched_count": 542,
+  "competition_related_count": 898,
   "by_site": {
-    "教务处": 542,
-    "校团委": 1052,
+    "教务处": 543,
+    "RoboMaster官网": 30,
+    "校团委": 1054,
     "能动学院": 70,
-    "RoboMaster官网": 27,
     "实践教学中心": 403,
     "中国电工技术学会": 3,
     "电气学院": 233,
@@ -201,12 +201,12 @@
     "西交ACM校队（VJudge）": 1
   },
   "by_site_competition": {
+    "RoboMaster官网": 12,
     "教务处": 182,
     "实践教学中心": 333,
     "中国电工技术学会": 2,
     "校团委": 208,
     "电气学院": 22,
-    "RoboMaster官网": 10,
     "ROBOCON官网": 9,
     "研究生院": 67,
     "能动学院": 32,
@@ -217,6 +217,78 @@
     "西交ACM校队（VJudge）": 1
   },
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "关于首批项目制教学改革专题研究项目答辩安排的预通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+      "date": "2026-12-08",
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "site": "RoboMaster官网",
+      "source": "robomaster",
+      "sourceLabel": "RoboMaster · 官方公告",
+      "competition_hint": "Robomasters全国大学生机器人大赛",
+      "competition": "Robomasters全国大学生机器人大赛",
+      "moe_no": "",
+      "matched_keyword": "RoboMaster",
+      "is_competition": true
+    },
+    {
+      "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+      "date": "2026-12-08",
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+      "site": "RoboMaster官网",
+      "source": "robomaster",
+      "sourceLabel": "RoboMaster · 官方公告",
+      "competition_hint": "Robomasters全国大学生机器人大赛",
+      "competition": "全国大学生机器人大赛",
+      "moe_no": "19",
+      "matched_keyword": "ROBOCON",
+      "is_competition": true
+    },
+    {
+      "title": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+      "date": "2026-12-08",
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+      "site": "RoboMaster官网",
+      "source": "robomaster",
+      "sourceLabel": "RoboMaster · 官方公告",
+      "competition_hint": "Robomasters全国大学生机器人大赛",
+      "competition": "全国大学生机器人大赛",
+      "moe_no": "19",
+      "matched_keyword": "ROBOCON",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-07",
+      "title": "高性能计算平台GPU加速卡扩容采购项目院处磋商公告",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-07",
+      "title": "回顾十一月的精彩时刻！",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
+      "source": "tuanwei_news",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
     {
       "date": "2026-12-07",
       "title": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
@@ -9676,7 +9748,7 @@
       "is_competition": false
     },
     {
-      "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮）",
+      "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮） - 中国电工技术学会",
       "date": "2025-01-16",
       "url": "https://www.ces.org.cn/xhtml/report/250112528-1.htm",
       "site": "中国电工技术学会",

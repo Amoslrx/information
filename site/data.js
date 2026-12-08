@@ -1,20 +1,20 @@
 // 由 scripts/build_site_data.py 自动生成, 请勿手工编辑
-// 生成时间: 2026-12-07 16:27
+// 生成时间: 2026-12-08 19:06
 window.SITE_DATA = {
- "generatedAt": "2026-12-07 16:27",
+ "generatedAt": "2026-12-08 19:06",
  "stats": {
   "competitions": 94,
-  "notices": 2457,
-  "noticesMatched": 539,
-  "noticesCompetition": 896,
+  "notices": 2463,
+  "noticesMatched": 542,
+  "noticesCompetition": 898,
   "noticesCampus": 148,
-  "noticesWithDeadline": 181,
+  "noticesWithDeadline": 182,
   "competitionsOpen": 0,
   "competitionsSelecting": 0,
   "competitionsRecruiting": 0,
-  "today": "2026-12-07",
+  "today": "2026-12-08",
   "noticeFrom": "2003-12-19",
-  "noticeTo": "2026-12-07",
+  "noticeTo": "2026-12-08",
   "eeDist": {
    "5": 10,
    "4": 10,
@@ -30,30 +30,30 @@ window.SITE_DATA = {
    "C类": 8
   },
   "noticeCat": {
+   "教学信息": 301,
+   "其他": 894,
    "学科竞赛": 818,
    "等级考试": 67,
    "思政学习": 109,
    "社会实践": 209,
-   "其他": 889,
-   "教学信息": 300,
    "文体竞赛": 65
   },
   "noticeGroup": {
+   "教学信息": 301,
+   "其他": 894,
    "学科竞赛": 885,
    "思政学习": 109,
    "社会实践": 209,
-   "其他": 889,
-   "教学信息": 300,
    "文体竞赛": 65
   },
   "withUrl": 83,
   "xjtuKnown": 27,
   "crawledPages": 106,
   "bySite": {
-   "教务处": 542,
-   "校团委": 1052,
+   "教务处": 543,
+   "RoboMaster官网": 30,
+   "校团委": 1054,
    "能动学院": 70,
-   "RoboMaster官网": 27,
    "实践教学中心": 403,
    "中国电工技术学会": 3,
    "电气学院": 233,
@@ -117,13 +117,13 @@ window.SITE_DATA = {
     "conflict": 1
    },
    "relatedCoverage": {
-    "total": 539,
-    "success": 520,
+    "total": 542,
+    "success": 523,
     "failed": 14,
     "empty": 0,
     "pending": 5,
-    "withFields": 520,
-    "successRate": 0.9647
+    "withFields": 523,
+    "successRate": 0.9649
    },
    "currentCoverage": {
     "total": 106,
@@ -137,9 +137,9 @@ window.SITE_DATA = {
    "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 22,
+    "total": 23,
     "byStatus": {
-     "success": 5,
+     "success": 6,
      "empty": 1,
      "failed": 16,
      "pending": 0
@@ -7760,7 +7760,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:08.206704+00:00",
+        "fetchedAt": "2026-12-08T11:02:53.678961+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -13255,7 +13255,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:08.206704+00:00",
+      "fetchedAt": "2026-12-08T11:02:53.678961+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -63527,7 +63527,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:05.389211+00:00",
+        "fetchedAt": "2026-12-08T11:02:49.560647+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63541,7 +63541,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:05.716280+00:00",
+        "fetchedAt": "2026-12-08T11:02:51.139617+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63555,7 +63555,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:06.798306+00:00",
+        "fetchedAt": "2026-12-08T11:02:51.559094+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63569,7 +63569,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:07.173797+00:00",
+        "fetchedAt": "2026-12-08T11:02:51.777003+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63956,6 +63956,26 @@ window.SITE_DATA = {
         "phase": null,
         "stage": null,
         "noticeType": "announcement"
+       },
+       {
+        "value": {
+         "value": "根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：",
+         "raw": "根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：",
+         "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+         "location": {
+          "type": "body",
+          "start": 75,
+          "end": 222
+         },
+         "method": "rule",
+         "verification": "source_matched",
+         "flags": [],
+         "trackId": null
+        },
+        "noticeUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+        "phase": null,
+        "stage": null,
+        "noticeType": "results"
        }
       ],
       "contacts": [],
@@ -64043,6 +64063,18 @@ window.SITE_DATA = {
      },
      "notices": [
       {
+       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+       "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+       "date": "2026-12-08",
+       "hasBody": true
+      },
+      {
+       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+       "title": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+       "date": "2026-12-08",
+       "hasBody": true
+      },
+      {
        "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915",
        "title": "DJI 大疆 ROBOCON AWARD 2026 评选公告",
        "date": "2026-04-29",
@@ -64106,9 +64138,37 @@ window.SITE_DATA = {
        "groups": "resource_pending"
       },
       "noticeCounts": {
-       "confirmed": 8
+       "confirmed": 10
       },
       "notices": [
+       {
+        "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+        "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+        "date": "2026-12-08",
+        "state": "confirmed",
+        "fetchStatus": "success",
+        "error": "",
+        "fetchedAt": "2026-12-08T11:02:47.932598+00:00",
+        "hasFields": true,
+        "resourceHints": [],
+        "identityConflicts": [],
+        "editionId": "b8816d716e6ed54d",
+        "identityState": "confirmed"
+       },
+       {
+        "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+        "title": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+        "date": "2026-12-08",
+        "state": "confirmed",
+        "fetchStatus": "success",
+        "error": "",
+        "fetchedAt": "2026-12-08T11:02:47.933190+00:00",
+        "hasFields": true,
+        "resourceHints": [],
+        "identityConflicts": [],
+        "editionId": "b8816d716e6ed54d",
+        "identityState": "confirmed"
+       },
        {
         "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915",
         "title": "DJI 大疆 ROBOCON AWARD 2026 评选公告",
@@ -64892,11 +64952,11 @@ window.SITE_DATA = {
     ],
     "hasRelatedNotice": true,
     "hasCurrentNotice": true,
-    "noticeCount": 16,
+    "noticeCount": 18,
     "currentNoticeCount": 7,
     "noticeCounts": {
-     "fetch_failed": 4,
-     "confirmed": 12
+     "confirmed": 14,
+     "fetch_failed": 4
     },
     "currentNoticeCounts": {
      "fetch_failed": 4,
@@ -64904,13 +64964,41 @@ window.SITE_DATA = {
     },
     "notices": [
      {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+      "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+      "date": "2026-12-08",
+      "state": "confirmed",
+      "fetchStatus": "success",
+      "error": "",
+      "fetchedAt": "2026-12-08T11:02:47.932598+00:00",
+      "hasFields": true,
+      "resourceHints": [],
+      "identityConflicts": [],
+      "editionId": "b8816d716e6ed54d",
+      "identityState": "confirmed"
+     },
+     {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+      "title": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+      "date": "2026-12-08",
+      "state": "confirmed",
+      "fetchStatus": "success",
+      "error": "",
+      "fetchedAt": "2026-12-08T11:02:47.933190+00:00",
+      "hasFields": true,
+      "resourceHints": [],
+      "identityConflicts": [],
+      "editionId": "b8816d716e6ed54d",
+      "identityState": "confirmed"
+     },
+     {
       "url": "https://www.robocon.org.cn/sys-nd/135.html",
       "title": "2027年足式机器人挑战赛-V2.0",
       "date": "2026-10-29",
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:05.389211+00:00",
+      "fetchedAt": "2026-12-08T11:02:49.560647+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -64924,7 +65012,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:05.716280+00:00",
+      "fetchedAt": "2026-12-08T11:02:51.139617+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -64938,7 +65026,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:06.798306+00:00",
+      "fetchedAt": "2026-12-08T11:02:51.559094+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -64952,7 +65040,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:07.173797+00:00",
+      "fetchedAt": "2026-12-08T11:02:51.777003+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65842,44 +65930,158 @@ window.SITE_DATA = {
      }
     ]
    },
-   "noticeCount": 16,
+   "noticeCount": 18,
    "latestNotice": {
-    "title": "2027年足式机器人挑战赛-V2.0",
-    "date": "2026-10-29",
-    "url": "https://www.robocon.org.cn/sys-nd/135.html",
+    "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+    "date": "2026-12-08",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
     "competition": "全国大学生机器人大赛",
-    "moeNo": null,
-    "site": "ROBOCON官网",
-    "sourceLabel": "ROBOCON · 赛事官网",
+    "moeNo": 19,
+    "site": "RoboMaster官网",
+    "sourceLabel": "RoboMaster · 官方公告",
     "dateUnavailableReason": "",
-    "isCompetition": false,
+    "isCompetition": true,
     "isCampus": false,
     "deadline": "",
     "deadlineScore": 0,
     "deadlineEvent": null,
     "cat": "其他",
     "group": "其他",
-    "fetchStatus": "failed",
-    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-07T08:25:05.389211+00:00",
+    "fetchStatus": "success",
+    "fetchError": "",
+    "fetchedAt": "2026-12-08T11:02:47.932598+00:00",
+    "identitySources": [],
+    "noticeReferences": [
+     {
+      "value": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915",
+      "raw": "《DJI 大疆 ROBOCON AWARD 2026 评选公告》",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+      "location": {
+       "type": "link",
+       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "resourceHints": [],
+    "excerpt": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 获奖人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校\nDJI RC AWARD（技术） 机械 潘英超 河北工程大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\nDJI RC AWARD（管理） 管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人…",
+    "excerptEvidence": {
+     "value": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 获奖人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校\nDJI RC AWARD（技术） 机械 潘英超 河北工程大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\nDJI RC AWARD（管理） 管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人",
+     "raw": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 获奖人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校\nDJI RC AWARD（技术） 机械 潘英超 河北工程大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\nDJI RC AWARD（管理） 管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+     "location": {
+      "type": "body",
+      "start": 0,
+      "end": 480
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "links": [],
+    "fields": {
+     "schemaVersion": 2,
+     "contentHash": "8aa3766d6ce41c874befdc7a04e7568c752ba9672dddc927f05ef87b127ba67b",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+     "competitionNames": [],
+     "editions": [],
+     "audiences": [],
+     "tracks": [],
+     "registrationMethods": [],
+     "registrationLinks": [],
+     "requiredMaterials": [],
+     "timeline": [
+      {
+       "value": "2026-12-08",
+       "raw": "2026-12-08",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+       "location": {
+        "type": "body",
+        "start": 32,
+        "end": 42
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null,
+       "kind": "other",
+       "time": null,
+       "timezone": "Asia/Shanghai",
+       "dateRaw": "2026-12-08",
+       "endDate": null,
+       "superseded": false
+      },
+      {
+       "value": "2026-12-11",
+       "raw": "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+       "location": {
+        "type": "body",
+        "start": 355,
+        "end": 397
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null,
+       "kind": "other",
+       "time": "15:00",
+       "timezone": "Asia/Shanghai",
+       "dateRaw": "2026年12月11日",
+       "endDate": null,
+       "superseded": false
+      },
+      {
+       "value": "2026-12-08",
+       "raw": "2026年12月8日",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+       "location": {
+        "type": "body",
+        "start": 548,
+        "end": 558
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null,
+       "kind": "other",
+       "time": null,
+       "timezone": "Asia/Shanghai",
+       "dateRaw": "2026年12月8日",
+       "endDate": null,
+       "superseded": false
+      }
+     ],
+     "contacts": [],
+     "groups": [],
+     "model": {
+      "status": "disabled",
+      "error": ""
+     }
+    },
+    "resources": [],
     "association": {
-     "year": 2027,
-     "yearEnd": 2027,
+     "year": 2026,
+     "yearEnd": 2026,
      "edition": null,
      "editionLabel": null,
      "ambiguous": false,
      "phase": null,
      "stage": null,
-     "noticeType": "announcement",
+     "noticeType": "results",
      "evidence": [
       {
-       "value": "2027",
-       "raw": "2027年足式机器人挑战赛-V2.0",
-       "sourceUrl": "https://www.robocon.org.cn/sys-nd/135.html",
+       "value": "2026",
+       "raw": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 18
+        "end": 31
        },
        "method": "rule",
        "verification": "source_matched",
@@ -65890,13 +66092,13 @@ window.SITE_DATA = {
      "editionEvidence": [],
      "phaseEvidence": null,
      "typeEvidence": {
-      "value": "announcement",
-      "raw": "2027年足式机器人挑战赛-V2.0",
-      "sourceUrl": "https://www.robocon.org.cn/sys-nd/135.html",
+      "value": "results",
+      "raw": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
       "location": {
        "type": "title",
        "start": 0,
-       "end": 18
+       "end": 31
       },
       "method": "rule",
       "verification": "source_matched",
@@ -65906,17 +66108,17 @@ window.SITE_DATA = {
      "identityConflicts": [],
      "identityMethod": "explicit_anchor",
      "competitionMethod": "catalogue_match",
-     "editionId": "ceaca09d32d5a8f7",
+     "editionId": "b8816d716e6ed54d",
      "resultTrack": null,
      "anchorEvidence": [
       {
-       "value": "2027",
-       "raw": "Robocon_2027_Rulebook_v1-1",
-       "sourceUrl": "https://www.robocon.org.cn/sys-nd/129.html",
+       "value": "2026",
+       "raw": "2026年仿生足式机器人挑战赛-图册",
+       "sourceUrl": "https://www.robocon.org.cn/sys-nd/73.html",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 26
+        "end": 18
        },
        "method": "rule",
        "verification": "source_matched",
@@ -65924,13 +66126,13 @@ window.SITE_DATA = {
        "trackId": null
       },
       {
-       "value": "第二十六届",
-       "raw": "上一篇 第二十六届全国大学生机器人大赛女娲补天竞技赛规则V0",
-       "sourceUrl": "https://www.robocon.org.cn/sys-nd/129.html",
+       "value": "第二十五届",
+       "raw": "上一篇 第二十五届全国大学生机器人大赛ROBOCON图册V3",
+       "sourceUrl": "https://www.robocon.org.cn/sys-nd/73.html",
        "location": {
         "type": "body",
-        "start": 220,
-        "end": 250
+        "start": 195,
+        "end": 225
        },
        "method": "rule",
        "verification": "source_matched",
@@ -65938,14 +66140,14 @@ window.SITE_DATA = {
        "trackId": null
       }
      ],
-     "editionLabelResolved": "2027 年 · 第26届"
+     "editionLabelResolved": "2026 年 · 第25届"
     },
-    "displayGroupUrl": "https://www.robocon.org.cn/sys-nd/135.html",
+    "displayGroupUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
     "repostSources": [
      {
-      "url": "https://www.robocon.org.cn/sys-nd/135.html",
-      "date": "2026-10-29",
-      "sourceLabel": "ROBOCON · 赛事官网"
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+      "date": "2026-12-08",
+      "sourceLabel": "RoboMaster · 官方公告"
      }
     ],
     "revisionLinks": []
@@ -65965,16 +66167,17 @@ window.SITE_DATA = {
      "8": 2,
      "9": 1,
      "10": 6,
-     "11": 2
+     "11": 2,
+     "12": 2
     },
     "stableMonths": [
      10
     ],
-    "windowStart": 8,
-    "windowEnd": 11,
-    "windowLabel": "八月–十一月",
+    "windowStart": 10,
+    "windowEnd": 1,
+    "windowLabel": "十月–一月",
     "yearsObserved": 3,
-    "coverage": 0.688,
+    "coverage": 0.611,
     "confidence": "medium"
    }
   },
@@ -87522,6 +87725,12 @@ window.SITE_DATA = {
      },
      "notices": [
       {
+       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+       "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+       "date": "2026-12-08",
+       "hasBody": true
+      },
+      {
        "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1932",
        "title": "RoboMaster 机甲大师高校积分榜完整版（截止至2026年8月）",
        "date": "2026-10-15",
@@ -87579,9 +87788,23 @@ window.SITE_DATA = {
        "groups": "resource_pending"
       },
       "noticeCounts": {
-       "confirmed": 7
+       "confirmed": 8
       },
       "notices": [
+       {
+        "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+        "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+        "date": "2026-12-08",
+        "state": "confirmed",
+        "fetchStatus": "success",
+        "error": "",
+        "fetchedAt": "2026-12-08T11:02:47.931839+00:00",
+        "hasFields": true,
+        "resourceHints": [],
+        "identityConflicts": [],
+        "editionId": "45b874fee3f2f2c5",
+        "identityState": "confirmed"
+       },
        {
         "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1932",
         "title": "RoboMaster 机甲大师高校积分榜完整版（截止至2026年8月）",
@@ -90200,16 +90423,30 @@ window.SITE_DATA = {
     ],
     "hasRelatedNotice": true,
     "hasCurrentNotice": true,
-    "noticeCount": 28,
+    "noticeCount": 29,
     "currentNoticeCount": 4,
     "noticeCounts": {
-     "confirmed": 26,
+     "confirmed": 27,
      "body_pending": 2
     },
     "currentNoticeCounts": {
      "confirmed": 4
     },
     "notices": [
+     {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+      "date": "2026-12-08",
+      "state": "confirmed",
+      "fetchStatus": "success",
+      "error": "",
+      "fetchedAt": "2026-12-08T11:02:47.931839+00:00",
+      "hasFields": true,
+      "resourceHints": [],
+      "identityConflicts": [],
+      "editionId": "45b874fee3f2f2c5",
+      "identityState": "confirmed"
+     },
      {
       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
       "title": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
@@ -91778,17 +92015,17 @@ window.SITE_DATA = {
      }
     ]
    },
-   "noticeCount": 28,
+   "noticeCount": 29,
    "latestNotice": {
-    "title": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
-    "date": "2026-12-02",
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+    "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+    "date": "2026-12-08",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
     "competition": "Robomasters全国大学生机器人大赛",
     "moeNo": null,
     "site": "RoboMaster官网",
     "sourceLabel": "RoboMaster · 官方公告",
     "dateUnavailableReason": "",
-    "isCompetition": false,
+    "isCompetition": true,
     "isCampus": false,
     "deadline": "",
     "deadlineScore": 0,
@@ -91797,16 +92034,16 @@ window.SITE_DATA = {
     "group": "其他",
     "fetchStatus": "success",
     "fetchError": "",
-    "fetchedAt": "2026-12-02T21:41:37.475192+00:00",
+    "fetchedAt": "2026-12-08T11:02:47.931839+00:00",
     "identitySources": [],
     "noticeReferences": [
      {
-      "value": "https://bbs.robomaster.com/wiki/20204847/1970971?source=7",
-      "raw": "RMUC 2027 赛季规划须知：https://bbs.robomaster.com/wiki/20204847/1970971?source=7",
-      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+      "value": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1914",
+      "raw": "《DJI 大疆 RoboMaster AWARD 2026 评选公告》",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
       "location": {
        "type": "link",
-       "url": "https://bbs.robomaster.com/wiki/20204847/1970971?source=7"
+       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1914"
       },
       "method": "rule",
       "verification": "source_matched",
@@ -91814,25 +92051,12 @@ window.SITE_DATA = {
       "trackId": null
      },
      {
-      "value": "https://bbs.robomaster.com/reg/prize-stages",
-      "raw": "https://bbs.robomaster.com/reg/prize-stages",
-      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+      "value": "http://dji.com",
+      "raw": "dji.com",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
       "location": {
        "type": "link",
-       "url": "https://bbs.robomaster.com/reg/prize-stages"
-      },
-      "method": "rule",
-      "verification": "source_matched",
-      "flags": [],
-      "trackId": null
-     },
-     {
-      "value": "http://bbs.robomaster.com/reg/prize-process-list",
-      "raw": "RM奖项申请入口",
-      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
-      "location": {
-       "type": "link",
-       "url": "http://bbs.robomaster.com/reg/prize-process-list"
+       "url": "http://dji.com"
       },
       "method": "rule",
       "verification": "source_matched",
@@ -91841,11 +92065,11 @@ window.SITE_DATA = {
      }
     ],
     "resourceHints": [],
-    "excerpt": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单\n2026-12-02\nRMUC 2027 赛季规划须知：https://bbs.robomaster.com/wiki/20204847/1970971?source=7\n一、最佳赛季规划奖申请\n最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。\n二、赛季规划通过名单\n学校 队伍名称 文档评级\n安徽信息工程学院 Artisans B\n澳门理工大学 九霄 C\n北方工业大学 DreamTeam C\n北京工业大学 PIP B\n北京航空航天大学 Transistor B\n北京化工大学 百花 C\n北京交通大学 BNGU B\n北京科技大学 Reborn B\n北京理工大学 追梦 B\n北京理工大学（珠海） 毅恒 C\n北京信息科技大学 星辰 B\n常州大学 Climber B\n成都大学 Ultra C\n成都信息工程大学 风信子 C\n大连理工大学 凌BUG C\n电子科技大学成都学院 微城市 B\n电子科技大学中山学院 RoboBraver …",
+    "excerpt": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 RoboMaster AWARD 2026 获奖人公示\n根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校 队名\nDJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源\n机械 庞博为 南京理工大学 Alliance\n机械 叶昕迪 同济大学 SuperPower\n机械 王金鹏 山东科技大学 SmartRobot\n控制 郑德轩 东北大学 TDT\n嵌入式 刘浩楠 西安电子科技大学 IRobot\n算法 杨佳轩 同济大学 SuperPower\n算法 祝逸骁 上海交通大学 交龙\n算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰\n硬件 华一舟 合肥工业大学（宣城校…",
     "excerptEvidence": {
-     "value": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单\n2026-12-02\nRMUC 2027 赛季规划须知：https://bbs.robomaster.com/wiki/20204847/1970971?source=7\n一、最佳赛季规划奖申请\n最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。\n二、赛季规划通过名单\n学校 队伍名称 文档评级\n安徽信息工程学院 Artisans B\n澳门理工大学 九霄 C\n北方工业大学 DreamTeam C\n北京工业大学 PIP B\n北京航空航天大学 Transistor B\n北京化工大学 百花 C\n北京交通大学 BNGU B\n北京科技大学 Reborn B\n北京理工大学 追梦 B\n北京理工大学（珠海） 毅恒 C\n北京信息科技大学 星辰 B\n常州大学 Climber B\n成都大学 Ultra C\n成都信息工程大学 风信子 C\n大连理工大学 凌BUG C\n电子科技大学成都学院 微城市 B\n电子科技大学中山学院 RoboBraver ",
-     "raw": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单\n2026-12-02\nRMUC 2027 赛季规划须知：https://bbs.robomaster.com/wiki/20204847/1970971?source=7\n一、最佳赛季规划奖申请\n最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。\n二、赛季规划通过名单\n学校 队伍名称 文档评级\n安徽信息工程学院 Artisans B\n澳门理工大学 九霄 C\n北方工业大学 DreamTeam C\n北京工业大学 PIP B\n北京航空航天大学 Transistor B\n北京化工大学 百花 C\n北京交通大学 BNGU B\n北京科技大学 Reborn B\n北京理工大学 追梦 B\n北京理工大学（珠海） 毅恒 C\n北京信息科技大学 星辰 B\n常州大学 Climber B\n成都大学 Ultra C\n成都信息工程大学 风信子 C\n大连理工大学 凌BUG C\n电子科技大学成都学院 微城市 B\n电子科技大学中山学院 RoboBraver ",
-     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+     "value": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 RoboMaster AWARD 2026 获奖人公示\n根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校 队名\nDJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源\n机械 庞博为 南京理工大学 Alliance\n机械 叶昕迪 同济大学 SuperPower\n机械 王金鹏 山东科技大学 SmartRobot\n控制 郑德轩 东北大学 TDT\n嵌入式 刘浩楠 西安电子科技大学 IRobot\n算法 杨佳轩 同济大学 SuperPower\n算法 祝逸骁 上海交通大学 交龙\n算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰\n硬件 华一舟 合肥工业大学（宣城校",
+     "raw": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 RoboMaster AWARD 2026 获奖人公示\n根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校 队名\nDJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源\n机械 庞博为 南京理工大学 Alliance\n机械 叶昕迪 同济大学 SuperPower\n机械 王金鹏 山东科技大学 SmartRobot\n控制 郑德轩 东北大学 TDT\n嵌入式 刘浩楠 西安电子科技大学 IRobot\n算法 杨佳轩 同济大学 SuperPower\n算法 祝逸骁 上海交通大学 交龙\n算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰\n硬件 华一舟 合肥工业大学（宣城校",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
      "location": {
       "type": "body",
       "start": 0,
@@ -91859,8 +92083,8 @@ window.SITE_DATA = {
     "links": [],
     "fields": {
      "schemaVersion": 2,
-     "contentHash": "3f6e417ac0ca95527c6acb8e48f5879546fc51f76f20a734c96511a7eca10e5d",
-     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+     "contentHash": "3ec253b933a2b5aaa83b91ee148521a8d284d68b944e748f50e32afdd49bdf79",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
      "competitionNames": [],
      "editions": [],
      "audiences": [],
@@ -91870,13 +92094,13 @@ window.SITE_DATA = {
      "requiredMaterials": [],
      "timeline": [
       {
-       "value": "2026-12-02",
-       "raw": "2026-12-02",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+       "value": "2026-12-08",
+       "raw": "2026-12-08",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
        "location": {
         "type": "body",
-        "start": 34,
-        "end": 44
+        "start": 35,
+        "end": 45
        },
        "method": "rule",
        "verification": "source_matched",
@@ -91885,29 +92109,89 @@ window.SITE_DATA = {
        "kind": "other",
        "time": null,
        "timezone": "Asia/Shanghai",
-       "dateRaw": "2026-12-02",
+       "dateRaw": "2026-12-08",
        "endDate": null,
        "superseded": false
       },
       {
-       "value": "2026-12-04",
-       "raw": "最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+       "value": "2026-12-11",
+       "raw": "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
        "location": {
         "type": "body",
-        "start": 132,
-        "end": 189
+        "start": 657,
+        "end": 699
        },
        "method": "rule",
-       "verification": "needs_review",
-       "flags": [
-        "postponed"
-       ],
+       "verification": "source_matched",
+       "flags": [],
        "trackId": null,
        "kind": "other",
        "time": "15:00",
        "timezone": "Asia/Shanghai",
-       "dateRaw": "2026年12月4日",
+       "dateRaw": "2026年12月11日",
+       "endDate": null,
+       "superseded": false
+      },
+      {
+       "value": "2026-07-22",
+       "raw": "因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+       "location": {
+        "type": "body",
+        "start": 760,
+        "end": 831
+       },
+       "method": "rule",
+       "verification": "needs_review",
+       "flags": [
+        "before_publication"
+       ],
+       "trackId": null,
+       "kind": "other",
+       "time": null,
+       "timezone": "Asia/Shanghai",
+       "dateRaw": "2026/07/22",
+       "endDate": null,
+       "superseded": false
+      },
+      {
+       "value": "2026-12-11",
+       "raw": "因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+       "location": {
+        "type": "body",
+        "start": 760,
+        "end": 831
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null,
+       "kind": "other",
+       "time": null,
+       "timezone": "Asia/Shanghai",
+       "dateRaw": "2026/12/11",
+       "endDate": null,
+       "superseded": false
+      },
+      {
+       "value": "2026-12-08",
+       "raw": "2026年12月8日",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+       "location": {
+        "type": "body",
+        "start": 920,
+        "end": 930
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null,
+       "kind": "other",
+       "time": null,
+       "timezone": "Asia/Shanghai",
+       "dateRaw": "2026年12月8日",
        "endDate": null,
        "superseded": false
       }
@@ -91921,23 +92205,23 @@ window.SITE_DATA = {
     },
     "resources": [],
     "association": {
-     "year": 2027,
-     "yearEnd": 2027,
+     "year": 2026,
+     "yearEnd": 2026,
      "edition": null,
      "editionLabel": null,
      "ambiguous": false,
      "phase": null,
      "stage": null,
-     "noticeType": "announcement",
+     "noticeType": "results",
      "evidence": [
       {
-       "value": "2027",
-       "raw": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+       "value": "2026",
+       "raw": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 33
+        "end": 34
        },
        "method": "rule",
        "verification": "source_matched",
@@ -91948,13 +92232,13 @@ window.SITE_DATA = {
      "editionEvidence": [],
      "phaseEvidence": null,
      "typeEvidence": {
-      "value": "announcement",
-      "raw": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
-      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+      "value": "results",
+      "raw": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
       "location": {
        "type": "title",
        "start": 0,
-       "end": 33
+       "end": 34
       },
       "method": "rule",
       "verification": "source_matched",
@@ -91964,15 +92248,15 @@ window.SITE_DATA = {
      "identityConflicts": [],
      "identityMethod": "title",
      "competitionMethod": "catalogue_match",
-     "editionId": "f34e2bfba342c41b",
+     "editionId": "45b874fee3f2f2c5",
      "resultTrack": null,
-     "editionLabelResolved": "2027 年"
+     "editionLabelResolved": "2026 年"
     },
-    "displayGroupUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
+    "displayGroupUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
     "repostSources": [
      {
-      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
-      "date": "2026-12-02",
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "date": "2026-12-08",
       "sourceLabel": "RoboMaster · 官方公告"
      }
     ],
@@ -91995,7 +92279,7 @@ window.SITE_DATA = {
      "9": 3,
      "10": 8,
      "11": 1,
-     "12": 3
+     "12": 4
     },
     "stableMonths": [
      5,
@@ -92007,7 +92291,7 @@ window.SITE_DATA = {
     "windowEnd": 12,
     "windowLabel": "八月–十二月",
     "yearsObserved": 5,
-    "coverage": 0.643,
+    "coverage": 0.655,
     "confidence": "high"
    }
   },
@@ -92093,7 +92377,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:14.664261+00:00",
+        "fetchedAt": "2026-12-08T11:03:00.732019+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -92912,7 +93196,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:14.664261+00:00",
+      "fetchedAt": "2026-12-08T11:03:00.732019+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -97288,7 +97572,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:07.187710+00:00",
+        "fetchedAt": "2026-12-08T11:02:53.334075+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -98591,7 +98875,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:07.187710+00:00",
+      "fetchedAt": "2026-12-08T11:02:53.334075+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -167093,7 +167377,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:09.853027+00:00",
+        "fetchedAt": "2026-12-08T11:02:55.955105+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168258,7 +168542,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:12.050474+00:00",
+        "fetchedAt": "2026-12-08T11:02:58.299021+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168627,7 +168911,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:12.077629+00:00",
+        "fetchedAt": "2026-12-08T11:02:58.945860+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -174786,7 +175070,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:09.654486+00:00",
+        "fetchedAt": "2026-12-08T11:02:53.688777+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -181607,7 +181891,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:10.190606+00:00",
+        "fetchedAt": "2026-12-08T11:02:55.970722+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -184072,7 +184356,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:11.642787+00:00",
+        "fetchedAt": "2026-12-08T11:02:57.188865+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -186481,7 +186765,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:09.654486+00:00",
+      "fetchedAt": "2026-12-08T11:02:53.688777+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186495,7 +186779,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:09.853027+00:00",
+      "fetchedAt": "2026-12-08T11:02:55.955105+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186817,7 +187101,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:10.190606+00:00",
+      "fetchedAt": "2026-12-08T11:02:55.970722+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186831,7 +187115,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:11.642787+00:00",
+      "fetchedAt": "2026-12-08T11:02:57.188865+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187202,7 +187486,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:12.050474+00:00",
+      "fetchedAt": "2026-12-08T11:02:58.299021+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187824,7 +188108,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:12.077629+00:00",
+      "fetchedAt": "2026-12-08T11:02:58.945860+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -238506,7 +238790,7 @@ window.SITE_DATA = {
      "notices": [
       {
        "url": "https://www.ces.org.cn/xhtml/report/250112528-1.htm",
-       "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮）",
+       "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮） - 中国电工技术学会",
        "date": "2025-01-16",
        "hasBody": true
       }
@@ -238532,7 +238816,7 @@ window.SITE_DATA = {
       "notices": [
        {
         "url": "https://www.ces.org.cn/xhtml/report/250112528-1.htm",
-        "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮）",
+        "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮） - 中国电工技术学会",
         "date": "2025-01-16",
         "state": "confirmed",
         "fetchStatus": "success",
@@ -239029,7 +239313,7 @@ window.SITE_DATA = {
      },
      {
       "url": "https://www.ces.org.cn/xhtml/report/250112528-1.htm",
-      "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮）",
+      "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮） - 中国电工技术学会",
       "date": "2025-01-16",
       "state": "confirmed",
       "fetchStatus": "success",
@@ -240114,7 +240398,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-07T08:25:05.383151+00:00",
+        "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240160,7 +240444,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-07T08:25:05.383151+00:00",
+      "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240392,7 +240676,7 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-07T08:25:05.383151+00:00",
+    "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
     "association": {
      "year": null,
      "yearEnd": null,
@@ -240475,6 +240759,1887 @@ window.SITE_DATA = {
   }
  ],
  "notices": [
+  {
+   "title": "关于首批项目制教学改革专题研究项目答辩安排的预通知",
+   "date": "2026-12-08",
+   "url": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "教务处",
+   "sourceLabel": "教务处",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "教学信息",
+   "group": "教学信息",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-08T11:02:47.930776+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631899",
+     "name": "附件：首批项目制改革专题研究项目答辩名单.docx",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631899",
+      "raw": "附件：首批项目制改革专题研究项目答辩名单.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631899"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "各学院（部、中心）及有关单位：\n根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》，经教师申报、学院推荐、网络评审，共评出参加现场答辩的项目共计73项。学校将于近期（预计下周）组织现场答辩，请参加答辩的项目负责人提前做好准备。具体安排如下：\n1.每个项目答辩时间为7分钟，其中自述5分钟，专家提问2分钟，请各项目负责人准备PPT答辩材料。\n2.答辩人主要围绕申报项目的课程（群）项目制教学改革进行答辩，重点陈述：（1）申报项目的研究目标与解决的主要问题、依托改革课程的基本情况和拟试点学期；（2）项目研究内容（即项目制教学内容，主要包括重构教学内容、组织模式和考核评价方法，课程大纲调整情况和课内项目或课程群综合项目清单，教学团队建设等）；（3）创新点、实施计划与预期成果等。\n3.具体答辩分组、时间地点另行通知。\n联系人：郑娟、吴愿晶 联系电话：82668306\n附件：首批项目制教学改革专题研究项目答辩名单\n教务处\n2026年12月8日",
+   "excerptEvidence": {
+    "value": "各学院（部、中心）及有关单位：\n根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》，经教师申报、学院推荐、网络评审，共评出参加现场答辩的项目共计73项。学校将于近期（预计下周）组织现场答辩，请参加答辩的项目负责人提前做好准备。具体安排如下：\n1.每个项目答辩时间为7分钟，其中自述5分钟，专家提问2分钟，请各项目负责人准备PPT答辩材料。\n2.答辩人主要围绕申报项目的课程（群）项目制教学改革进行答辩，重点陈述：（1）申报项目的研究目标与解决的主要问题、依托改革课程的基本情况和拟试点学期；（2）项目研究内容（即项目制教学内容，主要包括重构教学内容、组织模式和考核评价方法，课程大纲调整情况和课内项目或课程群综合项目清单，教学团队建设等）；（3）创新点、实施计划与预期成果等。\n3.具体答辩分组、时间地点另行通知。\n联系人：郑娟、吴愿晶 联系电话：82668306\n附件：首批项目制教学改革专题研究项目答辩名单\n教务处\n2026年12月8日",
+    "raw": "各学院（部、中心）及有关单位：\n根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》，经教师申报、学院推荐、网络评审，共评出参加现场答辩的项目共计73项。学校将于近期（预计下周）组织现场答辩，请参加答辩的项目负责人提前做好准备。具体安排如下：\n1.每个项目答辩时间为7分钟，其中自述5分钟，专家提问2分钟，请各项目负责人准备PPT答辩材料。\n2.答辩人主要围绕申报项目的课程（群）项目制教学改革进行答辩，重点陈述：（1）申报项目的研究目标与解决的主要问题、依托改革课程的基本情况和拟试点学期；（2）项目研究内容（即项目制教学内容，主要包括重构教学内容、组织模式和考核评价方法，课程大纲调整情况和课内项目或课程群综合项目清单，教学团队建设等）；（3）创新点、实施计划与预期成果等。\n3.具体答辩分组、时间地点另行通知。\n联系人：郑娟、吴愿晶 联系电话：82668306\n附件：首批项目制教学改革专题研究项目答辩名单\n教务处\n2026年12月8日",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 425
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631899",
+     "text": "附件：首批项目制改革专题研究项目答辩名单.docx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631899",
+      "raw": "附件：首批项目制改革专题研究项目答辩名单.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631899"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "a74d06880f48f76a9098ba12fda478f08230ac313e8f4863551b07937e4c149b",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-08",
+      "raw": "2026年12月8日",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+      "location": {
+       "type": "body",
+       "start": 415,
+       "end": 425
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月8日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [
+     {
+      "name": {
+       "value": "郑娟",
+       "raw": "联系人：郑娟、吴愿晶 联系电话：82668306",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+       "location": {
+        "type": "body",
+        "start": 363,
+        "end": 387
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [],
+      "emails": [],
+      "qq": [],
+      "trackId": null
+     },
+     {
+      "name": {
+       "value": "吴愿晶",
+       "raw": "联系人：郑娟、吴愿晶 联系电话：82668306",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+       "location": {
+        "type": "body",
+        "start": 363,
+        "end": 387
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [],
+      "emails": [],
+      "qq": [],
+      "trackId": null
+     },
+     {
+      "name": null,
+      "phones": [
+       {
+        "value": "82668306",
+        "raw": "联系人：郑娟、吴愿晶 联系电话：82668306",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+        "location": {
+         "type": "body",
+         "start": 363,
+         "end": 387
+        },
+        "method": "rule",
+        "verification": "needs_review",
+        "flags": [
+         "relationship_ambiguous"
+        ],
+        "trackId": null
+       }
+      ],
+      "emails": [],
+      "qq": [],
+      "trackId": null
+     }
+    ],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+   "repostSources": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+     "date": "2026-12-08",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+   "date": "2026-12-08",
+   "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+   "competition": "Robomasters全国大学生机器人大赛",
+   "moeNo": null,
+   "site": "RoboMaster官网",
+   "sourceLabel": "RoboMaster · 官方公告",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "其他",
+   "group": "其他",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-08T11:02:47.931839+00:00",
+   "identitySources": [],
+   "noticeReferences": [
+    {
+     "value": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1914",
+     "raw": "《DJI 大疆 RoboMaster AWARD 2026 评选公告》",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+     "location": {
+      "type": "link",
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1914"
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    {
+     "value": "http://dji.com",
+     "raw": "dji.com",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+     "location": {
+      "type": "link",
+      "url": "http://dji.com"
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    }
+   ],
+   "resourceHints": [],
+   "excerpt": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 RoboMaster AWARD 2026 获奖人公示\n根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校 队名\nDJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源\n机械 庞博为 南京理工大学 Alliance\n机械 叶昕迪 同济大学 SuperPower\n机械 王金鹏 山东科技大学 SmartRobot\n控制 郑德轩 东北大学 TDT\n嵌入式 刘浩楠 西安电子科技大学 IRobot\n算法 杨佳轩 同济大学 SuperPower\n算法 祝逸骁 上海交通大学 交龙\n算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰\n硬件 华一舟 合肥工业大学（宣城校…",
+   "excerptEvidence": {
+    "value": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 RoboMaster AWARD 2026 获奖人公示\n根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校 队名\nDJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源\n机械 庞博为 南京理工大学 Alliance\n机械 叶昕迪 同济大学 SuperPower\n机械 王金鹏 山东科技大学 SmartRobot\n控制 郑德轩 东北大学 TDT\n嵌入式 刘浩楠 西安电子科技大学 IRobot\n算法 杨佳轩 同济大学 SuperPower\n算法 祝逸骁 上海交通大学 交龙\n算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰\n硬件 华一舟 合肥工业大学（宣城校",
+    "raw": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 RoboMaster AWARD 2026 获奖人公示\n根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校 队名\nDJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源\n机械 庞博为 南京理工大学 Alliance\n机械 叶昕迪 同济大学 SuperPower\n机械 王金鹏 山东科技大学 SmartRobot\n控制 郑德轩 东北大学 TDT\n嵌入式 刘浩楠 西安电子科技大学 IRobot\n算法 杨佳轩 同济大学 SuperPower\n算法 祝逸骁 上海交通大学 交龙\n算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰\n硬件 华一舟 合肥工业大学（宣城校",
+    "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "3ec253b933a2b5aaa83b91ee148521a8d284d68b944e748f50e32afdd49bdf79",
+    "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-08",
+      "raw": "2026-12-08",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "location": {
+       "type": "body",
+       "start": 35,
+       "end": 45
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026-12-08",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-11",
+      "raw": "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "location": {
+       "type": "body",
+       "start": 657,
+       "end": 699
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": "15:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月11日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-07-22",
+      "raw": "因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "location": {
+       "type": "body",
+       "start": 760,
+       "end": 831
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "before_publication"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026/07/22",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-11",
+      "raw": "因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "location": {
+       "type": "body",
+       "start": 760,
+       "end": 831
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026/12/11",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-08",
+      "raw": "2026年12月8日",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "location": {
+       "type": "body",
+       "start": 920,
+       "end": 930
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月8日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "year": 2026,
+    "yearEnd": 2026,
+    "edition": null,
+    "editionLabel": null,
+    "ambiguous": false,
+    "phase": null,
+    "stage": null,
+    "noticeType": "results",
+    "evidence": [
+     {
+      "value": "2026",
+      "raw": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 34
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editionEvidence": [],
+    "phaseEvidence": null,
+    "typeEvidence": {
+     "value": "results",
+     "raw": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 34
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "identityConflicts": [],
+    "identityMethod": "title",
+    "competitionMethod": "catalogue_match",
+    "editionId": "45b874fee3f2f2c5",
+    "resultTrack": null,
+    "editionLabelResolved": "2026 年"
+   },
+   "displayGroupUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+   "repostSources": [
+    {
+     "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+     "date": "2026-12-08",
+     "sourceLabel": "RoboMaster · 官方公告"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+   "date": "2026-12-08",
+   "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+   "competition": "全国大学生机器人大赛",
+   "moeNo": 19,
+   "site": "RoboMaster官网",
+   "sourceLabel": "RoboMaster · 官方公告",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "其他",
+   "group": "其他",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-08T11:02:47.932598+00:00",
+   "identitySources": [],
+   "noticeReferences": [
+    {
+     "value": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915",
+     "raw": "《DJI 大疆 ROBOCON AWARD 2026 评选公告》",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+     "location": {
+      "type": "link",
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915"
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    }
+   ],
+   "resourceHints": [],
+   "excerpt": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 获奖人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校\nDJI RC AWARD（技术） 机械 潘英超 河北工程大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\nDJI RC AWARD（管理） 管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人…",
+   "excerptEvidence": {
+    "value": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 获奖人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校\nDJI RC AWARD（技术） 机械 潘英超 河北工程大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\nDJI RC AWARD（管理） 管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人",
+    "raw": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 获奖人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校\nDJI RC AWARD（技术） 机械 潘英超 河北工程大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\nDJI RC AWARD（管理） 管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人",
+    "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "8aa3766d6ce41c874befdc7a04e7568c752ba9672dddc927f05ef87b127ba67b",
+    "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-08",
+      "raw": "2026-12-08",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+      "location": {
+       "type": "body",
+       "start": 32,
+       "end": 42
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026-12-08",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-11",
+      "raw": "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+      "location": {
+       "type": "body",
+       "start": 355,
+       "end": 397
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": "15:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月11日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-08",
+      "raw": "2026年12月8日",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+      "location": {
+       "type": "body",
+       "start": 548,
+       "end": 558
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月8日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "year": 2026,
+    "yearEnd": 2026,
+    "edition": null,
+    "editionLabel": null,
+    "ambiguous": false,
+    "phase": null,
+    "stage": null,
+    "noticeType": "results",
+    "evidence": [
+     {
+      "value": "2026",
+      "raw": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 31
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editionEvidence": [],
+    "phaseEvidence": null,
+    "typeEvidence": {
+     "value": "results",
+     "raw": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 31
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "identityConflicts": [],
+    "identityMethod": "explicit_anchor",
+    "competitionMethod": "catalogue_match",
+    "editionId": "b8816d716e6ed54d",
+    "resultTrack": null,
+    "anchorEvidence": [
+     {
+      "value": "2026",
+      "raw": "2026年仿生足式机器人挑战赛-图册",
+      "sourceUrl": "https://www.robocon.org.cn/sys-nd/73.html",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 18
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "第二十五届",
+      "raw": "上一篇 第二十五届全国大学生机器人大赛ROBOCON图册V3",
+      "sourceUrl": "https://www.robocon.org.cn/sys-nd/73.html",
+      "location": {
+       "type": "body",
+       "start": 195,
+       "end": 225
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editionLabelResolved": "2026 年 · 第25届"
+   },
+   "displayGroupUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+   "repostSources": [
+    {
+     "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+     "date": "2026-12-08",
+     "sourceLabel": "RoboMaster · 官方公告"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+   "date": "2026-12-08",
+   "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+   "competition": "全国大学生机器人大赛",
+   "moeNo": 19,
+   "site": "RoboMaster官网",
+   "sourceLabel": "RoboMaster · 官方公告",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "其他",
+   "group": "其他",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-08T11:02:47.933190+00:00",
+   "identitySources": [],
+   "noticeReferences": [
+    {
+     "value": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915",
+     "raw": "DJI 大疆 ROBOCON AWARD 2026 评选公告",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+     "location": {
+      "type": "link",
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915"
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    }
+   ],
+   "resourceHints": [],
+   "excerpt": "DJI 大疆 ROBOCON AWARD 2026 候选人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 候选人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：\n提名类别 提名方向 姓名 学校\nDJI RC AWARD 2026 技术提名奖 机械 郭瑷玮 广东工业大学\n机械 万宏宇 武汉大学\n机械 张家荣 北京科技大学\n机械 潘英超 河北工程大学\n机械 郑灿佳 东莞理工学院\n控制 焦俊鹏 大连交通大学\n控制 冯天希 华南理工大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\n嵌入式 徐文熙 南方科技大学\n硬件 于昊童 中北大学\nDJI RC AWARD 2026 管理提名奖 管理 江威庆 北京理工大学（珠海）\n管理 石瑞欣 北京理工大学\n管理 牛正阳 华中…",
+   "excerptEvidence": {
+    "value": "DJI 大疆 ROBOCON AWARD 2026 候选人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 候选人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：\n提名类别 提名方向 姓名 学校\nDJI RC AWARD 2026 技术提名奖 机械 郭瑷玮 广东工业大学\n机械 万宏宇 武汉大学\n机械 张家荣 北京科技大学\n机械 潘英超 河北工程大学\n机械 郑灿佳 东莞理工学院\n控制 焦俊鹏 大连交通大学\n控制 冯天希 华南理工大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\n嵌入式 徐文熙 南方科技大学\n硬件 于昊童 中北大学\nDJI RC AWARD 2026 管理提名奖 管理 江威庆 北京理工大学（珠海）\n管理 石瑞欣 北京理工大学\n管理 牛正阳 华中",
+    "raw": "DJI 大疆 ROBOCON AWARD 2026 候选人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 候选人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：\n提名类别 提名方向 姓名 学校\nDJI RC AWARD 2026 技术提名奖 机械 郭瑷玮 广东工业大学\n机械 万宏宇 武汉大学\n机械 张家荣 北京科技大学\n机械 潘英超 河北工程大学\n机械 郑灿佳 东莞理工学院\n控制 焦俊鹏 大连交通大学\n控制 冯天希 华南理工大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\n嵌入式 徐文熙 南方科技大学\n硬件 于昊童 中北大学\nDJI RC AWARD 2026 管理提名奖 管理 江威庆 北京理工大学（珠海）\n管理 石瑞欣 北京理工大学\n管理 牛正阳 华中",
+    "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "e1bcf5aa803c8c7831d9d5e64fc59f8025c2ebcbcf49fdfd4b34cc19b83a1ccb",
+    "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [
+     {
+      "value": "根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：",
+      "raw": "根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+      "location": {
+       "type": "body",
+       "start": 75,
+       "end": 222
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "timeline": [
+     {
+      "value": "2026-12-08",
+      "raw": "2026-12-08",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+      "location": {
+       "type": "body",
+       "start": 32,
+       "end": 42
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026-12-08",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-11",
+      "raw": "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+      "location": {
+       "type": "body",
+       "start": 611,
+       "end": 653
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": "15:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月11日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-08",
+      "raw": "2026年12月8日",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+      "location": {
+       "type": "body",
+       "start": 803,
+       "end": 813
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月8日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "year": 2026,
+    "yearEnd": 2026,
+    "edition": null,
+    "editionLabel": null,
+    "ambiguous": false,
+    "phase": null,
+    "stage": null,
+    "noticeType": "results",
+    "evidence": [
+     {
+      "value": "2026",
+      "raw": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 31
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editionEvidence": [],
+    "phaseEvidence": null,
+    "typeEvidence": {
+     "value": "results",
+     "raw": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 31
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "identityConflicts": [],
+    "identityMethod": "explicit_anchor",
+    "competitionMethod": "catalogue_match",
+    "editionId": "b8816d716e6ed54d",
+    "resultTrack": null,
+    "anchorEvidence": [
+     {
+      "value": "2026",
+      "raw": "2026年仿生足式机器人挑战赛-图册",
+      "sourceUrl": "https://www.robocon.org.cn/sys-nd/73.html",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 18
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "第二十五届",
+      "raw": "上一篇 第二十五届全国大学生机器人大赛ROBOCON图册V3",
+      "sourceUrl": "https://www.robocon.org.cn/sys-nd/73.html",
+      "location": {
+       "type": "body",
+       "start": 195,
+       "end": 225
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editionLabelResolved": "2026 年 · 第25届"
+   },
+   "displayGroupUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+   "repostSources": [
+    {
+     "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+     "date": "2026-12-08",
+     "sourceLabel": "RoboMaster · 官方公告"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "高性能计算平台GPU加速卡扩容采购项目院处磋商公告",
+   "date": "2026-12-07",
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+   "competition": "",
+   "moeNo": null,
+   "site": "校团委",
+   "sourceLabel": "校团委",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "2026-12-12",
+   "deadlineScore": 4,
+   "deadlineEvent": {
+    "value": "2026-12-12",
+    "raw": "（二）报名截止时间：2026年12月12日9:00。",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+    "location": {
+     "type": "body",
+     "start": 847,
+     "end": 873
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null,
+    "kind": "registration_deadline",
+    "time": "09:00",
+    "timezone": "Asia/Shanghai",
+    "dateRaw": "2026年12月12日",
+    "endDate": null,
+    "superseded": false
+   },
+   "cat": "其他",
+   "group": "其他",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-08T11:02:48.975086+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [],
+   "excerpt": "西安交通大学团委就高性能计算平台GPU加速卡扩容采购项目进行院处磋商采购，欢迎符合资格条件的供应商参加。\n项目名称：高性能计算平台GPU加速卡扩容采购项目\n项目编号：YCCG-HW-202612008\n采购方式：院处磋商\n预算金额：15.5万元\n采购单位：西安交通大学团委\n项目联系人：孟老师 029-82668261\n联系邮箱：tuanwei@xjtu.edu.cn\n联系地址：西安市咸宁西路28号西安交通大学团委1号办公室\n一、采购需求概况\n本项目采购GPU加速卡2块，在团委现有高性能计算平台基础上进行算力扩容，用于团委部分业务系统的数据处理工作。\n所购GPU加速卡须与平台现有GPU加速卡同品牌、同型号，GPU型号为NVIDIA RTX PRO 5000（Blackwell架构），单卡显存不低于72GB GDDR7；配套提供电源、线缆等配套扩容。\n采购范围包括设备供货、运输、安装调试、驱动及计算环境适配、与平台现有GPU加速卡的联调测试、不少于1次现场技术培训、三年质保及售后服务等。所投产品须为原厂全新正品，不得使用工程版、拆机件或翻新件。\n交货…",
+   "excerptEvidence": {
+    "value": "西安交通大学团委就高性能计算平台GPU加速卡扩容采购项目进行院处磋商采购，欢迎符合资格条件的供应商参加。\n项目名称：高性能计算平台GPU加速卡扩容采购项目\n项目编号：YCCG-HW-202612008\n采购方式：院处磋商\n预算金额：15.5万元\n采购单位：西安交通大学团委\n项目联系人：孟老师 029-82668261\n联系邮箱：tuanwei@xjtu.edu.cn\n联系地址：西安市咸宁西路28号西安交通大学团委1号办公室\n一、采购需求概况\n本项目采购GPU加速卡2块，在团委现有高性能计算平台基础上进行算力扩容，用于团委部分业务系统的数据处理工作。\n所购GPU加速卡须与平台现有GPU加速卡同品牌、同型号，GPU型号为NVIDIA RTX PRO 5000（Blackwell架构），单卡显存不低于72GB GDDR7；配套提供电源、线缆等配套扩容。\n采购范围包括设备供货、运输、安装调试、驱动及计算环境适配、与平台现有GPU加速卡的联调测试、不少于1次现场技术培训、三年质保及售后服务等。所投产品须为原厂全新正品，不得使用工程版、拆机件或翻新件。\n交货",
+    "raw": "西安交通大学团委就高性能计算平台GPU加速卡扩容采购项目进行院处磋商采购，欢迎符合资格条件的供应商参加。\n项目名称：高性能计算平台GPU加速卡扩容采购项目\n项目编号：YCCG-HW-202612008\n采购方式：院处磋商\n预算金额：15.5万元\n采购单位：西安交通大学团委\n项目联系人：孟老师 029-82668261\n联系邮箱：tuanwei@xjtu.edu.cn\n联系地址：西安市咸宁西路28号西安交通大学团委1号办公室\n一、采购需求概况\n本项目采购GPU加速卡2块，在团委现有高性能计算平台基础上进行算力扩容，用于团委部分业务系统的数据处理工作。\n所购GPU加速卡须与平台现有GPU加速卡同品牌、同型号，GPU型号为NVIDIA RTX PRO 5000（Blackwell架构），单卡显存不低于72GB GDDR7；配套提供电源、线缆等配套扩容。\n采购范围包括设备供货、运输、安装调试、驱动及计算环境适配、与平台现有GPU加速卡的联调测试、不少于1次现场技术培训、三年质保及售后服务等。所投产品须为原厂全新正品，不得使用工程版、拆机件或翻新件。\n交货",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "http://cgb.xjtu.edu.cn",
+     "text": "供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（http://cgb.xjtu.ed",
+     "kind": "form",
+     "evidence": {
+      "value": "http://cgb.xjtu.edu.cn",
+      "raw": "供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（http://cgb.xjtu.edu.cn）。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 977,
+       "end": 1043
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "ef765c0720c53a6a1c0a689857189dcdd4d3055df25815b8ea2737a80d1b47b6",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [
+     {
+      "value": "供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（http://cgb.xjtu.edu.cn）。",
+      "raw": "供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（http://cgb.xjtu.edu.cn）。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 977,
+       "end": 1043
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "未通过报名审核的供应商，通过任何方式获取采购文件或递交响应文件的，采购人不予受理。",
+      "raw": "未通过报名审核的供应商，通过任何方式获取采购文件或递交响应文件的，采购人不予受理。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 1121,
+       "end": 1162
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "registrationLinks": [
+     {
+      "value": "http://cgb.xjtu.edu.cn",
+      "raw": "供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（http://cgb.xjtu.edu.cn）。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 977,
+       "end": 1043
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": null,
+      "raw": "预算金额：15.5万元",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 111,
+       "end": 122
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "invalid_date"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "15.5",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-13",
+      "raw": "交货时间：2026年12月13日；",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 478,
+       "end": 495
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月13日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-13",
+      "raw": "本项目须于2026年12月13日完成供货、安装调试，并于2026年12月14日前完成验收；",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 513,
+       "end": 558
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月13日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-14",
+      "raw": "本项目须于2026年12月13日完成供货、安装调试，并于2026年12月14日前完成验收；",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 513,
+       "end": 558
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月14日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-07",
+      "raw": "（一）公告期限：2026年12月7日至12月12日。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 820,
+       "end": 846
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "date_range"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月7日",
+      "endDate": "2026-12-12",
+      "superseded": false
+     },
+     {
+      "value": "2026-12-12",
+      "raw": "（一）公告期限：2026年12月7日至12月12日。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 820,
+       "end": 846
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "range_endpoint"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "12月12日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-12",
+      "raw": "（二）报名截止时间：2026年12月12日9:00。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 847,
+       "end": 873
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "registration_deadline",
+      "time": "09:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月12日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-12",
+      "raw": "（三）响应文件提交截止时间：2026年12月12日14:00。",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 874,
+       "end": 905
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "submission",
+      "time": "14:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月12日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-12",
+      "raw": "（四）磋商时间及地点：2026年12月12日下午16：00；",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "location": {
+       "type": "body",
+       "start": 906,
+       "end": 936
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": "16:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月12日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [
+     {
+      "name": {
+       "value": "孟老师",
+       "raw": "项目联系人：孟老师 029-82668261",
+       "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+       "location": {
+        "type": "body",
+        "start": 137,
+        "end": 159
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [
+       {
+        "value": "029-82668261",
+        "raw": "项目联系人：孟老师 029-82668261",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+        "location": {
+         "type": "body",
+         "start": 137,
+         "end": 159
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "emails": [
+       {
+        "value": "tuanwei@xjtu.edu.cn",
+        "raw": "联系邮箱：tuanwei@xjtu.edu.cn",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+        "location": {
+         "type": "body",
+         "start": 160,
+         "end": 184
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "qq": [],
+      "trackId": null
+     },
+     {
+      "name": {
+       "value": "孟老师",
+       "raw": "联系人：孟老师；",
+       "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+       "location": {
+        "type": "body",
+        "start": 1480,
+        "end": 1488
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [
+       {
+        "value": "029-82668261",
+        "raw": "电话：029-82668261；",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+        "location": {
+         "type": "body",
+         "start": 1488,
+         "end": 1504
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "emails": [
+       {
+        "value": "tuanwei@xjtu.edu.cn",
+        "raw": "邮箱：tuanwei@xjtu.edu.cn；",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+        "location": {
+         "type": "body",
+         "start": 1504,
+         "end": 1527
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "qq": [],
+      "trackId": null
+     }
+    ],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+   "repostSources": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+     "date": "2026-12-07",
+     "sourceLabel": "校团委"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "回顾十一月的精彩时刻！",
+   "date": "2026-12-07",
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
+   "competition": "",
+   "moeNo": null,
+   "site": "校团委",
+   "sourceLabel": "校团委",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "其他",
+   "group": "其他",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-08T11:02:49.266181+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/948394cd-1899-4fb3-a16c-046a918778af.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/143edded-e218-45ef-89e7-c9224e876ef8.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/288926fe-d76a-4613-946a-f37f61da6a43.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/ce46412b-b441-4f00-9060-44caac00dec0.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/8ba38838-1e15-43ae-b949-0f26247d2a51.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/f01a4af2-e60c-4c9d-b698-533fe6f1e701.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/a48fd27e-7b26-4228-81cb-655dee787b97.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/cc45098e-5532-483a-862c-51942168d2ba.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/7e166af9-bde4-40c4-bcb8-9ba8593e4c21.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/ca655562-fc08-4e42-8ef9-319f20fc8ef2.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/54712980-0d7a-47e3-9412-6505674f0b38.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/08e9e204-2e42-41eb-ae67-81b5788574bb.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    },
+    {
+     "kind": "image",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/ac7300ac-2bba-4066-a595-4b5a50d8db8a.png",
+     "name": "图片原件",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    }
+   ],
+   "excerpt": "回顾十一月的精彩时刻！\n赛场捧杯传薪火，跑道逐光向复兴！\n十一月的时光，被一场场活动填得充实而有序。\n当寒意渐深，这些积累正慢慢沉淀为青春的色彩。\n愿这份热忱陪着我们走过岁末，\n在下一段路上，继续交出青春的答卷。",
+   "excerptEvidence": {
+    "value": "回顾十一月的精彩时刻！\n赛场捧杯传薪火，跑道逐光向复兴！\n十一月的时光，被一场场活动填得充实而有序。\n当寒意渐深，这些积累正慢慢沉淀为青春的色彩。\n愿这份热忱陪着我们走过岁末，\n在下一段路上，继续交出青春的答卷。",
+    "raw": "回顾十一月的精彩时刻！\n赛场捧杯传薪火，跑道逐光向复兴！\n十一月的时光，被一场场活动填得充实而有序。\n当寒意渐深，这些积累正慢慢沉淀为青春的色彩。\n愿这份热忱陪着我们走过岁末，\n在下一段路上，继续交出青春的答卷。",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 106
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "97624c352f127a19a8c7131560b793982971a30c56cab86ae5d9ca6ca6b7ac3e",
+    "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-11-08",
+      "raw": "11 月 8 日 ， HiSAM A TORE SES Eo SE OE “stp” ASAE EP ARNE OTER ans",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261207/143edded-e218-45ef-89e7-c9224e876ef8.png",
+      "location": {
+       "type": "resource",
+       "resourceId": "b39b6ecec6320efbcfe25f292cfcd133495464c77e9ca86ad17e26cbc5be9dec",
+       "chunkId": "image-ocr",
+       "page": null,
+       "start": 9,
+       "end": 73
+      },
+      "method": "ocr",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "before_publication",
+       "possible_cross_year",
+       "ocr_requires_review"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "11 月 8 日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-11-21",
+      "raw": "11 月 21 日 ， 隐士省第八局大学生艺术展满落幕， RELA PS ARRAN. 戏剧 《 西迁争辩 》 再",
+      "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261207/7e166af9-bde4-40c4-bcb8-9ba8593e4c21.png",
+      "location": {
+       "type": "resource",
+       "resourceId": "74f0682ac2de5fdc5340388c94d761ea521257baf23fce355fe6c34a4779d5c0",
+       "chunkId": "image-ocr",
+       "page": null,
+       "start": 79,
+       "end": 136
+      },
+      "method": "ocr",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "before_publication",
+       "possible_cross_year",
+       "ocr_requires_review"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "11 月 21 日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "6e11fef5c3edf76e15cc2e4703c04b3cbd3f506d6c8ced163f5e1e08061918cc",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/948394cd-1899-4fb3-a16c-046a918778af.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/394566f4b41a4606bb6c3bcaea6d44a2a8dd737cb75bbb88669d9c9c052622c3.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "b39b6ecec6320efbcfe25f292cfcd133495464c77e9ca86ad17e26cbc5be9dec",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/143edded-e218-45ef-89e7-c9224e876ef8.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/771690f98d870e58a6f5cb07c8de44d713e7e44b75c16cf3ac932a6e811948cf.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "124fb9f376ae61151d33ead5345d87af9728ad4bfe0ff6f91e77d7151918e06f",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/288926fe-d76a-4613-946a-f37f61da6a43.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/a07d99a8592e3758c3430a19850c1cc79e77e677c2da7c764a9df7d2d4633aef.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "22b4800282e889009e9951cde996660970e50fca3521624d26dc94f841dabc24",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/ce46412b-b441-4f00-9060-44caac00dec0.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/911191fd8793ff5939659ce03d19d6c79f958fd93deca9867b405e07d036f425.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "0beab4847ee4e7628c3b91238a86986dfed5bd1caca0c49da25a7ea583f6495e",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/8ba38838-1e15-43ae-b949-0f26247d2a51.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/cfd29aa5ccbf89947a433bb55da047f00bbfaa3b418ac5d59a0067e507f5e24b.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "9453bffdb80fb8308954721b78783bf4d629d6acdb342f69f5a4127b87b0d12c",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/f01a4af2-e60c-4c9d-b698-533fe6f1e701.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/86384a8e18e487779393de88ed221adc8b3a3ef5acdc3bc1312bf4b386c90e07.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "8bfc8d7eb73e765ee790665fc212f412fd498ba4e40e197a711fbe9eab0c0e20",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/a48fd27e-7b26-4228-81cb-655dee787b97.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/8886882c48572c90dc67618889df60950256b5d108a93f3aa4f5bf79902190e6.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "2399fec4a45190bd66ec3634bc09b67e151d43b32fa4d68447ed99961c6ca443",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/cc45098e-5532-483a-862c-51942168d2ba.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/fbd772dcaaf29f0990e34bb4cdc11fb50a9821cc82a210208eacd76bfedc0d71.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "74f0682ac2de5fdc5340388c94d761ea521257baf23fce355fe6c34a4779d5c0",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/7e166af9-bde4-40c4-bcb8-9ba8593e4c21.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/2c7934e5e297843744f055e90b0ded314d00dfe506422bfa73924a8eedc5a5cf.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    },
+    {
+     "id": "3214a6c0f77e3525f4eccc65a047da68ab5d0a592b8f19fa3585aa9dd9506651",
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/ca655562-fc08-4e42-8ef9-319f20fc8ef2.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/c0d9ea242c033276d768a25ba33345d4e33e6f7a57d5e44f080a66225e6a9bd5.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
+   "repostSources": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
+     "date": "2026-12-07",
+     "sourceLabel": "校团委"
+    }
+   ],
+   "revisionLinks": []
+  },
   {
    "title": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
    "date": "2026-12-07",
@@ -245805,7 +247970,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:05.383151+00:00",
+   "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -272132,7 +274297,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:05.389211+00:00",
+   "fetchedAt": "2026-12-08T11:02:49.560647+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -274402,7 +276567,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:05.716280+00:00",
+   "fetchedAt": "2026-12-08T11:02:51.139617+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -277256,7 +279421,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:06.798306+00:00",
+   "fetchedAt": "2026-12-08T11:02:51.559094+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -293270,7 +295435,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-07T08:25:06.995583+00:00",
+   "fetchedAt": "2026-12-08T11:02:51.770010+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -298151,7 +300316,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:07.173797+00:00",
+   "fetchedAt": "2026-12-08T11:02:51.777003+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -454176,7 +456341,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:07.187710+00:00",
+   "fetchedAt": "2026-12-08T11:02:53.334075+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -547785,7 +549950,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-07T08:25:07.892419+00:00",
+   "fetchedAt": "2026-12-08T11:02:53.666365+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -574311,7 +576476,7 @@ window.SITE_DATA = {
    "revisionLinks": []
   },
   {
-   "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮）",
+   "title": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮） - 中国电工技术学会",
    "date": "2025-01-16",
    "url": "https://www.ces.org.cn/xhtml/report/250112528-1.htm",
    "competition": "电工技术学会高压等离子体竞赛",
@@ -575330,12 +577495,12 @@ window.SITE_DATA = {
     "editionEvidence": [
      {
       "value": "第五届",
-      "raw": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮）",
+      "raw": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮） - 中国电工技术学会",
       "sourceUrl": "https://www.ces.org.cn/xhtml/report/250112528-1.htm",
       "location": {
        "type": "title",
        "start": 0,
-       "end": 34
+       "end": 45
       },
       "method": "rule",
       "verification": "source_matched",
@@ -575346,12 +577511,12 @@ window.SITE_DATA = {
     "phaseEvidence": null,
     "typeEvidence": {
      "value": "announcement",
-     "raw": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮）",
+     "raw": "关于举办第五届全国大学生高电压与等离子体科技创新竞赛的通知（第一轮） - 中国电工技术学会",
      "sourceUrl": "https://www.ces.org.cn/xhtml/report/250112528-1.htm",
      "location": {
       "type": "title",
       "start": 0,
-      "end": 34
+      "end": 45
      },
      "method": "rule",
      "verification": "source_matched",
@@ -576881,7 +579046,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:08.206704+00:00",
+   "fetchedAt": "2026-12-08T11:02:53.678961+00:00",
    "association": {
     "year": 2025,
     "yearEnd": 2025,
@@ -676720,7 +678885,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:09.654486+00:00",
+   "fetchedAt": "2026-12-08T11:02:53.688777+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -685740,7 +687905,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:09.853027+00:00",
+   "fetchedAt": "2026-12-08T11:02:55.955105+00:00",
    "association": {
     "year": 2021,
     "yearEnd": 2021,
@@ -712092,7 +714257,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:10.190606+00:00",
+   "fetchedAt": "2026-12-08T11:02:55.970722+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -717309,7 +719474,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:11.642787+00:00",
+   "fetchedAt": "2026-12-08T11:02:57.188865+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -720382,7 +722547,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:12.050474+00:00",
+   "fetchedAt": "2026-12-08T11:02:58.299021+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -734860,7 +737025,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:12.077629+00:00",
+   "fetchedAt": "2026-12-08T11:02:58.945860+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -819258,7 +821423,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "empty",
    "fetchError": "empty_content",
-   "fetchedAt": "2026-12-07T08:25:14.349704+00:00",
+   "fetchedAt": "2026-12-08T11:02:59.431971+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -820399,7 +822564,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-07T08:25:14.664261+00:00",
+   "fetchedAt": "2026-12-08T11:03:00.732019+00:00",
    "association": {
     "year": 2026,
     "yearEnd": 2026,
@@ -820471,7 +822636,7 @@ window.SITE_DATA = {
   "9": 222,
   "10": 226,
   "11": 217,
-  "12": 175
+  "12": 181
  },
  "cadenceCount": 51,
  "quickLinks": [

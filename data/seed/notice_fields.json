@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1320,
+  "count": 1326,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -455,6 +455,885 @@
         "requiredMaterials": [],
         "timeline": [],
         "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
+      "title": "回顾十一月的精彩时刻！",
+      "date": "2026-12-07",
+      "contentHash": "97624c352f127a19a8c7131560b793982971a30c56cab86ae5d9ca6ca6b7ac3e",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "97624c352f127a19a8c7131560b793982971a30c56cab86ae5d9ca6ca6b7ac3e",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-11-08",
+            "raw": "11 月 8 日 ， HiSAM A TORE SES Eo SE OE “stp” ASAE EP ARNE OTER ans",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261207/143edded-e218-45ef-89e7-c9224e876ef8.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "b39b6ecec6320efbcfe25f292cfcd133495464c77e9ca86ad17e26cbc5be9dec",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 9,
+              "end": 73
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year",
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "11 月 8 日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-11-21",
+            "raw": "11 月 21 日 ， 隐士省第八局大学生艺术展满落幕， RELA PS ARRAN. 戏剧 《 西迁争辩 》 再",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261207/7e166af9-bde4-40c4-bcb8-9ba8593e4c21.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "74f0682ac2de5fdc5340388c94d761ea521257baf23fce355fe6c34a4779d5c0",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 79,
+              "end": 136
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year",
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "11 月 21 日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+      "title": "高性能计算平台GPU加速卡扩容采购项目院处磋商公告",
+      "date": "2026-12-07",
+      "contentHash": "ef765c0720c53a6a1c0a689857189dcdd4d3055df25815b8ea2737a80d1b47b6",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "ef765c0720c53a6a1c0a689857189dcdd4d3055df25815b8ea2737a80d1b47b6",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [
+          {
+            "value": "供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（http://cgb.xjtu.edu.cn）。",
+            "raw": "供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（http://cgb.xjtu.edu.cn）。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 977,
+              "end": 1043
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "未通过报名审核的供应商，通过任何方式获取采购文件或递交响应文件的，采购人不予受理。",
+            "raw": "未通过报名审核的供应商，通过任何方式获取采购文件或递交响应文件的，采购人不予受理。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 1121,
+              "end": 1162
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "registrationLinks": [
+          {
+            "value": "http://cgb.xjtu.edu.cn",
+            "raw": "供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（http://cgb.xjtu.edu.cn）。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 977,
+              "end": 1043
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": null,
+            "raw": "预算金额：15.5万元",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 111,
+              "end": 122
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "invalid_date"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "15.5",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-13",
+            "raw": "交货时间：2026年12月13日；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 478,
+              "end": 495
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月13日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-13",
+            "raw": "本项目须于2026年12月13日完成供货、安装调试，并于2026年12月14日前完成验收；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 513,
+              "end": 558
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月13日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-14",
+            "raw": "本项目须于2026年12月13日完成供货、安装调试，并于2026年12月14日前完成验收；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 513,
+              "end": 558
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月14日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-07",
+            "raw": "（一）公告期限：2026年12月7日至12月12日。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 820,
+              "end": 846
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "date_range"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月7日",
+            "endDate": "2026-12-12",
+            "superseded": false
+          },
+          {
+            "value": "2026-12-12",
+            "raw": "（一）公告期限：2026年12月7日至12月12日。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 820,
+              "end": 846
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "range_endpoint"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月12日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-12",
+            "raw": "（二）报名截止时间：2026年12月12日9:00。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 847,
+              "end": 873
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "registration_deadline",
+            "time": "09:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月12日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-12",
+            "raw": "（三）响应文件提交截止时间：2026年12月12日14:00。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 874,
+              "end": 905
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "submission",
+            "time": "14:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月12日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-12",
+            "raw": "（四）磋商时间及地点：2026年12月12日下午16：00；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+            "location": {
+              "type": "body",
+              "start": 906,
+              "end": 936
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": "16:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月12日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "孟老师",
+              "raw": "项目联系人：孟老师 029-82668261",
+              "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+              "location": {
+                "type": "body",
+                "start": 137,
+                "end": 159
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "029-82668261",
+                "raw": "项目联系人：孟老师 029-82668261",
+                "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+                "location": {
+                  "type": "body",
+                  "start": 137,
+                  "end": 159
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [
+              {
+                "value": "tuanwei@xjtu.edu.cn",
+                "raw": "联系邮箱：tuanwei@xjtu.edu.cn",
+                "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+                "location": {
+                  "type": "body",
+                  "start": 160,
+                  "end": 184
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "孟老师",
+              "raw": "联系人：孟老师；",
+              "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+              "location": {
+                "type": "body",
+                "start": 1480,
+                "end": 1488
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "029-82668261",
+                "raw": "电话：029-82668261；",
+                "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+                "location": {
+                  "type": "body",
+                  "start": 1488,
+                  "end": 1504
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [
+              {
+                "value": "tuanwei@xjtu.edu.cn",
+                "raw": "邮箱：tuanwei@xjtu.edu.cn；",
+                "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+                "location": {
+                  "type": "body",
+                  "start": 1504,
+                  "end": 1527
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+      "title": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+      "date": "2026-12-08",
+      "contentHash": "e1bcf5aa803c8c7831d9d5e64fc59f8025c2ebcbcf49fdfd4b34cc19b83a1ccb",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "e1bcf5aa803c8c7831d9d5e64fc59f8025c2ebcbcf49fdfd4b34cc19b83a1ccb",
+        "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [
+          {
+            "value": "根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：",
+            "raw": "根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+            "location": {
+              "type": "body",
+              "start": 75,
+              "end": 222
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2026-12-08",
+            "raw": "2026-12-08",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+            "location": {
+              "type": "body",
+              "start": 32,
+              "end": 42
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026-12-08",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-11",
+            "raw": "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+            "location": {
+              "type": "body",
+              "start": 611,
+              "end": 653
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": "15:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月11日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-08",
+            "raw": "2026年12月8日",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+            "location": {
+              "type": "body",
+              "start": 803,
+              "end": 813
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月8日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+      "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+      "date": "2026-12-08",
+      "contentHash": "8aa3766d6ce41c874befdc7a04e7568c752ba9672dddc927f05ef87b127ba67b",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "8aa3766d6ce41c874befdc7a04e7568c752ba9672dddc927f05ef87b127ba67b",
+        "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-08",
+            "raw": "2026-12-08",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+            "location": {
+              "type": "body",
+              "start": 32,
+              "end": 42
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026-12-08",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-11",
+            "raw": "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+            "location": {
+              "type": "body",
+              "start": 355,
+              "end": 397
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": "15:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月11日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-08",
+            "raw": "2026年12月8日",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+            "location": {
+              "type": "body",
+              "start": 548,
+              "end": 558
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月8日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+      "date": "2026-12-08",
+      "contentHash": "3ec253b933a2b5aaa83b91ee148521a8d284d68b944e748f50e32afdd49bdf79",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "3ec253b933a2b5aaa83b91ee148521a8d284d68b944e748f50e32afdd49bdf79",
+        "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-08",
+            "raw": "2026-12-08",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+            "location": {
+              "type": "body",
+              "start": 35,
+              "end": 45
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026-12-08",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-11",
+            "raw": "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+            "location": {
+              "type": "body",
+              "start": 657,
+              "end": 699
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": "15:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月11日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-07-22",
+            "raw": "因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+            "location": {
+              "type": "body",
+              "start": 760,
+              "end": 831
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026/07/22",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-11",
+            "raw": "因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+            "location": {
+              "type": "body",
+              "start": 760,
+              "end": 831
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026/12/11",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-08",
+            "raw": "2026年12月8日",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+            "location": {
+              "type": "body",
+              "start": 920,
+              "end": 930
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月8日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+      "title": "关于首批项目制教学改革专题研究项目答辩安排的预通知",
+      "date": "2026-12-08",
+      "contentHash": "a74d06880f48f76a9098ba12fda478f08230ac313e8f4863551b07937e4c149b",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "a74d06880f48f76a9098ba12fda478f08230ac313e8f4863551b07937e4c149b",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-08",
+            "raw": "2026年12月8日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+            "location": {
+              "type": "body",
+              "start": 415,
+              "end": 425
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月8日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "郑娟",
+              "raw": "联系人：郑娟、吴愿晶 联系电话：82668306",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+              "location": {
+                "type": "body",
+                "start": 363,
+                "end": 387
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "吴愿晶",
+              "raw": "联系人：郑娟、吴愿晶 联系电话：82668306",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+              "location": {
+                "type": "body",
+                "start": 363,
+                "end": 387
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": null,
+            "phones": [
+              {
+                "value": "82668306",
+                "raw": "联系人：郑娟、吴愿晶 联系电话：82668306",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+                "location": {
+                  "type": "body",
+                  "start": 363,
+                  "end": 387
+                },
+                "method": "rule",
+                "verification": "needs_review",
+                "flags": [
+                  "relationship_ambiguous"
+                ],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
         "groups": [],
         "model": {
           "status": "disabled",

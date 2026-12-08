@@ -9,28 +9,33 @@
   "retries": 1,
   "targets": [
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1091/10697.htm",
-    "title": "关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+    "url": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+    "title": "关于首批项目制教学改革专题研究项目答辩安排的预通知",
     "priority": null
    },
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1093/10698.htm",
-    "title": "关于2026年12月全国大学外语四六级考试期间停课的通知",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+    "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4814",
-    "title": "星航说 | 肖毕凯：以志愿微光，赴青春山海，在实践中读懂交大",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+    "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4813",
-    "title": "青春志愿同行，关怀不止于学业",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+    "title": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
-    "title": "西安交通大学“思创力”青年创业者俱乐部招募及立项扶持",
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+    "title": "高性能计算平台GPU加速卡扩容采购项目院处磋商公告",
+    "priority": null
+   },
+   {
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
+    "title": "回顾十一月的精彩时刻！",
     "priority": null
    },
    {
@@ -120,19 +125,19 @@
    }
   ],
   "byStatus": {
-   "success": 5,
+   "success": 6,
    "empty": 1,
    "failed": 16,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1303,
+  "success": 1309,
   "empty": 1,
   "failed": 16
  },
- "count": 1320,
- "withBody": 1303,
+ "count": 1326,
+ "withBody": 1309,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -140,7 +145,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-07T08:25:14.664261+00:00",
+   "fetchedAt": "2026-12-08T11:03:00.732019+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -161,11 +166,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:59.213490+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -190,9 +190,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:14.664261+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:03:00.732019+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -200,7 +205,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-07T08:25:14.349704+00:00",
+   "fetchedAt": "2026-12-08T11:02:59.431971+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -221,11 +226,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-01T16:14:58.934846+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -250,9 +250,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-07T08:25:14.349704+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-08T11:02:59.431971+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -260,7 +265,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-07T08:25:12.077629+00:00",
+   "fetchedAt": "2026-12-08T11:02:58.945860+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -281,11 +286,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:57.830308+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -310,9 +310,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:12.077629+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:58.945860+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -320,7 +325,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-07T08:25:12.050474+00:00",
+   "fetchedAt": "2026-12-08T11:02:58.299021+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -341,11 +346,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:57.508050+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -370,9 +370,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:12.050474+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:58.299021+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -380,7 +385,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-07T08:25:11.642787+00:00",
+   "fetchedAt": "2026-12-08T11:02:57.188865+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -401,11 +406,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:57.145177+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -430,9 +430,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:11.642787+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:57.188865+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -440,7 +445,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-07T08:25:10.190606+00:00",
+   "fetchedAt": "2026-12-08T11:02:55.970722+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -461,11 +466,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:56.081923+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -490,9 +490,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:10.190606+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:55.970722+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -500,7 +505,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-07T08:25:09.853027+00:00",
+   "fetchedAt": "2026-12-08T11:02:55.955105+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -521,11 +526,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:55.788883+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -550,9 +550,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:09.853027+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:55.955105+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -560,7 +565,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-07T08:25:09.654486+00:00",
+   "fetchedAt": "2026-12-08T11:02:53.688777+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -581,11 +586,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:55.447593+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -610,9 +610,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:09.654486+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:53.688777+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -620,7 +625,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-07T08:25:08.206704+00:00",
+   "fetchedAt": "2026-12-08T11:02:53.678961+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -641,11 +646,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:54.926188+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -670,9 +670,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:08.206704+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:53.678961+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -680,7 +685,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-07T08:25:07.892419+00:00",
+   "fetchedAt": "2026-12-08T11:02:53.666365+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -701,11 +706,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-01T16:14:54.474936+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -730,9 +730,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-07T08:25:07.892419+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-08T11:02:53.666365+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -740,7 +745,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-07T08:25:07.187710+00:00",
+   "fetchedAt": "2026-12-08T11:02:53.334075+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -761,11 +766,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:54.474172+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -790,9 +790,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:07.187710+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:53.334075+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -800,7 +805,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-07T08:25:07.173797+00:00",
+   "fetchedAt": "2026-12-08T11:02:51.777003+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -821,11 +826,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:54.472892+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -850,9 +850,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:07.173797+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:51.777003+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -860,7 +865,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-07T08:25:06.995583+00:00",
+   "fetchedAt": "2026-12-08T11:02:51.770010+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -881,11 +886,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-01T16:14:53.867761+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -910,9 +910,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-07T08:25:06.995583+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-08T11:02:51.770010+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -920,7 +925,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-07T08:25:06.798306+00:00",
+   "fetchedAt": "2026-12-08T11:02:51.559094+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -941,11 +946,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:52.981491+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -970,9 +970,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:06.798306+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:51.559094+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -980,7 +985,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-07T08:25:05.716280+00:00",
+   "fetchedAt": "2026-12-08T11:02:51.139617+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1001,11 +1006,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:52.970791+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1030,9 +1030,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:05.716280+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:51.139617+00:00"
     }
    ],
-   "totalAttempts": 32
+   "totalAttempts": 33
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1040,7 +1045,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-07T08:25:05.389211+00:00",
+   "fetchedAt": "2026-12-08T11:02:49.560647+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1061,11 +1066,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-01T16:14:52.958093+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1090,9 +1090,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:05.389211+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:49.560647+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1100,7 +1105,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-07T08:25:05.383151+00:00",
+   "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1145,9 +1150,1659 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-07T08:25:05.383151+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-08T11:02:49.266791+00:00"
     }
    ],
-   "totalAttempts": 5
+   "totalAttempts": 6
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
+   "title": "回顾十一月的精彩时刻！",
+   "site": "校团委",
+   "date": "2026-12-07",
+   "source": "团委",
+   "fetchedAt": "2026-12-08T11:02:49.266181+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "e1cb2f911f53b282838b1674db481706db5a66f289e347857a35dbd1bc1a2841",
+   "contentParserVersion": 2,
+   "body": "回顾十一月的精彩时刻！\n赛场捧杯传薪火，跑道逐光向复兴！\n十一月的时光，被一场场活动填得充实而有序。\n当寒意渐深，这些积累正慢慢沉淀为青春的色彩。\n愿这份热忱陪着我们走过岁末，\n在下一段路上，继续交出青春的答卷。",
+   "bodyHtml": "<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/948394cd-1899-4fb3-a16c-046a918778af.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/143edded-e218-45ef-89e7-c9224e876ef8.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/288926fe-d76a-4613-946a-f37f61da6a43.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/ce46412b-b441-4f00-9060-44caac00dec0.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/8ba38838-1e15-43ae-b949-0f26247d2a51.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/f01a4af2-e60c-4c9d-b698-533fe6f1e701.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/a48fd27e-7b26-4228-81cb-655dee787b97.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/cc45098e-5532-483a-862c-51942168d2ba.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/7e166af9-bde4-40c4-bcb8-9ba8593e4c21.png\" alt=\"\" width=\"600\" height=\"399\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/ca655562-fc08-4e42-8ef9-319f20fc8ef2.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/54712980-0d7a-47e3-9412-6505674f0b38.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/08e9e204-2e42-41eb-ae67-81b5788574bb.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center;\"><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261207/ac7300ac-2bba-4066-a595-4b5a50d8db8a.png\" alt=\"\" width=\"600\" height=\"400\"></p>\n<p style=\"text-align: center; line-height: 2;\"><span style=\"font-size: 20px; font-family: 微软雅黑;\">回顾十一月的精彩时刻！ </span><br><span style=\"font-size: 20px; font-family: 微软雅黑;\">赛场捧杯传薪火，跑道逐光向复兴！ </span><br><span style=\"font-size: 20px; font-family: 微软雅黑;\">十一月的时光，被一场场活动填得充实而有序。 </span><br><span style=\"font-size: 20px; font-family: 微软雅黑;\">当寒意渐深，这些积累正慢慢沉淀为青春的色彩。 </span><br><span style=\"font-size: 20px; font-family: 微软雅黑;\">愿这份热忱陪着我们走过岁末， </span><br><span style=\"font-size: 20px; font-family: 微软雅黑;\">在下一段路上，继续交出青春的答卷。</span></p>",
+   "bodyLen": 106,
+   "excerpt": "回顾十一月的精彩时刻！ 赛场捧杯传薪火，跑道逐光向复兴！ 十一月的时光，被一场场活动填得充实而有序。 当寒意渐深，这些积累正慢慢沉淀为青春的色彩。 愿这份热忱陪着我们走过岁末， 在下一段路上，继续交出青春的答卷。",
+   "paragraphs": [
+    "回顾十一月的精彩时刻！ \n赛场捧杯传薪火，跑道逐光向复兴！ \n十一月的时光，被一场场活动填得充实而有序。 \n当寒意渐深，这些积累正慢慢沉淀为青春的色彩。 \n愿这份热忱陪着我们走过岁末， \n在下一段路上，继续交出青春的答卷。"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    }
+   ],
+   "images": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/948394cd-1899-4fb3-a16c-046a918778af.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/143edded-e218-45ef-89e7-c9224e876ef8.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/288926fe-d76a-4613-946a-f37f61da6a43.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/ce46412b-b441-4f00-9060-44caac00dec0.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/8ba38838-1e15-43ae-b949-0f26247d2a51.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/f01a4af2-e60c-4c9d-b698-533fe6f1e701.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/a48fd27e-7b26-4228-81cb-655dee787b97.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/cc45098e-5532-483a-862c-51942168d2ba.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/7e166af9-bde4-40c4-bcb8-9ba8593e4c21.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/ca655562-fc08-4e42-8ef9-319f20fc8ef2.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/54712980-0d7a-47e3-9412-6505674f0b38.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/08e9e204-2e42-41eb-ae67-81b5788574bb.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261207/ac7300ac-2bba-4066-a595-4b5a50d8db8a.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-08T11:02:49.266181+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
+   "title": "高性能计算平台GPU加速卡扩容采购项目院处磋商公告",
+   "site": "校团委",
+   "date": "2026-12-07",
+   "source": "团委",
+   "fetchedAt": "2026-12-08T11:02:48.975086+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "ef765c0720c53a6a1c0a689857189dcdd4d3055df25815b8ea2737a80d1b47b6",
+   "contentParserVersion": 2,
+   "body": "西安交通大学团委就高性能计算平台GPU加速卡扩容采购项目进行院处磋商采购，欢迎符合资格条件的供应商参加。\n项目名称：高性能计算平台GPU加速卡扩容采购项目\n项目编号：YCCG-HW-202612008\n采购方式：院处磋商\n预算金额：15.5万元\n采购单位：西安交通大学团委\n项目联系人：孟老师 029-82668261\n联系邮箱：tuanwei@xjtu.edu.cn\n联系地址：西安市咸宁西路28号西安交通大学团委1号办公室\n一、采购需求概况\n本项目采购GPU加速卡2块，在团委现有高性能计算平台基础上进行算力扩容，用于团委部分业务系统的数据处理工作。\n所购GPU加速卡须与平台现有GPU加速卡同品牌、同型号，GPU型号为NVIDIA RTX PRO 5000（Blackwell架构），单卡显存不低于72GB GDDR7；配套提供电源、线缆等配套扩容。\n采购范围包括设备供货、运输、安装调试、驱动及计算环境适配、与平台现有GPU加速卡的联调测试、不少于1次现场技术培训、三年质保及售后服务等。所投产品须为原厂全新正品，不得使用工程版、拆机件或翻新件。\n交货时间：2026年12月13日；交货地点：西安交通大学校内指定机房。本项目须于2026年12月13日完成供货、安装调试，并于2026年12月14日前完成验收；详细技术参数、验收标准、报价要求及售后服务要求见采购文件。\n二、供应商资格要求\n1.具有独立承担民事责任的能力，具备与项目相适应的技术实力和专业技术人员。\n2.能够自行完整提供本项目全部货物及相关服务，除采购文件明确或经采购人书面同意外，不得将本项目全部或部分货物分包、转包。\n3.未被列入失信被执行人、重大税收违法失信主体、政府采购严重违法失信行为记录名单，且在西安交通大学采购办供应商库中无不良记录。\n4.为所投产品的生产厂商，或取得生产厂商针对本项目的有效授权。\n5.本项目不接受联合体投标。\n三、公告期限及时间安排\n（一）公告期限：2026年12月7日至12月12日。\n（二）报名截止时间：2026年12月12日9:00。\n（三）响应文件提交截止时间：2026年12月12日14:00。\n（四）磋商时间及地点：2026年12月12日下午16：00；西安市碑林区咸宁西路28号西安交通大学兴庆校区团委会议室。\n四、采购文件获取方式\n供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（http://cgb.xjtu.edu.cn）。意向供应商可登录网站点击“在线报价”，下载采购文件并按要求提交响应文件及报价。\n五、其他事项\n（一）资格声明。仅按要求报名并通过审核的供应商可参加本次磋商；未通过报名审核的供应商，通过任何方式获取采购文件或递交响应文件的，采购人不予受理。\n（二）时间地点调整。本公告所列时间、地点为发布时拟定的安排，最终以采购文件和邮件通知为准。如有变化，采购人将在法定时限内通过电话或邮件通知已获取采购文件的供应商，请保持通讯畅通。逾期送达、未送达指定地点或未按要求密封的响应文件，不予接收。\n（三）现场勘测。供应商可于响应文件提交截止时间前联系采购人预约现场勘测；未现场勘测的，视为已充分了解现场及安装条件，成交后不得要求增加费用或延长交货期。\n（四）评审说明。采购人将综合评判供应商的供货能力、技术实力和售后服务质量，不承诺最低价成交。\n（五）发布媒介。本公告在西安交通大学团委网站发布，采购人未授权其他媒体发布本项目采购信息，转载造成的一切损失，采购人不承担责任。\n（六）咨询方式。联系人：孟老师；电话：029-82668261；邮箱：tuanwei@xjtu.edu.cn；地址：西安市咸宁西路28号西安交通大学团委1号办公室。",
+   "bodyHtml": "<p class=\"MsoNormal\" style=\"text-align: justify;\" align=\"justify\"><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">西安交通大学团委就高性能计算平台</span><span style=\"font-family: 仿宋;\">GPU加速卡扩容采购项目进行院处磋商采购，欢迎符合资格条件的供应商参加。</span></span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">项目名称：高性能计算平台</span><span style=\"font-family: 仿宋;\">GPU加速卡扩容采购项目</span></span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">项目编号：</span><span style=\"font-family: 仿宋;\">YCCG-HW-202612008</span></span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">采购方式：院处磋商</span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">预算金额：</span><span style=\"font-family: 仿宋;\">1</span><span style=\"font-family: 仿宋;\">5.5</span><span style=\"font-family: 仿宋;\">万元</span></span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">采购单位：西安交通大学团委</span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">项目联系人：孟老师　</span><span style=\"font-family: 仿宋;\">029-82668261</span></span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">联系邮箱：</span><span style=\"font-family: 仿宋;\">tuanwei@xjtu.edu.cn</span></span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">联系地址：西安市咸宁西路</span><span style=\"font-family: 仿宋;\">28号西安交通大学团委1号办公室</span></span><br><br><span style=\"font-family: 黑体; color: rgb(0, 0, 0);\">一、采购需求概况</span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">本项目采购</span><span style=\"font-family: 仿宋;\">GPU加速卡2块，在团委现有高性能计算平台基础上进行算力扩容，用于团委部分业务系统的数据处理工作。</span></span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">所购</span><span style=\"font-family: 仿宋;\">GPU加速卡须与平台现有GPU加速卡同品牌、同型号，GPU型号为NVIDIA RTX PRO 5000（Blackwell架构），单卡显存不低于72GB GDDR7；配套提供电源、线缆等配套扩容。</span></span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">采购范围包括设备供货、运输、安装调试、驱动及计算环境适配、与平台现有</span><span style=\"font-family: 仿宋;\">GPU加速卡的联调测试、不少于1次现场技术培训、三年质保及售后服务等。所投产品须为原厂全新正品，不得使用工程版、拆机件或翻新件。</span></span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">交货时间：</span><span style=\"font-family: 仿宋;\">2026年12月1</span><span style=\"font-family: 仿宋;\">3</span><span style=\"font-family: 仿宋;\">日；交货地点：西安交通大学校内指定机房。本项目须于</span><span style=\"font-family: 仿宋;\">2026年12月1</span><span style=\"font-family: 仿宋;\">3</span><span style=\"font-family: 仿宋;\">日完成供货、安装调试，并于</span><span style=\"font-family: 仿宋;\">2026年12月1</span><span style=\"font-family: 仿宋;\">4</span><span style=\"font-family: 仿宋;\">日前完成验收；详细技术参数、验收标准、报价要求及售后服务要求见采购文件。</span></span><br><br><span style=\"font-family: 黑体; color: rgb(0, 0, 0);\">二、供应商资格要求</span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">1.具有独立承担民事责任的能力，具备与项目相适应的技术实力和专业技术人员。</span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">2.能够自行完整提供本项目全部货物及相关服务，除采购文件明确或经采购人书面同意外，不得将本项目全部或部分货物分包、转包。</span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">3.未被列入失信被执行人、重大税收违法失信主体、政府采购严重违法失信行为记录名单，且在西安交通大学采购办供应商库中无不良记录。</span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">4.为所投产品的生产厂商，或取得生产厂商针对本项目的有效授权。</span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">5.本项目不接受联合体投标。</span><br><br><span style=\"font-family: 黑体; color: rgb(0, 0, 0);\">三、公告期限及时间安排</span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">（一）公告期限：</span><span style=\"font-family: 仿宋;\">2026年12月</span>7<span style=\"font-family: 仿宋;\">日至</span><span style=\"font-family: 仿宋;\">12月12日。</span></span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">（二）报名截止时间：</span><span style=\"font-family: 仿宋;\">2026年12月12日</span><span style=\"font-family: 仿宋;\">9</span><span style=\"font-family: 仿宋;\">:00。</span></span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">（三）响应文件提交截止时间：</span><span style=\"font-family: 仿宋;\">2026年12月12日1</span><span style=\"font-family: 仿宋;\">4</span><span style=\"font-family: 仿宋;\">:00。</span></span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">（四）磋商时间及地点：</span><span style=\"font-family: 仿宋;\">2026年12月1</span><span style=\"font-family: 仿宋;\">2</span><span style=\"font-family: 仿宋;\">日下午</span><span style=\"font-family: 仿宋;\">16：00</span><span style=\"font-family: 仿宋;\">；西安市碑林区咸宁西路</span><span style=\"font-family: 仿宋;\">28号西安交通大学兴庆校区团委会议室。</span></span><br><br><span style=\"font-family: 黑体; color: rgb(0, 0, 0);\">四、采购文件获取方式</span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（</span><span style=\"font-family: 仿宋;\">http://cgb.xjtu.edu.cn）。意向供应商可登录网站点击“在线报价”，下载采购文件并按要求提交响应文件及报价。</span></span><br><br><span style=\"font-family: 黑体; color: rgb(0, 0, 0);\">五、其他事项</span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">（一）资格声明。仅按要求报名并通过审核的供应商可参加本次磋商；未通过报名审核的供应商，通过任何方式获取采购文件或递交响应文件的，采购人不予受理。</span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">（二）时间地点调整。本公告所列时间、地点为发布时拟定的安排，最终以采购文件和邮件通知为准。如有变化，采购人将在法定时限内通过电话或邮件通知已获取采购文件的供应商，请保持通讯畅通。逾期送达、未送达指定地点或未按要求密封的响应文件，不予接收。</span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">（三）现场勘测。供应商可于响应文件提交截止时间前联系采购人预约现场勘测；未现场勘测的，视为已充分了解现场及安装条件，成交后不得要求增加费用或延长交货期。</span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">（四）评审说明。采购人将综合评判供应商的供货能力、技术实力和售后服务质量，不承诺最低价成交。</span><br><span style=\"font-family: 仿宋; color: rgb(0, 0, 0);\">（五）发布媒介。本公告在西安交通大学团委网站发布，采购人未授权其他媒体发布本项目采购信息，转载造成的一切损失，采购人不承担责任。</span><br><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family: 仿宋;\">（六）咨询方式。联系人：孟老师；电话：</span><span style=\"font-family: 仿宋;\">029-82668261；邮箱：tuanwei@xjtu.edu.cn；地址：西安市咸宁西路28号西安交通大学团委1号办公室。</span></span></p>",
+   "bodyLen": 1554,
+   "excerpt": "西安交通大学团委就高性能计算平台GPU加速卡扩容采购项目进行院处磋商采购，欢迎符合资格条件的供应商参加。 项目名称：高性能计算平台GPU加速卡扩容采购项目 项目编号：YCCG-HW-202612008 采购方式：院处磋商 预算金额：15.5万元 采购单位：西安交通大学团委 项目联系人：孟老师 029-82668261 联系邮箱：tuanwei@xjtu.edu.cn 联系地址：西安市咸宁西路28号西安交通大学团委1号办公室 一、采购需求概况 本项目采购GPU加速卡2块，在团委现有高性能计算平台基础上进行算力扩容，用于团委部分业务系统的数据处理工作。 所购GPU加速卡须与平台现有GPU加速卡同品牌、同型号，GPU型号为NVIDIA RTX PRO 5000（Blackwell架构），单卡显存不低于72GB GDDR7；配套提供电源、线缆等配套扩容。 采购范围包括设备供货、运输、安装调试、驱动及计算环境适配、与平台现有GPU加速卡的联调测试、不少于1次现场技术培训、三年质保及售后服务等。所投产品须为原厂全新正品，不得使用工程版、拆机件或翻新件。",
+   "paragraphs": [
+    "西安交通大学团委就高性能计算平台GPU加速卡扩容采购项目进行院处磋商采购，欢迎符合资格条件的供应商参加。\n项目名称：高性能计算平台GPU加速卡扩容采购项目\n项目编号：YCCG-HW-202612008\n采购方式：院处磋商\n预算金额：15.5万元\n采购单位：西安交通大学团委\n项目联系人：孟老师 029-82668261\n联系邮箱：tuanwei@xjtu.edu.cn\n联系地址：西安市咸宁西路28号西安交通大学团委1号办公室\n\n一、采购需求概况\n本项目采购GPU加速卡2块，在团委现有高性能计算平台基础上进行算力扩容，用于团委部分业务系统的数据处理工作。\n所购GPU加速卡须与平台现有GPU加速卡同品牌、同型号，GPU型号为NVIDIA RTX PRO 5000（Blackwell架构），单卡显存不低于72GB GDDR7；配套提供电源、线缆等配套扩容。\n采购范围包括设备供货、运输、安装调试、驱动及计算环境适配、与平台现有GPU加速卡的联调测试、不少于1次现场技术培训、三年质保及售后服务等。所投产品须为原厂全新正品，不得使用工程版、拆机件或翻新件。\n交货时间：2026年12月13日；交货地点：西安交通大学校内指定机房。本项目须于2026年12月13日完成供货、安装调试，并于2026年12月14日前完成验收；详细技术参数、验收标准、报价要求及售后服务要求见采购文件。\n\n二、供应商资格要求\n1.具有独立承担民事责任的能力，具备与项目相适应的技术实力和专业技术人员。\n2.能够自行完整提供本项目全部货物及相关服务，除采购文件明确或经采购人书面同意外，不得将本项目全部或部分货物分包、转包。\n3.未被列入失信被执行人、重大税收违法失信主体、政府采购严重违法失信行为记录名单，且在西安交通大学采购办供应商库中无不良记录。\n4.为所投产品的生产厂商，或取得生产厂商针对本项目的有效授权。\n5.本项目不接受联合体投标。\n\n三、公告期限及时间安排\n（一）公告期限：2026年12月7日至12月12日。\n（二）报名截止时间：2026年12月12日9:00。\n（三）响应文件提交截止时间：2026年12月12日14:00。\n（四）磋商时间及地点：2026年12月12日下午16：00；西安市碑林区咸宁西路28号西安交通大学兴庆校区团委会议室。\n\n四、采购文件获取方式\n供应商报名、获取采购文件及其他资料的唯一渠道为西安交通大学采购与招标管理办公室网站（http://cgb.xjtu.edu.cn）。意向供应商可登录网站点击“在线报价”，下载采购文件并按要求提交响应文件及报价。\n\n五、其他事项\n（一）资格声明。仅按要求报名并通过审核的供应商可参加本次磋商；未通过报名审核的供应商，通过任何方式获取采购文件或递交响应文件的，采购人不予受理。\n（二）时间地点调整。本公告所列时间、地点为发布时拟定的安排，最终以采购文件和邮件通知为准。如有变化，采购人将在法定时限内通过电话或邮件通知已获取采购文件的供应商，请保持通讯畅通。逾期送达、未送达指定地点或未按要求密封的响应文件，不予接收。\n（三）现场勘测。供应商可于响应文件提交截止时间前联系采购人预约现场勘测；未现场勘测的，视为已充分了解现场及安装条件，成交后不得要求增加费用或延长交货期。\n（四）评审说明。采购人将综合评判供应商的供货能力、技术实力和售后服务质量，不承诺最低价成交。\n（五）发布媒介。本公告在西安交通大学团委网站发布，采购人未授权其他媒体发布本项目采购信息，转载造成的一切损失，采购人不承担责任。\n（六）咨询方式。联系人：孟老师；电话：029-82668261；邮箱：tuanwei@xjtu.edu.cn；地址：西安市咸宁西路28号西安交通大学团委1号办公室。"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "孟老师",
+   "phone": "029-82668261",
+   "email": "tuanwei@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-08T11:02:48.975086+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
+   "title": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+   "site": "RoboMaster官网",
+   "date": "2026-12-08",
+   "source": "robomaster",
+   "fetchedAt": "2026-12-08T11:02:47.933190+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "e1bcf5aa803c8c7831d9d5e64fc59f8025c2ebcbcf49fdfd4b34cc19b83a1ccb",
+   "contentParserVersion": 2,
+   "body": "DJI 大疆 ROBOCON AWARD 2026 候选人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 候选人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：\n提名类别 提名方向 姓名 学校\nDJI RC AWARD 2026 技术提名奖 机械 郭瑷玮 广东工业大学\n机械 万宏宇 武汉大学\n机械 张家荣 北京科技大学\n机械 潘英超 河北工程大学\n机械 郑灿佳 东莞理工学院\n控制 焦俊鹏 大连交通大学\n控制 冯天希 华南理工大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\n嵌入式 徐文熙 南方科技大学\n硬件 于昊童 中北大学\nDJI RC AWARD 2026 管理提名奖 管理 江威庆 北京理工大学（珠海）\n管理 石瑞欣 北京理工大学\n管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n管理 帅哲昕 北京航空航天大学\n管理 孟现东 青岛理工大学\n管理 潘英超 河北工程大学\n管理 唐瑞 北京科技大学\n管理 黄于昕 南京理工大学\n管理 王璟铧 华南理工大学\n管理 陈华铭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的候选人将获得 DJI RC AWARD 2026 提名奖及相应奖励。\n如有任何其它疑问，请联系大疆招聘赛务号。\n深圳市大疆创新科技有限公司\n2026年12月8日",
+   "bodyHtml": "<div class=\"main-content\"><p class=\"main-title\">DJI 大疆 ROBOCON AWARD 2026 候选人公示</p><p class=\"main-date\"><svg preserveaspectratio=\"none\" class=\"svg-icon svg-icon-clock\"><use xlink:href=\"#icon-clock\" href=\"https://www.robomaster.com/zh-CN/resource/pages/announcement/1957#icon-clock\"></use></svg><span class=\"article-time\">2026-12-08</span></p><div class=\"main-context\"><p><b>DJI 大疆 ROBOCON AWARD 2026 候选人公示</b></p><p>根据《<a href=\"https://www.robomaster.com/zh-CN/resource/pages/announcement/1915\"><font color=\"#0000ff\"><u>DJI 大疆 ROBOCON AWARD 2026 评选公告</u></font></a>》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：</p><table><colgroup><col> <col> <col> <col></colgroup><tbody><tr><td><strong>提名类别</strong></td><td><strong>提名方向</strong></td><td><strong>姓名</strong></td><td><strong>学校</strong></td></tr><tr><td rowspan=\"11\"><strong>DJI RC AWARD 2026 技术提名奖</strong></td><td>机械</td><td>郭瑷玮</td><td>广东工业大学</td></tr><tr><td>机械</td><td>万宏宇</td><td>武汉大学</td></tr><tr><td>机械</td><td>张家荣</td><td>北京科技大学</td></tr><tr><td>机械</td><td>潘英超</td><td>河北工程大学</td></tr><tr><td>机械</td><td>郑灿佳</td><td>东莞理工学院</td></tr><tr><td>控制</td><td>焦俊鹏</td><td>大连交通大学</td></tr><tr><td>控制</td><td>冯天希</td><td>华南理工大学</td></tr><tr><td>控制</td><td>潘芳莹</td><td>北京科技大学</td></tr><tr><td>嵌入式</td><td>文洪顺</td><td>电子科技大学</td></tr><tr><td>嵌入式</td><td>徐文熙</td><td>南方科技大学</td></tr><tr><td>硬件</td><td>于昊童</td><td>中北大学</td></tr><tr><td rowspan=\"11\"><strong>DJI RC AWARD 2026 管理提名奖</strong></td><td colspan=\"1\">管理</td><td colspan=\"1\">江威庆</td><td colspan=\"1\">北京理工大学（珠海）</td></tr><tr><td>管理</td><td>石瑞欣</td><td>北京理工大学</td></tr><tr><td>管理</td><td>牛正阳</td><td>华中科技大学</td></tr><tr><td>管理</td><td>荣旭</td><td>哈尔滨工业大学</td></tr><tr><td>管理</td><td>帅哲昕</td><td>北京航空航天大学</td></tr><tr><td>管理</td><td>孟现东</td><td>青岛理工大学</td></tr><tr><td>管理</td><td>潘英超</td><td>河北工程大学</td></tr><tr><td>管理</td><td>唐瑞</td><td>北京科技大学</td></tr><tr><td>管理</td><td>黄于昕</td><td>南京理工大学</td></tr><tr><td>管理</td><td>王璟铧</td><td>华南理工大学</td></tr><tr><td>管理</td><td>陈华铭</td><td>哈尔滨工业大学</td></tr></tbody></table><p><br></p><p>注：以上排名不分先后。</p><p>公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@<span>dji.com</span>）提出异议。公示期结束后，无异议或异议不成立的候选人将获得 DJI RC AWARD 2026 提名奖及相应奖励。</p><p>如有任何其它疑问，请联系大疆招聘赛务号。</p><p>深圳市大疆创新科技有限公司</p><p>2026年12月8日</p><p><br></p></div></div>",
+   "bodyLen": 813,
+   "excerpt": "DJI 大疆 ROBOCON AWARD 2026 候选人公示 2026-12-08 DJI 大疆 ROBOCON AWARD 2026 候选人公示 根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖： 提名类别 提名方向 姓名 学校 DJI RC AWARD 2026 技术提名奖 机械 郭瑷玮 广东工业大学 机械 万宏宇 武汉大学 机械 张家荣 北京科技大学 机械 潘英超 河北工程大学 机械 郑灿佳 东莞理工学院 控制 焦俊鹏 大连交通大学 控制 冯天希 华南理工大学 控制 潘芳莹 北京科技大学 嵌入式 文洪顺 电子科技大学 嵌入式 徐文熙 南方科技大学 硬件 于昊童 中北大学 DJI RC AWARD 2026 管理提名奖 管理 江威庆 北京理工大学（珠海） 管理 石瑞欣 北京理工大学 管理 牛正阳 华中…",
+   "paragraphs": [
+    "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+    "2026-12-08",
+    "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+    "根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》，DJI 大疆 ROBOCON AWARD（以下简称“DJI RC AWARD”）经过严格的材料初筛和复筛流程，以下 DJI RC AWARD 2026 候选人已通过材料评审，获得 DJI RC AWARD 2026 提名奖：",
+    "注：以上排名不分先后。",
+    "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的候选人将获得 DJI RC AWARD 2026 提名奖及相应奖励。",
+    "如有任何其它疑问，请联系大疆招聘赛务号。",
+    "深圳市大疆创新科技有限公司",
+    "2026年12月8日"
+   ],
+   "tables": [
+    {
+     "rows": [
+      [
+       {
+        "text": "提名类别",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "提名方向",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "姓名",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "学校",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "DJI RC AWARD 2026 技术提名奖",
+        "rowspan": "11",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "机械",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "郭瑷玮",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "广东工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "机械",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "万宏宇",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "武汉大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "机械",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "张家荣",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "北京科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "机械",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "潘英超",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "河北工程大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "机械",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "郑灿佳",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "东莞理工学院",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "控制",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "焦俊鹏",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "大连交通大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "控制",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "冯天希",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "华南理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "控制",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "潘芳莹",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "北京科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "嵌入式",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "文洪顺",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "电子科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "嵌入式",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "徐文熙",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "南方科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "硬件",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "于昊童",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "中北大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "DJI RC AWARD 2026 管理提名奖",
+        "rowspan": "11",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "江威庆",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "北京理工大学（珠海）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "石瑞欣",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "北京理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "牛正阳",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "华中科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "荣旭",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "哈尔滨工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "帅哲昕",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "北京航空航天大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "孟现东",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "青岛理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "潘英超",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "河北工程大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "唐瑞",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "北京科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "黄于昕",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "南京理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "王璟铧",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "华南理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "陈华铭",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "哈尔滨工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ]
+     ],
+     "html": "<table><colgroup><col> <col> <col> <col></colgroup><tbody><tr><td><strong>提名类别</strong></td><td><strong>提名方向</strong></td><td><strong>姓名</strong></td><td><strong>学校</strong></td></tr><tr><td rowspan=\"11\"><strong>DJI RC AWARD 2026 技术提名奖</strong></td><td>机械</td><td>郭瑷玮</td><td>广东工业大学</td></tr><tr><td>机械</td><td>万宏宇</td><td>武汉大学</td></tr><tr><td>机械</td><td>张家荣</td><td>北京科技大学</td></tr><tr><td>机械</td><td>潘英超</td><td>河北工程大学</td></tr><tr><td>机械</td><td>郑灿佳</td><td>东莞理工学院</td></tr><tr><td>控制</td><td>焦俊鹏</td><td>大连交通大学</td></tr><tr><td>控制</td><td>冯天希</td><td>华南理工大学</td></tr><tr><td>控制</td><td>潘芳莹</td><td>北京科技大学</td></tr><tr><td>嵌入式</td><td>文洪顺</td><td>电子科技大学</td></tr><tr><td>嵌入式</td><td>徐文熙</td><td>南方科技大学</td></tr><tr><td>硬件</td><td>于昊童</td><td>中北大学</td></tr><tr><td rowspan=\"11\"><strong>DJI RC AWARD 2026 管理提名奖</strong></td><td colspan=\"1\">管理</td><td colspan=\"1\">江威庆</td><td colspan=\"1\">北京理工大学（珠海）</td></tr><tr><td>管理</td><td>石瑞欣</td><td>北京理工大学</td></tr><tr><td>管理</td><td>牛正阳</td><td>华中科技大学</td></tr><tr><td>管理</td><td>荣旭</td><td>哈尔滨工业大学</td></tr><tr><td>管理</td><td>帅哲昕</td><td>北京航空航天大学</td></tr><tr><td>管理</td><td>孟现东</td><td>青岛理工大学</td></tr><tr><td>管理</td><td>潘英超</td><td>河北工程大学</td></tr><tr><td>管理</td><td>唐瑞</td><td>北京科技大学</td></tr><tr><td>管理</td><td>黄于昕</td><td>南京理工大学</td></tr><tr><td>管理</td><td>王璟铧</td><td>华南理工大学</td></tr><tr><td>管理</td><td>陈华铭</td><td>哈尔滨工业大学</td></tr></tbody></table>"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "table",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [
+    {
+     "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915",
+     "text": "DJI 大疆 ROBOCON AWARD 2026 评选公告",
+     "kind": "link"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "robomaster@dji.com",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-08T11:02:47.933190+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+   "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+   "site": "RoboMaster官网",
+   "date": "2026-12-08",
+   "source": "robomaster",
+   "fetchedAt": "2026-12-08T11:02:47.932598+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "8aa3766d6ce41c874befdc7a04e7568c752ba9672dddc927f05ef87b127ba67b",
+   "contentParserVersion": 2,
+   "body": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 获奖人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校\nDJI RC AWARD（技术） 机械 潘英超 河北工程大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\nDJI RC AWARD（管理） 管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人将获得 DJI RC AWARD 2026 荣誉称号及相应奖励。\n如有任何其它疑问，请联系大疆招聘赛务号。\n深圳市大疆创新科技有限公司\n2026年12月8日",
+   "bodyHtml": "<div class=\"main-content\"><p class=\"main-title\">DJI 大疆 ROBOCON  AWARD 2026 获奖人公示</p><p class=\"main-date\"><svg preserveaspectratio=\"none\" class=\"svg-icon svg-icon-clock\"><use xlink:href=\"#icon-clock\" href=\"https://www.robomaster.com/zh-CN/resource/pages/announcement/1958#icon-clock\"></use></svg><span class=\"article-time\">2026-12-08</span></p><div class=\"main-context\"><p><b>DJI 大疆 ROBOCON  AWARD 2026 获奖人公示</b></p><p>根据<a href=\"https://www.robomaster.com/zh-CN/resource/pages/announcement/1915\"><u><font color=\"#0000ff\">《DJI 大疆 ROBOCON AWARD 2026 评选公告》</font></u></a> ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：</p><table><colgroup><col> <col> <col> <col> </colgroup><tbody><tr><td><strong>获奖类别</strong></td><td><strong>获奖方向</strong></td><td><strong>姓名</strong></td><td><strong>学校</strong></td></tr><tr><td rowspan=\"3\"><strong>DJI RC AWARD（技术）</strong></td><td>机械</td><td>潘英超</td><td>河北工程大学</td></tr><tr><td>控制</td><td>潘芳莹</td><td>北京科技大学</td></tr><tr><td>嵌入式</td><td>文洪顺</td><td>电子科技大学</td></tr><tr><td rowspan=\"2\"><strong>DJI RC AWARD（管理）</strong></td><td>管理</td><td>牛正阳</td><td>华中科技大学</td></tr><tr><td>管理</td><td>荣旭</td><td>哈尔滨工业大学</td></tr></tbody></table><p><br></p><p>注：以上排名不分先后。</p><p>公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@<span>dji.com</span>）提出异议。公示期结束后，无异议或异议不成立的获奖人将获得 DJI RC AWARD 2026 荣誉称号及相应奖励。</p><p>如有任何其它疑问，请联系大疆招聘赛务号。</p><p>深圳市大疆创新科技有限公司</p><p>2026年12月8日</p><p><br></p></div></div>",
+   "bodyLen": 558,
+   "excerpt": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示 2026-12-08 DJI 大疆 ROBOCON AWARD 2026 获奖人公示 根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段： 获奖类别 获奖方向 姓名 学校 DJI RC AWARD（技术） 机械 潘英超 河北工程大学 控制 潘芳莹 北京科技大学 嵌入式 文洪顺 电子科技大学 DJI RC AWARD（管理） 管理 牛正阳 华中科技大学 管理 荣旭 哈尔滨工业大学 注：以上排名不分先后。 公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。",
+   "paragraphs": [
+    "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+    "2026-12-08",
+    "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+    "根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：",
+    "注：以上排名不分先后。",
+    "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人将获得 DJI RC AWARD 2026 荣誉称号及相应奖励。",
+    "如有任何其它疑问，请联系大疆招聘赛务号。",
+    "深圳市大疆创新科技有限公司",
+    "2026年12月8日"
+   ],
+   "tables": [
+    {
+     "rows": [
+      [
+       {
+        "text": "获奖类别",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "获奖方向",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "姓名",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "学校",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "DJI RC AWARD（技术）",
+        "rowspan": "3",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "机械",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "潘英超",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "河北工程大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "控制",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "潘芳莹",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "北京科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "嵌入式",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "文洪顺",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "电子科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "DJI RC AWARD（管理）",
+        "rowspan": "2",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "牛正阳",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "华中科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "荣旭",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "哈尔滨工业大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ]
+     ],
+     "html": "<table><colgroup><col> <col> <col> <col> </colgroup><tbody><tr><td><strong>获奖类别</strong></td><td><strong>获奖方向</strong></td><td><strong>姓名</strong></td><td><strong>学校</strong></td></tr><tr><td rowspan=\"3\"><strong>DJI RC AWARD（技术）</strong></td><td>机械</td><td>潘英超</td><td>河北工程大学</td></tr><tr><td>控制</td><td>潘芳莹</td><td>北京科技大学</td></tr><tr><td>嵌入式</td><td>文洪顺</td><td>电子科技大学</td></tr><tr><td rowspan=\"2\"><strong>DJI RC AWARD（管理）</strong></td><td>管理</td><td>牛正阳</td><td>华中科技大学</td></tr><tr><td>管理</td><td>荣旭</td><td>哈尔滨工业大学</td></tr></tbody></table>"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "table",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [
+    {
+     "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915",
+     "text": "《DJI 大疆 ROBOCON AWARD 2026 评选公告》",
+     "kind": "link"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "robomaster@dji.com",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-08T11:02:47.932598+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+   "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+   "site": "RoboMaster官网",
+   "date": "2026-12-08",
+   "source": "robomaster",
+   "fetchedAt": "2026-12-08T11:02:47.931839+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "3ec253b933a2b5aaa83b91ee148521a8d284d68b944e748f50e32afdd49bdf79",
+   "contentParserVersion": 2,
+   "body": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 RoboMaster AWARD 2026 获奖人公示\n根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校 队名\nDJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源\n机械 庞博为 南京理工大学 Alliance\n机械 叶昕迪 同济大学 SuperPower\n机械 王金鹏 山东科技大学 SmartRobot\n控制 郑德轩 东北大学 TDT\n嵌入式 刘浩楠 西安电子科技大学 IRobot\n算法 杨佳轩 同济大学 SuperPower\n算法 祝逸骁 上海交通大学 交龙\n算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰\n硬件 华一舟 合肥工业大学（宣城校区） WDR\nDJI RM AWARD（管理） 管理 贾苏健 深圳大学 RobotPilots\n管理 张安 复旦大学 星云EGA\n管理 包毅 复旦大学 星云EGA\n管理 张荣凯 东北大学 TDT\n管理 叶昕迪 同济大学 SuperPower\n管理 陈姚劲翔 成都信息工程大学 风信子\n管理 李一凡 太原科技大学 NewMaker\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向 RoboMaster 组委会（robomaster@dji.com）提出异议。因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。公示期结束后，无异议或异议不成立的获奖人将获得 DJI RM AWARD 2026 荣誉称号及相应奖励。\n如有任何其它疑问，请联系大疆招聘赛务号。\nRoboMaster 组委会\n2026年12月8日",
+   "bodyHtml": "<div class=\"main-content\"><p class=\"main-title\">DJI 大疆 RoboMaster AWARD 2026 获奖人公示</p><p class=\"main-date\"><svg preserveaspectratio=\"none\" class=\"svg-icon svg-icon-clock\"><use xlink:href=\"#icon-clock\" href=\"https://www.robomaster.com/zh-CN/resource/pages/announcement/1959#icon-clock\"></use></svg><span class=\"article-time\">2026-12-08</span></p><div class=\"main-context\"><p><b>DJI 大疆 RoboMaster AWARD 2026 获奖人公示</b></p><p>根据<a href=\"https://www.robomaster.com/zh-CN/resource/pages/announcement/1914\"><u><font color=\"#0000ff\">《DJI 大疆 RoboMaster AWARD 2026 评选公告》</font></u></a> ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：</p><table><colgroup><col> <col> <col> <col> <col> </colgroup><tbody><tr><td><strong>获奖类别</strong></td><td><strong>获奖方向</strong></td><td><strong>姓名</strong></td><td><strong>学校</strong></td><td><strong>队名</strong></td></tr><tr><td rowspan=\"10\"><strong>DJI RM AWARD（技术）</strong></td><td>机械</td><td>陈诣博</td><td>华东理工大学</td><td>起源</td></tr><tr><td>机械</td><td>庞博为</td><td>南京理工大学</td><td>Alliance</td></tr><tr><td>机械</td><td>叶昕迪</td><td>同济大学</td><td>SuperPower</td></tr><tr><td>机械</td><td>王金鹏</td><td>山东科技大学</td><td>SmartRobot</td></tr><tr><td>控制</td><td>郑德轩</td><td>东北大学</td><td>TDT</td></tr><tr><td>嵌入式</td><td>刘浩楠</td><td>西安电子科技大学</td><td>IRobot</td></tr><tr><td>算法</td><td>杨佳轩</td><td>同济大学</td><td>SuperPower</td></tr><tr><td>算法</td><td>祝逸骁</td><td>上海交通大学</td><td>交龙</td></tr><tr><td>算法</td><td>何文杰</td><td>哈尔滨工业大学（深圳）</td><td>南工骁鹰</td></tr><tr><td>硬件</td><td>华一舟</td><td>合肥工业大学（宣城校区）</td><td>WDR</td></tr><tr><td rowspan=\"7\"><strong>DJI RM AWARD（管理）</strong></td><td colspan=\"1\">管理</td><td colspan=\"1\">贾苏健</td><td colspan=\"1\">深圳大学</td><td colspan=\"1\">RobotPilots</td></tr><tr><td>管理</td><td>张安</td><td>复旦大学</td><td>星云EGA</td></tr><tr><td>管理</td><td>包毅</td><td>复旦大学</td><td>星云EGA</td></tr><tr><td>管理</td><td>张荣凯</td><td>东北大学</td><td>TDT</td></tr><tr><td>管理</td><td>叶昕迪</td><td>同济大学</td><td>SuperPower</td></tr><tr><td>管理</td><td>陈姚劲翔</td><td>成都信息工程大学</td><td>风信子</td></tr><tr><td>管理</td><td>李一凡</td><td>太原科技大学</td><td>NewMaker</td></tr></tbody></table><p><br></p><p>注：以上排名不分先后。</p><p>公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向 RoboMaster 组委会（robomaster@<a href=\"http://dji.com\">dji.com</a>）提出异议。因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。公示期结束后，无异议或异议不成立的获奖人将获得 DJI RM AWARD 2026 荣誉称号及相应奖励。</p><p>如有任何其它疑问，请联系大疆招聘赛务号。</p><p></p><p>RoboMaster 组委会</p><p>2026年12月8日</p><p><br></p></div></div>",
+   "bodyLen": 930,
+   "excerpt": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示 2026-12-08 DJI 大疆 RoboMaster AWARD 2026 获奖人公示 根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段： 获奖类别 获奖方向 姓名 学校 队名 DJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源 机械 庞博为 南京理工大学 Alliance 机械 叶昕迪 同济大学 SuperPower 机械 王金鹏 山东科技大学 SmartRobot 控制 郑德轩 东北大学 TDT 嵌入式 刘浩楠 西安电子科技大学 IRobot 算法 杨佳轩 同济大学 SuperPower 算法 祝逸骁 上海交通大学 交龙 算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰 硬件 华一舟 合肥工业大学（宣城校…",
+   "paragraphs": [
+    "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+    "2026-12-08",
+    "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+    "根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：",
+    "注：以上排名不分先后。",
+    "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向 RoboMaster 组委会（robomaster@dji.com）提出异议。因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。公示期结束后，无异议或异议不成立的获奖人将获得 DJI RM AWARD 2026 荣誉称号及相应奖励。",
+    "如有任何其它疑问，请联系大疆招聘赛务号。",
+    "RoboMaster 组委会",
+    "2026年12月8日"
+   ],
+   "tables": [
+    {
+     "rows": [
+      [
+       {
+        "text": "获奖类别",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "获奖方向",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "姓名",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "学校",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "队名",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "DJI RM AWARD（技术）",
+        "rowspan": "10",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "机械",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "陈诣博",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "华东理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "起源",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "机械",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "庞博为",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "南京理工大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "Alliance",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "机械",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "叶昕迪",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "同济大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "SuperPower",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "机械",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "王金鹏",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "山东科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "SmartRobot",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "控制",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "郑德轩",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "东北大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "TDT",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "嵌入式",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "刘浩楠",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "西安电子科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "IRobot",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "算法",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "杨佳轩",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "同济大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "SuperPower",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "算法",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "祝逸骁",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "上海交通大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "交龙",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "算法",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "何文杰",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "哈尔滨工业大学（深圳）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "南工骁鹰",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "硬件",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "华一舟",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "合肥工业大学（宣城校区）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "WDR",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "DJI RM AWARD（管理）",
+        "rowspan": "7",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "贾苏健",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "深圳大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "RobotPilots",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "张安",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "复旦大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "星云EGA",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "包毅",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "复旦大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "星云EGA",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "张荣凯",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "东北大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "TDT",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "叶昕迪",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "同济大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "SuperPower",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "陈姚劲翔",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "成都信息工程大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "风信子",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "管理",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "李一凡",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "太原科技大学",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "NewMaker",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ]
+     ],
+     "html": "<table><colgroup><col> <col> <col> <col> <col> </colgroup><tbody><tr><td><strong>获奖类别</strong></td><td><strong>获奖方向</strong></td><td><strong>姓名</strong></td><td><strong>学校</strong></td><td><strong>队名</strong></td></tr><tr><td rowspan=\"10\"><strong>DJI RM AWARD（技术）</strong></td><td>机械</td><td>陈诣博</td><td>华东理工大学</td><td>起源</td></tr><tr><td>机械</td><td>庞博为</td><td>南京理工大学</td><td>Alliance</td></tr><tr><td>机械</td><td>叶昕迪</td><td>同济大学</td><td>SuperPower</td></tr><tr><td>机械</td><td>王金鹏</td><td>山东科技大学</td><td>SmartRobot</td></tr><tr><td>控制</td><td>郑德轩</td><td>东北大学</td><td>TDT</td></tr><tr><td>嵌入式</td><td>刘浩楠</td><td>西安电子科技大学</td><td>IRobot</td></tr><tr><td>算法</td><td>杨佳轩</td><td>同济大学</td><td>SuperPower</td></tr><tr><td>算法</td><td>祝逸骁</td><td>上海交通大学</td><td>交龙</td></tr><tr><td>算法</td><td>何文杰</td><td>哈尔滨工业大学（深圳）</td><td>南工骁鹰</td></tr><tr><td>硬件</td><td>华一舟</td><td>合肥工业大学（宣城校区）</td><td>WDR</td></tr><tr><td rowspan=\"7\"><strong>DJI RM AWARD（管理）</strong></td><td colspan=\"1\">管理</td><td colspan=\"1\">贾苏健</td><td colspan=\"1\">深圳大学</td><td colspan=\"1\">RobotPilots</td></tr><tr><td>管理</td><td>张安</td><td>复旦大学</td><td>星云EGA</td></tr><tr><td>管理</td><td>包毅</td><td>复旦大学</td><td>星云EGA</td></tr><tr><td>管理</td><td>张荣凯</td><td>东北大学</td><td>TDT</td></tr><tr><td>管理</td><td>叶昕迪</td><td>同济大学</td><td>SuperPower</td></tr><tr><td>管理</td><td>陈姚劲翔</td><td>成都信息工程大学</td><td>风信子</td></tr><tr><td>管理</td><td>李一凡</td><td>太原科技大学</td><td>NewMaker</td></tr></tbody></table>"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "table",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [
+    {
+     "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1914",
+     "text": "《DJI 大疆 RoboMaster AWARD 2026 评选公告》",
+     "kind": "link"
+    },
+    {
+     "url": "http://dji.com",
+     "text": "dji.com",
+     "kind": "link"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "robomaster@dji.com",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-08T11:02:47.931839+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
+   "title": "关于首批项目制教学改革专题研究项目答辩安排的预通知",
+   "site": "教务处",
+   "date": "2026-12-08",
+   "source": "jwc",
+   "fetchedAt": "2026-12-08T11:02:47.930776+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "a74d06880f48f76a9098ba12fda478f08230ac313e8f4863551b07937e4c149b",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》，经教师申报、学院推荐、网络评审，共评出参加现场答辩的项目共计73项。学校将于近期（预计下周）组织现场答辩，请参加答辩的项目负责人提前做好准备。具体安排如下：\n1.每个项目答辩时间为7分钟，其中自述5分钟，专家提问2分钟，请各项目负责人准备PPT答辩材料。\n2.答辩人主要围绕申报项目的课程（群）项目制教学改革进行答辩，重点陈述：（1）申报项目的研究目标与解决的主要问题、依托改革课程的基本情况和拟试点学期；（2）项目研究内容（即项目制教学内容，主要包括重构教学内容、组织模式和考核评价方法，课程大纲调整情况和课内项目或课程群综合项目清单，教学团队建设等）；（3）创新点、实施计划与预期成果等。\n3.具体答辩分组、时间地点另行通知。\n联系人：郑娟、吴愿晶 联系电话：82668306\n附件：首批项目制教学改革专题研究项目答辩名单\n教务处\n2026年12月8日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p><span style=\"font-family:仿宋_gb2312;font-size:21px\">各学院（部、中心）及有关单位：</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》，经教师申报、学院推荐、网络评审，共评出参加现场答辩的项目共计</span><span style=\"font-family:仿宋_GB2312\">73项。学校将于近期（</span></span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">预计下周）</span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\">组织现场答辩，请参加答辩的项目负责人提前做好准备。具体安排如下：</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">1.每个项目答辩时间为7分钟，其中</span><strong><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">自述</span><span style=\"font-family:仿宋_GB2312\">5分钟</span></span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">，专家提问</span><span style=\"font-family:仿宋_GB2312\">2分钟，</span></span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">请各项目负责人准备</span><span style=\"font-family:仿宋_GB2312\">PPT答辩材料</span></span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">2.答辩人主要围绕申报项目的课程（群）项目制教学改革进行答辩，</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">重点陈述</span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">：（</span><span style=\"font-family:仿宋_GB2312\">1）申报项目的研究目标与解决的主要问题、依托改革课程的基本情况和拟试点学期；（2）项目研究内容（即项目制教学内容，主要包括重构教学内容、组织模式和考核评价方法，课程大纲调整情况和课内项目或课程群综合项目清单，教学团队建设等）；（3）创新点、实施计划与预期成果等。</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">3.</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">具体答辩分组、时</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">间</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">地点另行通知。</span></strong></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><br></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">联系人：郑娟、吴愿晶</span>     </span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">联系电话：</span><span style=\"font-family:仿宋_GB2312\">82668306</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">附件：首批项目制教学改革专题研究项目答辩名单</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><br></p> \r\n   <p style=\"text-align:center;text-indent:378px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">           教务处</span></p> \r\n   <p style=\"text-align:center;text-indent:378px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">            202</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">6</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">年</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">12</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">8</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 425,
+   "excerpt": "各学院（部、中心）及有关单位： 根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》，经教师申报、学院推荐、网络评审，共评出参加现场答辩的项目共计73项。学校将于近期（预计下周）组织现场答辩，请参加答辩的项目负责人提前做好准备。具体安排如下： 1.每个项目答辩时间为7分钟，其中自述5分钟，专家提问2分钟，请各项目负责人准备PPT答辩材料。 2.答辩人主要围绕申报项目的课程（群）项目制教学改革进行答辩，重点陈述：（1）申报项目的研究目标与解决的主要问题、依托改革课程的基本情况和拟试点学期；（2）项目研究内容（即项目制教学内容，主要包括重构教学内容、组织模式和考核评价方法，课程大纲调整情况和课内项目或课程群综合项目清单，教学团队建设等）；（3）创新点、实施计划与预期成果等。 3.具体答辩分组、时间地点另行通知。 联系人：郑娟、吴愿晶 联系电话：82668306 附件：首批项目制教学改革专题研究项目答辩名单 教务处 2026年12月8日",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》，经教师申报、学院推荐、网络评审，共评出参加现场答辩的项目共计73项。学校将于近期（预计下周）组织现场答辩，请参加答辩的项目负责人提前做好准备。具体安排如下：",
+    "1.每个项目答辩时间为7分钟，其中自述5分钟，专家提问2分钟，请各项目负责人准备PPT答辩材料。",
+    "2.答辩人主要围绕申报项目的课程（群）项目制教学改革进行答辩，重点陈述：（1）申报项目的研究目标与解决的主要问题、依托改革课程的基本情况和拟试点学期；（2）项目研究内容（即项目制教学内容，主要包括重构教学内容、组织模式和考核评价方法，课程大纲调整情况和课内项目或课程群综合项目清单，教学团队建设等）；（3）创新点、实施计划与预期成果等。",
+    "3.具体答辩分组、时间地点另行通知。",
+    "联系人：郑娟、吴愿晶 联系电话：82668306",
+    "附件：首批项目制教学改革专题研究项目答辩名单",
+    "教务处",
+    "2026年12月8日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631899",
+     "text": "附件：首批项目制改革专题研究项目答辩名单.docx",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18631899",
+     "text": "附件：首批项目制改革专题研究项目答辩名单.docx",
+     "kind": "file"
+    }
+   ],
+   "contact": "郑娟",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-08T11:02:47.930776+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4812",
