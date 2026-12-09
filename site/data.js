@@ -1,20 +1,20 @@
 // 由 scripts/build_site_data.py 自动生成, 请勿手工编辑
-// 生成时间: 2026-12-08 19:06
+// 生成时间: 2026-12-09 19:37
 window.SITE_DATA = {
- "generatedAt": "2026-12-08 19:06",
+ "generatedAt": "2026-12-09 19:37",
  "stats": {
   "competitions": 94,
-  "notices": 2463,
-  "noticesMatched": 542,
-  "noticesCompetition": 898,
+  "notices": 2468,
+  "noticesMatched": 543,
+  "noticesCompetition": 900,
   "noticesCampus": 148,
   "noticesWithDeadline": 182,
   "competitionsOpen": 0,
   "competitionsSelecting": 0,
   "competitionsRecruiting": 0,
-  "today": "2026-12-08",
+  "today": "2026-12-09",
   "noticeFrom": "2003-12-19",
-  "noticeTo": "2026-12-08",
+  "noticeTo": "2026-12-09",
   "eeDist": {
    "5": 10,
    "4": 10,
@@ -30,33 +30,33 @@ window.SITE_DATA = {
    "C类": 8
   },
   "noticeCat": {
-   "教学信息": 301,
+   "学科竞赛": 820,
+   "教学信息": 302,
+   "社会实践": 211,
    "其他": 894,
-   "学科竞赛": 818,
    "等级考试": 67,
    "思政学习": 109,
-   "社会实践": 209,
    "文体竞赛": 65
   },
   "noticeGroup": {
-   "教学信息": 301,
+   "学科竞赛": 887,
+   "教学信息": 302,
+   "社会实践": 211,
    "其他": 894,
-   "学科竞赛": 885,
    "思政学习": 109,
-   "社会实践": 209,
    "文体竞赛": 65
   },
   "withUrl": 83,
   "xjtuKnown": 27,
   "crawledPages": 106,
   "bySite": {
-   "教务处": 543,
+   "教务处": 545,
+   "中国电工技术学会": 4,
+   "电气学院": 235,
    "RoboMaster官网": 30,
    "校团委": 1054,
    "能动学院": 70,
    "实践教学中心": 403,
-   "中国电工技术学会": 3,
-   "电气学院": 233,
    "ROBOCON官网": 14,
    "研究生院": 76,
    "西交新闻网": 3,
@@ -91,10 +91,10 @@ window.SITE_DATA = {
     "no_current_notice": 31,
     "identity_conflict": 0,
     "body_pending": 0,
-    "fetch_failed": 2,
+    "fetch_failed": 3,
     "body_empty": 0,
     "fields_pending": 0,
-    "resource_pending": 17,
+    "resource_pending": 16,
     "resource_failed": 0,
     "not_extracted": 7,
     "needs_review": 5,
@@ -107,41 +107,41 @@ window.SITE_DATA = {
     "identity_unknown": 23,
     "identity_conflict": 3,
     "body_pending": 0,
-    "fetch_failed": 2,
+    "fetch_failed": 3,
     "body_empty": 0,
     "fields_pending": 0,
-    "resource_pending": 17,
+    "resource_pending": 16,
     "resource_failed": 0,
     "not_extracted": 11,
     "needs_review": 13,
     "conflict": 1
    },
    "relatedCoverage": {
-    "total": 542,
+    "total": 543,
     "success": 523,
-    "failed": 14,
+    "failed": 15,
     "empty": 0,
     "pending": 5,
     "withFields": 523,
-    "successRate": 0.9649
+    "successRate": 0.9632
    },
    "currentCoverage": {
     "total": 106,
-    "success": 101,
-    "failed": 5,
+    "success": 100,
+    "failed": 6,
     "empty": 0,
     "pending": 0,
-    "withFields": 101,
-    "successRate": 0.9528
+    "withFields": 100,
+    "successRate": 0.9434
    },
    "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 23,
+    "total": 22,
     "byStatus": {
-     "success": 6,
+     "success": 4,
      "empty": 1,
-     "failed": 16,
+     "failed": 17,
      "pending": 0
     }
    }
@@ -7760,7 +7760,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:53.678961+00:00",
+        "fetchedAt": "2026-12-09T11:34:59.997424+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -13255,7 +13255,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:53.678961+00:00",
+      "fetchedAt": "2026-12-09T11:34:59.997424+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -63527,7 +63527,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:49.560647+00:00",
+        "fetchedAt": "2026-12-09T11:34:57.887979+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63541,7 +63541,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:51.139617+00:00",
+        "fetchedAt": "2026-12-09T11:34:58.193705+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63555,7 +63555,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:51.559094+00:00",
+        "fetchedAt": "2026-12-09T11:34:58.904649+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63569,7 +63569,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:51.777003+00:00",
+        "fetchedAt": "2026-12-09T11:34:59.050310+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -64998,7 +64998,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:49.560647+00:00",
+      "fetchedAt": "2026-12-09T11:34:57.887979+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65012,7 +65012,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:51.139617+00:00",
+      "fetchedAt": "2026-12-09T11:34:58.193705+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65026,7 +65026,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:51.559094+00:00",
+      "fetchedAt": "2026-12-09T11:34:58.904649+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65040,7 +65040,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:51.777003+00:00",
+      "fetchedAt": "2026-12-09T11:34:59.050310+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -92377,7 +92377,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:03:00.732019+00:00",
+        "fetchedAt": "2026-12-09T11:35:04.694987+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -93196,7 +93196,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:03:00.732019+00:00",
+      "fetchedAt": "2026-12-09T11:35:04.694987+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -97572,7 +97572,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:53.334075+00:00",
+        "fetchedAt": "2026-12-09T11:34:59.060584+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -98875,7 +98875,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:53.334075+00:00",
+      "fetchedAt": "2026-12-09T11:34:59.060584+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -167377,7 +167377,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:55.955105+00:00",
+        "fetchedAt": "2026-12-09T11:35:01.242035+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168542,7 +168542,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:58.299021+00:00",
+        "fetchedAt": "2026-12-09T11:35:02.927909+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168911,7 +168911,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:58.945860+00:00",
+        "fetchedAt": "2026-12-09T11:35:03.332932+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -175070,7 +175070,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:53.688777+00:00",
+        "fetchedAt": "2026-12-09T11:35:00.248507+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -181891,7 +181891,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:55.970722+00:00",
+        "fetchedAt": "2026-12-09T11:35:01.386336+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -184356,7 +184356,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:57.188865+00:00",
+        "fetchedAt": "2026-12-09T11:35:02.270257+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -186765,7 +186765,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:53.688777+00:00",
+      "fetchedAt": "2026-12-09T11:35:00.248507+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186779,7 +186779,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:55.955105+00:00",
+      "fetchedAt": "2026-12-09T11:35:01.242035+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187101,7 +187101,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:55.970722+00:00",
+      "fetchedAt": "2026-12-09T11:35:01.386336+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187115,7 +187115,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:57.188865+00:00",
+      "fetchedAt": "2026-12-09T11:35:02.270257+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187486,7 +187486,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:58.299021+00:00",
+      "fetchedAt": "2026-12-09T11:35:02.927909+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -188108,7 +188108,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:58.945860+00:00",
+      "fetchedAt": "2026-12-09T11:35:03.332932+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240008,6 +240008,83 @@ window.SITE_DATA = {
    "source": "电气学院C类列表",
    "editions": [
     {
+     "id": "9a8bfa5ab7985abf",
+     "year": 2028,
+     "yearEnd": 2028,
+     "edition": 7,
+     "label": "2028 年 · 第7届",
+     "identityState": "confirmed",
+     "fields": {
+      "audiences": [],
+      "registrationMethods": [],
+      "registrationLinks": [],
+      "requiredMaterials": [],
+      "contacts": [],
+      "groups": []
+     },
+     "fieldStates": {
+      "audiences": "fetch_failed",
+      "registrationMethods": "fetch_failed",
+      "registrationLinks": "fetch_failed",
+      "requiredMaterials": "fetch_failed",
+      "contacts": "fetch_failed",
+      "groups": "fetch_failed"
+     },
+     "complete": false,
+     "tracks": {},
+     "timeline": [],
+     "changes": [],
+     "registration": {
+      "status": "fetch_failed",
+      "deadlineState": "fetch_failed",
+      "openNodes": [],
+      "nextDeadline": null
+     },
+     "notices": [
+      {
+       "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+       "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+       "date": "2026-12-09",
+       "hasBody": false
+      }
+     ],
+     "diagnostics": {
+      "primary": "fetch_failed",
+      "reasons": [
+       "fetch_failed"
+      ],
+      "fieldStates": {
+       "deadline": "fetch_failed",
+       "audiences": "fetch_failed",
+       "registrationMethods": "fetch_failed",
+       "registrationLinks": "fetch_failed",
+       "requiredMaterials": "fetch_failed",
+       "contacts": "fetch_failed",
+       "groups": "fetch_failed"
+      },
+      "noticeCounts": {
+       "fetch_failed": 1
+      },
+      "notices": [
+       {
+        "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+        "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+        "date": "2026-12-09",
+        "state": "fetch_failed",
+        "fetchStatus": "failed",
+        "error": "ValueError:body_not_found: no configured article selector matched",
+        "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
+        "hasFields": false,
+        "resourceHints": [],
+        "identityConflicts": [],
+        "editionId": "9a8bfa5ab7985abf",
+        "identityState": "confirmed"
+       }
+      ],
+      "partial": false
+     }
+    },
+    {
      "id": "ea7cd69f3e3c2a46",
      "year": 2026,
      "yearEnd": 2026,
@@ -240398,7 +240475,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
+        "fetchedAt": "2026-12-09T11:34:57.872127+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240410,33 +240487,47 @@ window.SITE_DATA = {
      }
     }
    ],
-   "currentEditionId": "ea7cd69f3e3c2a46",
+   "currentEditionId": "9a8bfa5ab7985abf",
    "currentEditionIds": [
-    "ea7cd69f3e3c2a46"
+    "9a8bfa5ab7985abf"
    ],
    "registration": {
-    "status": "closed",
-    "deadlineState": "closed",
+    "status": "fetch_failed",
+    "deadlineState": "fetch_failed",
     "openNodes": [],
     "nextDeadline": null
    },
    "diagnostics": {
-    "primary": "resource_pending",
+    "primary": "fetch_failed",
     "reasons": [
-     "resource_pending"
+     "fetch_failed"
     ],
     "hasRelatedNotice": true,
     "hasCurrentNotice": true,
-    "noticeCount": 2,
+    "noticeCount": 3,
     "currentNoticeCount": 1,
     "noticeCounts": {
-     "fetch_failed": 1,
+     "fetch_failed": 2,
      "confirmed": 1
     },
     "currentNoticeCounts": {
-     "confirmed": 1
+     "fetch_failed": 1
     },
     "notices": [
+     {
+      "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+      "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+      "date": "2026-12-09",
+      "state": "fetch_failed",
+      "fetchStatus": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
+      "hasFields": false,
+      "resourceHints": [],
+      "identityConflicts": [],
+      "editionId": "9a8bfa5ab7985abf",
+      "identityState": "confirmed"
+     },
      {
       "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
       "title": "关于举办第六届高校电气电子工程创新大赛的通知",
@@ -240444,7 +240535,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
+      "fetchedAt": "2026-12-09T11:34:57.872127+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240657,11 +240748,11 @@ window.SITE_DATA = {
      }
     ]
    },
-   "noticeCount": 2,
+   "noticeCount": 3,
    "latestNotice": {
-    "title": "关于举办第六届高校电气电子工程创新大赛的通知",
-    "date": "2026-12-01",
-    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
+    "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+    "date": "2026-12-09",
+    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
     "competition": "高校电气电子工程创新大赛",
     "moeNo": null,
     "site": "中国电工技术学会",
@@ -240676,26 +240767,25 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
+    "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
     "association": {
-     "year": null,
-     "yearEnd": null,
-     "edition": 6,
-     "editionLabel": "第六届",
+     "year": 2028,
+     "yearEnd": 2028,
+     "edition": 7,
+     "editionLabel": "第七届",
      "ambiguous": false,
-     "phase": null,
-     "stage": null,
+     "phase": "national",
+     "stage": "决赛",
      "noticeType": "announcement",
-     "evidence": [],
-     "editionEvidence": [
+     "evidence": [
       {
-       "value": "第六届",
-       "raw": "关于举办第六届高校电气电子工程创新大赛的通知",
-       "sourceUrl": "https://www.ces.org.cn/html/report/26120083-1.htm",
+       "value": "2028",
+       "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+       "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 22
+        "end": 36
        },
        "method": "rule",
        "verification": "source_matched",
@@ -240703,15 +240793,44 @@ window.SITE_DATA = {
        "trackId": null
       }
      ],
-     "phaseEvidence": null,
-     "typeEvidence": {
-      "value": "announcement",
-      "raw": "关于举办第六届高校电气电子工程创新大赛的通知",
-      "sourceUrl": "https://www.ces.org.cn/html/report/26120083-1.htm",
+     "editionEvidence": [
+      {
+       "value": "第七届",
+       "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+       "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+       "location": {
+        "type": "title",
+        "start": 0,
+        "end": 36
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      }
+     ],
+     "phaseEvidence": {
+      "value": "全国总决赛",
+      "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+      "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
       "location": {
        "type": "title",
        "start": 0,
-       "end": 22
+       "end": 36
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     "typeEvidence": {
+      "value": "announcement",
+      "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+      "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 36
       },
       "method": "rule",
       "verification": "source_matched",
@@ -240721,15 +240840,15 @@ window.SITE_DATA = {
      "identityConflicts": [],
      "identityMethod": "title",
      "competitionMethod": "catalogue_match",
-     "editionId": "9ab390d65ca73938",
+     "editionId": "9a8bfa5ab7985abf",
      "resultTrack": null,
-     "editionLabelResolved": "第6届"
+     "editionLabelResolved": "2028 年 · 第7届"
     },
-    "displayGroupUrl": "https://www.ces.org.cn/html/report/26120083-1.htm",
+    "displayGroupUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
     "repostSources": [
      {
-      "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
-      "date": "2026-12-01",
+      "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+      "date": "2026-12-09",
       "sourceLabel": "中国电工技术学会 · 通知公告"
      }
     ],
@@ -240744,7 +240863,7 @@ window.SITE_DATA = {
    "isRecruiting": false,
    "cadence": {
     "months": {
-     "12": 2
+     "12": 3
     },
     "stableMonths": [
      12
@@ -240759,6 +240878,1280 @@ window.SITE_DATA = {
   }
  ],
  "notices": [
+  {
+   "title": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",
+   "date": "2026-12-09",
+   "url": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "教务处",
+   "sourceLabel": "教务处",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "学科竞赛",
+   "group": "学科竞赛",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-09T11:34:56.761737+00:00",
+   "identitySources": [
+    {
+     "raw": "为深入贯彻《国务院办公厅关于进一步支持大学生创新创业的指导意见》（国办发〔2021〕35号）精神，持续深化我校创新创业教育改革，完善创新创业育人体系，学校决定启动2027年西安交通大学创新创业教育实践基地建设及大学生竞赛组织工作。",
+     "location": {
+      "type": "body",
+      "start": 16,
+      "end": 131
+     }
+    },
+    {
+     "raw": "基地建设单位应积极整合校内外资源，发掘和培育优质创新创业项目，推动成果转化与落地，为中国国际大学生创新大赛（2027）等高水平创新创业赛事输送优质项目。",
+     "location": {
+      "type": "body",
+      "start": 349,
+      "end": 425
+     }
+    },
+    {
+     "raw": "基地组织报名数量等任务目标以学校2027年国创大赛通知为准（参考2026年指标要求）。",
+     "location": {
+      "type": "body",
+      "start": 425,
+      "end": 468
+     }
+    },
+    {
+     "raw": "基地建设单位应具备组织多项中国高等教育学会竞赛榜单赛事的能力，按照学校统一部署，统筹推进相关竞赛工作，竞赛组织与获奖目标须在申报材料（附件5、附件6）中量化明确，确保2027年度竞赛取得优异成绩。",
+     "location": {
+      "type": "body",
+      "start": 482,
+      "end": 580
+     }
+    },
+    {
+     "raw": "邮件主题及附件文件命名格式为“单位名称＋2027年基地建设（或竞赛专项）申报材料”，逾期不再受理。",
+     "location": {
+      "type": "body",
+      "start": 1673,
+      "end": 1722
+     }
+    },
+    {
+     "raw": "学校将组织专家进行综合评议，结合申报单位各项任务的建设预期成效，特别是中国国际大学生创新大赛（2027）重点种子项目的数量与质量，以及承担榜单赛事的组织任务量、申报单位2026年基地建设目标完成情况等因素，确定基地建设名单及经费支持额度。",
+     "location": {
+      "type": "body",
+      "start": 1740,
+      "end": 1859
+     }
+    },
+    {
+     "raw": "经学校批准立项的基地建设单位及获支持的竞赛组织单位，须根据评审意见和最终批复经费额度，对相关材料进行修改完善，并于立项批复后7个工作日内将最终版电子材料发送至hanxue2024@xjtu.edu.cn，同时将纸质版材料（一式两份，经所在单位签字盖章）报送至实践教学中心。",
+     "location": {
+      "type": "body",
+      "start": 1932,
+      "end": 2068
+     }
+    }
+   ],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632200",
+     "name": "附件1：实践教学中心归口管理赛事目录.xlsx",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632200",
+      "raw": "附件1：实践教学中心归口管理赛事目录.xlsx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632200"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632201",
+     "name": "附件2：西安交通大学创新创业教育实践基地经费管理说明.docx",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632201",
+      "raw": "附件2：西安交通大学创新创业教育实践基地经费管理说明.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632201"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632202",
+     "name": "附件3：西安交通大学创新创业教育实践基地建设指标.xlsx",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632202",
+      "raw": "附件3：西安交通大学创新创业教育实践基地建设指标.xlsx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632202"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632203",
+     "name": "附件4：西安交通大学创新创业教育实践基地项目申报书.docx",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632203",
+      "raw": "附件4：西安交通大学创新创业教育实践基地项目申报书.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632203"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632204",
+     "name": "附件5：西安交通大学大学生竞赛组织方案与经费预算表.docx",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632204",
+      "raw": "附件5：西安交通大学大学生竞赛组织方案与经费预算表.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632204"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632205",
+     "name": "附件6：西安交通大学大学生竞赛信息汇总表.xlsx",
+     "state": "resource_pending",
+     "resourceStatus": "pending",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632205",
+      "raw": "附件6：西安交通大学大学生竞赛信息汇总表.xlsx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632205"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "各学院（部、中心）及有关单位：\n为深入贯彻《国务院办公厅关于进一步支持大学生创新创业的指导意见》（国办发〔2021〕35号）精神，持续深化我校创新创业教育改革，完善创新创业育人体系，学校决定启动2027年西安交通大学创新创业教育实践基地建设及大学生竞赛组织工作。2027年创新创业教育实践基地实行重新申报、择优立项，2026年已立项基地须按本通知要求一并申报。现将有关事项通知如下：\n一、创新创业教育实践基地建设工作\n1.建设目标\n面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。\n2.建设任务\n（1）中国国际大学生创新大赛\n基地建设单位应积极整合校内外资源，发掘和培育优质创新创业项目，推动成果转化与落地，为中国国际大学生创新大赛（2027）等高水平创新创业赛事输送优质项目。基地组织报名数量等任务目标以学校2027年国创大赛通知为准（参考2026年指标要求）。\n（2）大学生竞赛榜单赛…",
+   "excerptEvidence": {
+    "value": "各学院（部、中心）及有关单位：\n为深入贯彻《国务院办公厅关于进一步支持大学生创新创业的指导意见》（国办发〔2021〕35号）精神，持续深化我校创新创业教育改革，完善创新创业育人体系，学校决定启动2027年西安交通大学创新创业教育实践基地建设及大学生竞赛组织工作。2027年创新创业教育实践基地实行重新申报、择优立项，2026年已立项基地须按本通知要求一并申报。现将有关事项通知如下：\n一、创新创业教育实践基地建设工作\n1.建设目标\n面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。\n2.建设任务\n（1）中国国际大学生创新大赛\n基地建设单位应积极整合校内外资源，发掘和培育优质创新创业项目，推动成果转化与落地，为中国国际大学生创新大赛（2027）等高水平创新创业赛事输送优质项目。基地组织报名数量等任务目标以学校2027年国创大赛通知为准（参考2026年指标要求）。\n（2）大学生竞赛榜单赛",
+    "raw": "各学院（部、中心）及有关单位：\n为深入贯彻《国务院办公厅关于进一步支持大学生创新创业的指导意见》（国办发〔2021〕35号）精神，持续深化我校创新创业教育改革，完善创新创业育人体系，学校决定启动2027年西安交通大学创新创业教育实践基地建设及大学生竞赛组织工作。2027年创新创业教育实践基地实行重新申报、择优立项，2026年已立项基地须按本通知要求一并申报。现将有关事项通知如下：\n一、创新创业教育实践基地建设工作\n1.建设目标\n面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。\n2.建设任务\n（1）中国国际大学生创新大赛\n基地建设单位应积极整合校内外资源，发掘和培育优质创新创业项目，推动成果转化与落地，为中国国际大学生创新大赛（2027）等高水平创新创业赛事输送优质项目。基地组织报名数量等任务目标以学校2027年国创大赛通知为准（参考2026年指标要求）。\n（2）大学生竞赛榜单赛",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632200",
+     "text": "附件1：实践教学中心归口管理赛事目录.xlsx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632200",
+      "raw": "附件1：实践教学中心归口管理赛事目录.xlsx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632200"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632201",
+     "text": "附件2：西安交通大学创新创业教育实践基地经费管理说明.docx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632201",
+      "raw": "附件2：西安交通大学创新创业教育实践基地经费管理说明.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632201"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632202",
+     "text": "附件3：西安交通大学创新创业教育实践基地建设指标.xlsx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632202",
+      "raw": "附件3：西安交通大学创新创业教育实践基地建设指标.xlsx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632202"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632203",
+     "text": "附件4：西安交通大学创新创业教育实践基地项目申报书.docx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632203",
+      "raw": "附件4：西安交通大学创新创业教育实践基地项目申报书.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632203"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "590496c8b66f36a24692a938812220b3d77d68053c42741bc2f4eac552c5f49f",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+    "competitionNames": [
+     {
+      "value": "2027年西安交通大学创新创业教育实践基地建设及大学生竞赛",
+      "raw": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 40
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editions": [
+     {
+      "value": "第二十届",
+      "raw": "基地建设单位应围绕“四新”建设等重点方向，联合行业龙头企业、代表性企业和专精特新企业，共同开展各级大学生创新训练计划项目，产出一批高水平论文、专利等成果，并遴选优秀作品参加第二十届全国大学生创新创业年会。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "body",
+       "start": 600,
+       "end": 702
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "audiences": [
+     {
+      "value": "面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。",
+      "raw": "面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "body",
+       "start": 216,
+       "end": 326
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [
+     {
+      "value": "经学校批准立项的基地建设单位及获支持的竞赛组织单位，须根据评审意见和最终批复经费额度，对相关材料进行修改完善，并于立项批复后7个工作日内将最终版电子材料发送至hanxue2024@xjtu.edu.cn，同时将纸质版材料（一式两份，经所在单位签字盖章）报送至实践教学中心。",
+      "raw": "经学校批准立项的基地建设单位及获支持的竞赛组织单位，须根据评审意见和最终批复经费额度，对相关材料进行修改完善，并于立项批复后7个工作日内将最终版电子材料发送至hanxue2024@xjtu.edu.cn，同时将纸质版材料（一式两份，经所在单位签字盖章）报送至实践教学中心。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "body",
+       "start": 1932,
+       "end": 2068
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "timeline": [
+     {
+      "value": "2026-12-16",
+      "raw": "请各申报单位于2026年12月16日（星期三）12:00前将电子版材料发送至hanxue2024@xjtu.edu.cn。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "body",
+       "start": 1612,
+       "end": 1673
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "submission",
+      "time": "12:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月16日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-07",
+      "raw": "2026年12月7日",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "location": {
+       "type": "body",
+       "start": 2394,
+       "end": 2404
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "before_publication"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月7日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [
+     {
+      "name": {
+       "value": "韩雪",
+       "raw": "联系人：韩雪、张泽",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+       "location": {
+        "type": "body",
+        "start": 2212,
+        "end": 2221
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [],
+      "emails": [],
+      "qq": [],
+      "trackId": null
+     },
+     {
+      "name": {
+       "value": "张泽",
+       "raw": "联系人：韩雪、张泽",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+       "location": {
+        "type": "body",
+        "start": 2212,
+        "end": 2221
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [],
+      "emails": [],
+      "qq": [],
+      "trackId": null
+     },
+     {
+      "name": null,
+      "phones": [
+       {
+        "value": "82663872",
+        "raw": "电话：82663872、82668901",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+        "location": {
+         "type": "body",
+         "start": 2222,
+         "end": 2242
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "emails": [],
+      "qq": [],
+      "trackId": null
+     }
+    ],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "041be9fc61f507eb2d6a81050f107727aa249dca1eeca7937e873a47293b10e6",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632200",
+     "kind": "attachment",
+     "name": "附件1：实践教学中心归口管理赛事目录.xlsx",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    },
+    {
+     "id": "bbe13c61e8d1910e9f2b726c956fa1e3624c28cc6ff6368ecd3e69282a35f522",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632201",
+     "kind": "attachment",
+     "name": "附件2：西安交通大学创新创业教育实践基地经费管理说明.docx",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    },
+    {
+     "id": "3dfc597a57c8c9a8b5445eaa3fcfbb1a16d65ef887ca56f164bce3a8dc1fc80a",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632202",
+     "kind": "attachment",
+     "name": "附件3：西安交通大学创新创业教育实践基地建设指标.xlsx",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    },
+    {
+     "id": "9b2cc0e1f962b7e725c42ba227317475786430861b4275c88c3ffef8b13abd94",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632203",
+     "kind": "attachment",
+     "name": "附件4：西安交通大学创新创业教育实践基地项目申报书.docx",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+   "repostSources": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+     "date": "2026-12-09",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+   "date": "2026-12-09",
+   "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+   "competition": "高校电气电子工程创新大赛",
+   "moeNo": null,
+   "site": "中国电工技术学会",
+   "sourceLabel": "中国电工技术学会 · 通知公告",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "学科竞赛",
+   "group": "学科竞赛",
+   "fetchStatus": "failed",
+   "fetchError": "ValueError:body_not_found: no configured article selector matched",
+   "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
+   "association": {
+    "year": 2028,
+    "yearEnd": 2028,
+    "edition": 7,
+    "editionLabel": "第七届",
+    "ambiguous": false,
+    "phase": "national",
+    "stage": "决赛",
+    "noticeType": "announcement",
+    "evidence": [
+     {
+      "value": "2028",
+      "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+      "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 36
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editionEvidence": [
+     {
+      "value": "第七届",
+      "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+      "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 36
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "phaseEvidence": {
+     "value": "全国总决赛",
+     "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+     "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 36
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "typeEvidence": {
+     "value": "announcement",
+     "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+     "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 36
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "identityConflicts": [],
+    "identityMethod": "title",
+    "competitionMethod": "catalogue_match",
+    "editionId": "9a8bfa5ab7985abf",
+    "resultTrack": null,
+    "editionLabelResolved": "2028 年 · 第7届"
+   },
+   "displayGroupUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+   "repostSources": [
+    {
+     "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+     "date": "2026-12-09",
+     "sourceLabel": "中国电工技术学会 · 通知公告"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "关于加强2026-2027学年第一学期期末考试命题、监考、阅卷及试卷检查工作要求的通知",
+   "date": "2026-12-09",
+   "url": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "教务处",
+   "sourceLabel": "教务处",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "教学信息",
+   "group": "教学信息",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-09T11:34:56.763590+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632359",
+     "name": "附件1 西安交通大学本科课程考核管理实施细则.pdf",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632359",
+      "raw": "附件1 西安交通大学本科课程考核管理实施细则.pdf",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632359"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632361",
+     "name": "附件2 监考流程（2026年1月）(1).pdf",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632361",
+      "raw": "附件2 监考流程（2026年1月）(1).pdf",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632361"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632360",
+     "name": "附件3 本科生期末试卷审核记录表.docx",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632360",
+      "raw": "附件3 本科生期末试卷审核记录表.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632360"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632362",
+     "name": "附件4 试卷抽查情况记录单（2025）.docx",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632362",
+      "raw": "附件4 试卷抽查情况记录单（2025）.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632362"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "各学院（部、中心）：\n根据学校教学工作安排，本学期课堂教学活动已陆续进入尾声，即将进入期末考试阶段。为贯彻落实立德树人根本任务，严肃考试纪律，提升命题质量与阅卷规范化水平，维护学生基本权益，确保考试公平公正，现就加强期末考试命题、监考、阅卷及试卷检查的有关事项通知如下：\n1.严格落实命题要求。各单位应依据课程教学大纲组织命题，明确命题基本准则，确保试题覆盖课程教学大纲要求的主要知识点，难度和区分度设置适宜，并规定试题类型与比例，制定清晰、可操作的评分细则和标准答案。采用电子化阅卷系统的课程，需严格按照电子化阅卷要求完成命题及答题卡制作。\n2.加强监考培训。各单位应严格执行监考培训要求，考前对全体监考教师（含主、副监考）开展集中培训，确保所有监考人员熟悉考场规则、突发事件处置及违纪作弊认定处理流程，严格遵守考场纪律。监考期间，监考人员必须准时到岗，不得擅离职守或从事与监考无关的活动。\n3.加强阅卷培训。各单位应严格落实阅卷培训要求，组织全体阅卷人员学习并熟悉阅卷规范和评分标准后，方可启动阅卷工作。同时，需明确阅卷、核分、复核的责任分工，强调阅卷工作…",
+   "excerptEvidence": {
+    "value": "各学院（部、中心）：\n根据学校教学工作安排，本学期课堂教学活动已陆续进入尾声，即将进入期末考试阶段。为贯彻落实立德树人根本任务，严肃考试纪律，提升命题质量与阅卷规范化水平，维护学生基本权益，确保考试公平公正，现就加强期末考试命题、监考、阅卷及试卷检查的有关事项通知如下：\n1.严格落实命题要求。各单位应依据课程教学大纲组织命题，明确命题基本准则，确保试题覆盖课程教学大纲要求的主要知识点，难度和区分度设置适宜，并规定试题类型与比例，制定清晰、可操作的评分细则和标准答案。采用电子化阅卷系统的课程，需严格按照电子化阅卷要求完成命题及答题卡制作。\n2.加强监考培训。各单位应严格执行监考培训要求，考前对全体监考教师（含主、副监考）开展集中培训，确保所有监考人员熟悉考场规则、突发事件处置及违纪作弊认定处理流程，严格遵守考场纪律。监考期间，监考人员必须准时到岗，不得擅离职守或从事与监考无关的活动。\n3.加强阅卷培训。各单位应严格落实阅卷培训要求，组织全体阅卷人员学习并熟悉阅卷规范和评分标准后，方可启动阅卷工作。同时，需明确阅卷、核分、复核的责任分工，强调阅卷工作",
+    "raw": "各学院（部、中心）：\n根据学校教学工作安排，本学期课堂教学活动已陆续进入尾声，即将进入期末考试阶段。为贯彻落实立德树人根本任务，严肃考试纪律，提升命题质量与阅卷规范化水平，维护学生基本权益，确保考试公平公正，现就加强期末考试命题、监考、阅卷及试卷检查的有关事项通知如下：\n1.严格落实命题要求。各单位应依据课程教学大纲组织命题，明确命题基本准则，确保试题覆盖课程教学大纲要求的主要知识点，难度和区分度设置适宜，并规定试题类型与比例，制定清晰、可操作的评分细则和标准答案。采用电子化阅卷系统的课程，需严格按照电子化阅卷要求完成命题及答题卡制作。\n2.加强监考培训。各单位应严格执行监考培训要求，考前对全体监考教师（含主、副监考）开展集中培训，确保所有监考人员熟悉考场规则、突发事件处置及违纪作弊认定处理流程，严格遵守考场纪律。监考期间，监考人员必须准时到岗，不得擅离职守或从事与监考无关的活动。\n3.加强阅卷培训。各单位应严格落实阅卷培训要求，组织全体阅卷人员学习并熟悉阅卷规范和评分标准后，方可启动阅卷工作。同时，需明确阅卷、核分、复核的责任分工，强调阅卷工作",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632359",
+     "text": "附件1 西安交通大学本科课程考核管理实施细则.pdf",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632359",
+      "raw": "附件1 西安交通大学本科课程考核管理实施细则.pdf",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632359"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632361",
+     "text": "附件2 监考流程（2026年1月）(1).pdf",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632361",
+      "raw": "附件2 监考流程（2026年1月）(1).pdf",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632361"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632360",
+     "text": "附件3 本科生期末试卷审核记录表.docx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632360",
+      "raw": "附件3 本科生期末试卷审核记录表.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632360"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632362",
+     "text": "附件4 试卷抽查情况记录单（2025）.docx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632362",
+      "raw": "附件4 试卷抽查情况记录单（2025）.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632362"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "fd3375ffaeee28e62171d14f283ede1de5e3d8576e371bc3775db50eec90b75c",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [
+     {
+      "value": "（电子阅卷需在讯飞智慧教学平台存档中心上传所有考试材料，包括考场记录表、学生成绩单、成绩综合分析、平时成绩、实验成绩等过程考核成绩、空白试题、标准答案及评分标准。",
+      "raw": "（电子阅卷需在讯飞智慧教学平台存档中心上传所有考试材料，包括考场记录表、学生成绩单、成绩综合分析、平时成绩、实验成绩等过程考核成绩、空白试题、标准答案及评分标准。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "location": {
+       "type": "body",
+       "start": 635,
+       "end": 716
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "timeline": [
+     {
+      "value": "2026-12-09",
+      "raw": "2026年12月9日",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "location": {
+       "type": "body",
+       "start": 1279,
+       "end": 1289
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月9日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "a51c65582a1674d694110d62cc26b08a6aedc2ddd09f6d7eb7bf83ef00320a73",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632359",
+     "kind": "attachment",
+     "name": "附件1 西安交通大学本科课程考核管理实施细则.pdf",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    },
+    {
+     "id": "9519b4ebc22fb6814e38f6e13637597b9c9a8e5666c7329c4ceee4076bfe3809",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632361",
+     "kind": "attachment",
+     "name": "附件2 监考流程（2026年1月）(1).pdf",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    },
+    {
+     "id": "1ba341c0f55862bace8bcebe0ec8ab29b618dee9587776fc7a0df092ea416477",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632360",
+     "kind": "attachment",
+     "name": "附件3 本科生期末试卷审核记录表.docx",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    },
+    {
+     "id": "34504c9c386bf0e945c0d63bb7afc08c68bfea4e32da95f12b1c33e1a8757688",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632362",
+     "kind": "attachment",
+     "name": "附件4 试卷抽查情况记录单（2025）.docx",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+   "repostSources": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+     "date": "2026-12-09",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
+   "date": "2026-12-09",
+   "url": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "电气学院",
+   "sourceLabel": "电气学院",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "社会实践",
+   "group": "社会实践",
+   "fetchStatus": "empty",
+   "fetchError": "",
+   "fetchedAt": "2026-12-09T11:34:56.764484+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "image",
+     "url": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    }
+   ],
+   "excerpt": "",
+   "excerptEvidence": null,
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "f70e73ddf6469e9f7b0c0f08e90faed361e7bcecc71efab051eae8505f67b1b4",
+    "sourceUrl": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-11",
+      "raw": "BY «IA: 12 月 11 日 〈 星期五 ) 14:30-16:30",
+      "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+      "location": {
+       "type": "resource",
+       "resourceId": "9605513a9cb99e308fa77df489726526238c7c074798bd64c222df295c80ede0",
+       "chunkId": "image-ocr",
+       "page": null,
+       "start": 78,
+       "end": 115
+      },
+      "method": "ocr",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "ocr_requires_review"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "12 月 11 日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "9605513a9cb99e308fa77df489726526238c7c074798bd64c222df295c80ede0",
+     "url": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/9510981082d55e239cc758456d1903507633a407fcdfad6e3e0b60e0af8544e0.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
+   "repostSources": [
+    {
+     "url": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
+     "date": "2026-12-09",
+     "sourceLabel": "电气学院"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
+   "date": "2026-12-09",
+   "url": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "电气学院",
+   "sourceLabel": "电气学院",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "社会实践",
+   "group": "社会实践",
+   "fetchStatus": "empty",
+   "fetchError": "",
+   "fetchedAt": "2026-12-09T11:34:57.753981+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "image",
+     "url": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+     "name": "图片原件",
+     "state": "parsed",
+     "resourceStatus": "success",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": null
+    }
+   ],
+   "excerpt": "",
+   "excerptEvidence": null,
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "5ab0976137551bf0a70af9869ac8e16bf22d45cc94939df404e7aa08a8542cdd",
+    "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-11",
+      "raw": "BY «IA: 12 月 11 日 〈 星期五 ) 14:30-16:30",
+      "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+      "location": {
+       "type": "resource",
+       "resourceId": "194356a16924b58f09644a47ce07619889674cf02f6f2b62a38d97fead671f5b",
+       "chunkId": "image-ocr",
+       "page": null,
+       "start": 78,
+       "end": 115
+      },
+      "method": "ocr",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "ocr_requires_review"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "12 月 11 日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "194356a16924b58f09644a47ce07619889674cf02f6f2b62a38d97fead671f5b",
+     "url": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+     "kind": "image",
+     "name": "",
+     "status": "success",
+     "error": "",
+     "images": [
+      {
+       "page": null,
+       "previewUrl": "media/9510981082d55e239cc758456d1903507633a407fcdfad6e3e0b60e0af8544e0.jpg",
+       "ocrStatus": "success",
+       "qrStatus": "not_decoded"
+      }
+     ]
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
+   "repostSources": [
+    {
+     "url": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
+     "date": "2026-12-09",
+     "sourceLabel": "电气学院"
+    }
+   ],
+   "revisionLinks": []
+  },
   {
    "title": "关于首批项目制教学改革专题研究项目答辩安排的预通知",
    "date": "2026-12-08",
@@ -247970,7 +249363,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
+   "fetchedAt": "2026-12-09T11:34:57.872127+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -274297,7 +275690,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:49.560647+00:00",
+   "fetchedAt": "2026-12-09T11:34:57.887979+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -276567,7 +277960,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:51.139617+00:00",
+   "fetchedAt": "2026-12-09T11:34:58.193705+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -279421,7 +280814,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:51.559094+00:00",
+   "fetchedAt": "2026-12-09T11:34:58.904649+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -295435,7 +296828,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-08T11:02:51.770010+00:00",
+   "fetchedAt": "2026-12-09T11:34:59.049182+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -300316,7 +301709,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:51.777003+00:00",
+   "fetchedAt": "2026-12-09T11:34:59.050310+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -456341,7 +457734,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:53.334075+00:00",
+   "fetchedAt": "2026-12-09T11:34:59.060584+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -549950,7 +551343,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-08T11:02:53.666365+00:00",
+   "fetchedAt": "2026-12-09T11:34:59.823570+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -579046,7 +580439,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:53.678961+00:00",
+   "fetchedAt": "2026-12-09T11:34:59.997424+00:00",
    "association": {
     "year": 2025,
     "yearEnd": 2025,
@@ -678885,7 +680278,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:53.688777+00:00",
+   "fetchedAt": "2026-12-09T11:35:00.248507+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -687905,7 +689298,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:55.955105+00:00",
+   "fetchedAt": "2026-12-09T11:35:01.242035+00:00",
    "association": {
     "year": 2021,
     "yearEnd": 2021,
@@ -714257,7 +715650,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:55.970722+00:00",
+   "fetchedAt": "2026-12-09T11:35:01.386336+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -719474,7 +720867,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:57.188865+00:00",
+   "fetchedAt": "2026-12-09T11:35:02.270257+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -722547,7 +723940,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:58.299021+00:00",
+   "fetchedAt": "2026-12-09T11:35:02.927909+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -737025,7 +738418,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:02:58.945860+00:00",
+   "fetchedAt": "2026-12-09T11:35:03.332932+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -821423,7 +822816,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "empty",
    "fetchError": "empty_content",
-   "fetchedAt": "2026-12-08T11:02:59.431971+00:00",
+   "fetchedAt": "2026-12-09T11:35:04.204968+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -822564,7 +823957,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-08T11:03:00.732019+00:00",
+   "fetchedAt": "2026-12-09T11:35:04.694987+00:00",
    "association": {
     "year": 2026,
     "yearEnd": 2026,
@@ -822636,7 +824029,7 @@ window.SITE_DATA = {
   "9": 222,
   "10": 226,
   "11": 217,
-  "12": 181
+  "12": 186
  },
  "cadenceCount": 51,
  "quickLinks": [

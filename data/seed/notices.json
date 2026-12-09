@@ -180,17 +180,17 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2463,
-  "matched_count": 542,
-  "competition_related_count": 898,
+  "count": 2468,
+  "matched_count": 543,
+  "competition_related_count": 900,
   "by_site": {
-    "教务处": 543,
+    "教务处": 545,
+    "中国电工技术学会": 4,
+    "电气学院": 235,
     "RoboMaster官网": 30,
     "校团委": 1054,
     "能动学院": 70,
     "实践教学中心": 403,
-    "中国电工技术学会": 3,
-    "电气学院": 233,
     "ROBOCON官网": 14,
     "研究生院": 76,
     "西交新闻网": 3,
@@ -201,10 +201,10 @@
     "西交ACM校队（VJudge）": 1
   },
   "by_site_competition": {
+    "教务处": 183,
+    "中国电工技术学会": 3,
     "RoboMaster官网": 12,
-    "教务处": 182,
     "实践教学中心": 333,
-    "中国电工技术学会": 2,
     "校团委": 208,
     "电气学院": 22,
     "ROBOCON官网": 9,
@@ -217,6 +217,62 @@
     "西交ACM校队（VJudge）": 1
   },
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": true
+    },
+    {
+      "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+      "date": "2026-12-09",
+      "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+      "site": "中国电工技术学会",
+      "source": "ces",
+      "sourceLabel": "中国电工技术学会 · 通知公告",
+      "competition": "高校电气电子工程创新大赛",
+      "moe_no": "",
+      "matched_keyword": "高校电气电子工程创新大赛",
+      "is_competition": true
+    },
+    {
+      "date": "2026-12-09",
+      "title": "关于加强2026-2027学年第一学期期末考试命题、监考、阅卷及试卷检查工作要求的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-09",
+      "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
+      "url": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
+      "source": "ee_bks",
+      "site": "电气学院",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-09",
+      "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
+      "url": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
+      "source": "ee_yjs",
+      "site": "电气学院",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
     {
       "date": "2026-12-08",
       "title": "关于首批项目制教学改革专题研究项目答辩安排的预通知",

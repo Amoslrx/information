@@ -9,33 +9,28 @@
   "retries": 1,
   "targets": [
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
-    "title": "关于首批项目制教学改革专题研究项目答辩安排的预通知",
+    "url": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+    "title": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",
     "priority": null
    },
    {
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
-    "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
+    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+    "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
     "priority": null
    },
    {
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
-    "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
+    "url": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+    "title": "关于加强2026-2027学年第一学期期末考试命题、监考、阅卷及试卷检查工作要求的通知",
     "priority": null
    },
    {
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",
-    "title": "DJI 大疆 ROBOCON AWARD 2026 候选人公示",
+    "url": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
+    "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4816",
-    "title": "高性能计算平台GPU加速卡扩容采购项目院处磋商公告",
-    "priority": null
-   },
-   {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4817",
-    "title": "回顾十一月的精彩时刻！",
+    "url": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
+    "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
     "priority": null
    },
    {
@@ -125,19 +120,19 @@
    }
   ],
   "byStatus": {
-   "success": 6,
+   "success": 4,
    "empty": 1,
-   "failed": 16,
+   "failed": 17,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1309,
+  "success": 1313,
   "empty": 1,
-  "failed": 16
+  "failed": 17
  },
- "count": 1326,
- "withBody": 1309,
+ "count": 1331,
+ "withBody": 1313,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -145,7 +140,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-08T11:03:00.732019+00:00",
+   "fetchedAt": "2026-12-09T11:35:04.694987+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -166,11 +161,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:42.991506+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -195,9 +185,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:03:00.732019+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:35:04.694987+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -205,7 +200,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-08T11:02:59.431971+00:00",
+   "fetchedAt": "2026-12-09T11:35:04.204968+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -226,11 +221,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-02T21:41:42.598462+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -255,9 +245,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-08T11:02:59.431971+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-09T11:35:04.204968+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -265,7 +260,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-08T11:02:58.945860+00:00",
+   "fetchedAt": "2026-12-09T11:35:03.332932+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -286,11 +281,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:41.933049+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -315,9 +305,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:58.945860+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:35:03.332932+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -325,7 +320,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-08T11:02:58.299021+00:00",
+   "fetchedAt": "2026-12-09T11:35:02.927909+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -346,11 +341,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:41.482814+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -375,9 +365,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:58.299021+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:35:02.927909+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -385,7 +380,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-08T11:02:57.188865+00:00",
+   "fetchedAt": "2026-12-09T11:35:02.270257+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -406,11 +401,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:41.350025+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -435,9 +425,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:57.188865+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:35:02.270257+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -445,7 +440,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-08T11:02:55.970722+00:00",
+   "fetchedAt": "2026-12-09T11:35:01.386336+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -466,11 +461,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:40.686342+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -495,9 +485,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:55.970722+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:35:01.386336+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -505,7 +500,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-08T11:02:55.955105+00:00",
+   "fetchedAt": "2026-12-09T11:35:01.242035+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -526,11 +521,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:40.200843+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -555,9 +545,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:55.955105+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:35:01.242035+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -565,7 +560,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-08T11:02:53.688777+00:00",
+   "fetchedAt": "2026-12-09T11:35:00.248507+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -586,11 +581,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:39.860172+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -615,9 +605,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:53.688777+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:35:00.248507+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -625,7 +620,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-08T11:02:53.678961+00:00",
+   "fetchedAt": "2026-12-09T11:34:59.997424+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -646,11 +641,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:39.803424+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -675,9 +665,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:53.678961+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:34:59.997424+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -685,7 +680,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-08T11:02:53.666365+00:00",
+   "fetchedAt": "2026-12-09T11:34:59.823570+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -706,11 +701,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-02T21:41:39.570737+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -735,9 +725,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-08T11:02:53.666365+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-09T11:34:59.823570+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -745,7 +740,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-08T11:02:53.334075+00:00",
+   "fetchedAt": "2026-12-09T11:34:59.060584+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -766,11 +761,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:38.923178+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -795,9 +785,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:53.334075+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:34:59.060584+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -805,7 +800,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-08T11:02:51.777003+00:00",
+   "fetchedAt": "2026-12-09T11:34:59.050310+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -826,11 +821,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:38.921412+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -855,9 +845,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:51.777003+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:34:59.050310+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -865,7 +860,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-08T11:02:51.770010+00:00",
+   "fetchedAt": "2026-12-09T11:34:59.049182+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -886,11 +881,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-02T21:41:38.903188+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -915,9 +905,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-08T11:02:51.770010+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-09T11:34:59.049182+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -925,7 +920,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-08T11:02:51.559094+00:00",
+   "fetchedAt": "2026-12-09T11:34:58.904649+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -946,11 +941,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:38.717075+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -975,9 +965,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:51.559094+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:34:58.904649+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -985,7 +980,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-08T11:02:51.139617+00:00",
+   "fetchedAt": "2026-12-09T11:34:58.193705+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1006,11 +1001,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:37.696838+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1035,9 +1025,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:51.139617+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:34:58.193705+00:00"
     }
    ],
-   "totalAttempts": 33
+   "totalAttempts": 34
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1045,7 +1040,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-08T11:02:49.560647+00:00",
+   "fetchedAt": "2026-12-09T11:34:57.887979+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1066,11 +1061,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:37.497815+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1095,9 +1085,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:49.560647+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:34:57.887979+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1105,7 +1100,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
+   "fetchedAt": "2026-12-09T11:34:57.872127+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1126,11 +1121,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-02T21:41:37.489738+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1155,9 +1145,634 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-08T11:02:49.266791+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:34:57.872127+00:00"
     }
    ],
-   "totalAttempts": 6
+   "totalAttempts": 7
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
+   "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
+   "site": "电气学院",
+   "date": "2026-12-09",
+   "source": "ee_yjs",
+   "fetchedAt": "2026-12-09T11:34:57.753981+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "94346e63ba5f9e11a38a9a959a05555724e3f65de5f0336e219c14d499ba7a42",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: center;\"></p> \r\n   <p style=\"text-align: center;\"><img width=\"800\" src=\"https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png\" vsbhref=\"vurl\" vurl=\"/_vsl/C0FC9C3B8796A65AB9098BE2B397D7CB/2BB02E58/29E8F\" vheight=\"\" vwidth=\"800\" orisrc=\"https://ee.xjtu.edu.cn/__local/F/8C/0F/C2FE70D2789EC58196B33B6EDD5_4738CFD4_134317F.png\" class=\"img_vsb_content\"></p> \r\n   <p style=\"text-align: center;\"></p> \r\n  </div>",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [
+    {
+     "url": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-09T11:34:57.753981+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
+   "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
+   "site": "电气学院",
+   "date": "2026-12-09",
+   "source": "ee_bks",
+   "fetchedAt": "2026-12-09T11:34:56.764484+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "94346e63ba5f9e11a38a9a959a05555724e3f65de5f0336e219c14d499ba7a42",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: center;\"></p> \r\n   <p style=\"text-align: center;\"><img width=\"800\" src=\"https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png\" vsbhref=\"vurl\" vurl=\"/_vsl/C0FC9C3B8796A65AB9098BE2B397D7CB/2BB02E58/29E8F\" vheight=\"\" vwidth=\"800\" orisrc=\"https://ee.xjtu.edu.cn/__local/F/8C/0F/C2FE70D2789EC58196B33B6EDD5_4738CFD4_134317F.png\" class=\"img_vsb_content\"></p> \r\n   <p style=\"text-align: center;\"></p> \r\n  </div>",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [
+    {
+     "url": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-09T11:34:56.764484+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+   "title": "关于加强2026-2027学年第一学期期末考试命题、监考、阅卷及试卷检查工作要求的通知",
+   "site": "教务处",
+   "date": "2026-12-09",
+   "source": "jwc",
+   "fetchedAt": "2026-12-09T11:34:56.763590+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "ce230d471cbb822447c5a49d377954569a3742ff79d7ad500814bdb19f72dac2",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）：\n根据学校教学工作安排，本学期课堂教学活动已陆续进入尾声，即将进入期末考试阶段。为贯彻落实立德树人根本任务，严肃考试纪律，提升命题质量与阅卷规范化水平，维护学生基本权益，确保考试公平公正，现就加强期末考试命题、监考、阅卷及试卷检查的有关事项通知如下：\n1.严格落实命题要求。各单位应依据课程教学大纲组织命题，明确命题基本准则，确保试题覆盖课程教学大纲要求的主要知识点，难度和区分度设置适宜，并规定试题类型与比例，制定清晰、可操作的评分细则和标准答案。采用电子化阅卷系统的课程，需严格按照电子化阅卷要求完成命题及答题卡制作。\n2.加强监考培训。各单位应严格执行监考培训要求，考前对全体监考教师（含主、副监考）开展集中培训，确保所有监考人员熟悉考场规则、突发事件处置及违纪作弊认定处理流程，严格遵守考场纪律。监考期间，监考人员必须准时到岗，不得擅离职守或从事与监考无关的活动。\n3.加强阅卷培训。各单位应严格落实阅卷培训要求，组织全体阅卷人员学习并熟悉阅卷规范和评分标准后，方可启动阅卷工作。同时，需明确阅卷、核分、复核的责任分工，强调阅卷工作的严肃性与重要性，以保障阅卷的规范性和准确性，维护考试的公平公正。同一课程评分标准应由课程组统一研究制定；大面积基础课应采用流水阅卷方式，各课程负责人应对课程考核、阅卷、成绩评定和录入工作全程负责。学校鼓励多教学班课程及大面积基础课使用电子阅卷平台开展阅卷工作，课程负责人可提前与教务处电子化阅卷工作人员联系。（电子阅卷需在讯飞智慧教学平台存档中心上传所有考试材料，包括考场记录表、学生成绩单、成绩综合分析、平时成绩、实验成绩等过程考核成绩、空白试题、标准答案及评分标准。）\n4.加强试卷分析。每门课程考试结束后，任课教师应对所带教学班的考试情况进行全面深入分析，内容包括学生知识点掌握情况、试题难度、区分度及成绩分布情况等，形成试卷分析报告，随试卷一并归档，并作为后续教学改进与优化的依据。\n5.做好试卷检查。各单位应建立常态化试卷检查工作机制，本学期期末考试阅卷工作结束后，学院需通过课程组自查、内部交叉互查、学院层面抽查的方式，对所有期末试卷进行全面检查，并做好每门课程试卷的检查记录。对于检查中发现的问题，应建立台账、明确整改责任人和完成时限，学院须跟踪整改落实情况，形成闭环。课程试卷检查清单、试卷检查记录单及整改记录至少保存6年。\n请各单位务必高度重视，加强《西安交通大学本科课程考核管理实施细则》（附件1）相关要求的学习和落实，切实做好监考人员的考前培训及阅卷人员的阅卷培训工作。考试周期间，学校将实施常态化巡考工作，并适时开展期末试卷的抽查工作。一旦发现违反考试纪律或阅卷过程中出现严重问题，将依据学校相关规定严肃处理。\n如有问题，请与相关单位联系。\n命题、阅卷、电子化阅卷：82666833\n监 考：82668373\n试卷检查：82665877\n附件1：西安交通大学本科课程考核管理实施细则\n附件2：监考流程\n附件3：本科生期末试卷审核记录表\n附件4：试卷抽查情况记录单\n教务处\n2026年12月9日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <section class=\"docx\"> \r\n    <article> \r\n     <p style=\"line-height: 1.5; text-indent: 0pt;\"><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">各学院（部、中心）：</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt; vertical-align: baseline;\"><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">根据学校教学工作安排，</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">本学期课堂教学活动已陆续进入尾声，即将进入期末考试阶段</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">。为贯彻落实立德树人根本任务，严肃考试纪律，提升</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">命题质量与</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">阅卷规范化水平，维护学生基本权益，确保考试公平公正，现就加强</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">期末考试命题、</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">监考</span><span lang=\"null\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">、</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">阅卷</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">及试卷检查</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">的有关</span><span lang=\"null\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">事项</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">通知如下：</span></p> \r\n     <p class=\"docx-num-0-0\" style=\"line-height: 1.5; text-indent: 32.15pt; vertical-align: baseline;\"><span lang=\"en-US\" style=\"font-family: 仿宋; font-weight: bold; min-height: 16pt; font-size: 16pt;\">1.严格落实命题要求。</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">各单位应依据课程教学大纲组织命题，明确命题基本准则，确保试题覆盖课程教学大纲要求的主要知识点，难度和区分度设置适宜，并规定试题类型与比例，制定清晰、可操作的评分细则和标准答案。采用电子化阅卷系统的课程，需严格按照电子化阅卷要求完成命题及答题卡制作。</span></p> \r\n     <p class=\"docx-num-0-0\" style=\"line-height: 1.5; text-indent: 32.15pt; vertical-align: baseline;\"><span lang=\"en-US\" style=\"font-family: 仿宋; font-weight: bold; min-height: 16pt; font-size: 16pt;\">2.加强监考培训。</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">各单位应严格执行监考培训要求，考前对全体监考教师（含主、副监考）开展集中培训，确保所有监考人员熟悉考场规则、突发事件处置及违纪作弊认定处理流程，严格遵守考场纪律。监考期间，监考人员必须准时到岗，不得擅离职守或从事与监考无关的活动。</span></p> \r\n     <p class=\"docx-num-0-0\" style=\"line-height: 1.5; text-indent: 32.15pt; vertical-align: baseline;\"><span lang=\"en-US\" style=\"font-family: 仿宋; font-weight: bold; min-height: 16pt; font-size: 16pt;\">3</span><span style=\"font-family: 仿宋; font-weight: bold; min-height: 16pt; font-size: 16pt;\">.加强阅卷培训。</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">各单位应严格落实阅卷培训要求，</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">组织</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">全体阅卷人员学习</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">并熟悉</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">阅卷规范</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">和评分标准后</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">，</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">方可启动阅卷工作</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">。</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">同时，需明确阅卷、核分、复核的责任分工，强调阅卷工作的严肃性与重要性，以保障阅卷的规范性和准确性，维护考试的公平公正。</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">同一课程评分标准应由课程组统一研究</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">制定</span><span lang=\"null\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">；</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">大面积基础课应采用流水阅卷</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">方式，各课程负责人应对课程考核、阅卷、成绩评定和录入工作全程负责。学校鼓励多教学班课程及大面积基础课使用电子阅卷平台开展阅卷工作，课程负责人可提前与教务处电子化阅卷工作人员联系。（</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">电子阅卷需在讯飞智慧教学平台存档中心上传所有考试材料，包括考场记录表、学生成绩单、成绩综合分析、平时成绩、实验成绩等过程考核成绩、空白试题、标准答案及评分标准。）</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32.15pt;\"><span lang=\"en-US\" style=\"font-family: 仿宋; font-weight: bold; min-height: 16pt; font-size: 16pt;\">4.加强试卷分析。</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">每门课程考试结束后，任课教师应对所带教学班的考试情况进行全面深入分析，内容包括学生知识点掌握情况、试题难度、区分度及成绩分布情况等，形成试卷分析报告，随试卷一并归档，并作为后续教学改进与优化的依据。</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32.15pt;\"><span lang=\"en-US\" style=\"font-family: 仿宋; font-weight: bold; min-height: 16pt; font-size: 16pt;\">5.做好试卷检查。</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">各单位应建立常态化试卷检查工作机制，本学期期末考试阅卷工作结束后，</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">学院需通过课程组自查、内部交叉互查、学院层面抽查的方式，对所有期末试卷进行全面检查，并做好每门课程试卷的检查记录。对于检查中发现的问题，应建立台账、明确整改责任人和完</span><span id=\"_GoBack\"></span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">成时限，学院须跟踪整改落实情况，形成闭环。</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">课程试卷检查清单、试卷检查记录单及整改记录至少保存6年。</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">请</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">各单位</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">务必高度重视，</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">加强《西安交通大学本科课程考核管理实施细则》（附件1）相关要求的学习和落实，</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">切实</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">做好</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">监考人员的考前培训及阅卷人员的阅卷培训工作</span><span lang=\"null\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">。</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">考试周</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">期间，</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">学校将</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">实施</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">常态化巡考工作，并</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">适时</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">开展</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">期末</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">试卷</span><span lang=\"null\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">的</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">抽查工作</span><span lang=\"null\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">。</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">一旦</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">发现违反考试纪律</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">或</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">阅卷</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">过程中出现</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">严重问题，将</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">依据</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">学校相关</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">规定</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">严肃处理。</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">如有问题，请与</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">相关单位</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">联系</span><span lang=\"null\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">。</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">命题、阅卷、电子化阅卷：82666833</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">监    考：82668373</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">试卷检查：82665877</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><br></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">附件</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">1</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">：西安交通大学本科课程考核管理实施细则</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">附件</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">2</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">：监考流程</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">附件</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">3</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">：</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">本科生期末试卷审核记录表</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">附件</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">4</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">：</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">试卷抽查情况记录单</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><br></p> \r\n     <p style=\"line-height: 1.5; text-indent: 32pt;\"><br></p> \r\n     <p style=\"line-height: 1.5; text-indent: 24pt; margin-right: 32pt; text-align: right;\"><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">教务处</span></p> \r\n     <p style=\"line-height: 1.5; text-indent: 24pt; text-align: right;\"><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">202</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">6</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">年</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">12</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">月</span><span lang=\"en-US\" style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">9</span><span style=\"font-family: 仿宋; min-height: 16pt; font-size: 16pt;\">日</span></p> \r\n    </article> \r\n   </section> \r\n  </div>",
+   "bodyLen": 1289,
+   "excerpt": "各学院（部、中心）： 根据学校教学工作安排，本学期课堂教学活动已陆续进入尾声，即将进入期末考试阶段。为贯彻落实立德树人根本任务，严肃考试纪律，提升命题质量与阅卷规范化水平，维护学生基本权益，确保考试公平公正，现就加强期末考试命题、监考、阅卷及试卷检查的有关事项通知如下： 1.严格落实命题要求。各单位应依据课程教学大纲组织命题，明确命题基本准则，确保试题覆盖课程教学大纲要求的主要知识点，难度和区分度设置适宜，并规定试题类型与比例，制定清晰、可操作的评分细则和标准答案。采用电子化阅卷系统的课程，需严格按照电子化阅卷要求完成命题及答题卡制作。 2.加强监考培训。各单位应严格执行监考培训要求，考前对全体监考教师（含主、副监考）开展集中培训，确保所有监考人员熟悉考场规则、突发事件处置及违纪作弊认定处理流程，严格遵守考场纪律。监考期间，监考人员必须准时到岗，不得擅离职守或从事与监考无关的活动。 3.加强阅卷培训。各单位应严格落实阅卷培训要求，组织全体阅卷人员学习并熟悉阅卷规范和评分标准后，方可启动阅卷工作。",
+   "paragraphs": [
+    "各学院（部、中心）：",
+    "根据学校教学工作安排，本学期课堂教学活动已陆续进入尾声，即将进入期末考试阶段。为贯彻落实立德树人根本任务，严肃考试纪律，提升命题质量与阅卷规范化水平，维护学生基本权益，确保考试公平公正，现就加强期末考试命题、监考、阅卷及试卷检查的有关事项通知如下：",
+    "1.严格落实命题要求。各单位应依据课程教学大纲组织命题，明确命题基本准则，确保试题覆盖课程教学大纲要求的主要知识点，难度和区分度设置适宜，并规定试题类型与比例，制定清晰、可操作的评分细则和标准答案。采用电子化阅卷系统的课程，需严格按照电子化阅卷要求完成命题及答题卡制作。",
+    "2.加强监考培训。各单位应严格执行监考培训要求，考前对全体监考教师（含主、副监考）开展集中培训，确保所有监考人员熟悉考场规则、突发事件处置及违纪作弊认定处理流程，严格遵守考场纪律。监考期间，监考人员必须准时到岗，不得擅离职守或从事与监考无关的活动。",
+    "3.加强阅卷培训。各单位应严格落实阅卷培训要求，组织全体阅卷人员学习并熟悉阅卷规范和评分标准后，方可启动阅卷工作。同时，需明确阅卷、核分、复核的责任分工，强调阅卷工作的严肃性与重要性，以保障阅卷的规范性和准确性，维护考试的公平公正。同一课程评分标准应由课程组统一研究制定；大面积基础课应采用流水阅卷方式，各课程负责人应对课程考核、阅卷、成绩评定和录入工作全程负责。学校鼓励多教学班课程及大面积基础课使用电子阅卷平台开展阅卷工作，课程负责人可提前与教务处电子化阅卷工作人员联系。（电子阅卷需在讯飞智慧教学平台存档中心上传所有考试材料，包括考场记录表、学生成绩单、成绩综合分析、平时成绩、实验成绩等过程考核成绩、空白试题、标准答案及评分标准。）",
+    "4.加强试卷分析。每门课程考试结束后，任课教师应对所带教学班的考试情况进行全面深入分析，内容包括学生知识点掌握情况、试题难度、区分度及成绩分布情况等，形成试卷分析报告，随试卷一并归档，并作为后续教学改进与优化的依据。",
+    "5.做好试卷检查。各单位应建立常态化试卷检查工作机制，本学期期末考试阅卷工作结束后，学院需通过课程组自查、内部交叉互查、学院层面抽查的方式，对所有期末试卷进行全面检查，并做好每门课程试卷的检查记录。对于检查中发现的问题，应建立台账、明确整改责任人和完成时限，学院须跟踪整改落实情况，形成闭环。课程试卷检查清单、试卷检查记录单及整改记录至少保存6年。",
+    "请各单位务必高度重视，加强《西安交通大学本科课程考核管理实施细则》（附件1）相关要求的学习和落实，切实做好监考人员的考前培训及阅卷人员的阅卷培训工作。考试周期间，学校将实施常态化巡考工作，并适时开展期末试卷的抽查工作。一旦发现违反考试纪律或阅卷过程中出现严重问题，将依据学校相关规定严肃处理。",
+    "如有问题，请与相关单位联系。",
+    "命题、阅卷、电子化阅卷：82666833",
+    "监 考：82668373",
+    "试卷检查：82665877",
+    "附件1：西安交通大学本科课程考核管理实施细则",
+    "附件2：监考流程",
+    "附件3：本科生期末试卷审核记录表",
+    "附件4：试卷抽查情况记录单",
+    "教务处",
+    "2026年12月9日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632359",
+     "text": "附件1 西安交通大学本科课程考核管理实施细则.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632361",
+     "text": "附件2 监考流程（2026年1月）(1).pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632360",
+     "text": "附件3 本科生期末试卷审核记录表.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632362",
+     "text": "附件4 试卷抽查情况记录单（2025）.docx",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632359",
+     "text": "附件1 西安交通大学本科课程考核管理实施细则.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632361",
+     "text": "附件2 监考流程（2026年1月）(1).pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632360",
+     "text": "附件3 本科生期末试卷审核记录表.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632362",
+     "text": "附件4 试卷抽查情况记录单（2025）.docx",
+     "kind": "file"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-09T11:34:56.763590+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+   "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+   "site": "中国电工技术学会",
+   "date": "2026-12-09",
+   "source": "ces",
+   "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:34:56.762937+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+   "title": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",
+   "site": "教务处",
+   "date": "2026-12-09",
+   "source": "jwc",
+   "fetchedAt": "2026-12-09T11:34:56.761737+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "6ac26435bd533c47e7b44ae4afba012f2ddbb66ed8f30c40071df6abd60d0889",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n为深入贯彻《国务院办公厅关于进一步支持大学生创新创业的指导意见》（国办发〔2021〕35号）精神，持续深化我校创新创业教育改革，完善创新创业育人体系，学校决定启动2027年西安交通大学创新创业教育实践基地建设及大学生竞赛组织工作。2027年创新创业教育实践基地实行重新申报、择优立项，2026年已立项基地须按本通知要求一并申报。现将有关事项通知如下：\n一、创新创业教育实践基地建设工作\n1.建设目标\n面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。\n2.建设任务\n（1）中国国际大学生创新大赛\n基地建设单位应积极整合校内外资源，发掘和培育优质创新创业项目，推动成果转化与落地，为中国国际大学生创新大赛（2027）等高水平创新创业赛事输送优质项目。基地组织报名数量等任务目标以学校2027年国创大赛通知为准（参考2026年指标要求）。\n（2）大学生竞赛榜单赛事\n基地建设单位应具备组织多项中国高等教育学会竞赛榜单赛事的能力，按照学校统一部署，统筹推进相关竞赛工作，竞赛组织与获奖目标须在申报材料（附件5、附件6）中量化明确，确保2027年度竞赛取得优异成绩。\n（3）大学生创新训练计划（国创年会）\n基地建设单位应围绕“四新”建设等重点方向，联合行业龙头企业、代表性企业和专精特新企业，共同开展各级大学生创新训练计划项目，产出一批高水平论文、专利等成果，并遴选优秀作品参加第二十届全国大学生创新创业年会。\n（4）创新创业教育教材、专著、课程\n基地建设单位应组织教师建设一批创新创业课程，编写反映创新创业教育改革成果的高质量教材、专著和教学案例集。\n二、大学生竞赛组织工作\n大学生竞赛对促进学科专业建设、优化人才培养体系及推动教师职业发展具有重要作用。未申报创新创业教育实践基地建设的单位，以及申报基地建设但未获立项的单位，可参照《实践教学中心归口管理赛事目录》（附件1），申报竞赛专项组织工作。\n1.工作要求\n（1）明确竞赛目标，落实项目责任制，强化竞赛成果的量化管理，以竞赛为抓手深化教育教学改革，全面提升人才培养质量。\n（2）遵循“统筹规划、参赛审批、两级管理（学校统一管理、学院组织实施）”原则，由赛事组织单位统一部署竞赛工作，明确竞赛负责人，由其全面负责赛事组织，包括赛事预算编制、通知发布、国省校三级赛事参赛组织及过程管理、数据统计与宣传报道等。\n（3）加强参赛安全管理，确保师生外出参赛安全。外出前须制定安全预案，排查安全隐患，原则上应为参赛师生购买人身意外伤害保险。参赛师生人身意外伤害保险费用可在竞赛经费中列支。\n（4）完善竞赛管理机制，鼓励赛事组织单位制定相应管理办法、制度，将教师在竞赛中的指导贡献纳入绩效考核与职称评审体系，并在评奖评优中对获奖学生予以相应激励。\n（5）立项后确需调整竞赛组织清单（新增、取消或变更赛事）的，须提前向实践教学中心备案；未组织参赛且未备案的，在中期检查与总结验收时扣减相应经费，并影响下一年度申报。跨年度举办、结果公布较晚的赛事，其目标完成情况顺延至结果公布后认定。\n三、申报及评审\n1、材料报送\n（1）申报基地建设的单位须根据《西安交通大学创新创业教育实践基地经费管理说明》（附件2）、《西安交通大学创新创业教育实践基地建设指标》（附件3），提交《西安交通大学创新创业教育实践基地项目申报书》（附件4）、《西安交通大学大学生竞赛组织方案与经费预算表》（附件5，每项竞赛填写一份）及《西安交通大学大学生竞赛信息汇总表》（附件6）。\n（2）申报竞赛专项组织的单位提交《西安交通大学大学生竞赛组织方案与经费预算表》（附件5）及《西安交通大学大学生竞赛信息汇总表》（附件6）。\n请各申报单位于2026年12月16日（星期三）12:00前将电子版材料发送至hanxue2024@xjtu.edu.cn。邮件主题及附件文件命名格式为“单位名称＋2027年基地建设（或竞赛专项）申报材料”，逾期不再受理。\n2、学校评审\n（1）基地项目评审\n学校将组织专家进行综合评议，结合申报单位各项任务的建设预期成效，特别是中国国际大学生创新大赛（2027）重点种子项目的数量与质量，以及承担榜单赛事的组织任务量、申报单位2026年基地建设目标完成情况等因素，确定基地建设名单及经费支持额度。\n（2）竞赛组织方案评审\n学校将根据申报单位提交的竞赛组织方案，综合考虑竞赛影响力、专业特色和历史获奖情况等因素，确定资助项目及额度。\n四、立项\n经学校批准立项的基地建设单位及获支持的竞赛组织单位，须根据评审意见和最终批复经费额度，对相关材料进行修改完善，并于立项批复后7个工作日内将最终版电子材料发送至hanxue2024@xjtu.edu.cn，同时将纸质版材料（一式两份，经所在单位签字盖章）报送至实践教学中心。\n（1）基地立项材料包括：《西安交通大学创新创业教育实践基地项目申报书》《西安交通大学大学生竞赛组织方案与经费预算表》《西安交通大学大学生竞赛信息汇总表》。\n（2）竞赛立项材料包括：《西安交通大学大学生竞赛组织方案与经费预算表》《西安交通大学大学生竞赛信息汇总表》。\n联系人及联系方式：\n联系人：韩雪、张泽\n电话：82663872、82668901\n附件1：实践教学中心归口管理赛事目录\n附件2：西安交通大学创新创业教育实践基地经费管理说明\n附件3：西安交通大学创新创业教育实践基地建设指标\n附件4：西安交通大学创新创业教育实践基地项目申报书\n附件5：西安交通大学大学生竞赛组织方案与经费预算表\n附件6：西安交通大学大学生竞赛信息汇总表\n实践教学中心\n2026年12月7日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p class=\"vsbcontent_start\">各学院（部、中心）及有关单位：</p> \r\n   <p>为深入贯彻《国务院办公厅关于进一步支持大学生创新创业的指导意见》（国办发〔2021〕35号）精神，持续深化我校创新创业教育改革，完善创新创业育人体系，学校决定启动2027年西安交通大学创新创业教育实践基地建设及大学生竞赛组织工作。2027年创新创业教育实践基地实行重新申报、择优立项，2026年已立项基地须按本通知要求一并申报。现将有关事项通知如下：</p> \r\n   <p>一、创新创业教育实践基地建设工作</p> \r\n   <p>1.建设目标</p> \r\n   <p>面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。</p> \r\n   <p>2.建设任务</p> \r\n   <p>（1）中国国际大学生创新大赛</p> \r\n   <p>基地建设单位应积极整合校内外资源，发掘和培育优质创新创业项目，推动成果转化与落地，为中国国际大学生创新大赛（2027）等高水平创新创业赛事输送优质项目。基地组织报名数量等任务目标以学校2027年国创大赛通知为准（参考2026年指标要求）。</p> \r\n   <p>（2）大学生竞赛榜单赛事</p> \r\n   <p>基地建设单位应具备组织多项中国高等教育学会竞赛榜单赛事的能力，按照学校统一部署，统筹推进相关竞赛工作，竞赛组织与获奖目标须在申报材料（附件5、附件6）中量化明确，确保2027年度竞赛取得优异成绩。</p> \r\n   <p>（3）大学生创新训练计划（国创年会）</p> \r\n   <p>基地建设单位应围绕“四新”建设等重点方向，联合行业龙头企业、代表性企业和专精特新企业，共同开展各级大学生创新训练计划项目，产出一批高水平论文、专利等成果，并遴选优秀作品参加第二十届全国大学生创新创业年会。</p> \r\n   <p>（4）创新创业教育教材、专著、课程</p> \r\n   <p>基地建设单位应组织教师建设一批创新创业课程，编写反映创新创业教育改革成果的高质量教材、专著和教学案例集。</p> \r\n   <p>二、大学生竞赛组织工作</p> \r\n   <p>大学生竞赛对促进学科专业建设、优化人才培养体系及推动教师职业发展具有重要作用。未申报创新创业教育实践基地建设的单位，以及申报基地建设但未获立项的单位，可参照《实践教学中心归口管理赛事目录》（附件1），申报竞赛专项组织工作。</p> \r\n   <p>1.工作要求</p> \r\n   <p>（1）明确竞赛目标，落实项目责任制，强化竞赛成果的量化管理，以竞赛为抓手深化教育教学改革，全面提升人才培养质量。</p> \r\n   <p>（2）遵循“统筹规划、参赛审批、两级管理（学校统一管理、学院组织实施）”原则，由赛事组织单位统一部署竞赛工作，明确竞赛负责人，由其全面负责赛事组织，包括赛事预算编制、通知发布、国省校三级赛事参赛组织及过程管理、数据统计与宣传报道等。</p> \r\n   <p>（3）加强参赛安全管理，确保师生外出参赛安全。外出前须制定安全预案，排查安全隐患，原则上应为参赛师生购买人身意外伤害保险。参赛师生人身意外伤害保险费用可在竞赛经费中列支。</p> \r\n   <p>（4）完善竞赛管理机制，鼓励赛事组织单位制定相应管理办法、制度，将教师在竞赛中的指导贡献纳入绩效考核与职称评审体系，并在评奖评优中对获奖学生予以相应激励。</p> \r\n   <p>（5）立项后确需调整竞赛组织清单（新增、取消或变更赛事）的，须提前向实践教学中心备案；未组织参赛且未备案的，在中期检查与总结验收时扣减相应经费，并影响下一年度申报。跨年度举办、结果公布较晚的赛事，其目标完成情况顺延至结果公布后认定。</p> \r\n   <p>三、申报及评审</p> \r\n   <p>1、材料报送</p> \r\n   <p>（1）申报基地建设的单位须根据《西安交通大学创新创业教育实践基地经费管理说明》（附件2）、《西安交通大学创新创业教育实践基地建设指标》（附件3），提交《西安交通大学创新创业教育实践基地项目申报书》（附件4）、《西安交通大学大学生竞赛组织方案与经费预算表》（附件5，每项竞赛填写一份）及《西安交通大学大学生竞赛信息汇总表》（附件6）。</p> \r\n   <p>（2）申报竞赛专项组织的单位提交《西安交通大学大学生竞赛组织方案与经费预算表》（附件5）及《西安交通大学大学生竞赛信息汇总表》（附件6）。</p> \r\n   <p>请各申报单位于2026年12月16日（星期三）12:00前将电子版材料发送至hanxue2024@xjtu.edu.cn。邮件主题及附件文件命名格式为“单位名称＋2027年基地建设（或竞赛专项）申报材料”，逾期不再受理。</p> \r\n   <p>2、学校评审</p> \r\n   <p>（1）基地项目评审</p> \r\n   <p>学校将组织专家进行综合评议，结合申报单位各项任务的建设预期成效，特别是中国国际大学生创新大赛（2027）重点种子项目的数量与质量，以及承担榜单赛事的组织任务量、申报单位2026年基地建设目标完成情况等因素，确定基地建设名单及经费支持额度。</p> \r\n   <p>（2）竞赛组织方案评审</p> \r\n   <p>学校将根据申报单位提交的竞赛组织方案，综合考虑竞赛影响力、专业特色和历史获奖情况等因素，确定资助项目及额度。</p> \r\n   <p>四、立项</p> \r\n   <p>经学校批准立项的基地建设单位及获支持的竞赛组织单位，须根据评审意见和最终批复经费额度，对相关材料进行修改完善，并于立项批复后7个工作日内将最终版电子材料发送至hanxue2024@xjtu.edu.cn，同时将纸质版材料（一式两份，经所在单位签字盖章）报送至实践教学中心。</p> \r\n   <p>（1）基地立项材料包括：《西安交通大学创新创业教育实践基地项目申报书》《西安交通大学大学生竞赛组织方案与经费预算表》《西安交通大学大学生竞赛信息汇总表》。</p> \r\n   <p>（2）竞赛立项材料包括：《西安交通大学大学生竞赛组织方案与经费预算表》《西安交通大学大学生竞赛信息汇总表》。</p> \r\n   <p>联系人及联系方式：</p> \r\n   <p>联系人：韩雪、张泽</p> \r\n   <p>电话：82663872、82668901</p> \r\n   <p><br></p> \r\n   <p>附件1：实践教学中心归口管理赛事目录</p> \r\n   <p>附件2：西安交通大学创新创业教育实践基地经费管理说明</p> \r\n   <p>附件3：西安交通大学创新创业教育实践基地建设指标</p> \r\n   <p>附件4：西安交通大学创新创业教育实践基地项目申报书</p> \r\n   <p>附件5：西安交通大学大学生竞赛组织方案与经费预算表</p> \r\n   <p>附件6：西安交通大学大学生竞赛信息汇总表</p> \r\n   <p style=\"text-align: right;\"></p> \r\n   <p style=\"text-align: right;\">实践教学中心</p> \r\n   <p class=\"vsbcontent_end\">2026年12月7日</p> \r\n  </div>",
+   "bodyLen": 2404,
+   "excerpt": "各学院（部、中心）及有关单位： 为深入贯彻《国务院办公厅关于进一步支持大学生创新创业的指导意见》（国办发〔2021〕35号）精神，持续深化我校创新创业教育改革，完善创新创业育人体系，学校决定启动2027年西安交通大学创新创业教育实践基地建设及大学生竞赛组织工作。2027年创新创业教育实践基地实行重新申报、择优立项，2026年已立项基地须按本通知要求一并申报。现将有关事项通知如下： 一、创新创业教育实践基地建设工作 1.建设目标 面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。 2.建设任务 （1）中国国际大学生创新大赛 基地建设单位应积极整合校内外资源，发掘和培育优质创新创业项目，推动成果转化与落地，为中国国际大学生创新大赛（2027）等高水平创新创业赛事输送优质项目。基地组织报名数量等任务目标以学校2027年国创大赛通知为准（参考2026年指标要求）。",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "为深入贯彻《国务院办公厅关于进一步支持大学生创新创业的指导意见》（国办发〔2021〕35号）精神，持续深化我校创新创业教育改革，完善创新创业育人体系，学校决定启动2027年西安交通大学创新创业教育实践基地建设及大学生竞赛组织工作。2027年创新创业教育实践基地实行重新申报、择优立项，2026年已立项基地须按本通知要求一并申报。现将有关事项通知如下：",
+    "一、创新创业教育实践基地建设工作",
+    "1.建设目标",
+    "面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。",
+    "2.建设任务",
+    "（1）中国国际大学生创新大赛",
+    "基地建设单位应积极整合校内外资源，发掘和培育优质创新创业项目，推动成果转化与落地，为中国国际大学生创新大赛（2027）等高水平创新创业赛事输送优质项目。基地组织报名数量等任务目标以学校2027年国创大赛通知为准（参考2026年指标要求）。",
+    "（2）大学生竞赛榜单赛事",
+    "基地建设单位应具备组织多项中国高等教育学会竞赛榜单赛事的能力，按照学校统一部署，统筹推进相关竞赛工作，竞赛组织与获奖目标须在申报材料（附件5、附件6）中量化明确，确保2027年度竞赛取得优异成绩。",
+    "（3）大学生创新训练计划（国创年会）",
+    "基地建设单位应围绕“四新”建设等重点方向，联合行业龙头企业、代表性企业和专精特新企业，共同开展各级大学生创新训练计划项目，产出一批高水平论文、专利等成果，并遴选优秀作品参加第二十届全国大学生创新创业年会。",
+    "（4）创新创业教育教材、专著、课程",
+    "基地建设单位应组织教师建设一批创新创业课程，编写反映创新创业教育改革成果的高质量教材、专著和教学案例集。",
+    "二、大学生竞赛组织工作",
+    "大学生竞赛对促进学科专业建设、优化人才培养体系及推动教师职业发展具有重要作用。未申报创新创业教育实践基地建设的单位，以及申报基地建设但未获立项的单位，可参照《实践教学中心归口管理赛事目录》（附件1），申报竞赛专项组织工作。",
+    "1.工作要求",
+    "（1）明确竞赛目标，落实项目责任制，强化竞赛成果的量化管理，以竞赛为抓手深化教育教学改革，全面提升人才培养质量。",
+    "（2）遵循“统筹规划、参赛审批、两级管理（学校统一管理、学院组织实施）”原则，由赛事组织单位统一部署竞赛工作，明确竞赛负责人，由其全面负责赛事组织，包括赛事预算编制、通知发布、国省校三级赛事参赛组织及过程管理、数据统计与宣传报道等。",
+    "（3）加强参赛安全管理，确保师生外出参赛安全。外出前须制定安全预案，排查安全隐患，原则上应为参赛师生购买人身意外伤害保险。参赛师生人身意外伤害保险费用可在竞赛经费中列支。",
+    "（4）完善竞赛管理机制，鼓励赛事组织单位制定相应管理办法、制度，将教师在竞赛中的指导贡献纳入绩效考核与职称评审体系，并在评奖评优中对获奖学生予以相应激励。",
+    "（5）立项后确需调整竞赛组织清单（新增、取消或变更赛事）的，须提前向实践教学中心备案；未组织参赛且未备案的，在中期检查与总结验收时扣减相应经费，并影响下一年度申报。跨年度举办、结果公布较晚的赛事，其目标完成情况顺延至结果公布后认定。",
+    "三、申报及评审",
+    "1、材料报送",
+    "（1）申报基地建设的单位须根据《西安交通大学创新创业教育实践基地经费管理说明》（附件2）、《西安交通大学创新创业教育实践基地建设指标》（附件3），提交《西安交通大学创新创业教育实践基地项目申报书》（附件4）、《西安交通大学大学生竞赛组织方案与经费预算表》（附件5，每项竞赛填写一份）及《西安交通大学大学生竞赛信息汇总表》（附件6）。",
+    "（2）申报竞赛专项组织的单位提交《西安交通大学大学生竞赛组织方案与经费预算表》（附件5）及《西安交通大学大学生竞赛信息汇总表》（附件6）。",
+    "请各申报单位于2026年12月16日（星期三）12:00前将电子版材料发送至hanxue2024@xjtu.edu.cn。邮件主题及附件文件命名格式为“单位名称＋2027年基地建设（或竞赛专项）申报材料”，逾期不再受理。",
+    "2、学校评审",
+    "（1）基地项目评审",
+    "学校将组织专家进行综合评议，结合申报单位各项任务的建设预期成效，特别是中国国际大学生创新大赛（2027）重点种子项目的数量与质量，以及承担榜单赛事的组织任务量、申报单位2026年基地建设目标完成情况等因素，确定基地建设名单及经费支持额度。",
+    "（2）竞赛组织方案评审",
+    "学校将根据申报单位提交的竞赛组织方案，综合考虑竞赛影响力、专业特色和历史获奖情况等因素，确定资助项目及额度。",
+    "四、立项",
+    "经学校批准立项的基地建设单位及获支持的竞赛组织单位，须根据评审意见和最终批复经费额度，对相关材料进行修改完善，并于立项批复后7个工作日内将最终版电子材料发送至hanxue2024@xjtu.edu.cn，同时将纸质版材料（一式两份，经所在单位签字盖章）报送至实践教学中心。",
+    "（1）基地立项材料包括：《西安交通大学创新创业教育实践基地项目申报书》《西安交通大学大学生竞赛组织方案与经费预算表》《西安交通大学大学生竞赛信息汇总表》。",
+    "（2）竞赛立项材料包括：《西安交通大学大学生竞赛组织方案与经费预算表》《西安交通大学大学生竞赛信息汇总表》。",
+    "联系人及联系方式：",
+    "联系人：韩雪、张泽",
+    "电话：82663872、82668901",
+    "附件1：实践教学中心归口管理赛事目录",
+    "附件2：西安交通大学创新创业教育实践基地经费管理说明",
+    "附件3：西安交通大学创新创业教育实践基地建设指标",
+    "附件4：西安交通大学创新创业教育实践基地项目申报书",
+    "附件5：西安交通大学大学生竞赛组织方案与经费预算表",
+    "附件6：西安交通大学大学生竞赛信息汇总表",
+    "实践教学中心",
+    "2026年12月7日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    },
+    {
+     "type": "paragraph",
+     "index": 35
+    },
+    {
+     "type": "paragraph",
+     "index": 36
+    },
+    {
+     "type": "paragraph",
+     "index": 37
+    },
+    {
+     "type": "paragraph",
+     "index": 38
+    },
+    {
+     "type": "paragraph",
+     "index": 39
+    },
+    {
+     "type": "paragraph",
+     "index": 40
+    },
+    {
+     "type": "paragraph",
+     "index": 41
+    },
+    {
+     "type": "paragraph",
+     "index": 42
+    },
+    {
+     "type": "paragraph",
+     "index": 43
+    },
+    {
+     "type": "paragraph",
+     "index": 44
+    },
+    {
+     "type": "paragraph",
+     "index": 45
+    },
+    {
+     "type": "paragraph",
+     "index": 46
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632200",
+     "text": "附件1：实践教学中心归口管理赛事目录.xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632201",
+     "text": "附件2：西安交通大学创新创业教育实践基地经费管理说明.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632202",
+     "text": "附件3：西安交通大学创新创业教育实践基地建设指标.xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632203",
+     "text": "附件4：西安交通大学创新创业教育实践基地项目申报书.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632204",
+     "text": "附件5：西安交通大学大学生竞赛组织方案与经费预算表.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632205",
+     "text": "附件6：西安交通大学大学生竞赛信息汇总表.xlsx",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632200",
+     "text": "附件1：实践教学中心归口管理赛事目录.xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632201",
+     "text": "附件2：西安交通大学创新创业教育实践基地经费管理说明.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632202",
+     "text": "附件3：西安交通大学创新创业教育实践基地建设指标.xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632203",
+     "text": "附件4：西安交通大学创新创业教育实践基地项目申报书.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632204",
+     "text": "附件5：西安交通大学大学生竞赛组织方案与经费预算表.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632205",
+     "text": "附件6：西安交通大学大学生竞赛信息汇总表.xlsx",
+     "kind": "file"
+    }
+   ],
+   "contact": "及联系方式",
+   "phone": "",
+   "email": "hanxue2024@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-09T11:34:56.761737+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4817",

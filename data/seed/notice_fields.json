@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1326,
+  "count": 1331,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -455,6 +455,397 @@
         "requiredMaterials": [],
         "timeline": [],
         "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
+      "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
+      "date": "2026-12-09",
+      "contentHash": "5ab0976137551bf0a70af9869ac8e16bf22d45cc94939df404e7aa08a8542cdd",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "5ab0976137551bf0a70af9869ac8e16bf22d45cc94939df404e7aa08a8542cdd",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-11",
+            "raw": "BY «IA: 12 月 11 日 〈 星期五 ) 14:30-16:30",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "194356a16924b58f09644a47ce07619889674cf02f6f2b62a38d97fead671f5b",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 78,
+              "end": 115
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12 月 11 日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
+      "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
+      "date": "2026-12-09",
+      "contentHash": "f70e73ddf6469e9f7b0c0f08e90faed361e7bcecc71efab051eae8505f67b1b4",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "f70e73ddf6469e9f7b0c0f08e90faed361e7bcecc71efab051eae8505f67b1b4",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-11",
+            "raw": "BY «IA: 12 月 11 日 〈 星期五 ) 14:30-16:30",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "9605513a9cb99e308fa77df489726526238c7c074798bd64c222df295c80ede0",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 78,
+              "end": 115
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12 月 11 日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "title": "关于加强2026-2027学年第一学期期末考试命题、监考、阅卷及试卷检查工作要求的通知",
+      "date": "2026-12-09",
+      "contentHash": "fd3375ffaeee28e62171d14f283ede1de5e3d8576e371bc3775db50eec90b75c",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "fd3375ffaeee28e62171d14f283ede1de5e3d8576e371bc3775db50eec90b75c",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [
+          {
+            "value": "（电子阅卷需在讯飞智慧教学平台存档中心上传所有考试材料，包括考场记录表、学生成绩单、成绩综合分析、平时成绩、实验成绩等过程考核成绩、空白试题、标准答案及评分标准。",
+            "raw": "（电子阅卷需在讯飞智慧教学平台存档中心上传所有考试材料，包括考场记录表、学生成绩单、成绩综合分析、平时成绩、实验成绩等过程考核成绩、空白试题、标准答案及评分标准。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+            "location": {
+              "type": "body",
+              "start": 635,
+              "end": 716
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2026-12-09",
+            "raw": "2026年12月9日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+            "location": {
+              "type": "body",
+              "start": 1279,
+              "end": 1289
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月9日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+      "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+      "date": "2026-12-09",
+      "contentHash": "",
+      "status": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "",
+        "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "title": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",
+      "date": "2026-12-09",
+      "contentHash": "590496c8b66f36a24692a938812220b3d77d68053c42741bc2f4eac552c5f49f",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "590496c8b66f36a24692a938812220b3d77d68053c42741bc2f4eac552c5f49f",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+        "competitionNames": [
+          {
+            "value": "2027年西安交通大学创新创业教育实践基地建设及大学生竞赛",
+            "raw": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 40
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [
+          {
+            "value": "第二十届",
+            "raw": "基地建设单位应围绕“四新”建设等重点方向，联合行业龙头企业、代表性企业和专精特新企业，共同开展各级大学生创新训练计划项目，产出一批高水平论文、专利等成果，并遴选优秀作品参加第二十届全国大学生创新创业年会。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+            "location": {
+              "type": "body",
+              "start": 600,
+              "end": 702
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [
+          {
+            "value": "面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。",
+            "raw": "面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+            "location": {
+              "type": "body",
+              "start": 216,
+              "end": 326
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [
+          {
+            "value": "经学校批准立项的基地建设单位及获支持的竞赛组织单位，须根据评审意见和最终批复经费额度，对相关材料进行修改完善，并于立项批复后7个工作日内将最终版电子材料发送至hanxue2024@xjtu.edu.cn，同时将纸质版材料（一式两份，经所在单位签字盖章）报送至实践教学中心。",
+            "raw": "经学校批准立项的基地建设单位及获支持的竞赛组织单位，须根据评审意见和最终批复经费额度，对相关材料进行修改完善，并于立项批复后7个工作日内将最终版电子材料发送至hanxue2024@xjtu.edu.cn，同时将纸质版材料（一式两份，经所在单位签字盖章）报送至实践教学中心。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+            "location": {
+              "type": "body",
+              "start": 1932,
+              "end": 2068
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2026-12-16",
+            "raw": "请各申报单位于2026年12月16日（星期三）12:00前将电子版材料发送至hanxue2024@xjtu.edu.cn。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+            "location": {
+              "type": "body",
+              "start": 1612,
+              "end": 1673
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "submission",
+            "time": "12:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月16日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-07",
+            "raw": "2026年12月7日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+            "location": {
+              "type": "body",
+              "start": 2394,
+              "end": 2404
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月7日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "韩雪",
+              "raw": "联系人：韩雪、张泽",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+              "location": {
+                "type": "body",
+                "start": 2212,
+                "end": 2221
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "张泽",
+              "raw": "联系人：韩雪、张泽",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+              "location": {
+                "type": "body",
+                "start": 2212,
+                "end": 2221
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": null,
+            "phones": [
+              {
+                "value": "82663872",
+                "raw": "电话：82663872、82668901",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+                "location": {
+                  "type": "body",
+                  "start": 2222,
+                  "end": 2242
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
         "groups": [],
         "model": {
           "status": "disabled",

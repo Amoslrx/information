@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1326,
+  "count": 1331,
   "with_deadline": 182,
   "items": [
     {
@@ -47494,6 +47494,46 @@
       "snippet": ""
     },
     {
+      "url": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
+      "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
+      "noticeDate": "2026-12-09",
+      "contentHash": "f70e73ddf6469e9f7b0c0f08e90faed361e7bcecc71efab051eae8505f67b1b4",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-11",
+          "raw": "BY «IA: 12 月 11 日 〈 星期五 ) 14:30-16:30",
+          "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "9605513a9cb99e308fa77df489726526238c7c074798bd64c222df295c80ede0",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 78,
+            "end": 115
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 11 日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 0,
+      "snippet": ""
+    },
+    {
       "url": "https://ee.xjtu.edu.cn/info/1383/13736.htm",
       "title": "",
       "noticeDate": "",
@@ -58561,6 +58601,46 @@
           "time": null,
           "timezone": "Asia/Shanghai",
           "dateRaw": "2026/12/02",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 0,
+      "snippet": ""
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
+      "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
+      "noticeDate": "2026-12-09",
+      "contentHash": "5ab0976137551bf0a70af9869ac8e16bf22d45cc94939df404e7aa08a8542cdd",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-11",
+          "raw": "BY «IA: 12 月 11 日 〈 星期五 ) 14:30-16:30",
+          "sourceUrl": "https://ee.xjtu.edu.cn/__local/C/0F/C9/C3B8796A65AB9098BE2B397D7CB_2BB02E58_29E8F.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "194356a16924b58f09644a47ce07619889674cf02f6f2b62a38d97fead671f5b",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 78,
+            "end": 115
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 11 日",
           "endDate": null,
           "superseded": false
         }
@@ -78347,6 +78427,62 @@
       ],
       "bodyLen": 1603,
       "snippet": "11月29日，西安交通大学首届AI赋能教学改革大赛暨冯博琴奖教金育才奖现场赛及颁奖仪式在兴庆校区外文楼“未来学堂”举行。校长张立群、国家级教学名师冯博琴出席颁奖仪式并为获奖教师颁发荣誉证书。现场赛分初赛、决赛两个阶段，决赛答辩及颁奖环节通过思源直播平台面向校内全程直播。活动由教务处处长王秋旺主持。 为深入贯彻落实国家教育数字化战略行动，积极响应学校“人工智能先导计划”部署，教务处创办首届AI赋能教学改革大赛暨冯博琴奖教金育才奖评选。大赛以立德树人为根本，聚焦未来教师与未来课堂，探索师生机三元协同的教学新形态，旨在发掘培育一批AI深度融入教学全流程的优秀课程，营造“人人学AI、处处用AI”的浓厚氛围，助力学校在AI+高等教育领域形成可复制、可推广的改革经验。 上午的初赛按学科分为理工组（2组）、文科组和医学组，现场抽签确定分组及答辩顺序，专家通过评分系统现场打分。经评审，各组前2名共8个项目晋级下午决赛。 决赛项目由大众评审和专家评审共同打分，全程直播。专家评审占总成绩90%，大众评审投票占10%。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+      "title": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",
+      "noticeDate": "2026-12-09",
+      "contentHash": "590496c8b66f36a24692a938812220b3d77d68053c42741bc2f4eac552c5f49f",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-16",
+          "raw": "请各申报单位于2026年12月16日（星期三）12:00前将电子版材料发送至hanxue2024@xjtu.edu.cn。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+          "location": {
+            "type": "body",
+            "start": 1612,
+            "end": 1673
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "submission",
+          "time": "12:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月16日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-07",
+          "raw": "2026年12月7日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
+          "location": {
+            "type": "body",
+            "start": 2394,
+            "end": 2404
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月7日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 2404,
+      "snippet": "各学院（部、中心）及有关单位： 为深入贯彻《国务院办公厅关于进一步支持大学生创新创业的指导意见》（国办发〔2021〕35号）精神，持续深化我校创新创业教育改革，完善创新创业育人体系，学校决定启动2027年西安交通大学创新创业教育实践基地建设及大学生竞赛组织工作。2027年创新创业教育实践基地实行重新申报、择优立项，2026年已立项基地须按本通知要求一并申报。现将有关事项通知如下： 一、创新创业教育实践基地建设工作 1.建设目标 面向全校各学院（部、中心），重点围绕中国国际大学生创新大赛、中国高等教育学会竞赛榜单赛事、大学生创新训练计划（含国创年会）、教育教学改革研究（教材、课程）等工作，整合校内外优质实践资源，建设校内创新创业人才培养示范基地。 2.建设任务 （1）中国国际大学生创新大赛 基地建设单位应积极整合校内外资源，发掘和培育优质创新创业项目，推动成果转化与落地，为中国国际大学生创新大赛（2027）等高水平创新创业赛事输送优质项目。基地组织报名数量等任务目标以学校2027年国创大赛通知为准（参考2026年指标要求）。"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1093/10042.htm",
@@ -117413,6 +117549,40 @@
       "snippet": "全校本科生： 为全面落实立德树人一号工程，坚持“以生为本 促进学生成人成才”质保理念，完善课堂教学质量评价体系，优化学生评教工作机制，探索AI赋能评价改革，充分发挥教学评价诊断、改进、提升作用，从本学期开始，本科课程学生评教依托智慧督导平台开展。 本学期评教在原有学校统一组织模式基础上，新增教师自主评教模式，由任课教师选择其中一种形式组织开展。本学期学生评教通道已开启，现将学生参评有关事项通知如下： 一、评教模式与参与方式 1.学校统一组织评教课程 学生通过网页版【教务系统（jwxt.xjtu.edu.cn）-网上评教】【思源学堂-智慧督导平台】或【移动交大APP-思源学堂-学生评教模块】进入评教。 评教开放周期一般为课程开课后一周至结课后一周，具体以平台页面、思源学堂2.0提示为准，操作指引详见附件。开放周期内学生可结合课堂实际情况修改评价，最终结果以截止时间前最后一次有效提交为准。 2.教师自主组织评教课程 由任课教师自主设计评价问卷，生成评教二维码或链接下发给学生。"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+      "title": "关于加强2026-2027学年第一学期期末考试命题、监考、阅卷及试卷检查工作要求的通知",
+      "noticeDate": "2026-12-09",
+      "contentHash": "fd3375ffaeee28e62171d14f283ede1de5e3d8576e371bc3775db50eec90b75c",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-09",
+          "raw": "2026年12月9日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
+          "location": {
+            "type": "body",
+            "start": 1279,
+            "end": 1289
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月9日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1289,
+      "snippet": "各学院（部、中心）： 根据学校教学工作安排，本学期课堂教学活动已陆续进入尾声，即将进入期末考试阶段。为贯彻落实立德树人根本任务，严肃考试纪律，提升命题质量与阅卷规范化水平，维护学生基本权益，确保考试公平公正，现就加强期末考试命题、监考、阅卷及试卷检查的有关事项通知如下： 1.严格落实命题要求。各单位应依据课程教学大纲组织命题，明确命题基本准则，确保试题覆盖课程教学大纲要求的主要知识点，难度和区分度设置适宜，并规定试题类型与比例，制定清晰、可操作的评分细则和标准答案。采用电子化阅卷系统的课程，需严格按照电子化阅卷要求完成命题及答题卡制作。 2.加强监考培训。各单位应严格执行监考培训要求，考前对全体监考教师（含主、副监考）开展集中培训，确保所有监考人员熟悉考场规则、突发事件处置及违纪作弊认定处理流程，严格遵守考场纪律。监考期间，监考人员必须准时到岗，不得擅离职守或从事与监考无关的活动。 3.加强阅卷培训。各单位应严格落实阅卷培训要求，组织全体阅卷人员学习并熟悉阅卷规范和评分标准后，方可启动阅卷工作。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1179/10504.htm",
       "title": "关于征集推荐2026年度“人工智能+”虚拟仿真实验教学项目的通知",
       "noticeDate": "2026-10-09",
@@ -147792,6 +147962,13 @@
     },
     {
       "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
+      "deadline": null,
+      "score": 0,
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "schemaVersion": 2
+    },
+    {
+      "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
       "deadline": null,
       "score": 0,
       "error": "ValueError:body_not_found: no configured article selector matched",

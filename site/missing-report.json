@@ -23,10 +23,10 @@
     "no_current_notice": 31,
     "identity_conflict": 0,
     "body_pending": 0,
-    "fetch_failed": 2,
+    "fetch_failed": 3,
     "body_empty": 0,
     "fields_pending": 0,
-    "resource_pending": 17,
+    "resource_pending": 16,
     "resource_failed": 0,
     "not_extracted": 7,
     "needs_review": 5,
@@ -39,32 +39,32 @@
     "identity_unknown": 23,
     "identity_conflict": 3,
     "body_pending": 0,
-    "fetch_failed": 2,
+    "fetch_failed": 3,
     "body_empty": 0,
     "fields_pending": 0,
-    "resource_pending": 17,
+    "resource_pending": 16,
     "resource_failed": 0,
     "not_extracted": 11,
     "needs_review": 13,
     "conflict": 1
   },
   "relatedCoverage": {
-    "total": 542,
+    "total": 543,
     "success": 523,
-    "failed": 14,
+    "failed": 15,
     "empty": 0,
     "pending": 5,
     "withFields": 523,
-    "successRate": 0.9649
+    "successRate": 0.9632
   },
   "currentCoverage": {
     "total": 106,
-    "success": 101,
-    "failed": 5,
+    "success": 100,
+    "failed": 6,
     "empty": 0,
     "pending": 0,
-    "withFields": 101,
-    "successRate": 0.9528
+    "withFields": 100,
+    "successRate": 0.9434
   },
   "competitions": [
     {
@@ -2718,7 +2718,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:53.678961+00:00",
+          "fetchedAt": "2026-12-09T11:34:59.997424+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13775,7 +13775,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:49.560647+00:00",
+          "fetchedAt": "2026-12-09T11:34:57.887979+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13789,7 +13789,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:51.139617+00:00",
+          "fetchedAt": "2026-12-09T11:34:58.193705+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13803,7 +13803,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:51.559094+00:00",
+          "fetchedAt": "2026-12-09T11:34:58.904649+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13817,7 +13817,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:51.777003+00:00",
+          "fetchedAt": "2026-12-09T11:34:59.050310+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -20464,7 +20464,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:03:00.732019+00:00",
+          "fetchedAt": "2026-12-09T11:35:04.694987+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -20850,7 +20850,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:53.334075+00:00",
+          "fetchedAt": "2026-12-09T11:34:59.060584+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -33619,7 +33619,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:53.688777+00:00",
+          "fetchedAt": "2026-12-09T11:35:00.248507+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -33633,7 +33633,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:55.955105+00:00",
+          "fetchedAt": "2026-12-09T11:35:01.242035+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -33955,7 +33955,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:55.970722+00:00",
+          "fetchedAt": "2026-12-09T11:35:01.386336+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -33969,7 +33969,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:57.188865+00:00",
+          "fetchedAt": "2026-12-09T11:35:02.270257+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34340,7 +34340,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:58.299021+00:00",
+          "fetchedAt": "2026-12-09T11:35:02.927909+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34962,7 +34962,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:58.945860+00:00",
+          "fetchedAt": "2026-12-09T11:35:03.332932+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -44978,22 +44978,36 @@
     },
     {
       "name": "高校电气电子工程创新大赛",
-      "primary": "resource_pending",
+      "primary": "fetch_failed",
       "reasons": [
-        "resource_pending"
+        "fetch_failed"
       ],
       "hasRelatedNotice": true,
       "hasCurrentNotice": true,
-      "noticeCount": 2,
+      "noticeCount": 3,
       "currentNoticeCount": 1,
       "noticeCounts": {
-        "fetch_failed": 1,
+        "fetch_failed": 2,
         "confirmed": 1
       },
       "currentNoticeCounts": {
-        "confirmed": 1
+        "fetch_failed": 1
       },
       "notices": [
+        {
+          "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+          "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+          "date": "2026-12-09",
+          "state": "fetch_failed",
+          "fetchStatus": "failed",
+          "error": "ValueError:body_not_found: no configured article selector matched",
+          "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
+          "hasFields": false,
+          "resourceHints": [],
+          "identityConflicts": [],
+          "editionId": "9a8bfa5ab7985abf",
+          "identityState": "confirmed"
+        },
         {
           "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
           "title": "关于举办第六届高校电气电子工程创新大赛的通知",
@@ -45001,7 +45015,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-08T11:02:49.266791+00:00",
+          "fetchedAt": "2026-12-09T11:34:57.872127+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -45215,9 +45229,26 @@
       ],
       "editions": [
         {
+          "id": "9a8bfa5ab7985abf",
+          "label": "2028 年 · 第7届",
+          "current": true,
+          "fieldStates": {
+            "deadline": "fetch_failed",
+            "audiences": "fetch_failed",
+            "registrationMethods": "fetch_failed",
+            "registrationLinks": "fetch_failed",
+            "requiredMaterials": "fetch_failed",
+            "contacts": "fetch_failed",
+            "groups": "fetch_failed"
+          },
+          "reasons": [
+            "fetch_failed"
+          ]
+        },
+        {
           "id": "ea7cd69f3e3c2a46",
           "label": "2026 年 · 第5届",
-          "current": true,
+          "current": false,
           "fieldStates": {
             "deadline": "confirmed",
             "audiences": "confirmed",
@@ -45254,11 +45285,11 @@
   "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 23,
+    "total": 22,
     "byStatus": {
-      "success": 6,
+      "success": 4,
       "empty": 1,
-      "failed": 16,
+      "failed": 17,
       "pending": 0
     }
   }
