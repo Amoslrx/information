@@ -180,16 +180,16 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2468,
+  "count": 2469,
   "matched_count": 543,
   "competition_related_count": 900,
   "by_site": {
+    "能动学院": 71,
     "教务处": 545,
     "中国电工技术学会": 4,
     "电气学院": 235,
     "RoboMaster官网": 30,
     "校团委": 1054,
-    "能动学院": 70,
     "实践教学中心": 403,
     "ROBOCON官网": 14,
     "研究生院": 76,
@@ -217,6 +217,18 @@
     "西交ACM校队（VJudge）": 1
   },
   "items": [
+    {
+      "title": "关于2026年秋季学期研究生海外访学奖助金评定工作安排的通知",
+      "date": "2026-12-10",
+      "url": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "site": "能动学院",
+      "source": "epe_notices",
+      "sourceLabel": "能动学院 · 通知公告",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
     {
       "date": "2026-12-09",
       "title": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",

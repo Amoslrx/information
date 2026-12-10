@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1331,
+  "count": 1332,
   "with_deadline": 182,
   "items": [
     {
@@ -65273,6 +65273,82 @@
       ],
       "bodyLen": 339,
       "snippet": "西安交通大学参与了中国特种设备检测研究院单位承担的国家重点研发计划课题“复杂条件典型燃烧设备能效评价NQI协同创新技术”（课题编号：2021YFF0600600），并于2026年4月17日完成了课题验收工作。按照《国家市场监督管理总局科技成果登记办法》相关要求，课题承担单位在课题验收后通过“国家市场监管总局科技管理信息系统”办理成果登记。现将拟登记的科技成果登记表进行公示（见附件），公示期为2026年12月2日至2026年12月8日（5个工作日），公示期内如有异议，请通过书面形式反馈至学院。 联系人：吕楠 联系方式：029-82667871/88967871 附件：“复杂条件典型燃烧设备能效评价NQI协同创新技术”科技成果登记表 能源与动力工程学院 2026年12月2日"
+    },
+    {
+      "url": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "title": "关于2026年秋季学期研究生海外访学奖助金评定工作安排的通知",
+      "noticeDate": "2026-12-10",
+      "contentHash": "e6a61803e290ac635a4d7f73b1d7b0eadb80732b3a61a087389d0ee5048c03cb",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-11-30",
+          "raw": "除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+          "location": {
+            "type": "body",
+            "start": 89,
+            "end": 208
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年11月30日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-17",
+          "raw": "提交材料的截止时间为2026年12月17日",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+          "location": {
+            "type": "body",
+            "start": 695,
+            "end": 716
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月17日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-10",
+          "raw": "2026年12月10日",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+          "location": {
+            "type": "body",
+            "start": 1185,
+            "end": 1196
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月10日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1196,
+      "snippet": "各位同学： 按照《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现将2026年秋季学期研究生海外访学奖助金评定工作安排如下： 一、 申请 除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。 研究生本人提出申请，填写《研究生海外访学奖助金申请表》(附件1)。请联系海外合作导师填写《研究生海外合作导师评价表》(附件2)后将电子版发给校内指导教师。其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填。【按照学业奖评定标准核算后的分数填写在申请表的右上角】 校内指导教师填写申请表中的指导教师鉴定评语，其中海外合作导师意见按照《研究生海外合作导师评价表》内容填写。 二、 评定 学院研究生奖助金评审委员会集中评定奖助金等级。"
     },
     {
       "url": "https://epe.xjtu.edu.cn/info/1518/2933.htm",

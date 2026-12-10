@@ -1,10 +1,10 @@
 // 由 scripts/build_site_data.py 自动生成, 请勿手工编辑
-// 生成时间: 2026-12-09 19:37
+// 生成时间: 2026-12-10 22:37
 window.SITE_DATA = {
- "generatedAt": "2026-12-09 19:37",
+ "generatedAt": "2026-12-10 22:37",
  "stats": {
   "competitions": 94,
-  "notices": 2468,
+  "notices": 2469,
   "noticesMatched": 543,
   "noticesCompetition": 900,
   "noticesCampus": 148,
@@ -12,9 +12,9 @@ window.SITE_DATA = {
   "competitionsOpen": 0,
   "competitionsSelecting": 0,
   "competitionsRecruiting": 0,
-  "today": "2026-12-09",
+  "today": "2026-12-10",
   "noticeFrom": "2003-12-19",
-  "noticeTo": "2026-12-09",
+  "noticeTo": "2026-12-10",
   "eeDist": {
    "5": 10,
    "4": 10,
@@ -30,19 +30,19 @@ window.SITE_DATA = {
    "C类": 8
   },
   "noticeCat": {
+   "其他": 895,
    "学科竞赛": 820,
    "教学信息": 302,
    "社会实践": 211,
-   "其他": 894,
    "等级考试": 67,
    "思政学习": 109,
    "文体竞赛": 65
   },
   "noticeGroup": {
+   "其他": 895,
    "学科竞赛": 887,
    "教学信息": 302,
    "社会实践": 211,
-   "其他": 894,
    "思政学习": 109,
    "文体竞赛": 65
   },
@@ -50,12 +50,12 @@ window.SITE_DATA = {
   "xjtuKnown": 27,
   "crawledPages": 106,
   "bySite": {
+   "能动学院": 71,
    "教务处": 545,
    "中国电工技术学会": 4,
    "电气学院": 235,
    "RoboMaster官网": 30,
    "校团委": 1054,
-   "能动学院": 70,
    "实践教学中心": 403,
    "ROBOCON官网": 14,
    "研究生院": 76,
@@ -137,9 +137,9 @@ window.SITE_DATA = {
    "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 22,
+    "total": 19,
     "byStatus": {
-     "success": 4,
+     "success": 1,
      "empty": 1,
      "failed": 17,
      "pending": 0
@@ -7760,7 +7760,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:34:59.997424+00:00",
+        "fetchedAt": "2026-12-10T14:35:23.697087+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -13255,7 +13255,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:34:59.997424+00:00",
+      "fetchedAt": "2026-12-10T14:35:23.697087+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -63527,7 +63527,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:34:57.887979+00:00",
+        "fetchedAt": "2026-12-10T14:35:20.462705+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63541,7 +63541,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:34:58.193705+00:00",
+        "fetchedAt": "2026-12-10T14:35:22.050920+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63555,7 +63555,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:34:58.904649+00:00",
+        "fetchedAt": "2026-12-10T14:35:22.130189+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63569,7 +63569,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:34:59.050310+00:00",
+        "fetchedAt": "2026-12-10T14:35:22.241680+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -64998,7 +64998,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:34:57.887979+00:00",
+      "fetchedAt": "2026-12-10T14:35:20.462705+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65012,7 +65012,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:34:58.193705+00:00",
+      "fetchedAt": "2026-12-10T14:35:22.050920+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65026,7 +65026,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:34:58.904649+00:00",
+      "fetchedAt": "2026-12-10T14:35:22.130189+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65040,7 +65040,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:34:59.050310+00:00",
+      "fetchedAt": "2026-12-10T14:35:22.241680+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -92377,7 +92377,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:35:04.694987+00:00",
+        "fetchedAt": "2026-12-10T14:35:30.324447+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -93196,7 +93196,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:35:04.694987+00:00",
+      "fetchedAt": "2026-12-10T14:35:30.324447+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -97572,7 +97572,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:34:59.060584+00:00",
+        "fetchedAt": "2026-12-10T14:35:23.643181+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -98875,7 +98875,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:34:59.060584+00:00",
+      "fetchedAt": "2026-12-10T14:35:23.643181+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -167377,7 +167377,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:35:01.242035+00:00",
+        "fetchedAt": "2026-12-10T14:35:25.952060+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168542,7 +168542,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:35:02.927909+00:00",
+        "fetchedAt": "2026-12-10T14:35:28.318612+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168911,7 +168911,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:35:03.332932+00:00",
+        "fetchedAt": "2026-12-10T14:35:28.627559+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -175070,7 +175070,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:35:00.248507+00:00",
+        "fetchedAt": "2026-12-10T14:35:23.759497+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -181891,7 +181891,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:35:01.386336+00:00",
+        "fetchedAt": "2026-12-10T14:35:26.148077+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -184356,7 +184356,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:35:02.270257+00:00",
+        "fetchedAt": "2026-12-10T14:35:28.293069+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -186765,7 +186765,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:35:00.248507+00:00",
+      "fetchedAt": "2026-12-10T14:35:23.759497+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186779,7 +186779,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:35:01.242035+00:00",
+      "fetchedAt": "2026-12-10T14:35:25.952060+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187101,7 +187101,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:35:01.386336+00:00",
+      "fetchedAt": "2026-12-10T14:35:26.148077+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187115,7 +187115,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:35:02.270257+00:00",
+      "fetchedAt": "2026-12-10T14:35:28.293069+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187486,7 +187486,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:35:02.927909+00:00",
+      "fetchedAt": "2026-12-10T14:35:28.318612+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -188108,7 +188108,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:35:03.332932+00:00",
+      "fetchedAt": "2026-12-10T14:35:28.627559+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240073,7 +240073,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
+        "fetchedAt": "2026-12-10T14:35:20.457324+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240475,7 +240475,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-09T11:34:57.872127+00:00",
+        "fetchedAt": "2026-12-10T14:35:20.459384+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240521,7 +240521,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
+      "fetchedAt": "2026-12-10T14:35:20.457324+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240535,7 +240535,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-09T11:34:57.872127+00:00",
+      "fetchedAt": "2026-12-10T14:35:20.459384+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240767,7 +240767,7 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
+    "fetchedAt": "2026-12-10T14:35:20.457324+00:00",
     "association": {
      "year": 2028,
      "yearEnd": 2028,
@@ -240878,6 +240878,317 @@ window.SITE_DATA = {
   }
  ],
  "notices": [
+  {
+   "title": "关于2026年秋季学期研究生海外访学奖助金评定工作安排的通知",
+   "date": "2026-12-10",
+   "url": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "能动学院",
+   "sourceLabel": "能动学院 · 通知公告",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "其他",
+   "group": "其他",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-10T14:35:20.455617+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "attachment",
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632395",
+     "name": "附件1：研究生海外访学奖助金申请表.docx",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "requiredMaterials"
+     ],
+     "evidence": {
+      "value": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632395",
+      "raw": "附件1：研究生海外访学奖助金申请表.docx",
+      "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "location": {
+       "type": "link",
+       "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632395"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632396",
+     "name": "附件2：研究生海外合作导师评价表.doc",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632396",
+      "raw": "附件2：研究生海外合作导师评价表.doc",
+      "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "location": {
+       "type": "link",
+       "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632396"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "各位同学：\n按照《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现将2026年秋季学期研究生海外访学奖助金评定工作安排如下：\n一、 申请\n除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。\n研究生本人提出申请，填写《研究生海外访学奖助金申请表》(附件1)。请联系海外合作导师填写《研究生海外合作导师评价表》(附件2)后将电子版发给校内指导教师。其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填。【按照学业奖评定标准核算后的分数填写在申请表的右上角】\n校内指导教师填写申请表中的指导教师鉴定评语，其中海外合作导师意见按照《研究生海外合作导师评价表》内容填写。\n二、 评定\n学院研究生奖助金评审委员会集中评定奖助金等级。一等奖助金获得者占比不超过本学院可参与本次…",
+   "excerptEvidence": {
+    "value": "各位同学：\n按照《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现将2026年秋季学期研究生海外访学奖助金评定工作安排如下：\n一、 申请\n除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。\n研究生本人提出申请，填写《研究生海外访学奖助金申请表》(附件1)。请联系海外合作导师填写《研究生海外合作导师评价表》(附件2)后将电子版发给校内指导教师。其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填。【按照学业奖评定标准核算后的分数填写在申请表的右上角】\n校内指导教师填写申请表中的指导教师鉴定评语，其中海外合作导师意见按照《研究生海外合作导师评价表》内容填写。\n二、 评定\n学院研究生奖助金评审委员会集中评定奖助金等级。一等奖助金获得者占比不超过本学院可参与本次",
+    "raw": "各位同学：\n按照《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现将2026年秋季学期研究生海外访学奖助金评定工作安排如下：\n一、 申请\n除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。\n研究生本人提出申请，填写《研究生海外访学奖助金申请表》(附件1)。请联系海外合作导师填写《研究生海外合作导师评价表》(附件2)后将电子版发给校内指导教师。其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填。【按照学业奖评定标准核算后的分数填写在申请表的右上角】\n校内指导教师填写申请表中的指导教师鉴定评语，其中海外合作导师意见按照《研究生海外合作导师评价表》内容填写。\n二、 评定\n学院研究生奖助金评审委员会集中评定奖助金等级。一等奖助金获得者占比不超过本学院可参与本次",
+    "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632395",
+     "text": "附件1：研究生海外访学奖助金申请表.docx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632395",
+      "raw": "附件1：研究生海外访学奖助金申请表.docx",
+      "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "location": {
+       "type": "link",
+       "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632395"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632396",
+     "text": "附件2：研究生海外合作导师评价表.doc",
+     "kind": "file",
+     "evidence": {
+      "value": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632396",
+      "raw": "附件2：研究生海外合作导师评价表.doc",
+      "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "location": {
+       "type": "link",
+       "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632396"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "e6a61803e290ac635a4d7f73b1d7b0eadb80732b3a61a087389d0ee5048c03cb",
+    "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [
+     {
+      "value": "提交材料的截止时间为2026年12月17日",
+      "raw": "提交材料的截止时间为2026年12月17日",
+      "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "location": {
+       "type": "body",
+       "start": 695,
+       "end": 716
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "提交纸质材料的地点：北二楼1303办公室（只接收纸质材料）",
+      "raw": "提交纸质材料的地点：北二楼1303办公室（只接收纸质材料）",
+      "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "location": {
+       "type": "body",
+       "start": 717,
+       "end": 746
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "timeline": [
+     {
+      "value": "2026-11-30",
+      "raw": "除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。",
+      "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "location": {
+       "type": "body",
+       "start": 89,
+       "end": 208
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "before_publication"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年11月30日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-17",
+      "raw": "提交材料的截止时间为2026年12月17日",
+      "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "location": {
+       "type": "body",
+       "start": 695,
+       "end": 716
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "submission",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月17日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-10",
+      "raw": "2026年12月10日",
+      "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "location": {
+       "type": "body",
+       "start": 1185,
+       "end": 1196
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月10日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [
+     {
+      "name": {
+       "value": "杨莹",
+       "raw": "联系人：杨莹",
+       "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+       "location": {
+        "type": "body",
+        "start": 1140,
+        "end": 1146
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [],
+      "emails": [
+       {
+        "value": "yangying2022@xjtu.edu.cn",
+        "raw": "邮箱：yangying2022@xjtu.edu.cn",
+        "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+        "location": {
+         "type": "body",
+         "start": 1147,
+         "end": 1174
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "qq": [],
+      "trackId": null
+     }
+    ],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "5751e40921275e239f530bc3b2f1b9a4dd88f118f955269f5c91b6fbca6eab7e",
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632395",
+     "kind": "attachment",
+     "name": "附件1：研究生海外访学奖助金申请表.docx",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    },
+    {
+     "id": "5d0d94ea7fada339842b754b01465f60911b4ae13175bacfcbe61a5960bdffcc",
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632396",
+     "kind": "attachment",
+     "name": "附件2：研究生海外合作导师评价表.doc",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+   "repostSources": [
+    {
+     "url": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+     "date": "2026-12-10",
+     "sourceLabel": "能动学院 · 通知公告"
+    }
+   ],
+   "revisionLinks": []
+  },
   {
    "title": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",
    "date": "2026-12-09",
@@ -241482,7 +241793,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
+   "fetchedAt": "2026-12-10T14:35:20.457324+00:00",
    "association": {
     "year": 2028,
     "yearEnd": 2028,
@@ -249363,7 +249674,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:34:57.872127+00:00",
+   "fetchedAt": "2026-12-10T14:35:20.459384+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -275690,7 +276001,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:34:57.887979+00:00",
+   "fetchedAt": "2026-12-10T14:35:20.462705+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -277960,7 +278271,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:34:58.193705+00:00",
+   "fetchedAt": "2026-12-10T14:35:22.050920+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -280814,7 +281125,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:34:58.904649+00:00",
+   "fetchedAt": "2026-12-10T14:35:22.130189+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -296828,7 +297139,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-09T11:34:59.049182+00:00",
+   "fetchedAt": "2026-12-10T14:35:22.222058+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -301709,7 +302020,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:34:59.050310+00:00",
+   "fetchedAt": "2026-12-10T14:35:22.241680+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -457734,7 +458045,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:34:59.060584+00:00",
+   "fetchedAt": "2026-12-10T14:35:23.643181+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -551343,7 +551654,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-09T11:34:59.823570+00:00",
+   "fetchedAt": "2026-12-10T14:35:23.650363+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -580439,7 +580750,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:34:59.997424+00:00",
+   "fetchedAt": "2026-12-10T14:35:23.697087+00:00",
    "association": {
     "year": 2025,
     "yearEnd": 2025,
@@ -680278,7 +680589,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:35:00.248507+00:00",
+   "fetchedAt": "2026-12-10T14:35:23.759497+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -689298,7 +689609,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:35:01.242035+00:00",
+   "fetchedAt": "2026-12-10T14:35:25.952060+00:00",
    "association": {
     "year": 2021,
     "yearEnd": 2021,
@@ -715650,7 +715961,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:35:01.386336+00:00",
+   "fetchedAt": "2026-12-10T14:35:26.148077+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -720867,7 +721178,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:35:02.270257+00:00",
+   "fetchedAt": "2026-12-10T14:35:28.293069+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -723940,7 +724251,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:35:02.927909+00:00",
+   "fetchedAt": "2026-12-10T14:35:28.318612+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -738418,7 +738729,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:35:03.332932+00:00",
+   "fetchedAt": "2026-12-10T14:35:28.627559+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -822816,7 +823127,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "empty",
    "fetchError": "empty_content",
-   "fetchedAt": "2026-12-09T11:35:04.204968+00:00",
+   "fetchedAt": "2026-12-10T14:35:30.317638+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -823957,7 +824268,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-09T11:35:04.694987+00:00",
+   "fetchedAt": "2026-12-10T14:35:30.324447+00:00",
    "association": {
     "year": 2026,
     "yearEnd": 2026,
@@ -824029,7 +824340,7 @@ window.SITE_DATA = {
   "9": 222,
   "10": 226,
   "11": 217,
-  "12": 186
+  "12": 187
  },
  "cadenceCount": 51,
  "quickLinks": [

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 178,
+  "count": 180,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -64349,7 +64349,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-09T11:35:12.142385+00:00",
+      "fetchedAt": "2026-12-10T14:35:41.272249+00:00",
       "downloadStatus": "success",
       "status": "success",
       "error": "",
@@ -70185,7 +70185,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-09T11:35:21.065084+00:00",
+      "fetchedAt": "2026-12-10T14:35:46.978791+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -70205,7 +70205,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-09T11:35:23.351783+00:00",
+      "fetchedAt": "2026-12-10T14:35:48.075231+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -70225,7 +70225,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-09T11:35:24.480685+00:00",
+      "fetchedAt": "2026-12-10T14:35:49.506028+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -70245,7 +70245,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-09T11:35:25.771334+00:00",
+      "fetchedAt": "2026-12-10T14:35:50.880617+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -70265,7 +70265,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-09T11:35:27.230713+00:00",
+      "fetchedAt": "2026-12-10T14:35:52.020195+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -70285,7 +70285,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-09T11:35:28.382334+00:00",
+      "fetchedAt": "2026-12-10T14:35:53.450699+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -70326,6 +70326,46 @@
         "maxPages": 5
       },
       "fetchedAt": "2026-12-09T11:35:30.662406+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "5751e40921275e239f530bc3b2f1b9a4dd88f118f955269f5c91b6fbca6eab7e",
+      "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632395",
+      "noticeUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "kind": "attachment",
+      "name": "附件1：研究生海外访学奖助金申请表.docx",
+      "context": "",
+      "noticeBodyHash": "9e2acdbdcf11880110465510a532b45c1155902496c812612178dbf80855cc46",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-10T14:35:38.438498+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "5d0d94ea7fada339842b754b01465f60911b4ae13175bacfcbe61a5960bdffcc",
+      "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632396",
+      "noticeUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "kind": "attachment",
+      "name": "附件2：研究生海外合作导师评价表.doc",
+      "context": "",
+      "noticeBodyHash": "9e2acdbdcf11880110465510a532b45c1155902496c812612178dbf80855cc46",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-10T14:35:39.849177+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",

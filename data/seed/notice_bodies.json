@@ -9,28 +9,13 @@
   "retries": 1,
   "targets": [
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1092/10701.htm",
-    "title": "关于组织开展2027年西安交通大学创新创业教育实践基地建设及大学生竞赛工作的通知",
+    "url": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+    "title": "关于2026年秋季学期研究生海外访学奖助金评定工作安排的通知",
     "priority": null
    },
    {
     "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
     "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
-    "priority": null
-   },
-   {
-    "url": "https://jwc.xjtu.edu.cn/info/1178/10703.htm",
-    "title": "关于加强2026-2027学年第一学期期末考试命题、监考、阅卷及试卷检查工作要求的通知",
-    "priority": null
-   },
-   {
-    "url": "https://ee.xjtu.edu.cn/info/1382/16050.htm",
-    "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
-    "priority": null
-   },
-   {
-    "url": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
-    "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
     "priority": null
    },
    {
@@ -120,19 +105,19 @@
    }
   ],
   "byStatus": {
-   "success": 4,
+   "success": 1,
    "empty": 1,
    "failed": 17,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1313,
+  "success": 1314,
   "empty": 1,
   "failed": 17
  },
- "count": 1331,
- "withBody": 1313,
+ "count": 1332,
+ "withBody": 1314,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -140,7 +125,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-09T11:35:04.694987+00:00",
+   "fetchedAt": "2026-12-10T14:35:30.324447+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -161,11 +146,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:22.540948+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -190,9 +170,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:35:04.694987+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:30.324447+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -200,7 +185,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-09T11:35:04.204968+00:00",
+   "fetchedAt": "2026-12-10T14:35:30.317638+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -221,11 +206,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-04T01:12:21.086988+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -250,9 +230,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-09T11:35:04.204968+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-10T14:35:30.317638+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -260,7 +245,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-09T11:35:03.332932+00:00",
+   "fetchedAt": "2026-12-10T14:35:28.627559+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -281,11 +266,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:20.315266+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -310,9 +290,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:35:03.332932+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:28.627559+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -320,7 +305,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-09T11:35:02.927909+00:00",
+   "fetchedAt": "2026-12-10T14:35:28.318612+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -341,11 +326,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:20.293318+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -370,9 +350,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:35:02.927909+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:28.318612+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -380,7 +365,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-09T11:35:02.270257+00:00",
+   "fetchedAt": "2026-12-10T14:35:28.293069+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -401,11 +386,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:19.196244+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -430,9 +410,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:35:02.270257+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:28.293069+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -440,7 +425,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-09T11:35:01.386336+00:00",
+   "fetchedAt": "2026-12-10T14:35:26.148077+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -461,11 +446,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:18.392045+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -490,9 +470,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:35:01.386336+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:26.148077+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -500,7 +485,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-09T11:35:01.242035+00:00",
+   "fetchedAt": "2026-12-10T14:35:25.952060+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -521,11 +506,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:18.363380+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -550,9 +530,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:35:01.242035+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:25.952060+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -560,7 +545,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-09T11:35:00.248507+00:00",
+   "fetchedAt": "2026-12-10T14:35:23.759497+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -581,11 +566,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:17.006686+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -610,9 +590,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:35:00.248507+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:23.759497+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -620,7 +605,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-09T11:34:59.997424+00:00",
+   "fetchedAt": "2026-12-10T14:35:23.697087+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -641,11 +626,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:16.829953+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -670,9 +650,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:34:59.997424+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:23.697087+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -680,7 +665,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-09T11:34:59.823570+00:00",
+   "fetchedAt": "2026-12-10T14:35:23.650363+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -701,11 +686,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-04T01:12:16.829460+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -730,9 +710,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-09T11:34:59.823570+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-10T14:35:23.650363+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -740,7 +725,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-09T11:34:59.060584+00:00",
+   "fetchedAt": "2026-12-10T14:35:23.643181+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -761,11 +746,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:15.900130+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -790,9 +770,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:34:59.060584+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:23.643181+00:00"
     }
    ],
-   "totalAttempts": 35
+   "totalAttempts": 36
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -800,7 +785,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-09T11:34:59.050310+00:00",
+   "fetchedAt": "2026-12-10T14:35:22.241680+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -821,11 +806,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:15.428376+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -850,9 +830,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:34:59.050310+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:22.241680+00:00"
     }
    ],
-   "totalAttempts": 35
+   "totalAttempts": 36
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -860,7 +845,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-09T11:34:59.049182+00:00",
+   "fetchedAt": "2026-12-10T14:35:22.222058+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -881,11 +866,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-04T01:12:15.422072+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -910,9 +890,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-09T11:34:59.049182+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-10T14:35:22.222058+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -920,7 +905,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-09T11:34:58.904649+00:00",
+   "fetchedAt": "2026-12-10T14:35:22.130189+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -941,11 +926,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:15.383079+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -970,9 +950,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:34:58.904649+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:22.130189+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -980,7 +965,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-09T11:34:58.193705+00:00",
+   "fetchedAt": "2026-12-10T14:35:22.050920+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1001,11 +986,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:14.034126+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1030,9 +1010,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:34:58.193705+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:22.050920+00:00"
     }
    ],
-   "totalAttempts": 34
+   "totalAttempts": 35
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1040,7 +1025,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-09T11:34:57.887979+00:00",
+   "fetchedAt": "2026-12-10T14:35:20.462705+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1061,11 +1046,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:14.033502+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1090,9 +1070,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:34:57.887979+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:20.462705+00:00"
     }
    ],
-   "totalAttempts": 35
+   "totalAttempts": 36
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1100,7 +1085,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-09T11:34:57.872127+00:00",
+   "fetchedAt": "2026-12-10T14:35:20.459384+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1121,11 +1106,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-04T01:12:14.033017+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1150,9 +1130,233 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-09T11:34:57.872127+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:20.459384+00:00"
     }
    ],
-   "totalAttempts": 7
+   "totalAttempts": 8
+  },
+  {
+   "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+   "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+   "site": "中国电工技术学会",
+   "date": "2026-12-09",
+   "source": "ces",
+   "fetchedAt": "2026-12-10T14:35:20.457324+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-09T11:34:56.762937+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-10T14:35:20.457324+00:00"
+    }
+   ],
+   "totalAttempts": 2
+  },
+  {
+   "url": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+   "title": "关于2026年秋季学期研究生海外访学奖助金评定工作安排的通知",
+   "site": "能动学院",
+   "date": "2026-12-10",
+   "source": "epe_notices",
+   "fetchedAt": "2026-12-10T14:35:20.455617+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "9e2acdbdcf11880110465510a532b45c1155902496c812612178dbf80855cc46",
+   "contentParserVersion": 2,
+   "body": "各位同学：\n按照《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现将2026年秋季学期研究生海外访学奖助金评定工作安排如下：\n一、 申请\n除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。\n研究生本人提出申请，填写《研究生海外访学奖助金申请表》(附件1)。请联系海外合作导师填写《研究生海外合作导师评价表》(附件2)后将电子版发给校内指导教师。其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填。【按照学业奖评定标准核算后的分数填写在申请表的右上角】\n校内指导教师填写申请表中的指导教师鉴定评语，其中海外合作导师意见按照《研究生海外合作导师评价表》内容填写。\n二、 评定\n学院研究生奖助金评审委员会集中评定奖助金等级。一等奖助金获得者占比不超过本学院可参与本次评定研究生总人数的10%。博士研究生和硕士研究生分开评定，分别计算一等奖名额。\n研究生获得一等奖助金须同时满足的基本条件：（1）海外访学期间，取得突出研究成果、获得学术奖励或国际组织表彰；（依据学院奖学金科研成果核算办法核算分数，且提供成果首页，分数写在申请表的右上角）；（2）校内指导教师和海外合作导师鉴定评语的评价等级均为A。\n研究生参加距离回国返校时间最近的一次评定，且只能参加一次。\n欠费研究生取消参评资格。\n三、 公示\n提交材料的截止时间为2026年12月17日\n提交纸质材料的地点：北二楼1303办公室（只接收纸质材料）\n学院将本单位拟评定为一等奖助金的研究生名单在本单位内公示不少于5个工作日。公示无异议后，报研究生院复核。\n对公示名单有异议者，可在公示期间向所在单位评审委员会提出申诉。评审委员会应及时研究并予以答复。\n四、 发放\n研究生海外访学奖助金按月核算发放金额，发放时间为研究生在海外访学或实习的时间段，且硕士研究生不超过第3学年，普通博士研究生和硕博连读博士研究生均不超过第4学年，直博生不超过第5学年。\n学校已按博士研究生每生每月1250元、硕士研究生每生每月500元（一年最多发放12个月）或600元（一年最多发放10个月）的标准预发，本次一等奖助金获得者仅补发差额部分。\n经学院评定，研究生院（研工部）复核，确定获奖等级后，对于获得一等奖助金的研究生，学校一次性将差额发放至研究生个人账户；未获得海外访学奖助金的研究生应在一个月内将学校预发的奖助金全额退还学校财务账户，否则按欠费处理。\n联系人：杨莹\n邮箱：yangying2022@xjtu.edu.cn\n能源与动力工程学院\n2026年12月10日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: left; margin-bottom: 16px;\"><span style=\"font-family: 仿宋; font-size: 19px;\">各位同学：</span></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">按照《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔<span lang=\"EN-US\">2018</span>〕<span lang=\"EN-US\">255</span>号）文件要求，现将<span lang=\"EN-US\">2026</span>年秋季学期研究生海外访学奖助金评定工作安排如下：</span></p> \r\n   <p class=\"MsoListParagraph\" style=\"margin-left:85px\"><strong><span lang=\"EN-US\" style=\"font-size:19px;font-family:仿宋\">一、 </span></strong><strong><span style=\"font-size:19px;font-family: 仿宋\">申请</span></strong></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为<span lang=\"EN-US\">D</span>的研究生不具备申请资格外<span lang=\"EN-US\">,</span>有一个月以上海外访学或实习经历<span lang=\"EN-US\">,</span>已于<span lang=\"EN-US\">2026</span>年<span lang=\"EN-US\">11</span>月<span lang=\"EN-US\">30</span>日前经学校批准按期回国返校<span lang=\"EN-US\">,</span>且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。</span></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">研究生本人提出申请，填写《研究生海外访学奖助金申请表》<span lang=\"EN-US\">(</span>附件<span lang=\"EN-US\">1)</span>。请联系海外合作导师填写《研究生海外合作导师评价表》<span lang=\"EN-US\">(</span>附件<span lang=\"EN-US\">2)</span>后将电子版发给校内指导教师。其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填。【按照学业奖评定标准核算后的分数填写在申请表的右上角】</span></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">校内指导教师填写申请表中的指导教师鉴定评语，其中海外合作导师意见按照《研究生海外合作导师评价表》内容填写。</span></p> \r\n   <p class=\"MsoListParagraph\" style=\"margin-left:85px\"><strong><span lang=\"EN-US\" style=\"font-size:19px;font-family:仿宋\">二、 </span></strong><strong><span style=\"font-size:19px;font-family: 仿宋\">评定</span></strong></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">学院研究生奖助金评审委员会集中评定奖助金等级。一等奖助金获得者占比不超过本学院可参与本次评定研究生总人数的<span lang=\"EN-US\">10%</span>。<strong>博士研究生和硕士研究生分开评定，分别计算一等奖名额。</strong></span></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">研究生获得一等奖助金须同时满足的基本条件：（<span lang=\"EN-US\">1</span>）海外访学期间，取得突出研究成果、获得学术奖励或国际组织表彰；<strong><span style=\"text-decoration:underline;\">（依据学院奖学金科研成果核算办法核算分数，且提供成果首页，分数写在申请表的右上角）；</span></strong>（<span lang=\"EN-US\">2</span>）校内指导教师和海外合作导师鉴定评语的评价等级均为<span lang=\"EN-US\">A</span>。</span></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">研究生参加距离回国返校时间最近的一次评定，且只能参加一次。</span></p> \r\n   <p style=\"text-indent:37px\"><strong><span style=\"font-size:19px;font-family: 仿宋;color:black\">欠费研究生取消参评资格</span></strong><strong><span style=\"font-size:19px;font-family:仿宋\">。</span></strong></p> \r\n   <p class=\"MsoListParagraph\" style=\"margin-left:85px\"><strong><span lang=\"EN-US\" style=\"font-size:19px;font-family:仿宋\">三、 </span></strong><strong><span style=\"font-size:19px;font-family: 仿宋\">公示</span></strong></p> \r\n   <p style=\"margin-left:37px\"><strong><span style=\"text-decoration:underline;\"><span style=\"font-size: 19px;font-family:仿宋\">提交材料的截止时间为<span lang=\"EN-US\">2026</span>年<span lang=\"EN-US\">12</span>月<span lang=\"EN-US\">17</span>日</span></span></strong></p> \r\n   <p style=\"text-indent:37px\"><strong><span style=\"text-decoration:underline;\"><span style=\"font-size:19px;font-family:仿宋\">提交纸质材料的地点：北二楼<span lang=\"EN-US\">1303</span>办公室（只接收纸质材料）</span></span></strong></p> \r\n   <p style=\"text-indent:38px\"><span style=\"font-size:19px;font-family:仿宋\">学院将本单位拟评定为一等奖助金的研究生名单在本单位内公示不少于<span lang=\"EN-US\">5</span>个工作日。公示无异议后，报研究生院复核。</span></p> \r\n   <p style=\"text-indent:38px\"><span style=\"font-size:19px;font-family:仿宋\">对公示名单有异议者，可在公示期间向所在单位评审委员会提出申诉。评审委员会应及时研究并予以答复。</span></p> \r\n   <p class=\"MsoListParagraph\" style=\"margin-left:85px\"><strong><span lang=\"EN-US\" style=\"font-size:19px;font-family:仿宋\">四、 </span></strong><strong><span style=\"font-size:19px;font-family: 仿宋\">发放</span></strong></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">研究生海外访学奖助金按月核算发放金额，发放时间为研究生在海外访学或实习的时间段，且硕士研究生不超过第<span lang=\"EN-US\">3</span>学年，普通博士研究生和硕博连读博士研究生均不超过第<span lang=\"EN-US\">4</span>学年，直博生不超过第<span lang=\"EN-US\">5</span>学年。</span></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">学校已按博士研究生每生每月<span lang=\"EN-US\">1250</span>元、硕士研究生每生每月<span lang=\"EN-US\">500</span>元（一年最多发放<span lang=\"EN-US\">12</span>个月）或<span lang=\"EN-US\">600</span>元（一年最多发放<span lang=\"EN-US\">10</span>个月）的标准预发，本次一等奖助金获得者仅补发差额部分。</span></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">经学院评定，研究生院（研工部）复核，确定获奖等级后，对于获得一等奖助金的研究生，学校一次性将差额发放至研究生个人账户；未获得海外访学奖助金的研究生应在一个月内将学校预发的奖助金全额退还学校财务账户，否则按欠费处理。</span></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">联系人：杨莹</span></p> \r\n   <p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:仿宋\">邮箱：<span lang=\"EN-US\">yangying2022@xjtu.edu.cn</span></span></p> \r\n   <p style=\"text-indent:37px\"><br></p> \r\n   <p style=\"text-indent:37px\"><span lang=\"EN-US\" style=\"font-size:19px;font-family:仿宋\"> </span><span style=\"font-size:19px;font-family:仿宋\">能源与动力工程学院</span></p> \r\n   <p style=\"text-indent:37px\"><span lang=\"EN-US\" style=\"font-size:19px;font-family:仿宋\"> 2026</span><span style=\"font-size:19px;font-family:仿宋\">年<span lang=\"EN-US\">12</span>月<span lang=\"EN-US\">10</span>日</span></p> \r\n   <p style=\"text-indent:37px\"><br></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 1196,
+   "excerpt": "各位同学： 按照《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现将2026年秋季学期研究生海外访学奖助金评定工作安排如下： 一、 申请 除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。 研究生本人提出申请，填写《研究生海外访学奖助金申请表》(附件1)。请联系海外合作导师填写《研究生海外合作导师评价表》(附件2)后将电子版发给校内指导教师。其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填。【按照学业奖评定标准核算后的分数填写在申请表的右上角】 校内指导教师填写申请表中的指导教师鉴定评语，其中海外合作导师意见按照《研究生海外合作导师评价表》内容填写。 二、 评定 学院研究生奖助金评审委员会集中评定奖助金等级。",
+   "paragraphs": [
+    "各位同学：",
+    "按照《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现将2026年秋季学期研究生海外访学奖助金评定工作安排如下：",
+    "一、 申请",
+    "除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。",
+    "研究生本人提出申请，填写《研究生海外访学奖助金申请表》(附件1)。请联系海外合作导师填写《研究生海外合作导师评价表》(附件2)后将电子版发给校内指导教师。其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填。【按照学业奖评定标准核算后的分数填写在申请表的右上角】",
+    "校内指导教师填写申请表中的指导教师鉴定评语，其中海外合作导师意见按照《研究生海外合作导师评价表》内容填写。",
+    "二、 评定",
+    "学院研究生奖助金评审委员会集中评定奖助金等级。一等奖助金获得者占比不超过本学院可参与本次评定研究生总人数的10%。博士研究生和硕士研究生分开评定，分别计算一等奖名额。",
+    "研究生获得一等奖助金须同时满足的基本条件：（1）海外访学期间，取得突出研究成果、获得学术奖励或国际组织表彰；（依据学院奖学金科研成果核算办法核算分数，且提供成果首页，分数写在申请表的右上角）；（2）校内指导教师和海外合作导师鉴定评语的评价等级均为A。",
+    "研究生参加距离回国返校时间最近的一次评定，且只能参加一次。",
+    "欠费研究生取消参评资格。",
+    "三、 公示",
+    "提交材料的截止时间为2026年12月17日",
+    "提交纸质材料的地点：北二楼1303办公室（只接收纸质材料）",
+    "学院将本单位拟评定为一等奖助金的研究生名单在本单位内公示不少于5个工作日。公示无异议后，报研究生院复核。",
+    "对公示名单有异议者，可在公示期间向所在单位评审委员会提出申诉。评审委员会应及时研究并予以答复。",
+    "四、 发放",
+    "研究生海外访学奖助金按月核算发放金额，发放时间为研究生在海外访学或实习的时间段，且硕士研究生不超过第3学年，普通博士研究生和硕博连读博士研究生均不超过第4学年，直博生不超过第5学年。",
+    "学校已按博士研究生每生每月1250元、硕士研究生每生每月500元（一年最多发放12个月）或600元（一年最多发放10个月）的标准预发，本次一等奖助金获得者仅补发差额部分。",
+    "经学院评定，研究生院（研工部）复核，确定获奖等级后，对于获得一等奖助金的研究生，学校一次性将差额发放至研究生个人账户；未获得海外访学奖助金的研究生应在一个月内将学校预发的奖助金全额退还学校财务账户，否则按欠费处理。",
+    "联系人：杨莹",
+    "邮箱：yangying2022@xjtu.edu.cn",
+    "能源与动力工程学院",
+    "2026年12月10日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632395",
+     "text": "附件1：研究生海外访学奖助金申请表.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632396",
+     "text": "附件2：研究生海外合作导师评价表.doc",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632395",
+     "text": "附件1：研究生海外访学奖助金申请表.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18632396",
+     "text": "附件2：研究生海外合作导师评价表.doc",
+     "kind": "file"
+    }
+   ],
+   "contact": "杨莹",
+   "phone": "",
+   "email": "yangying2022@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-10T14:35:20.455617+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
@@ -1401,41 +1605,6 @@
      "status": "success",
      "error": "",
      "fetchedAt": "2026-12-09T11:34:56.763590+00:00"
-    }
-   ],
-   "totalAttempts": 1
-  },
-  {
-   "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
-   "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
-   "site": "中国电工技术学会",
-   "date": "2026-12-09",
-   "source": "ces",
-   "fetchedAt": "2026-12-09T11:34:56.762937+00:00",
-   "status": "failed",
-   "error": "ValueError:body_not_found: no configured article selector matched",
-   "contentHash": "",
-   "contentParserVersion": 2,
-   "body": "",
-   "bodyHtml": "",
-   "bodyLen": 0,
-   "excerpt": "",
-   "paragraphs": [],
-   "tables": [],
-   "blocks": [],
-   "images": [],
-   "attachments": [],
-   "links": [],
-   "contact": "",
-   "phone": "",
-   "email": "",
-   "qq": "",
-   "attempts": 1,
-   "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-09T11:34:56.762937+00:00"
     }
    ],
    "totalAttempts": 1

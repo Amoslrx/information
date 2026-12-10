@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1331,
+  "count": 1332,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -463,6 +463,188 @@
       }
     },
     {
+      "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+      "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+      "date": "2026-12-09",
+      "contentHash": "",
+      "status": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "",
+        "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+      "title": "关于2026年秋季学期研究生海外访学奖助金评定工作安排的通知",
+      "date": "2026-12-10",
+      "contentHash": "e6a61803e290ac635a4d7f73b1d7b0eadb80732b3a61a087389d0ee5048c03cb",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "e6a61803e290ac635a4d7f73b1d7b0eadb80732b3a61a087389d0ee5048c03cb",
+        "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [
+          {
+            "value": "提交材料的截止时间为2026年12月17日",
+            "raw": "提交材料的截止时间为2026年12月17日",
+            "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+            "location": {
+              "type": "body",
+              "start": 695,
+              "end": 716
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "提交纸质材料的地点：北二楼1303办公室（只接收纸质材料）",
+            "raw": "提交纸质材料的地点：北二楼1303办公室（只接收纸质材料）",
+            "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+            "location": {
+              "type": "body",
+              "start": 717,
+              "end": 746
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2026-11-30",
+            "raw": "除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。",
+            "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+            "location": {
+              "type": "body",
+              "start": 89,
+              "end": 208
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年11月30日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-17",
+            "raw": "提交材料的截止时间为2026年12月17日",
+            "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+            "location": {
+              "type": "body",
+              "start": 695,
+              "end": 716
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "submission",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月17日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-10",
+            "raw": "2026年12月10日",
+            "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+            "location": {
+              "type": "body",
+              "start": 1185,
+              "end": 1196
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月10日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "杨莹",
+              "raw": "联系人：杨莹",
+              "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+              "location": {
+                "type": "body",
+                "start": 1140,
+                "end": 1146
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [
+              {
+                "value": "yangying2022@xjtu.edu.cn",
+                "raw": "邮箱：yangying2022@xjtu.edu.cn",
+                "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6066.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1147,
+                  "end": 1174
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
       "url": "https://ee.xjtu.edu.cn/info/1383/16051.htm",
       "title": "【COMSOL线下研讨会】人工智能辅助的多物理场仿真：技术与实践",
       "date": "2026-12-09",
@@ -625,33 +807,6 @@
             "superseded": false
           }
         ],
-        "contacts": [],
-        "groups": [],
-        "model": {
-          "status": "disabled",
-          "error": ""
-        }
-      }
-    },
-    {
-      "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
-      "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
-      "date": "2026-12-09",
-      "contentHash": "",
-      "status": "failed",
-      "error": "ValueError:body_not_found: no configured article selector matched",
-      "fields": {
-        "schemaVersion": 2,
-        "contentHash": "",
-        "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
-        "competitionNames": [],
-        "editions": [],
-        "audiences": [],
-        "tracks": [],
-        "registrationMethods": [],
-        "registrationLinks": [],
-        "requiredMaterials": [],
-        "timeline": [],
         "contacts": [],
         "groups": [],
         "model": {
