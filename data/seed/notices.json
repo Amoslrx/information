@@ -180,17 +180,17 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2469,
+  "count": 2476,
   "matched_count": 543,
-  "competition_related_count": 900,
+  "competition_related_count": 901,
   "by_site": {
+    "教务处": 550,
+    "实践教学中心": 404,
+    "电气学院": 236,
     "能动学院": 71,
-    "教务处": 545,
     "中国电工技术学会": 4,
-    "电气学院": 235,
     "RoboMaster官网": 30,
     "校团委": 1054,
-    "实践教学中心": 403,
     "ROBOCON官网": 14,
     "研究生院": 76,
     "西交新闻网": 3,
@@ -201,7 +201,7 @@
     "西交ACM校队（VJudge）": 1
   },
   "by_site_competition": {
-    "教务处": 183,
+    "教务处": 184,
     "中国电工技术学会": 3,
     "RoboMaster官网": 12,
     "实践教学中心": 333,
@@ -217,6 +217,85 @@
     "西交ACM校队（VJudge）": 1
   },
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "关于启动2027年新增学士学位授权专业申报工作的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "title": "关于公示2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收结果的通知",
+      "date": "2026-12-11",
+      "url": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+      "site": "实践教学中心",
+      "source": "pec_projects",
+      "sourceLabel": "实践教学中心 · 大创项目与自主实践团队",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "关于公布2026-2027学年第一学期概率论与数理统计串讲辅导安排的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10710.htm",
+      "source": "jwc_kcap",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "关于做好2026-2027第一学期期末教学安排的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+      "source": "jwc_kcap",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "关于2026—2027学年第二学期混合式教学计划申请的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "[竞赛大创]关于公示2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目...",
+      "url": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+      "source": "jwc_jsdc",
+      "site": "教务处",
+      "sourceLabel": "教务处 · 竞赛大创",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": true
+    },
+    {
+      "date": "2026-12-11",
+      "title": "2026年秋季学期研究生海外访学奖助金评定通知",
+      "url": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+      "source": "ee_yjs",
+      "site": "电气学院",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
     {
       "title": "关于2026年秋季学期研究生海外访学奖助金评定工作安排的通知",
       "date": "2026-12-10",

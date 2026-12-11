@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1332,
+  "count": 1339,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -482,6 +482,2256 @@
         "requiredMaterials": [],
         "timeline": [],
         "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+      "title": "2026年秋季学期研究生海外访学奖助金评定通知",
+      "date": "2026-12-11",
+      "contentHash": "dd15f55314b7c0e1f579b2b80b5ec4b54ae3622af31b529242886ac4cffb4804",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "dd15f55314b7c0e1f579b2b80b5ec4b54ae3622af31b529242886ac4cffb4804",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18632702",
+            "raw": "附件3：电气学院研究生海外访学奖助金材料登记表.docx",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+            "location": {
+              "type": "link",
+              "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18632702"
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "https://docs.qq.com/form/page/DRWZxVUtkR1ZKUFhs",
+            "raw": "https://docs.qq.com/form/page/DRWZxVUtkR1ZKUFhs",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+            "location": {
+              "type": "body",
+              "start": 319,
+              "end": 366
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [
+          {
+            "value": "提交材料：",
+            "raw": "提交材料：",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+            "location": {
+              "type": "body",
+              "start": 126,
+              "end": 131
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "（3）申请评定一等奖助金的研究生还需填写《电气学院研究生海外访学奖助金材料登记表》以及相应材料证明。",
+            "raw": "（3）申请评定一等奖助金的研究生还需填写《电气学院研究生海外访学奖助金材料登记表》以及相应材料证明。",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+            "location": {
+              "type": "body",
+              "start": 367,
+              "end": 417
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "提交材料时间和要求：",
+            "raw": "提交材料时间和要求：",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+            "location": {
+              "type": "body",
+              "start": 537,
+              "end": 547
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "其他材料均为纸质版，材料纸质版交电气学院研究生教务（创新港3-2086）。",
+            "raw": "其他材料均为纸质版，材料纸质版交电气学院研究生教务（创新港3-2086）。",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+            "location": {
+              "type": "body",
+              "start": 654,
+              "end": 691
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2026-11-30",
+            "raw": "除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+            "location": {
+              "type": "body",
+              "start": 6,
+              "end": 125
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年11月30日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-17",
+            "raw": "（1）截止时间：2026年12月17日中午12:00",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+            "location": {
+              "type": "body",
+              "start": 548,
+              "end": 574
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": "12:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月17日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+      "title": "[竞赛大创]关于公示2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目...",
+      "date": "2026-12-11",
+      "contentHash": "846196fe25af843cd52e301145153a12b54967e8d08c733e5c79578f71df308c",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "846196fe25af843cd52e301145153a12b54967e8d08c733e5c79578f71df308c",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-15",
+            "raw": "若对本次评选结果有异议或项目信息不准确，请于12月15日前联系各学院大创项目负责老师，以学院为单位反馈实践教学中心。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+            "location": {
+              "type": "body",
+              "start": 204,
+              "end": 262
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月15日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2025-12-11",
+            "raw": "2025年12月11日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+            "location": {
+              "type": "body",
+              "start": 1624,
+              "end": 1635
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2025年12月11日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "马老师",
+              "raw": "马老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 283,
+                "end": 286
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "高老师",
+              "raw": "高老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 322,
+                "end": 325
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "吕老师",
+              "raw": "吕老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 357,
+                "end": 360
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "权老师",
+              "raw": "权老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 400,
+                "end": 403
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "王老师",
+              "raw": "王老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 437,
+                "end": 440
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "刘老师",
+              "raw": "刘老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 481,
+                "end": 484
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "闫老师",
+              "raw": "闫老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 514,
+                "end": 517
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "王老师",
+              "raw": "王老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 553,
+                "end": 556
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "张老师",
+              "raw": "张老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 598,
+                "end": 601
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "左老师",
+              "raw": "左老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 637,
+                "end": 640
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "闫老师",
+              "raw": "闫老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 680,
+                "end": 683
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "马老师",
+              "raw": "马老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 718,
+                "end": 721
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "李老师",
+              "raw": "李老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 760,
+                "end": 763
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "徐老师",
+              "raw": "徐老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 803,
+                "end": 806
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "杜老师",
+              "raw": "杜老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 847,
+                "end": 850
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "杨老师",
+              "raw": "杨老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 887,
+                "end": 890
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "杨老师",
+              "raw": "杨老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 932,
+                "end": 935
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "曹老师",
+              "raw": "曹老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 967,
+                "end": 970
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "李老师",
+              "raw": "李老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1002,
+                "end": 1005
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "张老师",
+              "raw": "张老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1042,
+                "end": 1045
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "吕老师",
+              "raw": "吕老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1082,
+                "end": 1085
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "马老师",
+              "raw": "马老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1120,
+                "end": 1123
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "张老师",
+              "raw": "张老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1158,
+                "end": 1161
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "王老师",
+              "raw": "王老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1204,
+                "end": 1207
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "左老师",
+              "raw": "左老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1245,
+                "end": 1248
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "李老师",
+              "raw": "李老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1284,
+                "end": 1287
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "李老师",
+              "raw": "李老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1322,
+                "end": 1325
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "丁老师",
+              "raw": "丁老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1360,
+                "end": 1363
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "胡老师",
+              "raw": "胡老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1401,
+                "end": 1404
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "丁老师",
+              "raw": "实践教学中心联系人：丁老师，联系电话：82663872，邮箱：dingxq@xjtu.edu.en",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+              "location": {
+                "type": "body",
+                "start": 1432,
+                "end": 1481
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82663872",
+                "raw": "实践教学中心联系人：丁老师，联系电话：82663872，邮箱：dingxq@xjtu.edu.en",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1432,
+                  "end": 1481
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [
+              {
+                "value": "dingxq@xjtu.edu.en",
+                "raw": "实践教学中心联系人：丁老师，联系电话：82663872，邮箱：dingxq@xjtu.edu.en",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1432,
+                  "end": 1481
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+      "title": "关于2026—2027学年第二学期混合式教学计划申请的通知",
+      "date": "2026-12-11",
+      "contentHash": "f9385f1801edf8d2d4134302044ab974782ccc3ab0213bb1221c57587f84bb91",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "f9385f1801edf8d2d4134302044ab974782ccc3ab0213bb1221c57587f84bb91",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [
+          {
+            "value": "3.所申请课程需具备线上教学资源（包含自建的在线开放课程、可申请引用其他高校国家级线上一流课程）， 并基于线上教学资源所在平台与线下实体课堂面向我校在校学生开展线上线下相结合的混合式教学应用。",
+            "raw": "3.所申请课程需具备线上教学资源（包含自建的在线开放课程、可申请引用其他高校国家级线上一流课程）， 并基于线上教学资源所在平台与线下实体课堂面向我校在校学生开展线上线下相结合的混合式教学应用。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+            "location": {
+              "type": "body",
+              "start": 255,
+              "end": 351
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": null,
+            "raw": "不申请混合式教学，但需要利用思源学堂2.0、雨课堂、智慧树知到、超星泛雅平台开展教学方法改革的课程，可直接登录相应平台开课，相关课程数据自动同步至平台，无需申请。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+            "location": {
+              "type": "body",
+              "start": 912,
+              "end": 993
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "invalid_date"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2.0",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-11",
+            "raw": "1.混合式教学计划申请及审核时间：12月11日至12月18日。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+            "location": {
+              "type": "body",
+              "start": 1335,
+              "end": 1366
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "date_range"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月11日",
+            "endDate": "2026-12-18",
+            "superseded": false
+          },
+          {
+            "value": "2026-12-18",
+            "raw": "1.混合式教学计划申请及审核时间：12月11日至12月18日。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+            "location": {
+              "type": "body",
+              "start": 1335,
+              "end": 1366
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "range_endpoint"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月18日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-18",
+            "raw": "请各教学单位在12月18日前提交申请并完成院级审核，逾期不再补报。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+            "location": {
+              "type": "body",
+              "start": 1366,
+              "end": 1399
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "submission",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月18日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-18",
+            "raw": "2. “西安交通大学网络教学平台开课申请表”由学院教学秘书统一汇总后于12月18日前发送至联系人邮箱。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+            "location": {
+              "type": "body",
+              "start": 1400,
+              "end": 1451
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月18日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-11",
+            "raw": "2026年12月11日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+            "location": {
+              "type": "body",
+              "start": 1530,
+              "end": 1541
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月11日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "李柯廷",
+              "raw": "联系人：李柯廷 联系电话：82668178",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+              "location": {
+                "type": "body",
+                "start": 1452,
+                "end": 1473
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82668178",
+                "raw": "联系人：李柯廷 联系电话：82668178",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1452,
+                  "end": 1473
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [
+              {
+                "value": "ting.lee@xjtu.edu.cn",
+                "raw": "联系邮箱：ting.lee@xjtu.edu.cn",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1474,
+                  "end": 1499
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+      "title": "关于做好2026-2027第一学期期末教学安排的通知",
+      "date": "2026-12-11",
+      "contentHash": "de3b9c01d1b9ee6b52bda81ba59767216c43215ce21202af08b5afefd45d115d",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "de3b9c01d1b9ee6b52bda81ba59767216c43215ce21202af08b5afefd45d115d",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2027-01-15",
+            "raw": "2.根据学生实际情况和实验条件合理安排实验实践课、毕业设计（论文）开题等教学工作进度，原则上实验实践课在16周结课，毕业设计（论文）开题在2027年1月15日前完成。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+            "location": {
+              "type": "body",
+              "start": 103,
+              "end": 186
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "submission",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年1月15日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-01-04",
+            "raw": "考试周为教学周第17-18周（2027年1月4日至2027年1月17日），所有课程最晚须于2027年1月17日完成考试。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+            "location": {
+              "type": "body",
+              "start": 223,
+              "end": 283
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "date_range"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年1月4日",
+            "endDate": "2027-01-17",
+            "superseded": false
+          },
+          {
+            "value": "2027-01-17",
+            "raw": "考试周为教学周第17-18周（2027年1月4日至2027年1月17日），所有课程最晚须于2027年1月17日完成考试。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+            "location": {
+              "type": "body",
+              "start": 223,
+              "end": 283
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "range_endpoint"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年1月17日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-01-17",
+            "raw": "考试周为教学周第17-18周（2027年1月4日至2027年1月17日），所有课程最晚须于2027年1月17日完成考试。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+            "location": {
+              "type": "body",
+              "start": 223,
+              "end": 283
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年1月17日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-14",
+            "raw": "3.考试发布：教务处将于教学周第14周周一（12月14日）发布大面积公共课期末考试安排，其余16周结课课程考试安排由开课学院确认后最晚将于教学周第15周周一（12月21日）发布。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+            "location": {
+              "type": "body",
+              "start": 486,
+              "end": 575
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月14日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-21",
+            "raw": "3.考试发布：教务处将于教学周第14周周一（12月14日）发布大面积公共课期末考试安排，其余16周结课课程考试安排由开课学院确认后最晚将于教学周第15周周一（12月21日）发布。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+            "location": {
+              "type": "body",
+              "start": 486,
+              "end": 575
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月21日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-02-05",
+            "raw": "7.特别提醒：考试时间原则上不超过2.5小时，教务系统默认为2.5小时，若某门课考试时间需调整为2小时，请在“考试安排”—“考试时间描述”模块进行修改。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+            "location": {
+              "type": "body",
+              "start": 845,
+              "end": 921
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year",
+              "postponed"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2.5",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-02-05",
+            "raw": "7.特别提醒：考试时间原则上不超过2.5小时，教务系统默认为2.5小时，若某门课考试时间需调整为2小时，请在“考试安排”—“考试时间描述”模块进行修改。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+            "location": {
+              "type": "body",
+              "start": 845,
+              "end": 921
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year",
+              "postponed"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2.5",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-11",
+            "raw": "2026年12月11日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+            "location": {
+              "type": "body",
+              "start": 1095,
+              "end": 1106
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月11日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10710.htm",
+      "title": "关于公布2026-2027学年第一学期概率论与数理统计串讲辅导安排的通知",
+      "date": "2026-12-11",
+      "contentHash": "26d0973a53589bcacec44fc42e4e0fe5a63ea0283f8942a1628c72c61b3a8795",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "26d0973a53589bcacec44fc42e4e0fe5a63ea0283f8942a1628c72c61b3a8795",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10710.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-15",
+            "raw": "12月15日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10710.htm",
+            "location": {
+              "type": "body",
+              "start": 77,
+              "end": 83
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月15日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-16",
+            "raw": "12月16日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10710.htm",
+            "location": {
+              "type": "body",
+              "start": 120,
+              "end": 126
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月16日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-11",
+            "raw": "2026年12月11日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10710.htm",
+            "location": {
+              "type": "body",
+              "start": 189,
+              "end": 200
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月11日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+      "title": "关于公示2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收结果的通知",
+      "date": "2026-12-11",
+      "contentHash": "887e565a6858bdc859a4f3d689449f478e9ecba4538d6a74de824836e295c21f",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "887e565a6858bdc859a4f3d689449f478e9ecba4538d6a74de824836e295c21f",
+        "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-15",
+            "raw": "若对本次评选结果有异议或项目信息不准确，请于12月15日前联系各学院大创项目负责老师，以学院为单位反馈实践教学中心。",
+            "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+            "location": {
+              "type": "body",
+              "start": 204,
+              "end": 262
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月15日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2025-12-11",
+            "raw": "2025年12月11日",
+            "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+            "location": {
+              "type": "body",
+              "start": 1624,
+              "end": 1635
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2025年12月11日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "马老师",
+              "raw": "马老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 283,
+                "end": 286
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "高老师",
+              "raw": "高老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 322,
+                "end": 325
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "吕老师",
+              "raw": "吕老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 357,
+                "end": 360
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "权老师",
+              "raw": "权老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 400,
+                "end": 403
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "王老师",
+              "raw": "王老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 437,
+                "end": 440
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "刘老师",
+              "raw": "刘老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 481,
+                "end": 484
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "闫老师",
+              "raw": "闫老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 514,
+                "end": 517
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "王老师",
+              "raw": "王老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 553,
+                "end": 556
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "张老师",
+              "raw": "张老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 598,
+                "end": 601
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "左老师",
+              "raw": "左老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 637,
+                "end": 640
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "闫老师",
+              "raw": "闫老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 680,
+                "end": 683
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "马老师",
+              "raw": "马老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 718,
+                "end": 721
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "李老师",
+              "raw": "李老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 760,
+                "end": 763
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "徐老师",
+              "raw": "徐老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 803,
+                "end": 806
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "杜老师",
+              "raw": "杜老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 847,
+                "end": 850
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "杨老师",
+              "raw": "杨老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 887,
+                "end": 890
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "杨老师",
+              "raw": "杨老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 932,
+                "end": 935
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "曹老师",
+              "raw": "曹老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 967,
+                "end": 970
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "李老师",
+              "raw": "李老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1002,
+                "end": 1005
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "张老师",
+              "raw": "张老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1042,
+                "end": 1045
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "吕老师",
+              "raw": "吕老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1082,
+                "end": 1085
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "马老师",
+              "raw": "马老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1120,
+                "end": 1123
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "张老师",
+              "raw": "张老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1158,
+                "end": 1161
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "王老师",
+              "raw": "王老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1204,
+                "end": 1207
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "左老师",
+              "raw": "左老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1245,
+                "end": 1248
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "李老师",
+              "raw": "李老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1284,
+                "end": 1287
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "李老师",
+              "raw": "李老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1322,
+                "end": 1325
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "丁老师",
+              "raw": "丁老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1360,
+                "end": 1363
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "胡老师",
+              "raw": "胡老师",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1401,
+                "end": 1404
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "丁老师",
+              "raw": "实践教学中心联系人：丁老师，联系电话：82663872，邮箱：dingxq@xjtu.edu.en",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+              "location": {
+                "type": "body",
+                "start": 1432,
+                "end": 1481
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82663872",
+                "raw": "实践教学中心联系人：丁老师，联系电话：82663872，邮箱：dingxq@xjtu.edu.en",
+                "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1432,
+                  "end": 1481
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [
+              {
+                "value": "dingxq@xjtu.edu.en",
+                "raw": "实践教学中心联系人：丁老师，联系电话：82663872，邮箱：dingxq@xjtu.edu.en",
+                "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1432,
+                  "end": 1481
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+      "title": "关于启动2027年新增学士学位授权专业申报工作的通知",
+      "date": "2026-12-11",
+      "contentHash": "ea028e18118b3e9a5c6aa447eb87725246a5a6c69393789f0a21cde61bf58c10",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "ea028e18118b3e9a5c6aa447eb87725246a5a6c69393789f0a21cde61bf58c10",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [
+          {
+            "value": "2.教务处组织专家对学院提交的申报材料进行预审，整理专家修改意见后，于2026年12月25日前反馈至学院。",
+            "raw": "2.教务处组织专家对学院提交的申报材料进行预审，整理专家修改意见后，于2026年12月25日前反馈至学院。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+            "location": {
+              "type": "body",
+              "start": 295,
+              "end": 348
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2026-12-21",
+            "raw": "1.学院填写《陕西省申请学士学位授权专业申报表》（附件1），于2026年12月21日前将申报表电子版发送至xawei@xjtu.edu.cn, 纸质签字盖章版一式一份报教务处。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+            "location": {
+              "type": "body",
+              "start": 206,
+              "end": 294
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月21日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-25",
+            "raw": "2.教务处组织专家对学院提交的申报材料进行预审，整理专家修改意见后，于2026年12月25日前反馈至学院。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+            "location": {
+              "type": "body",
+              "start": 295,
+              "end": 348
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月25日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-30",
+            "raw": "3.学院根据专家修改意见对申报表进行完善，于2026年12月30日前将申报表终稿电子版发送至上述邮箱，纸质签字盖章版一式两份报教务处。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+            "location": {
+              "type": "body",
+              "start": 349,
+              "end": 416
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月30日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-11",
+            "raw": "2026年12月11日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+            "location": {
+              "type": "body",
+              "start": 509,
+              "end": 520
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月11日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "魏老师",
+              "raw": "联系人：魏老师",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+              "location": {
+                "type": "body",
+                "start": 484,
+                "end": 491
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
         "groups": [],
         "model": {
           "status": "disabled",

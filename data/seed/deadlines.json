@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1332,
+  "count": 1339,
   "with_deadline": 182,
   "items": [
     {
@@ -58649,6 +58649,62 @@
       "snippet": ""
     },
     {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+      "title": "2026年秋季学期研究生海外访学奖助金评定通知",
+      "noticeDate": "2026-12-11",
+      "contentHash": "dd15f55314b7c0e1f579b2b80b5ec4b54ae3622af31b529242886ac4cffb4804",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-11-30",
+          "raw": "除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。",
+          "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+          "location": {
+            "type": "body",
+            "start": 6,
+            "end": 125
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年11月30日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-17",
+          "raw": "（1）截止时间：2026年12月17日中午12:00",
+          "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+          "location": {
+            "type": "body",
+            "start": 548,
+            "end": 574
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": "12:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月17日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 723,
+      "snippet": "评定对象： 除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。 提交材料： （1）《研究生海外合作导师评价表》、《研究生海外访学奖助金申请表》、成绩单复印件（访学地的课程学习成绩）；（其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填） （2）在线填写收集表2026年秋季学期研究生海外访学奖助金评定结果统计表（电子版）【腾讯文档】2026年秋季研究生海外访学奖助金评定统计表 https://docs.qq.com/form/page/DRWZxVUtkR1ZKUFhs （3）申请评定一等奖助金的研究生还需填写《电气学院研究生海外访学奖助金材料登记表》以及相应材料证明。 研究生参加距离回国返校时间最近的一次评定，且只能参加一次。 欠费研究生取消参评资格。"
+    },
+    {
       "url": "https://ee.xjtu.edu.cn/info/1420/14652.htm",
       "title": "",
       "noticeDate": "",
@@ -83731,6 +83787,296 @@
       "snippet": "各学院（部、中心），有关单位： 根据国家统一安排，2026年全国大学外语四六级考试于12月12日（第13周周六）举行。我校兴庆、雁塔、创新港部分教室用为考场。现将此期间本科生、研究生教学有关工作安排如下： 一、考试期间停课安排 1.本科生课程 因多数学生需参加考试，安排在12月12日第1-8节的本科生课程停课。 2.研究生课程 安排在12月12日的研究生课程原则上不停课，教室被用作四六级考场的课程由研究生院主动联系涉及学院，协助更换授课地点。如有需要，授课教师可选择停课一次，后期进行补课。 二、调补课手续办理 停课所缺课时数，教师如需补课，按以下办法处理（此类补课申请不占调改课次数）： 1.本科生课程 请在教务处“综合教学服务平台”(https://jwxt.xjtu.edu.cn)的“调课管理”模块申请。经开课单位、教务处审核通过后，方可生效。 2.研究生课程 请在“研究生信息管理系统（https://gs.xjtu.edu.cn/yjsywxgxtrk.htm）”的“调改课申请”模块申请，改课原因注明“四六级补课”。"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+      "title": "关于做好2026-2027第一学期期末教学安排的通知",
+      "noticeDate": "2026-12-11",
+      "contentHash": "de3b9c01d1b9ee6b52bda81ba59767216c43215ce21202af08b5afefd45d115d",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-01-15",
+          "raw": "2.根据学生实际情况和实验条件合理安排实验实践课、毕业设计（论文）开题等教学工作进度，原则上实验实践课在16周结课，毕业设计（论文）开题在2027年1月15日前完成。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+          "location": {
+            "type": "body",
+            "start": 103,
+            "end": 186
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月15日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-01-04",
+          "raw": "考试周为教学周第17-18周（2027年1月4日至2027年1月17日），所有课程最晚须于2027年1月17日完成考试。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+          "location": {
+            "type": "body",
+            "start": 223,
+            "end": 283
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "date_range"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月4日",
+          "endDate": "2027-01-17",
+          "superseded": false
+        },
+        {
+          "value": "2027-01-17",
+          "raw": "考试周为教学周第17-18周（2027年1月4日至2027年1月17日），所有课程最晚须于2027年1月17日完成考试。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+          "location": {
+            "type": "body",
+            "start": 223,
+            "end": 283
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "range_endpoint"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月17日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-01-17",
+          "raw": "考试周为教学周第17-18周（2027年1月4日至2027年1月17日），所有课程最晚须于2027年1月17日完成考试。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+          "location": {
+            "type": "body",
+            "start": 223,
+            "end": 283
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月17日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-14",
+          "raw": "3.考试发布：教务处将于教学周第14周周一（12月14日）发布大面积公共课期末考试安排，其余16周结课课程考试安排由开课学院确认后最晚将于教学周第15周周一（12月21日）发布。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+          "location": {
+            "type": "body",
+            "start": 486,
+            "end": 575
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月14日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-21",
+          "raw": "3.考试发布：教务处将于教学周第14周周一（12月14日）发布大面积公共课期末考试安排，其余16周结课课程考试安排由开课学院确认后最晚将于教学周第15周周一（12月21日）发布。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+          "location": {
+            "type": "body",
+            "start": 486,
+            "end": 575
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月21日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-02-05",
+          "raw": "7.特别提醒：考试时间原则上不超过2.5小时，教务系统默认为2.5小时，若某门课考试时间需调整为2小时，请在“考试安排”—“考试时间描述”模块进行修改。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+          "location": {
+            "type": "body",
+            "start": 845,
+            "end": 921
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year",
+            "postponed"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2.5",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-02-05",
+          "raw": "7.特别提醒：考试时间原则上不超过2.5小时，教务系统默认为2.5小时，若某门课考试时间需调整为2小时，请在“考试安排”—“考试时间描述”模块进行修改。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+          "location": {
+            "type": "body",
+            "start": 845,
+            "end": 921
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year",
+            "postponed"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2.5",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-11",
+          "raw": "2026年12月11日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+          "location": {
+            "type": "body",
+            "start": 1095,
+            "end": 1106
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月11日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1106,
+      "snippet": "各学院（部、中心）： 为有序完成2026-2027第一学期教学任务，对本学期期末教学工作作出如下安排： 一、完成授课任务 1.临近期末，请各学院（部）按照教学计划，合理安排教学进度，及时完成所有授课内容。 2.根据学生实际情况和实验条件合理安排实验实践课、毕业设计（论文）开题等教学工作进度，原则上实验实践课在16周结课，毕业设计（论文）开题在2027年1月15日前完成。 二、考试工作安排 1.时间安排：所有课程原则上须于结课后两周内完成考试。考试周为教学周第17-18周（2027年1月4日至2027年1月17日），所有课程最晚须于2027年1月17日完成考试。16周前结课课程，原则上不可安排进考试周考试。 2.考试编排：考试周内考试编排本着优先安排大面积公共课、基础课等选课人数多的课程的原则，原则上每名学生初修课程每天考1门，最多不超过2门。大面积公共课期末考试时间地点由教务处确定，原则上不再改动。其他16周结课课程教务处已完成考试预排，由开课学院结合各专业学生考试分布进行合理规划和调整。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10710.htm",
+      "title": "关于公布2026-2027学年第一学期概率论与数理统计串讲辅导安排的通知",
+      "noticeDate": "2026-12-11",
+      "contentHash": "26d0973a53589bcacec44fc42e4e0fe5a63ea0283f8942a1628c72c61b3a8795",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-15",
+          "raw": "12月15日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10710.htm",
+          "location": {
+            "type": "body",
+            "start": 77,
+            "end": 83
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月15日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-16",
+          "raw": "12月16日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10710.htm",
+          "location": {
+            "type": "body",
+            "start": 120,
+            "end": 126
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月16日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-11",
+          "raw": "2026年12月11日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10710.htm",
+          "location": {
+            "type": "body",
+            "start": 189,
+            "end": 200
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月11日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 200,
+      "snippet": "相关同学： 为帮助同学们解决在课程学习中遇到的问题，数学学院开设概率论与数理统计串讲班，详细安排见下表： 日期 节次 科目 串讲辅导内容 授课教师 地点 12月15日 19:00-22:00 概率论与数理统计 第1-4章 赵小艳 A103 12月16日 19:00-22:00 概率论与数理统计 第5-8章 戴永红 D105 望同学们积极参加，预祝取得好成绩！ 数学与统计学院 2026年12月11日"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1093/9594.htm",
       "title": "2025-2026学年第一学期“形势与政策”线上课开课通知",
       "noticeDate": "2025-12-31",
@@ -89438,6 +89784,100 @@
       "snippet": "为加快培养国家重大战略领域所需的拔尖创新人才，根据《西安交通大学“强基计划”学生管理办法》（西交本〔2024〕6号），经研究，决定从2023和2024级“强基计划”本科生中选拔部分优秀学生补充进入核工程与核技术（强基计划）专业学习，进入强基专业后按照“强基生”相关要求管理。具体通知如下： 一、申请对象 数学类（包含：数学与应用数学、信息与计算科学两个专业）、物理学、生物技术、工程力学、材料科学与工程、能源与动力工程专业2023和2024级“强基计划”本科生。 二、申请条件 1.对核工程与核技术有浓厚的专业兴趣、突出的学业专长和发展潜质。 2.“强基计划”正常在读，未被淘汰。 三、录取规则 根据成绩优先的原则，按照考核成绩由高到低的顺序进行录取。 四、考核方式 考核采取面试的方式，面试内容包括学生目前为止所有学业成绩、英语听说能力、对申请专业的了解和认知、未来的学业规划、逻辑思维与创新能力、综合分析能力、交流合作能力、心理素质等。"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+      "title": "关于启动2027年新增学士学位授权专业申报工作的通知",
+      "noticeDate": "2026-12-11",
+      "contentHash": "ea028e18118b3e9a5c6aa447eb87725246a5a6c69393789f0a21cde61bf58c10",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-21",
+          "raw": "1.学院填写《陕西省申请学士学位授权专业申报表》（附件1），于2026年12月21日前将申报表电子版发送至xawei@xjtu.edu.cn, 纸质签字盖章版一式一份报教务处。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+          "location": {
+            "type": "body",
+            "start": 206,
+            "end": 294
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月21日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-25",
+          "raw": "2.教务处组织专家对学院提交的申报材料进行预审，整理专家修改意见后，于2026年12月25日前反馈至学院。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+          "location": {
+            "type": "body",
+            "start": 295,
+            "end": 348
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月25日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-30",
+          "raw": "3.学院根据专家修改意见对申报表进行完善，于2026年12月30日前将申报表终稿电子版发送至上述邮箱，纸质签字盖章版一式两份报教务处。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+          "location": {
+            "type": "body",
+            "start": 349,
+            "end": 416
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月30日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-11",
+          "raw": "2026年12月11日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1096/10711.htm",
+          "location": {
+            "type": "body",
+            "start": 509,
+            "end": 520
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月11日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 520,
+      "snippet": "各相关学院（部）、中心： 根据《陕西省学士学位授权和授予管理办法》（陕教规范〔2020〕6号）文件和《陕西省学位委员会办公室关于做好2027年新增学士学位授权专业审核工作的通知》（陕学位办〔2026〕6号）文件要求，学校决定启动2027年新增学士学位授权专业申报工作。现将有关事项通知如下： 一、申报专业 本次我校应申报本科专业为“数据科学”“具身智能”“运动训练”和“碳中和科学与工程”。 二、申报流程及时间 1.学院填写《陕西省申请学士学位授权专业申报表》（附件1），于2026年12月21日前将申报表电子版发送至xawei@xjtu.edu.cn, 纸质签字盖章版一式一份报教务处。 2.教务处组织专家对学院提交的申报材料进行预审，整理专家修改意见后，于2026年12月25日前反馈至学院。 3.学院根据专家修改意见对申报表进行完善，于2026年12月30日前将申报表终稿电子版发送至上述邮箱，纸质签字盖章版一式两份报教务处。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1097/10476.htm",
       "title": "关于公示2027年春季学期港澳台地区高校交换生项目推荐学生名单的通知",
       "noticeDate": "2026-09-22",
@@ -91122,6 +91562,64 @@
       ],
       "bodyLen": 247,
       "snippet": "各参赛团队、相关师生： 根据全国新文科教育研究中心《关于举办2026年大学生新文科实践创新大赛的通知》，学校组织开展了2026年参赛项目评审工作。经过网络评审、现场答辩，最终评出特等奖8项，一等奖15项，二等奖25项。现将获奖名单予以公布，详见附件。 特等奖获奖团队将被推荐至国赛，请相关团队按照要求，登录大赛网站于10月26日前完成国赛参赛申报。 请进入国赛的团队扫描二维码加群，接收后续通知。 附件：西安交通大学2026年大学生新文科实践创新大赛校赛获奖名单 教务处 2026年10月22日"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+      "title": "[竞赛大创]关于公示2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目...",
+      "noticeDate": "2026-12-11",
+      "contentHash": "846196fe25af843cd52e301145153a12b54967e8d08c733e5c79578f71df308c",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-15",
+          "raw": "若对本次评选结果有异议或项目信息不准确，请于12月15日前联系各学院大创项目负责老师，以学院为单位反馈实践教学中心。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+          "location": {
+            "type": "body",
+            "start": 204,
+            "end": 262
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月15日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2025-12-11",
+          "raw": "2025年12月11日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+          "location": {
+            "type": "body",
+            "start": 1624,
+            "end": 1635
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2025年12月11日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1635,
+      "snippet": "各学院（部、中心）及有关单位： 根据《西安交通大学本科生科研训练和实践创新基金管理办法》的规定，学校完成了2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收工作。 经专家评审，动态调整，最终评定出国家级创新训练项目320项（附件1），省级创新训练项目426项（附件2）以及“本科生科研训练和实践创新基金项目”229项（附件3）。 现将以上评选结果予以公示。若对本次评选结果有异议或项目信息不准确，请于12月15日前联系各学院大创项目负责老师，以学院为单位反馈实践教学中心。 单位 联系人 联系方式 邮箱 数学学院 马老师 82663742 mapengbo@xjtu.edu.cn 物理学院 高老师 82668503 gaob@xjtu.edu.cn 化学学院 吕老师 15891750748 lvdongmei@xjtu.edu.cn 机械学院 权老师 82667984 quansl@xjtu.edu.cn 仪器学院 王老师 82663430 wanghongwei87@xjtu.edu.cn 电气学院…"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1099/7999.htm",
@@ -117098,6 +117596,153 @@
       "snippet": "各相关学院（部、中心）： 依据《关于开展2026-2027学年第一学期本科课程研究生助教聘任工作通知》，学校将一次性发放助教津贴，请各单位将研究生助教2026-2027学年第一学期的全部完成工作情况进行统计，于2026年12月12日前在系统中录入。 学校“三助一辅”信息系统网址http://gmis.xjtu.edu.cn，具体系统操作指南见附件。 说明：系统中选择批次年度“2026秋”，批次“2026-2027第一学期”，年度：2026年，月份：12月。 联系人：薛莹莹 电话：82668306 附件：研究生助教工作量统计系统操作指南 教务处 2026年12月2日"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+      "title": "关于2026—2027学年第二学期混合式教学计划申请的通知",
+      "noticeDate": "2026-12-11",
+      "contentHash": "f9385f1801edf8d2d4134302044ab974782ccc3ab0213bb1221c57587f84bb91",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": null,
+          "raw": "不申请混合式教学，但需要利用思源学堂2.0、雨课堂、智慧树知到、超星泛雅平台开展教学方法改革的课程，可直接登录相应平台开课，相关课程数据自动同步至平台，无需申请。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+          "location": {
+            "type": "body",
+            "start": 912,
+            "end": 993
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "invalid_date"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2.0",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-11",
+          "raw": "1.混合式教学计划申请及审核时间：12月11日至12月18日。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+          "location": {
+            "type": "body",
+            "start": 1335,
+            "end": 1366
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "date_range"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月11日",
+          "endDate": "2026-12-18",
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "1.混合式教学计划申请及审核时间：12月11日至12月18日。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+          "location": {
+            "type": "body",
+            "start": 1335,
+            "end": 1366
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "range_endpoint"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "请各教学单位在12月18日前提交申请并完成院级审核，逾期不再补报。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+          "location": {
+            "type": "body",
+            "start": 1366,
+            "end": 1399
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "2. “西安交通大学网络教学平台开课申请表”由学院教学秘书统一汇总后于12月18日前发送至联系人邮箱。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+          "location": {
+            "type": "body",
+            "start": 1400,
+            "end": 1451
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-11",
+          "raw": "2026年12月11日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+          "location": {
+            "type": "body",
+            "start": 1530,
+            "end": 1541
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月11日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1541,
+      "snippet": "各学院（部、中心）及有关教学单位： 为持续推动数智赋能与教育教学深度融合，充分利用在线课程资源进行线上线下相结合的混合式教学模式改革，培养学生自主学习能力，促进教学质量提升，根据《西安交通大学在线课程建设应用与管理办法》（西交教〔2022〕42号，以下简称《办法》），现就2026—2027学年第二学期混合式教学计划申请有关事项通知如下： 一、申请要求 1.申请人需为2026—2027学年第二学期本科教学任务课程的主讲教师。 2.不同课程代码、不同授课教师的课程在线上不能合班进行教学，须按课序号分别申请。 3.所申请课程需具备线上教学资源（包含自建的在线开放课程、可申请引用其他高校国家级线上一流课程）， 并基于线上教学资源所在平台与线下实体课堂面向我校在校学生开展线上线下相结合的混合式教学应用。 4.主讲教师开展混合式教学的学时及考核要求以申报系统填写说明为准。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1176/10236.htm",
       "title": "关于开展2027版本科专业培养方案修订调研工作的通知",
       "noticeDate": "2026-05-26",
@@ -120020,6 +120665,64 @@
       ],
       "bodyLen": 2768,
       "snippet": "各学院（部）、中心及有关单位： 根据《西安交通大学本科生科研训练和实践创新基金管理办法》的相关规定，学校决定对2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”进行中期验收。现将具体事宜通知如下： 一、工作原则 1、以学生为中心，引导学生在实施大创项目过程中契合国家经济社会发展和重大战略需求，解决产业中的实际问题，“真题真做”。鼓励学生将大创项目与高水平竞赛相结合，通过大创项目的实施不断提升各类竞赛水平。 2、鼓励参与过大创项目、特别是通过大创项目有较高水平科研成果的学生持续进行深入的研究。鼓励学生以第一发明人身份申请专利、以第一作者身份发表高水平论文，申请专利、论文版面费用经审核后单列经费支持（论文须标注获得“国家级大学生创新训练计划项目”National Training Program of lnnovation for Undergraduates资助）。"
+    },
+    {
+      "url": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+      "title": "关于公示2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收结果的通知",
+      "noticeDate": "2026-12-11",
+      "contentHash": "887e565a6858bdc859a4f3d689449f478e9ecba4538d6a74de824836e295c21f",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-15",
+          "raw": "若对本次评选结果有异议或项目信息不准确，请于12月15日前联系各学院大创项目负责老师，以学院为单位反馈实践教学中心。",
+          "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+          "location": {
+            "type": "body",
+            "start": 204,
+            "end": 262
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月15日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2025-12-11",
+          "raw": "2025年12月11日",
+          "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+          "location": {
+            "type": "body",
+            "start": 1624,
+            "end": 1635
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2025年12月11日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1635,
+      "snippet": "各学院（部、中心）及有关单位： 根据《西安交通大学本科生科研训练和实践创新基金管理办法》的规定，学校完成了2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收工作。 经专家评审，动态调整，最终评定出国家级创新训练项目320项（附件1），省级创新训练项目426项（附件2）以及“本科生科研训练和实践创新基金项目”229项（附件3）。 现将以上评选结果予以公示。若对本次评选结果有异议或项目信息不准确，请于12月15日前联系各学院大创项目负责老师，以学院为单位反馈实践教学中心。 单位 联系人 联系方式 邮箱 数学学院 马老师 82663742 mapengbo@xjtu.edu.cn 物理学院 高老师 82668503 gaob@xjtu.edu.cn 化学学院 吕老师 15891750748 lvdongmei@xjtu.edu.cn 机械学院 权老师 82667984 quansl@xjtu.edu.cn 仪器学院 王老师 82663430 wanghongwei87@xjtu.edu.cn 电气学院…"
     },
     {
       "url": "https://rcccaa.drct-caa.org.cn/article_info.php?id=108",

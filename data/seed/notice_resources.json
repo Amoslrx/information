@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 180,
+  "count": 190,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -70366,6 +70366,206 @@
         "maxPages": 5
       },
       "fetchedAt": "2026-12-10T14:35:39.849177+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "3f6abc413c417978c1676f48177ebc89e7f4a6e2875669380142562ea7e13bbc",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18632702",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+      "kind": "attachment",
+      "name": "附件3：电气学院研究生海外访学奖助金材料登记表.docx",
+      "context": "",
+      "noticeBodyHash": "7eb57e793d6e04f6eed7f39ac37101f12ac36813b8f6d9a584b14149c1363293",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-11T15:16:45.047839+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "600ead117b1a735d5a8ee9cee4395641c8d19aac5e17b38536d0386f94d4e397",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18632703",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+      "kind": "attachment",
+      "name": "附件1：研究生海外访学奖助金申请表.docx",
+      "context": "",
+      "noticeBodyHash": "7eb57e793d6e04f6eed7f39ac37101f12ac36813b8f6d9a584b14149c1363293",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-11T15:16:46.141565+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "288174403c4e40f57b52615e416e80f29f3136549c786ec75096b2dbd4960247",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18632704",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16060.htm",
+      "kind": "attachment",
+      "name": "附件2：研究生海外合作导师评价表.doc",
+      "context": "",
+      "noticeBodyHash": "7eb57e793d6e04f6eed7f39ac37101f12ac36813b8f6d9a584b14149c1363293",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-11T15:16:47.183395+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "ac334c7d50f7b20f2c95390c8faf06faeb4310a385aee5379532a06d6cc5643d",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632608",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+      "kind": "attachment",
+      "name": "附件1：西安交通大学2026年 “国家级大学生创新训练项目”中期验收成绩-公示.xlsx",
+      "context": "",
+      "noticeBodyHash": "334d5336e1bef272ba5b1b6c013edd4dce93ba0482157374c1833735743b498d",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-11T15:16:48.341540+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "0ac693e57cd87699fb06d0af531744d9f1a493a2260013dae6a21e4c3d0cc7e4",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632609",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+      "kind": "attachment",
+      "name": "附件2：西安交通大学2026年“陕西省大学生创新训练项目”中期验收成绩-公示.xlsx",
+      "context": "",
+      "noticeBodyHash": "334d5336e1bef272ba5b1b6c013edd4dce93ba0482157374c1833735743b498d",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-11T15:16:49.558337+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "220e30c6e1a69f66ba9e8be9f484ccef071511cc3cb75cbeadedcc0d2667dbe1",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632610",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1099/10709.htm",
+      "kind": "attachment",
+      "name": "附件3：西安交通大学2026年“本科生科研训练和实践创新基金项目”中期验收成绩-公示.xlsx",
+      "context": "",
+      "noticeBodyHash": "334d5336e1bef272ba5b1b6c013edd4dce93ba0482157374c1833735743b498d",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-11T15:16:50.793332+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "88c73291d12d82acc209deefed9fa9267e6bbd98fd4b7869a87b576a19ded1c4",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632550",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1175/10708.htm",
+      "kind": "attachment",
+      "name": "附件1：西安交通大学网络教学平台开课申请表（爱课程）.docx",
+      "context": "",
+      "noticeBodyHash": "9de16cbe3245115a5ff87a0f55245bcc6344b60a84f47a5e91f6aec9986f3ed5",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-11T15:16:52.030132+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "5297fc1a89c04e076092ff824560d6c9ba36774823e5d9a81166e37c5da13110",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18632535",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1093/10707.htm",
+      "kind": "attachment",
+      "name": "监考必读.jpg",
+      "context": "",
+      "noticeBodyHash": "e725bb6c7548fb0ce68e8fea0f98ce4560c7688f32e096b99202c754933c5572",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-11T15:16:53.022407+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "61fcea31b36d33e873eef0e15e9412ea60514e487c2fbdc5fc5d2c09db76bd61",
+      "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18632582",
+      "noticeUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+      "kind": "attachment",
+      "name": "附件1：西安交通大学2026年 “国家级大学生创新训练项目”中期验收成绩-公示.xlsx",
+      "context": "",
+      "noticeBodyHash": "2d305c2f4b8298db9b7df15709fc08c5e0adf80078b9b4528eae3f2e339dddda",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-11T15:16:54.206781+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "d4cd0b2ceee4b5d0811c9042a5dd81033163c7ca2799069207154e9e2fa54be1",
+      "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18632581",
+      "noticeUrl": "https://pec.xjtu.edu.cn/info/1188/5637.htm",
+      "kind": "attachment",
+      "name": "附件2：西安交通大学2026年“陕西省大学生创新训练项目”中期验收成绩-公示.xlsx",
+      "context": "",
+      "noticeBodyHash": "2d305c2f4b8298db9b7df15709fc08c5e0adf80078b9b4528eae3f2e339dddda",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-11T15:16:55.280947+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
