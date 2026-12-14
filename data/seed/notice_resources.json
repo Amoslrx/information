@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 190,
+  "count": 200,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -70566,6 +70566,206 @@
         "maxPages": 5
       },
       "fetchedAt": "2026-12-13T13:35:56.387264+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "5d2ab4746144f74be2f01f758a648b24b093d0c177a448d0db23eb0c4227030e",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633044",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "kind": "attachment",
+      "name": "附件3：中期考核博士生个人信息表.doc",
+      "context": "",
+      "noticeBodyHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-14T14:18:45.343665+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "b1719d06934a7290301ccf416a195f703a8ae4c0d2ffba2cf88bc16be0060cef",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633045",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "kind": "attachment",
+      "name": "附件2：博士研究生中期进展报告.doc",
+      "context": "",
+      "noticeBodyHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-14T14:18:46.931203+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "4ff1846fc89e9c13f0687353db065ff9e640ac2c2df0c3254a186af8d75050ff",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633046",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "kind": "attachment",
+      "name": "附件1：电气学院博士生中期考核实施细则.doc",
+      "context": "",
+      "noticeBodyHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-14T14:18:48.472851+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "5666be8eaaa200ee7e8d1f06ab9091da953568dbc148feb5b5f39e7b428223eb",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633047",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "kind": "attachment",
+      "name": "附件5：研究生开题、中期考核实验安全风险评估报告.docx",
+      "context": "",
+      "noticeBodyHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-14T14:18:51.696279+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "d47bde15829287f398f2c77e02149df73192765d9bf1565678019fd811276871",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633048",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "kind": "attachment",
+      "name": "附件4：博士论文选题报告.doc",
+      "context": "",
+      "noticeBodyHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-14T14:18:53.229349+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "b815149a3dd4a1e47be6c3af84f4b36f138f79506edaf6e463134408946d95ed",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633049",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "kind": "attachment",
+      "name": "附件6：电气学院学科发展基础文献集管理与考核实施办法.docx",
+      "context": "",
+      "noticeBodyHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-14T14:18:54.532212+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "e4a4c98f2bdb3684858c2dd6c9ac89ad662839dab3f659c107bf69268ee79473",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633050",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "kind": "attachment",
+      "name": "附件7： 博士生未参加开题或中期考核情况说明表.doc",
+      "context": "",
+      "noticeBodyHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-14T14:18:57.054600+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "4cc4729edfac83a3e1a08af860a0fcd73163d778ba93734101046c89e455fcc2",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633051",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "kind": "attachment",
+      "name": "附件8：工程硕士博士研究生以实践成果申请学位可行性论证暨开题报告（以实践成果申请学位填写）.doc",
+      "context": "",
+      "noticeBodyHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-14T14:18:58.612728+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "06c0a5cdfc14bbe66bbe5b62aa0c8083ec3e6a032499464d5a4cc33f78a96b7c",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633052",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "kind": "attachment",
+      "name": "附件9：工程硕士博士研究生以实践成果申请学位实践进展暨中期考核报告（以实践成果申请学位填写）.doc",
+      "context": "",
+      "noticeBodyHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-14T14:19:03.846888+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "c3b595b158dc8863991d0ed7f370b3858130cbc610fc7802dc0a92d193d58096",
+      "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633053",
+      "noticeUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "kind": "attachment",
+      "name": "附件12：2026年12月博士生中期考核名单.xlsx",
+      "context": "",
+      "noticeBodyHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-14T14:19:04.938890+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",

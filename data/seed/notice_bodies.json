@@ -9,6 +9,16 @@
   "retries": 1,
   "targets": [
    {
+    "url": "https://jwc.xjtu.edu.cn/info/1093/10712.htm",
+    "title": "关于公布2025-2026学年第一学期线性代数与解析几何串讲辅导安排的通知",
+    "priority": null
+   },
+   {
+    "url": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+    "title": "关于2026年秋季学期博士中期考核的通知",
+    "priority": null
+   },
+   {
     "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
     "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
     "priority": null
@@ -100,19 +110,19 @@
    }
   ],
   "byStatus": {
-   "success": 0,
+   "success": 2,
    "empty": 1,
    "failed": 17,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1321,
+  "success": 1323,
   "empty": 1,
   "failed": 17
  },
- "count": 1339,
- "withBody": 1321,
+ "count": 1341,
+ "withBody": 1323,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -120,7 +130,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-13T13:35:35.787560+00:00",
+   "fetchedAt": "2026-12-14T14:18:40.700762+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -141,11 +151,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:03:00.732019+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -170,9 +175,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:35.787560+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:40.700762+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -180,7 +190,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-13T13:35:34.481728+00:00",
+   "fetchedAt": "2026-12-14T14:18:40.688757+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -201,11 +211,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-08T11:02:59.431971+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -230,9 +235,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-13T13:35:34.481728+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-14T14:18:40.688757+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -240,7 +250,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-13T13:35:34.454964+00:00",
+   "fetchedAt": "2026-12-14T14:18:38.669025+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -261,11 +271,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:58.945860+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -290,9 +295,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:34.454964+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:38.669025+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -300,7 +310,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-13T13:35:33.856193+00:00",
+   "fetchedAt": "2026-12-14T14:18:38.659492+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -321,11 +331,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:58.299021+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -350,9 +355,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:33.856193+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:38.659492+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -360,7 +370,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-13T13:35:32.430269+00:00",
+   "fetchedAt": "2026-12-14T14:18:38.422274+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -381,11 +391,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:57.188865+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -410,9 +415,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:32.430269+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:38.422274+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -420,7 +430,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-13T13:35:32.124237+00:00",
+   "fetchedAt": "2026-12-14T14:18:36.804446+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -441,11 +451,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:55.970722+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -470,9 +475,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:32.124237+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:36.804446+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -480,7 +490,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-13T13:35:31.559747+00:00",
+   "fetchedAt": "2026-12-14T14:18:36.507929+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -501,11 +511,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:55.955105+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -530,9 +535,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:31.559747+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:36.507929+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -540,7 +550,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-13T13:35:30.179160+00:00",
+   "fetchedAt": "2026-12-14T14:18:35.488057+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -561,11 +571,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:53.688777+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -590,9 +595,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:30.179160+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:35.488057+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -600,7 +610,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-13T13:35:29.958968+00:00",
+   "fetchedAt": "2026-12-14T14:18:35.065519+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -621,11 +631,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:53.678961+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -650,9 +655,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:29.958968+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:35.065519+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -660,7 +670,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-13T13:35:29.726552+00:00",
+   "fetchedAt": "2026-12-14T14:18:34.966479+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -681,11 +691,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-08T11:02:53.666365+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -710,9 +715,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-13T13:35:29.726552+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-14T14:18:34.966479+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -720,7 +730,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-13T13:35:29.116873+00:00",
+   "fetchedAt": "2026-12-14T14:18:34.484886+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -741,11 +751,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:53.334075+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -770,9 +775,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:29.116873+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:34.484886+00:00"
     }
    ],
-   "totalAttempts": 39
+   "totalAttempts": 40
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -780,7 +790,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-13T13:35:28.872418+00:00",
+   "fetchedAt": "2026-12-14T14:18:34.471988+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -801,11 +811,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:51.777003+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -830,9 +835,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:28.872418+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:34.471988+00:00"
     }
    ],
-   "totalAttempts": 39
+   "totalAttempts": 40
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -840,7 +850,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-13T13:35:28.517146+00:00",
+   "fetchedAt": "2026-12-14T14:18:33.713904+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -861,11 +871,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-08T11:02:51.770010+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -890,9 +895,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-13T13:35:28.517146+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-14T14:18:33.713904+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -900,7 +910,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-13T13:35:28.514906+00:00",
+   "fetchedAt": "2026-12-14T14:18:33.487741+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -921,11 +931,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:51.559094+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -950,9 +955,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:28.514906+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:33.487741+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -960,7 +970,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-13T13:35:26.790944+00:00",
+   "fetchedAt": "2026-12-14T14:18:33.415380+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -981,11 +991,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:51.139617+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1010,9 +1015,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:26.790944+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:33.415380+00:00"
     }
    ],
-   "totalAttempts": 38
+   "totalAttempts": 39
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1020,7 +1030,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-13T13:35:26.790106+00:00",
+   "fetchedAt": "2026-12-14T14:18:33.154042+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1041,11 +1051,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:49.560647+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1070,9 +1075,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:26.790106+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:33.154042+00:00"
     }
    ],
-   "totalAttempts": 39
+   "totalAttempts": 40
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1080,7 +1090,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-13T13:35:26.789473+00:00",
+   "fetchedAt": "2026-12-14T14:18:31.937833+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1101,11 +1111,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-08T11:02:49.266791+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1130,9 +1135,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:26.789473+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:31.937833+00:00"
     }
    ],
-   "totalAttempts": 11
+   "totalAttempts": 12
   },
   {
    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
@@ -1140,7 +1150,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-09",
    "source": "ces",
-   "fetchedAt": "2026-12-13T13:35:26.788342+00:00",
+   "fetchedAt": "2026-12-14T14:18:31.937419+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1185,9 +1195,540 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-13T13:35:26.788342+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-14T14:18:31.937419+00:00"
     }
    ],
-   "totalAttempts": 5
+   "totalAttempts": 6
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+   "title": "关于2026年秋季学期博士中期考核的通知",
+   "site": "电气学院",
+   "date": "2026-12-14",
+   "source": "ee_yjs",
+   "fetchedAt": "2026-12-14T14:18:31.936778+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "41d00cd30175f66a97606bb28ee047050d032c39da993638b09c20414fe0a18c",
+   "contentParserVersion": 2,
+   "body": "根据《西安交通大学关于博士研究生中期考核的若干规定》（西交研[2014]25号）等文件要求，我院拟定于2026年底-2027年1月初对博士学位论文中期进展情况进行考核。具体安排如下：\n一、考核时间：由教研室统一组织，应于2027年1月8日前完成（具体时间由教研室通知）\n二、参加考核对象：2025春博士（直博生在第三年考核）及以往未通过中期的博士生\n三、中期考核项目包括：学科基础综合成绩、研究进展和综合能力三个方面。今年起无法在系统中进行文献阅读，请大家参考文献目录(附件10)自行阅读。\n四、考核方式：考核采用答辩的方式进行，每个博士生的自我陈述时间为7分钟，考核小组专家提问5分钟。\n五、系统提交：博士生须在研究生管理信息系统中填报中期考核基本信息，具体操作流程见附件9。\n六、线下提交材料：\n《博士论文选题报告》（1份）\n《博士生中期进展报告》（1份）\n《成绩单》（1份）（仅答辩时提供）\n《博士生个人情况表》（5份）（仅答辩时提供）\n《研究生开题、中期考核实验安全风险评估报告》（1份）\n《电气工程学院学科发展基础文献集阅读卡》（1份）\n《文献综述报告》（1份）\n答辩PPT（仅答辩时提供）\n七、其他事项\n1.未参加选题的学生不能参加中期考核。\n2. 2021年9月1日，研究生院《关于进一步加强研究生学位论文质量保障的若干意见》已开始执行，其中第16条明确规定：“涉密论文须在论文开题时进行涉密审批，接受涉密管理，否则导师不得指导研究生以涉密内容撰写学位论文。涉密学位论文列入各级学位论文抽检范畴”。 根据以上要求，请需要办理涉密论文的同学在开题之前办理涉密论文相关手续，保障涉密学位论文质量，确保涉密学位论文的国家秘密安全。\n3. 不能按时参加中期考核的博士生（非全日制学生除外）及因公派出国（不延长学制）不能线下参加答辩的同学，需填写《博士生未参加开题/中期考核情况说明表》于考核前交至学院教务办公室报备。全日制博士生最多可申请延期一次。\n4. 考核完成后，由班级统一收齐《博士论文选题报告》、《博士生中期进展报告》、《研究生开题、中期考核实验安全风险评估报告》、《电气工程学院学科发展基础文献集阅读卡》及《文献综述报告》，于2027年1月12日下班前交至研究生教务办公室3-2086，并确保签字完整。\n5. 根据学校要求，首次参加中期考核排位在考核人数末尾20%的博士研究生（其中未按时参加考核的学生计算在后20%名单中），被认定为重点跟踪对象，在后续论文预答辩等环节重点专注，请各位同学予以重视。",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">根据《西安交通大学关于博士研究生中期考核的若干规定》（西交研</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">[2014]25</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">号）等文件要求，我院拟定于</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">202</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">6</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\"><span style=\"font-family:微软雅黑\">年底</span><span style=\"font-family:微软雅黑\">-202</span></span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">7</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\"><span style=\"font-family:微软雅黑\">年</span><span style=\"font-family:微软雅黑\">1月初对博士学位论文中期进展情况进行考核。具体安排如下：</span></span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">一、考核时间：由教研室统一组织，应于</span><strong><span style=\"font-family: 微软雅黑;color: rgb(255, 0, 0);letter-spacing: 0;font-size: 14px\">202</span></strong><strong><span style=\"font-family: 微软雅黑;color: rgb(255, 0, 0);letter-spacing: 0;font-size: 14px\">7</span></strong><strong><span style=\"font-family: 微软雅黑;color: rgb(255, 0, 0);letter-spacing: 0;font-size: 14px\"><span style=\"font-family:微软雅黑\">年</span><span style=\"font-family:微软雅黑\">1月</span></span></strong><strong><span style=\"font-family: 微软雅黑;color: rgb(255, 0, 0);letter-spacing: 0;font-size: 14px\">8</span></strong><strong><span style=\"font-family: 微软雅黑;color: rgb(255, 0, 0);letter-spacing: 0;font-size: 14px\">日前</span></strong><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">完成（具体时间由教研室通知）</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">二、参加考核对象：</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">202</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">5</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">春博士（直博生在第三年考核）及以往未通过中期的博士生</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\"><span style=\"font-family:微软雅黑\">三、中期考核项目包括：学科基础综合成绩、研究进展和综合能力三个方面。今年起无法在系统中进行文献阅读，请大家参考文献目录</span><span style=\"font-family:微软雅黑\">(附件10)自行阅读。</span></span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">四、考核方式：考核采用答辩的方式进行，每个博士生的自我陈述时间为</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">7</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">分钟，考核小组专家提问</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">5</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">分钟。</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\"><span style=\"font-family:微软雅黑\">五、系统提交：博士生须在研究生管理信息系统中填报中期考核基本信息，具体操作流程见附件</span><span style=\"font-family:微软雅黑\">9。</span></span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">六、线下提交材料：</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">《博士论文选题报告》（</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">1</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">份）</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">《博士生中期进展报告》（</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">1</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">份）</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">《成绩单》（</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">1</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">份）（仅答辩时提供）</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">《博士生个人情况表》（</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">5</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">份）<span style=\"font-family: 微软雅黑; text-indent: 32px;\">（仅答辩时提供）</span></span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">《研究生开题、中期考核实验安全风险评估报告》（</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">1</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">份）</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">《电气工程学院学科发展基础文献集阅读卡》（</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">1</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">份）</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">《文献综述报告》（</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">1</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">份）</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\"> 答辩</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">PPT<span style=\"font-family: 微软雅黑; text-indent: 32px;\">（仅答辩时提供）</span></span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">七、其他事项</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">1.</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">未参加选题的学生不能参加中期考核。</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">2. 2021</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">年</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">9</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">月</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">1</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">日，研究生院《关于进一步加强研究生学位论文质量保障的若干意见》已开始执行，其中第</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">16</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\"><span style=\"font-family:微软雅黑\">条明确规定：</span><span style=\"font-family:微软雅黑\">“涉密论文须在论文开题时进行涉密审批，接受涉密管理，否则导师不得指导研究生以涉密内容撰写学位论文。涉密学位论文列入各级学位论文抽检范畴”。 根据以上要求，请需要办理涉密论文的同学在开题之前办理涉密论文相关手续，保障涉密学位论文质量，确保涉密学位论文的国家秘密安全。</span></span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">3. </span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\"><span style=\"font-family:微软雅黑\">不能按时参加中期考核的博士生（非全日制学生除外）及因公派出国（不延长学制）不能线下参加答辩的同学，需填写《博士生未参加开题</span><span style=\"font-family:微软雅黑\">/中期考核情况说明表》于考核前交至学院教务办公室报备。全日制博士生最多可申请延期一次。</span></span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 32px;padding: 0;line-height: 27px\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">4. 考核完成后，由</span><strong><span style=\"font-family: 微软雅黑;color: rgb(255, 0, 0);letter-spacing: 0;font-size: 14px\">班级统一收齐</span></strong><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\"><span style=\"font-family:微软雅黑\">《博士论文选题报告》、《博士生中期进展报告》、《研究生开题、中期考核实验安全风险评估报告》、《电气工程学院学科发展基础文献集阅读卡》及《文献综述报告》，于</span><span style=\"font-family:微软雅黑\">202</span></span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">7</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\"><span style=\"font-family:微软雅黑\">年</span><span style=\"font-family:微软雅黑\">1月</span></span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">12</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\"><span style=\"font-family:微软雅黑\">日下班前交至研究生教务办公室</span><span style=\"font-family:微软雅黑\">3-2086，并</span></span><strong><span style=\"font-family: 微软雅黑;color: rgb(255, 0, 0);letter-spacing: 0;font-size: 14px\">确保签字完整</span></strong><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">。</span></p> \r\n   <p style=\"margin-top: 0;margin-right: 0;margin-left: 0;text-indent: 28px;padding: 0\"><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">       5. </span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">根据学校要求，首次参加中期考核排位在考核人数末尾</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">20%</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">的博士研究生（其中未按时参加考核的学生计算在后</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">20%</span><span style=\"font-family: 微软雅黑;letter-spacing: 0;font-size: 14px\">名单中），被认定为重点跟踪对象，在后续论文预答辩等环节重点专注，请各位同学予以重视。</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 1058,
+   "excerpt": "根据《西安交通大学关于博士研究生中期考核的若干规定》（西交研[2014]25号）等文件要求，我院拟定于2026年底-2027年1月初对博士学位论文中期进展情况进行考核。具体安排如下： 一、考核时间：由教研室统一组织，应于2027年1月8日前完成（具体时间由教研室通知） 二、参加考核对象：2025春博士（直博生在第三年考核）及以往未通过中期的博士生 三、中期考核项目包括：学科基础综合成绩、研究进展和综合能力三个方面。今年起无法在系统中进行文献阅读，请大家参考文献目录(附件10)自行阅读。 四、考核方式：考核采用答辩的方式进行，每个博士生的自我陈述时间为7分钟，考核小组专家提问5分钟。 五、系统提交：博士生须在研究生管理信息系统中填报中期考核基本信息，具体操作流程见附件9。",
+   "paragraphs": [
+    "根据《西安交通大学关于博士研究生中期考核的若干规定》（西交研[2014]25号）等文件要求，我院拟定于2026年底-2027年1月初对博士学位论文中期进展情况进行考核。具体安排如下：",
+    "一、考核时间：由教研室统一组织，应于2027年1月8日前完成（具体时间由教研室通知）",
+    "二、参加考核对象：2025春博士（直博生在第三年考核）及以往未通过中期的博士生",
+    "三、中期考核项目包括：学科基础综合成绩、研究进展和综合能力三个方面。今年起无法在系统中进行文献阅读，请大家参考文献目录(附件10)自行阅读。",
+    "四、考核方式：考核采用答辩的方式进行，每个博士生的自我陈述时间为7分钟，考核小组专家提问5分钟。",
+    "五、系统提交：博士生须在研究生管理信息系统中填报中期考核基本信息，具体操作流程见附件9。",
+    "六、线下提交材料：",
+    "《博士论文选题报告》（1份）",
+    "《博士生中期进展报告》（1份）",
+    "《成绩单》（1份）（仅答辩时提供）",
+    "《博士生个人情况表》（5份）（仅答辩时提供）",
+    "《研究生开题、中期考核实验安全风险评估报告》（1份）",
+    "《电气工程学院学科发展基础文献集阅读卡》（1份）",
+    "《文献综述报告》（1份）",
+    "答辩PPT（仅答辩时提供）",
+    "七、其他事项",
+    "1.未参加选题的学生不能参加中期考核。",
+    "2. 2021年9月1日，研究生院《关于进一步加强研究生学位论文质量保障的若干意见》已开始执行，其中第16条明确规定：“涉密论文须在论文开题时进行涉密审批，接受涉密管理，否则导师不得指导研究生以涉密内容撰写学位论文。涉密学位论文列入各级学位论文抽检范畴”。 根据以上要求，请需要办理涉密论文的同学在开题之前办理涉密论文相关手续，保障涉密学位论文质量，确保涉密学位论文的国家秘密安全。",
+    "3. 不能按时参加中期考核的博士生（非全日制学生除外）及因公派出国（不延长学制）不能线下参加答辩的同学，需填写《博士生未参加开题/中期考核情况说明表》于考核前交至学院教务办公室报备。全日制博士生最多可申请延期一次。",
+    "4. 考核完成后，由班级统一收齐《博士论文选题报告》、《博士生中期进展报告》、《研究生开题、中期考核实验安全风险评估报告》、《电气工程学院学科发展基础文献集阅读卡》及《文献综述报告》，于2027年1月12日下班前交至研究生教务办公室3-2086，并确保签字完整。",
+    "5. 根据学校要求，首次参加中期考核排位在考核人数末尾20%的博士研究生（其中未按时参加考核的学生计算在后20%名单中），被认定为重点跟踪对象，在后续论文预答辩等环节重点专注，请各位同学予以重视。"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633044",
+     "text": "附件3：中期考核博士生个人信息表.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633045",
+     "text": "附件2：博士研究生中期进展报告.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633046",
+     "text": "附件1：电气学院博士生中期考核实施细则.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633047",
+     "text": "附件5：研究生开题、中期考核实验安全风险评估报告.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633048",
+     "text": "附件4：博士论文选题报告.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633049",
+     "text": "附件6：电气学院学科发展基础文献集管理与考核实施办法.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633050",
+     "text": "附件7： 博士生未参加开题或中期考核情况说明表.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633051",
+     "text": "附件8：工程硕士博士研究生以实践成果申请学位可行性论证暨开题报告（以实践成果申请学位填写）.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633052",
+     "text": "附件9：工程硕士博士研究生以实践成果申请学位实践进展暨中期考核报告（以实践成果申请学位填写）.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633053",
+     "text": "附件12：2026年12月博士生中期考核名单.xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633054",
+     "text": "附件10：中期考核信息填报操作说明（学生端）.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633055",
+     "text": "附件11：学科基础文献集目录.xls",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633044",
+     "text": "附件3：中期考核博士生个人信息表.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633045",
+     "text": "附件2：博士研究生中期进展报告.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633046",
+     "text": "附件1：电气学院博士生中期考核实施细则.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633047",
+     "text": "附件5：研究生开题、中期考核实验安全风险评估报告.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633048",
+     "text": "附件4：博士论文选题报告.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633049",
+     "text": "附件6：电气学院学科发展基础文献集管理与考核实施办法.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633050",
+     "text": "附件7： 博士生未参加开题或中期考核情况说明表.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633051",
+     "text": "附件8：工程硕士博士研究生以实践成果申请学位可行性论证暨开题报告（以实践成果申请学位填写）.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633052",
+     "text": "附件9：工程硕士博士研究生以实践成果申请学位实践进展暨中期考核报告（以实践成果申请学位填写）.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633053",
+     "text": "附件12：2026年12月博士生中期考核名单.xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633054",
+     "text": "附件10：中期考核信息填报操作说明（学生端）.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://ee.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992223261&wbfileid=18633055",
+     "text": "附件11：学科基础文献集目录.xls",
+     "kind": "file"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-14T14:18:31.936778+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1093/10712.htm",
+   "title": "关于公布2025-2026学年第一学期线性代数与解析几何串讲辅导安排的通知",
+   "site": "教务处",
+   "date": "2026-12-14",
+   "source": "jwc_kcap",
+   "fetchedAt": "2026-12-14T14:18:31.935844+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "ed7685aae83ca0925707415c2e1fddf0ede123026a86d6eeb9ce713c57bb5c84",
+   "contentParserVersion": 2,
+   "body": "相关同学：\n为帮助同学们解决在课程学习中遇到的问题，数学学院开设线性代数与解析几何串讲班，详细安排见下表：\n日期\n节次\n科目\n内容\n授课\n教师\n地点\n12月22日\n19:00-22:00\n线性代数与解析几何I\n第1-4章\n张芳\nB-103\n12月25日\n19:00-22:00\n线性代数与解析几何II\n第1-4章\n张芳\nB-103\n12月28日\n19:00-22:00\n线性代数与解析几何I\n第5-8章\n李换琴\nB-103\n12月30日\n19:00-22:00\n线性代数与解析几何II\n第5-7章\n李换琴\nB-103\n望同学们积极参加，预祝取得好成绩！\n数学与统计学院\n2026年12月14日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p><span style=\"font-family: 楷体_gb2312; font-size: 21px;\"><span style=\"font-family: 楷体_GB2312;\">相关同学：</span></span></p> \r\n   <p style=\"text-indent: 43px; -ms-text-autospace: ideograph-numeric;\"><span style=\"font-family: 仿宋; font-size: 21px;\"><span style=\"font-family: 仿宋;\">为帮助同学们解决在课程学习中遇到的问题，数学学院开设线性代数与解析几何串讲班，详细安排见下表：</span></span></p> \r\n   <div align=\"center\"> \r\n    <table cellspacing=\"0\"> \r\n     <tbody> \r\n      <tr class=\"firstRow\" style=\"height: 46px;\"> \r\n       <td width=\"86\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); padding: 0px 7px; border: 1px solid windowtext; border-image: none;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">日期</span></span></strong></p></td> \r\n       <td width=\"114\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">节次</span></span></strong></p></td> \r\n       <td width=\"154\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">科目</span></span></strong></p></td> \r\n       <td width=\"75\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">内容</span></span></strong></p></td> \r\n       <td width=\"71\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">授课</span></span></strong></p><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">教师</span></span></strong></p></td> \r\n       <td width=\"126\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">地点</span></span></strong></p></td> \r\n      </tr> \r\n      <tr style=\"height: 46px;\"> \r\n       <td width=\"86\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">12月22日</span></p></td> \r\n       <td width=\"114\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">19:00-22:00</span></p></td> \r\n       <td width=\"167\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-size: 16px;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-style: normal; font-weight: bold;\">线性代数与解析几何I</span></strong></span></p></td> \r\n       <td width=\"75\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">第1-4章</span></p></td> \r\n       <td width=\"71\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">张芳</span></p></td> \r\n       <td width=\"139\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-family: 等线; font-size: 16px; font-style: normal;\">B-103</span></p></td> \r\n      </tr> \r\n      <tr style=\"height: 46px;\"> \r\n       <td width=\"86\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">12月25日</span></p></td> \r\n       <td width=\"127\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">19:00-22:00</span></p></td> \r\n       <td width=\"180\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-size: 16px;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-style: normal; font-weight: bold;\">线性代数与解析几何II</span></strong></span></p></td> \r\n       <td width=\"75\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">第1-4章</span></p></td> \r\n       <td width=\"71\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">张芳</span></p></td> \r\n       <td width=\"126\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-family: 等线; font-size: 16px; font-style: normal;\">B-103</span></p></td> \r\n      </tr> \r\n      <tr style=\"height: 46px;\"> \r\n       <td width=\"86\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">12月28日</span></p></td> \r\n       <td width=\"114\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">19:00-22:00</span></p></td> \r\n       <td width=\"193\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-size: 16px;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-style: normal; font-weight: bold;\">线性代数与解析几何I</span></strong></span></p></td> \r\n       <td width=\"75\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">第5-8章</span></p></td> \r\n       <td width=\"71\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">李换琴</span></p></td> \r\n       <td width=\"126\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-family: 等线; font-size: 16px; font-style: normal;\">B-103</span></p></td> \r\n      </tr> \r\n      <tr style=\"height: 46px;\"> \r\n       <td width=\"86\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">12月30日</span></p></td> \r\n       <td width=\"114\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">19:00-22:00</span></p></td> \r\n       <td width=\"206\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-size: 16px;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-style: normal; font-weight: bold;\">线性代数与解析几何II</span></strong></span></p></td> \r\n       <td width=\"75\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">第5-7章</span></p></td> \r\n       <td width=\"71\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">李换琴</span></p></td> \r\n       <td width=\"126\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-family: 等线; font-size: 16px; font-style: normal;\">B-103</span></p></td> \r\n      </tr> \r\n     </tbody> \r\n    </table> \r\n   </div> \r\n   <p style=\"text-indent: 43px; -ms-text-autospace: ideograph-numeric;\"><span style=\"font-family: 仿宋; font-size: 21px;\"><span style=\"font-family: 仿宋;\">望同学们积极参加，预祝取得好成绩！</span></span></p> \r\n   <p> </p> \r\n   <p><br></p> \r\n   <p style=\"text-align: right;\"><span style=\"font-family: 仿宋; font-size: 21px;\"><span style=\"font-family: 仿宋;\">数学与统计学院</span></span></p> \r\n   <p style=\"text-align: right;\"><span style=\"font-family: 仿宋; font-size: 21px;\"><span style=\"font-family: 仿宋;\">202</span></span><span style=\"font-family: 仿宋; font-size: 21px;\"><span style=\"font-family: 仿宋;\">6</span></span><span style=\"font-family: 仿宋; font-size: 21px;\"><span style=\"font-family: 仿宋;\">年</span><span style=\"font-family: 仿宋;\">12月1</span></span><span style=\"font-family: 仿宋; font-size: 21px;\"><span style=\"font-family: 仿宋;\">4</span></span><span style=\"font-family: 仿宋; font-size: 21px;\"><span style=\"font-family: 仿宋;\">日</span></span></p> \r\n   <p></p> \r\n  </div>",
+   "bodyLen": 296,
+   "excerpt": "相关同学： 为帮助同学们解决在课程学习中遇到的问题，数学学院开设线性代数与解析几何串讲班，详细安排见下表： 日期 节次 科目 内容 授课 教师 地点 12月22日 19:00-22:00 线性代数与解析几何I 第1-4章 张芳 B-103 12月25日 19:00-22:00 线性代数与解析几何II 第1-4章 张芳 B-103 12月28日 19:00-22:00 线性代数与解析几何I 第5-8章 李换琴 B-103 12月30日 19:00-22:00 线性代数与解析几何II 第5-7章 李换琴 B-103 望同学们积极参加，预祝取得好成绩！ 数学与统计学院 2026年12月14日",
+   "paragraphs": [
+    "相关同学：",
+    "为帮助同学们解决在课程学习中遇到的问题，数学学院开设线性代数与解析几何串讲班，详细安排见下表：",
+    "望同学们积极参加，预祝取得好成绩！",
+    "数学与统计学院",
+    "2026年12月14日"
+   ],
+   "tables": [
+    {
+     "rows": [
+      [
+       {
+        "text": "日期",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "节次",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "科目",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "内容",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "授课\n教师",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "地点",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "12月22日",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "19:00-22:00",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "线性代数与解析几何I",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "第1-4章",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "张芳",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B-103",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "12月25日",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "19:00-22:00",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "线性代数与解析几何II",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "第1-4章",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "张芳",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B-103",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "12月28日",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "19:00-22:00",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "线性代数与解析几何I",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "第5-8章",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "李换琴",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B-103",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "12月30日",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "19:00-22:00",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "线性代数与解析几何II",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "第5-7章",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "李换琴",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "B-103",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ]
+     ],
+     "html": "<table cellspacing=\"0\"> \r\n     <tbody> \r\n      <tr class=\"firstRow\" style=\"height: 46px;\"> \r\n       <td width=\"86\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); padding: 0px 7px; border: 1px solid windowtext; border-image: none;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">日期</span></span></strong></p></td> \r\n       <td width=\"114\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">节次</span></span></strong></p></td> \r\n       <td width=\"154\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">科目</span></span></strong></p></td> \r\n       <td width=\"75\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">内容</span></span></strong></p></td> \r\n       <td width=\"71\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">授课</span></span></strong></p><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">教师</span></span></strong></p></td> \r\n       <td width=\"126\" nowrap=\"\" valign=\"center\" style=\"background: rgb(242, 242, 242); border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px;\"><p style=\"text-align: center; vertical-align: middle;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 15px; font-style: normal; font-weight: bold;\"><span style=\"font-family: 等线;\">地点</span></span></strong></p></td> \r\n      </tr> \r\n      <tr style=\"height: 46px;\"> \r\n       <td width=\"86\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">12月22日</span></p></td> \r\n       <td width=\"114\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">19:00-22:00</span></p></td> \r\n       <td width=\"167\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-size: 16px;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-style: normal; font-weight: bold;\">线性代数与解析几何I</span></strong></span></p></td> \r\n       <td width=\"75\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">第1-4章</span></p></td> \r\n       <td width=\"71\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">张芳</span></p></td> \r\n       <td width=\"139\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-family: 等线; font-size: 16px; font-style: normal;\">B-103</span></p></td> \r\n      </tr> \r\n      <tr style=\"height: 46px;\"> \r\n       <td width=\"86\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">12月25日</span></p></td> \r\n       <td width=\"127\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">19:00-22:00</span></p></td> \r\n       <td width=\"180\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-size: 16px;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-style: normal; font-weight: bold;\">线性代数与解析几何II</span></strong></span></p></td> \r\n       <td width=\"75\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">第1-4章</span></p></td> \r\n       <td width=\"71\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">张芳</span></p></td> \r\n       <td width=\"126\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-family: 等线; font-size: 16px; font-style: normal;\">B-103</span></p></td> \r\n      </tr> \r\n      <tr style=\"height: 46px;\"> \r\n       <td width=\"86\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">12月28日</span></p></td> \r\n       <td width=\"114\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">19:00-22:00</span></p></td> \r\n       <td width=\"193\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-size: 16px;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-style: normal; font-weight: bold;\">线性代数与解析几何I</span></strong></span></p></td> \r\n       <td width=\"75\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">第5-8章</span></p></td> \r\n       <td width=\"71\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">李换琴</span></p></td> \r\n       <td width=\"126\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-family: 等线; font-size: 16px; font-style: normal;\">B-103</span></p></td> \r\n      </tr> \r\n      <tr style=\"height: 46px;\"> \r\n       <td width=\"86\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">12月30日</span></p></td> \r\n       <td width=\"114\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">19:00-22:00</span></p></td> \r\n       <td width=\"206\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-size: 16px;\"><strong><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-style: normal; font-weight: bold;\">线性代数与解析几何II</span></strong></span></p></td> \r\n       <td width=\"75\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">第5-7章</span></p></td> \r\n       <td width=\"71\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"color: rgb(0, 0, 0); font-family: 等线; font-size: 16px; font-style: normal;\">李换琴</span></p></td> \r\n       <td width=\"126\" nowrap=\"\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"text-align: center; vertical-align: middle;\"><span style=\"font-family: 等线; font-size: 16px; font-style: normal;\">B-103</span></p></td> \r\n      </tr> \r\n     </tbody> \r\n    </table>"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "table",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-14T14:18:31.935844+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://ee.xjtu.edu.cn/info/1383/16060.htm",

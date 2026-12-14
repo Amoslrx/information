@@ -180,13 +180,13 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2476,
+  "count": 2478,
   "matched_count": 543,
   "competition_related_count": 901,
   "by_site": {
-    "教务处": 550,
+    "教务处": 551,
+    "电气学院": 237,
     "实践教学中心": 404,
-    "电气学院": 236,
     "能动学院": 71,
     "中国电工技术学会": 4,
     "RoboMaster官网": 30,
@@ -217,6 +217,28 @@
     "西交ACM校队（VJudge）": 1
   },
   "items": [
+    {
+      "date": "2026-12-14",
+      "title": "关于公布2025-2026学年第一学期线性代数与解析几何串讲辅导安排的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10712.htm",
+      "source": "jwc_kcap",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": "关于2026年秋季学期博士中期考核的通知",
+      "url": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "source": "ee_yjs",
+      "site": "电气学院",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
     {
       "date": "2026-12-11",
       "title": "关于启动2027年新增学士学位授权专业申报工作的通知",

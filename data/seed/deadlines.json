@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1339,
+  "count": 1341,
   "with_deadline": 182,
   "items": [
     {
@@ -58705,6 +58705,104 @@
       "snippet": "评定对象： 除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。 提交材料： （1）《研究生海外合作导师评价表》、《研究生海外访学奖助金申请表》、成绩单复印件（访学地的课程学习成绩）；（其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填） （2）在线填写收集表2026年秋季学期研究生海外访学奖助金评定结果统计表（电子版）【腾讯文档】2026年秋季研究生海外访学奖助金评定统计表 https://docs.qq.com/form/page/DRWZxVUtkR1ZKUFhs （3）申请评定一等奖助金的研究生还需填写《电气学院研究生海外访学奖助金材料登记表》以及相应材料证明。 研究生参加距离回国返校时间最近的一次评定，且只能参加一次。 欠费研究生取消参评资格。"
     },
     {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+      "title": "关于2026年秋季学期博士中期考核的通知",
+      "noticeDate": "2026-12-14",
+      "contentHash": "84b717ccf676023a582ed9029f6a3a37896d8db496172add0041c216f32effc5",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": null,
+          "raw": "根据《西安交通大学关于博士研究生中期考核的若干规定》（西交研[2014]25号）等文件要求，我院拟定于2026年底-2027年1月初对博士学位论文中期进展情况进行考核。",
+          "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+          "location": {
+            "type": "body",
+            "start": 0,
+            "end": 84
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "month_precision"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-01-08",
+          "raw": "一、考核时间：由教研室统一组织，应于2027年1月8日前完成（具体时间由教研室通知）",
+          "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+          "location": {
+            "type": "body",
+            "start": 92,
+            "end": 134
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2021-09-01",
+          "raw": "2. 2021年9月1日，研究生院《关于进一步加强研究生学位论文质量保障的若干意见》已开始执行，其中第16条明确规定：“涉密论文须在论文开题时进行涉密审批，接受涉密管理，否则导师不得指导研究生以涉密内容撰写学位论文。",
+          "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+          "location": {
+            "type": "body",
+            "start": 528,
+            "end": 636
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2021年9月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-01-12",
+          "raw": "4. 考核完成后，由班级统一收齐《博士论文选题报告》、《博士生中期进展报告》、《研究生开题、中期考核实验安全风险评估报告》、《电气工程学院学科发展基础文献集阅读卡》及《文献综述报告》，于2027年1月12日下班前交至研究生教务办公室3-2086，并确保签字完整。",
+          "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16061.htm",
+          "location": {
+            "type": "body",
+            "start": 828,
+            "end": 959
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月12日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1058,
+      "snippet": "根据《西安交通大学关于博士研究生中期考核的若干规定》（西交研[2014]25号）等文件要求，我院拟定于2026年底-2027年1月初对博士学位论文中期进展情况进行考核。具体安排如下： 一、考核时间：由教研室统一组织，应于2027年1月8日前完成（具体时间由教研室通知） 二、参加考核对象：2025春博士（直博生在第三年考核）及以往未通过中期的博士生 三、中期考核项目包括：学科基础综合成绩、研究进展和综合能力三个方面。今年起无法在系统中进行文献阅读，请大家参考文献目录(附件10)自行阅读。 四、考核方式：考核采用答辩的方式进行，每个博士生的自我陈述时间为7分钟，考核小组专家提问5分钟。 五、系统提交：博士生须在研究生管理信息系统中填报中期考核基本信息，具体操作流程见附件9。"
+    },
+    {
       "url": "https://ee.xjtu.edu.cn/info/1420/14652.htm",
       "title": "",
       "noticeDate": "",
@@ -84075,6 +84173,128 @@
       ],
       "bodyLen": 200,
       "snippet": "相关同学： 为帮助同学们解决在课程学习中遇到的问题，数学学院开设概率论与数理统计串讲班，详细安排见下表： 日期 节次 科目 串讲辅导内容 授课教师 地点 12月15日 19:00-22:00 概率论与数理统计 第1-4章 赵小艳 A103 12月16日 19:00-22:00 概率论与数理统计 第5-8章 戴永红 D105 望同学们积极参加，预祝取得好成绩！ 数学与统计学院 2026年12月11日"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10712.htm",
+      "title": "关于公布2025-2026学年第一学期线性代数与解析几何串讲辅导安排的通知",
+      "noticeDate": "2026-12-14",
+      "contentHash": "ed7685aae83ca0925707415c2e1fddf0ede123026a86d6eeb9ce713c57bb5c84",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-22",
+          "raw": "12月22日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10712.htm",
+          "location": {
+            "type": "body",
+            "start": 75,
+            "end": 81
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月22日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-25",
+          "raw": "12月25日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10712.htm",
+          "location": {
+            "type": "body",
+            "start": 120,
+            "end": 126
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月25日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-28",
+          "raw": "12月28日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10712.htm",
+          "location": {
+            "type": "body",
+            "start": 166,
+            "end": 172
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月28日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-30",
+          "raw": "12月30日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10712.htm",
+          "location": {
+            "type": "body",
+            "start": 212,
+            "end": 218
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月30日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-14",
+          "raw": "2026年12月14日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10712.htm",
+          "location": {
+            "type": "body",
+            "start": 285,
+            "end": 296
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月14日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 296,
+      "snippet": "相关同学： 为帮助同学们解决在课程学习中遇到的问题，数学学院开设线性代数与解析几何串讲班，详细安排见下表： 日期 节次 科目 内容 授课 教师 地点 12月22日 19:00-22:00 线性代数与解析几何I 第1-4章 张芳 B-103 12月25日 19:00-22:00 线性代数与解析几何II 第1-4章 张芳 B-103 12月28日 19:00-22:00 线性代数与解析几何I 第5-8章 李换琴 B-103 12月30日 19:00-22:00 线性代数与解析几何II 第5-7章 李换琴 B-103 望同学们积极参加，预祝取得好成绩！ 数学与统计学院 2026年12月14日"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1093/9594.htm",
