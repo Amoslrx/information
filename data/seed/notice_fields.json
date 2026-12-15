@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1341,
+  "count": 1344,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -483,6 +483,350 @@
         "timeline": [],
         "contacts": [],
         "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+      "title": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+      "date": "2026-12-15",
+      "contentHash": "9c217b89dcac56d842407dbb845f92ca835cda7d369bb48db7e624c65005723b",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "9c217b89dcac56d842407dbb845f92ca835cda7d369bb48db7e624c65005723b",
+        "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [
+          {
+            "value": "序号 学校名称 队伍名称 赛项",
+            "raw": "序号 学校名称 队伍名称 赛项",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+            "location": {
+              "type": "body",
+              "start": 143,
+              "end": 158
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "id": "track-95de03d5b8"
+          }
+        ],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-15",
+            "raw": "2026-12-15",
+            "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+            "location": {
+              "type": "body",
+              "start": 38,
+              "end": 48
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026-12-15",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "date": "2026-12-15",
+      "contentHash": "00b8bf9d4fc98b07b914e624791ccf07ad459b8381dcccb6cae522a4b3014453",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "00b8bf9d4fc98b07b914e624791ccf07ad459b8381dcccb6cae522a4b3014453",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+        "competitionNames": [
+          {
+            "value": "第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛",
+            "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 41
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [
+          {
+            "value": "第十二届",
+            "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 41
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-20",
+            "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+            "location": {
+              "type": "body",
+              "start": 262,
+              "end": 287
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": "08:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月20日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-18",
+            "raw": "电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+            "location": {
+              "type": "body",
+              "start": 404,
+              "end": 462
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "submission",
+            "time": "17:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月18日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-15",
+            "raw": "2026年12月15日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+            "location": {
+              "type": "body",
+              "start": 893,
+              "end": 904
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月15日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [
+          {
+            "kind": "qq",
+            "number": {
+              "value": "154153968",
+              "raw": "学校官方QQ群：154153968（通知发布群，请参赛同学务必进群）",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+              "location": {
+                "type": "body",
+                "start": 794,
+                "end": 828
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          }
+        ],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "date": "2026-12-15",
+      "contentHash": "00b8bf9d4fc98b07b914e624791ccf07ad459b8381dcccb6cae522a4b3014453",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "00b8bf9d4fc98b07b914e624791ccf07ad459b8381dcccb6cae522a4b3014453",
+        "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+        "competitionNames": [
+          {
+            "value": "第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛",
+            "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 41
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [
+          {
+            "value": "第十二届",
+            "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 41
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-20",
+            "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+            "location": {
+              "type": "body",
+              "start": 262,
+              "end": 287
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": "08:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月20日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-18",
+            "raw": "电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+            "location": {
+              "type": "body",
+              "start": 404,
+              "end": 462
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "submission",
+            "time": "17:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月18日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-15",
+            "raw": "2026年12月15日",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+            "location": {
+              "type": "body",
+              "start": 893,
+              "end": 904
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月15日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [
+          {
+            "kind": "qq",
+            "number": {
+              "value": "154153968",
+              "raw": "学校官方QQ群：154153968（通知发布群，请参赛同学务必进群）",
+              "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+              "location": {
+                "type": "body",
+                "start": 794,
+                "end": 828
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          }
+        ],
         "model": {
           "status": "disabled",
           "error": ""

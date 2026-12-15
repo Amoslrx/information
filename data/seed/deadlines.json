@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1341,
+  "count": 1344,
   "with_deadline": 182,
   "items": [
     {
@@ -43031,6 +43031,82 @@
       ],
       "bodyLen": 1068,
       "snippet": "各学院（部）、中心及有关单位： 全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。 一、大赛主题： Ai3D数实融合 全民共创 二、支持赛项 1、开放赛项，下设四大竞赛方向及评审赛项： 1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。"
+    },
+    {
+      "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "noticeDate": "2026-12-15",
+      "contentHash": "00b8bf9d4fc98b07b914e624791ccf07ad459b8381dcccb6cae522a4b3014453",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-20",
+          "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+          "location": {
+            "type": "body",
+            "start": 262,
+            "end": 287
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": "08:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月20日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+          "location": {
+            "type": "body",
+            "start": 404,
+            "end": 462
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": "17:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-15",
+          "raw": "2026年12月15日",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+          "location": {
+            "type": "body",
+            "start": 893,
+            "end": 904
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月15日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 904,
+      "snippet": "各学院（部、中心）及有关单位，各参赛学生： 根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下： 一、竞赛主题、形式及具体时间 1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。 2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。 3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知） 二、参赛要求 1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。"
     },
     {
       "url": "https://ee.xjtu.edu.cn/info/1382/13498.htm",
@@ -111410,6 +111486,82 @@
       "snippet": "各学院（部）、中心及有关单位： 全国三维数字化创新设计大赛（Digital Design Dimensions Show，简称：3D大赛，3DDS或3DShow）。锚定“十五五”开局目标，以新质生产力为引领，推动科技与文化、工业与艺术深度融合。全国3D大赛坚持“Ai3D数实融合 全民共创”的发展方向，践行教育、科技、人才一体化协同发展理念，搭建青年实践创新平台，引导广大青年投身数字化领域的创意、创造、创新、创业实践。以赛事赋能人才培育，释放青年创造活力，拓展文化融合应用新场景，培育高水平数字人才，打通科教资源与产业发展的衔接通道，助力数字经济提质升级，为新质生产力发展与新兴未来产业建设注入源源不断的青春动能。 一、大赛主题： Ai3D数实融合 全民共创 二、支持赛项 1、开放赛项，下设四大竞赛方向及评审赛项： 1）数字工业设计大赛：项目包含且不限于以下方向或环节：工业产品/外观设计、人机工程设计、机电工程设计、工程分析计算、工业过程仿真、模具/工装设计、数控编程/3D打印/智能制造等。"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "noticeDate": "2026-12-15",
+      "contentHash": "00b8bf9d4fc98b07b914e624791ccf07ad459b8381dcccb6cae522a4b3014453",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-20",
+          "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+          "location": {
+            "type": "body",
+            "start": 262,
+            "end": 287
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": "08:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月20日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+          "location": {
+            "type": "body",
+            "start": 404,
+            "end": 462
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": "17:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-15",
+          "raw": "2026年12月15日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+          "location": {
+            "type": "body",
+            "start": 893,
+            "end": 904
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月15日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 904,
+      "snippet": "各学院（部、中心）及有关单位，各参赛学生： 根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下： 一、竞赛主题、形式及具体时间 1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。 2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。 3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知） 二、参赛要求 1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1172/6689.htm",
       "title": "2014年5月全国大学英语四、六级网考报名通知",
       "noticeDate": "2014-04-21",
@@ -159154,6 +159306,40 @@
       ],
       "bodyLen": 930,
       "snippet": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示 2026-12-08 DJI 大疆 RoboMaster AWARD 2026 获奖人公示 根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段： 获奖类别 获奖方向 姓名 学校 队名 DJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源 机械 庞博为 南京理工大学 Alliance 机械 叶昕迪 同济大学 SuperPower 机械 王金鹏 山东科技大学 SmartRobot 控制 郑德轩 东北大学 TDT 嵌入式 刘浩楠 西安电子科技大学 IRobot 算法 杨佳轩 同济大学 SuperPower 算法 祝逸骁 上海交通大学 交龙 算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰 硬件 华一舟 合肥工业大学（宣城校…"
+    },
+    {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+      "title": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+      "noticeDate": "2026-12-15",
+      "contentHash": "9c217b89dcac56d842407dbb845f92ca835cda7d369bb48db7e624c65005723b",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-15",
+          "raw": "2026-12-15",
+          "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+          "location": {
+            "type": "body",
+            "start": 38,
+            "end": 48
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026-12-15",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 8167,
+      "snippet": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单 2026-12-15 RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评须知：https://bbs.robomaster.com/wiki/20204847/2290105?source=7 序号 学校名称 队伍名称 赛项 3V3对抗赛 步兵对抗赛 1 安徽大学 Supremacy √ √ 2 安徽开放大学 徽云御算 √ 3 安徽理工大学 鸿烈 √ √ 4 安徽信息工程学院 Artisans √ 5 澳门理工大学 九霄 √ √ 6 北部湾大学 飞虎 √ √ 7 北方工业大学 DreamTeam √ 8 北华航天工业学院 问天 √ 9 北京工业大学 PIP √ 10 北京航空航天大学 Transistor √ √ 11 北京化工大学 百花 √ √ 12 北京交通大学 BNGU √ √ 13 北京科技大学 Reborn √ 14 北京科技职业大学 Jaeger机甲猎人 √ 15 北京理工大学 追梦 √ 16 北京理工大学（珠海） 毅恒 √ 17 北京林业大学…"
     },
     {
       "url": "https://xjefy.cn/defsyy/info/5881/260321.htm",

@@ -1,20 +1,20 @@
 // 由 scripts/build_site_data.py 自动生成, 请勿手工编辑
-// 生成时间: 2026-12-14 22:20
+// 生成时间: 2026-12-16 03:41
 window.SITE_DATA = {
- "generatedAt": "2026-12-14 22:20",
+ "generatedAt": "2026-12-16 03:41",
  "stats": {
   "competitions": 94,
-  "notices": 2478,
-  "noticesMatched": 543,
-  "noticesCompetition": 901,
-  "noticesCampus": 148,
+  "notices": 2481,
+  "noticesMatched": 546,
+  "noticesCompetition": 903,
+  "noticesCampus": 150,
   "noticesWithDeadline": 182,
   "competitionsOpen": 0,
   "competitionsSelecting": 0,
   "competitionsRecruiting": 0,
-  "today": "2026-12-14",
+  "today": "2026-12-16",
   "noticeFrom": "2003-12-19",
-  "noticeTo": "2026-12-14",
+  "noticeTo": "2026-12-15",
   "eeDist": {
    "5": 10,
    "4": 10,
@@ -30,19 +30,19 @@ window.SITE_DATA = {
    "C类": 8
   },
   "noticeCat": {
-   "其他": 899,
+   "学科竞赛": 823,
+   "其他": 900,
    "教学信息": 305,
    "社会实践": 212,
-   "学科竞赛": 821,
    "等级考试": 67,
    "思政学习": 109,
    "文体竞赛": 65
   },
   "noticeGroup": {
-   "其他": 899,
+   "学科竞赛": 890,
+   "其他": 900,
    "教学信息": 305,
    "社会实践": 212,
-   "学科竞赛": 888,
    "思政学习": 109,
    "文体竞赛": 65
   },
@@ -50,12 +50,12 @@ window.SITE_DATA = {
   "xjtuKnown": 27,
   "crawledPages": 106,
   "bySite": {
-   "教务处": 551,
+   "实践教学中心": 405,
+   "教务处": 552,
+   "RoboMaster官网": 31,
    "电气学院": 237,
-   "实践教学中心": 404,
    "能动学院": 71,
    "中国电工技术学会": 4,
-   "RoboMaster官网": 30,
    "校团委": 1054,
    "ROBOCON官网": 14,
    "研究生院": 76,
@@ -117,29 +117,29 @@ window.SITE_DATA = {
     "conflict": 1
    },
    "relatedCoverage": {
-    "total": 543,
-    "success": 523,
+    "total": 546,
+    "success": 526,
     "failed": 15,
     "empty": 0,
     "pending": 5,
-    "withFields": 523,
-    "successRate": 0.9632
+    "withFields": 526,
+    "successRate": 0.9634
    },
    "currentCoverage": {
-    "total": 106,
-    "success": 100,
+    "total": 107,
+    "success": 101,
     "failed": 6,
     "empty": 0,
     "pending": 0,
-    "withFields": 100,
-    "successRate": 0.9434
+    "withFields": 101,
+    "successRate": 0.9439
    },
    "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 20,
+    "total": 21,
     "byStatus": {
-     "success": 2,
+     "success": 3,
      "empty": 1,
      "failed": 17,
      "pending": 0
@@ -7760,7 +7760,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:35.065519+00:00",
+        "fetchedAt": "2026-12-15T19:38:57.570434+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -13255,7 +13255,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:35.065519+00:00",
+      "fetchedAt": "2026-12-15T19:38:57.570434+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -63527,7 +63527,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:33.154042+00:00",
+        "fetchedAt": "2026-12-15T19:38:54.600740+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63541,7 +63541,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:33.415380+00:00",
+        "fetchedAt": "2026-12-15T19:38:54.783308+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63555,7 +63555,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:33.487741+00:00",
+        "fetchedAt": "2026-12-15T19:38:54.856380+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63569,7 +63569,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:34.471988+00:00",
+        "fetchedAt": "2026-12-15T19:38:56.290065+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -64998,7 +64998,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:33.154042+00:00",
+      "fetchedAt": "2026-12-15T19:38:54.600740+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65012,7 +65012,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:33.415380+00:00",
+      "fetchedAt": "2026-12-15T19:38:54.783308+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65026,7 +65026,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:33.487741+00:00",
+      "fetchedAt": "2026-12-15T19:38:54.856380+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65040,7 +65040,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:34.471988+00:00",
+      "fetchedAt": "2026-12-15T19:38:56.290065+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -86676,7 +86676,9 @@ window.SITE_DATA = {
       "groups": "resource_pending"
      },
      "complete": true,
-     "tracks": {},
+     "tracks": {
+      "track-95de03d5b8": "序号 学校名称 队伍名称 赛项"
+     },
      "timeline": [],
      "changes": [],
      "registration": {
@@ -86686,6 +86688,12 @@ window.SITE_DATA = {
       "nextDeadline": null
      },
      "notices": [
+      {
+       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+       "title": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+       "date": "2026-12-15",
+       "hasBody": true
+      },
       {
        "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
        "title": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
@@ -86726,9 +86734,23 @@ window.SITE_DATA = {
        "groups": "resource_pending"
       },
       "noticeCounts": {
-       "confirmed": 4
+       "confirmed": 5
       },
       "notices": [
+       {
+        "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+        "title": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+        "date": "2026-12-15",
+        "state": "confirmed",
+        "fetchStatus": "success",
+        "error": "",
+        "fetchedAt": "2026-12-15T19:38:53.262108+00:00",
+        "hasFields": true,
+        "resourceHints": [],
+        "identityConflicts": [],
+        "editionId": "f34e2bfba342c41b",
+        "identityState": "confirmed"
+       },
        {
         "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1955",
         "title": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单",
@@ -90423,16 +90445,30 @@ window.SITE_DATA = {
     ],
     "hasRelatedNotice": true,
     "hasCurrentNotice": true,
-    "noticeCount": 29,
-    "currentNoticeCount": 4,
+    "noticeCount": 30,
+    "currentNoticeCount": 5,
     "noticeCounts": {
-     "confirmed": 27,
+     "confirmed": 28,
      "body_pending": 2
     },
     "currentNoticeCounts": {
-     "confirmed": 4
+     "confirmed": 5
     },
     "notices": [
+     {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+      "title": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+      "date": "2026-12-15",
+      "state": "confirmed",
+      "fetchStatus": "success",
+      "error": "",
+      "fetchedAt": "2026-12-15T19:38:53.262108+00:00",
+      "hasFields": true,
+      "resourceHints": [],
+      "identityConflicts": [],
+      "editionId": "f34e2bfba342c41b",
+      "identityState": "confirmed"
+     },
      {
       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
       "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
@@ -92015,17 +92051,17 @@ window.SITE_DATA = {
      }
     ]
    },
-   "noticeCount": 29,
+   "noticeCount": 30,
    "latestNotice": {
-    "title": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
-    "date": "2026-12-08",
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+    "title": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+    "date": "2026-12-15",
+    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
     "competition": "Robomasters全国大学生机器人大赛",
     "moeNo": null,
     "site": "RoboMaster官网",
     "sourceLabel": "RoboMaster · 官方公告",
     "dateUnavailableReason": "",
-    "isCompetition": true,
+    "isCompetition": false,
     "isCampus": false,
     "deadline": "",
     "deadlineScore": 0,
@@ -92034,29 +92070,16 @@ window.SITE_DATA = {
     "group": "其他",
     "fetchStatus": "success",
     "fetchError": "",
-    "fetchedAt": "2026-12-08T11:02:47.931839+00:00",
+    "fetchedAt": "2026-12-15T19:38:53.262108+00:00",
     "identitySources": [],
     "noticeReferences": [
      {
-      "value": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1914",
-      "raw": "《DJI 大疆 RoboMaster AWARD 2026 评选公告》",
-      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "value": "https://bbs.robomaster.com/wiki/20204847/2290105?source=7",
+      "raw": "https://bbs.robomaster.com/wiki/20204847/2290105?source=7",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
       "location": {
        "type": "link",
-       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1914"
-      },
-      "method": "rule",
-      "verification": "source_matched",
-      "flags": [],
-      "trackId": null
-     },
-     {
-      "value": "http://dji.com",
-      "raw": "dji.com",
-      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
-      "location": {
-       "type": "link",
-       "url": "http://dji.com"
+       "url": "https://bbs.robomaster.com/wiki/20204847/2290105?source=7"
       },
       "method": "rule",
       "verification": "source_matched",
@@ -92065,11 +92088,11 @@ window.SITE_DATA = {
      }
     ],
     "resourceHints": [],
-    "excerpt": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 RoboMaster AWARD 2026 获奖人公示\n根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校 队名\nDJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源\n机械 庞博为 南京理工大学 Alliance\n机械 叶昕迪 同济大学 SuperPower\n机械 王金鹏 山东科技大学 SmartRobot\n控制 郑德轩 东北大学 TDT\n嵌入式 刘浩楠 西安电子科技大学 IRobot\n算法 杨佳轩 同济大学 SuperPower\n算法 祝逸骁 上海交通大学 交龙\n算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰\n硬件 华一舟 合肥工业大学（宣城校…",
+    "excerpt": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单\n2026-12-15\nRoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评须知：https://bbs.robomaster.com/wiki/20204847/2290105?source=7\n序号 学校名称 队伍名称 赛项\n3V3对抗赛 步兵对抗赛\n1 安徽大学 Supremacy √ √\n2 安徽开放大学 徽云御算\n√\n3 安徽理工大学 鸿烈 √ √\n4 安徽信息工程学院 Artisans √\n5 澳门理工大学 九霄 √ √\n6 北部湾大学 飞虎 √ √\n7 北方工业大学 DreamTeam √\n8 北华航天工业学院 问天\n√\n9 北京工业大学 PIP √\n10 北京航空航天大学 Transistor √ √\n11 北京化工大学 百花 √ √\n12 北京交通大学 BNGU √ √\n13 北京科技大学 Reborn √\n14 北京科技职业大学 Jaeger机甲猎人\n√\n15 北京理工大学 追梦 √\n16 北京理工大学（珠海） 毅恒 √\n17 北京林业大学…",
     "excerptEvidence": {
-     "value": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 RoboMaster AWARD 2026 获奖人公示\n根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校 队名\nDJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源\n机械 庞博为 南京理工大学 Alliance\n机械 叶昕迪 同济大学 SuperPower\n机械 王金鹏 山东科技大学 SmartRobot\n控制 郑德轩 东北大学 TDT\n嵌入式 刘浩楠 西安电子科技大学 IRobot\n算法 杨佳轩 同济大学 SuperPower\n算法 祝逸骁 上海交通大学 交龙\n算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰\n硬件 华一舟 合肥工业大学（宣城校",
-     "raw": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 RoboMaster AWARD 2026 获奖人公示\n根据《DJI 大疆 RoboMaster AWARD 2026 评选公告》 ，DJI 大疆 RoboMaster AWARD 2026（以下简称“DJI RM AWARD 2026”）的70名候选人经过面试评审流程后，以下17名 DJI RM AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校 队名\nDJI RM AWARD（技术） 机械 陈诣博 华东理工大学 起源\n机械 庞博为 南京理工大学 Alliance\n机械 叶昕迪 同济大学 SuperPower\n机械 王金鹏 山东科技大学 SmartRobot\n控制 郑德轩 东北大学 TDT\n嵌入式 刘浩楠 西安电子科技大学 IRobot\n算法 杨佳轩 同济大学 SuperPower\n算法 祝逸骁 上海交通大学 交龙\n算法 何文杰 哈尔滨工业大学（深圳） 南工骁鹰\n硬件 华一舟 合肥工业大学（宣城校",
-     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+     "value": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单\n2026-12-15\nRoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评须知：https://bbs.robomaster.com/wiki/20204847/2290105?source=7\n序号 学校名称 队伍名称 赛项\n3V3对抗赛 步兵对抗赛\n1 安徽大学 Supremacy √ √\n2 安徽开放大学 徽云御算\n√\n3 安徽理工大学 鸿烈 √ √\n4 安徽信息工程学院 Artisans √\n5 澳门理工大学 九霄 √ √\n6 北部湾大学 飞虎 √ √\n7 北方工业大学 DreamTeam √\n8 北华航天工业学院 问天\n√\n9 北京工业大学 PIP √\n10 北京航空航天大学 Transistor √ √\n11 北京化工大学 百花 √ √\n12 北京交通大学 BNGU √ √\n13 北京科技大学 Reborn √\n14 北京科技职业大学 Jaeger机甲猎人\n√\n15 北京理工大学 追梦 √\n16 北京理工大学（珠海） 毅恒 √\n17 北京林业大学",
+     "raw": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单\n2026-12-15\nRoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评须知：https://bbs.robomaster.com/wiki/20204847/2290105?source=7\n序号 学校名称 队伍名称 赛项\n3V3对抗赛 步兵对抗赛\n1 安徽大学 Supremacy √ √\n2 安徽开放大学 徽云御算\n√\n3 安徽理工大学 鸿烈 √ √\n4 安徽信息工程学院 Artisans √\n5 澳门理工大学 九霄 √ √\n6 北部湾大学 飞虎 √ √\n7 北方工业大学 DreamTeam √\n8 北华航天工业学院 问天\n√\n9 北京工业大学 PIP √\n10 北京航空航天大学 Transistor √ √\n11 北京化工大学 百花 √ √\n12 北京交通大学 BNGU √ √\n13 北京科技大学 Reborn √\n14 北京科技职业大学 Jaeger机甲猎人\n√\n15 北京理工大学 追梦 √\n16 北京理工大学（珠海） 毅恒 √\n17 北京林业大学",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
      "location": {
       "type": "body",
       "start": 0,
@@ -92083,24 +92106,40 @@ window.SITE_DATA = {
     "links": [],
     "fields": {
      "schemaVersion": 2,
-     "contentHash": "3ec253b933a2b5aaa83b91ee148521a8d284d68b944e748f50e32afdd49bdf79",
-     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+     "contentHash": "9c217b89dcac56d842407dbb845f92ca835cda7d369bb48db7e624c65005723b",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
      "competitionNames": [],
      "editions": [],
      "audiences": [],
-     "tracks": [],
+     "tracks": [
+      {
+       "value": "序号 学校名称 队伍名称 赛项",
+       "raw": "序号 学校名称 队伍名称 赛项",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+       "location": {
+        "type": "body",
+        "start": 143,
+        "end": 158
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null,
+       "id": "track-95de03d5b8"
+      }
+     ],
      "registrationMethods": [],
      "registrationLinks": [],
      "requiredMaterials": [],
      "timeline": [
       {
-       "value": "2026-12-08",
-       "raw": "2026-12-08",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+       "value": "2026-12-15",
+       "raw": "2026-12-15",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
        "location": {
         "type": "body",
-        "start": 35,
-        "end": 45
+        "start": 38,
+        "end": 48
        },
        "method": "rule",
        "verification": "source_matched",
@@ -92109,89 +92148,7 @@ window.SITE_DATA = {
        "kind": "other",
        "time": null,
        "timezone": "Asia/Shanghai",
-       "dateRaw": "2026-12-08",
-       "endDate": null,
-       "superseded": false
-      },
-      {
-       "value": "2026-12-11",
-       "raw": "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
-       "location": {
-        "type": "body",
-        "start": 657,
-        "end": 699
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null,
-       "kind": "other",
-       "time": "15:00",
-       "timezone": "Asia/Shanghai",
-       "dateRaw": "2026年12月11日",
-       "endDate": null,
-       "superseded": false
-      },
-      {
-       "value": "2026-07-22",
-       "raw": "因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
-       "location": {
-        "type": "body",
-        "start": 760,
-        "end": 831
-       },
-       "method": "rule",
-       "verification": "needs_review",
-       "flags": [
-        "before_publication"
-       ],
-       "trackId": null,
-       "kind": "other",
-       "time": null,
-       "timezone": "Asia/Shanghai",
-       "dateRaw": "2026/07/22",
-       "endDate": null,
-       "superseded": false
-      },
-      {
-       "value": "2026-12-11",
-       "raw": "因此前已进行过候选人公示，故本次仅受理针对在候选人公示（2026/07/22）至获奖人公示（2026/12/11）期间发生的情况所提出的异议。",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
-       "location": {
-        "type": "body",
-        "start": 760,
-        "end": 831
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null,
-       "kind": "other",
-       "time": null,
-       "timezone": "Asia/Shanghai",
-       "dateRaw": "2026/12/11",
-       "endDate": null,
-       "superseded": false
-      },
-      {
-       "value": "2026-12-08",
-       "raw": "2026年12月8日",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
-       "location": {
-        "type": "body",
-        "start": 920,
-        "end": 930
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null,
-       "kind": "other",
-       "time": null,
-       "timezone": "Asia/Shanghai",
-       "dateRaw": "2026年12月8日",
+       "dateRaw": "2026-12-15",
        "endDate": null,
        "superseded": false
       }
@@ -92205,23 +92162,23 @@ window.SITE_DATA = {
     },
     "resources": [],
     "association": {
-     "year": 2026,
-     "yearEnd": 2026,
+     "year": 2027,
+     "yearEnd": 2027,
      "edition": null,
      "editionLabel": null,
      "ambiguous": false,
      "phase": null,
      "stage": null,
-     "noticeType": "results",
+     "noticeType": "announcement",
      "evidence": [
       {
-       "value": "2026",
-       "raw": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+       "value": "2027",
+       "raw": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 34
+        "end": 37
        },
        "method": "rule",
        "verification": "source_matched",
@@ -92232,13 +92189,13 @@ window.SITE_DATA = {
      "editionEvidence": [],
      "phaseEvidence": null,
      "typeEvidence": {
-      "value": "results",
-      "raw": "DJI 大疆 RoboMaster AWARD 2026 获奖人公示",
-      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+      "value": "announcement",
+      "raw": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
       "location": {
        "type": "title",
        "start": 0,
-       "end": 34
+       "end": 37
       },
       "method": "rule",
       "verification": "source_matched",
@@ -92248,15 +92205,15 @@ window.SITE_DATA = {
      "identityConflicts": [],
      "identityMethod": "title",
      "competitionMethod": "catalogue_match",
-     "editionId": "45b874fee3f2f2c5",
+     "editionId": "f34e2bfba342c41b",
      "resultTrack": null,
-     "editionLabelResolved": "2026 年"
+     "editionLabelResolved": "2027 年"
     },
-    "displayGroupUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
+    "displayGroupUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
     "repostSources": [
      {
-      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1959",
-      "date": "2026-12-08",
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+      "date": "2026-12-15",
       "sourceLabel": "RoboMaster · 官方公告"
      }
     ],
@@ -92279,7 +92236,7 @@ window.SITE_DATA = {
      "9": 3,
      "10": 8,
      "11": 1,
-     "12": 4
+     "12": 5
     },
     "stableMonths": [
      5,
@@ -92291,7 +92248,7 @@ window.SITE_DATA = {
     "windowEnd": 12,
     "windowLabel": "八月–十二月",
     "yearsObserved": 5,
-    "coverage": 0.655,
+    "coverage": 0.667,
     "confidence": "high"
    }
   },
@@ -92377,7 +92334,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:40.700762+00:00",
+        "fetchedAt": "2026-12-15T19:39:02.079141+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -93196,7 +93153,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:40.700762+00:00",
+      "fetchedAt": "2026-12-15T19:39:02.079141+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -96887,6 +96844,56 @@ window.SITE_DATA = {
         "phase": null,
         "stage": null,
         "noticeType": "registration"
+       },
+       {
+        "value": {
+         "kind": "qq",
+         "number": {
+          "value": "154153968",
+          "raw": "学校官方QQ群：154153968（通知发布群，请参赛同学务必进群）",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+          "location": {
+           "type": "body",
+           "start": 794,
+           "end": 828
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null
+         },
+         "images": [],
+         "trackId": null
+        },
+        "noticeUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+        "phase": "campus",
+        "stage": null,
+        "noticeType": "announcement"
+       },
+       {
+        "value": {
+         "kind": "qq",
+         "number": {
+          "value": "154153968",
+          "raw": "学校官方QQ群：154153968（通知发布群，请参赛同学务必进群）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+          "location": {
+           "type": "body",
+           "start": 794,
+           "end": 828
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null
+         },
+         "images": [],
+         "trackId": null
+        },
+        "noticeUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+        "phase": "campus",
+        "stage": null,
+        "noticeType": "announcement"
        }
       ]
      },
@@ -97192,11 +97199,122 @@ window.SITE_DATA = {
          },
          "noticeUrl": "http://pec.xjtu.edu.cn/info/1191/5076.htm",
          "date": "2026-03-10"
+        },
+        {
+         "event": {
+          "value": "2026-12-18",
+          "raw": "电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+          "location": {
+           "type": "body",
+           "start": 404,
+           "end": 462
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+           "missing_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": "17:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+         },
+         "noticeUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+         "date": "2026-12-15"
+        },
+        {
+         "event": {
+          "value": "2026-12-18",
+          "raw": "电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+          "location": {
+           "type": "body",
+           "start": 404,
+           "end": 462
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+           "missing_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": "17:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+         },
+         "noticeUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+         "date": "2026-12-15"
         }
        ],
        "history": [],
        "changes": [],
        "state": "needs_review"
+      },
+      {
+       "kind": "competition",
+       "trackId": null,
+       "phase": "campus",
+       "stage": null,
+       "entries": [
+        {
+         "event": {
+          "value": "2026-12-20",
+          "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+          "location": {
+           "type": "body",
+           "start": 262,
+           "end": 287
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": "08:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月20日",
+          "endDate": null,
+          "superseded": false
+         },
+         "noticeUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+         "date": "2026-12-15"
+        },
+        {
+         "event": {
+          "value": "2026-12-20",
+          "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+          "location": {
+           "type": "body",
+           "start": 262,
+           "end": 287
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": "08:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月20日",
+          "endDate": null,
+          "superseded": false
+         },
+         "noticeUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+         "date": "2026-12-15"
+        }
+       ],
+       "history": [],
+       "changes": [],
+       "state": "confirmed"
       }
      ],
      "changes": [],
@@ -97207,6 +97325,18 @@ window.SITE_DATA = {
       "nextDeadline": null
      },
      "notices": [
+      {
+       "url": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+       "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+       "date": "2026-12-15",
+       "hasBody": true
+      },
+      {
+       "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+       "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+       "date": "2026-12-15",
+       "hasBody": true
+      },
       {
        "url": "https://jwc.xjtu.edu.cn/info/1172/10491.htm",
        "title": "关于组织开展第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛报名工作的通知",
@@ -97261,10 +97391,38 @@ window.SITE_DATA = {
        "groups": "needs_review"
       },
       "noticeCounts": {
-       "confirmed": 5,
+       "confirmed": 7,
        "fetch_failed": 1
       },
       "notices": [
+       {
+        "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+        "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+        "date": "2026-12-15",
+        "state": "confirmed",
+        "fetchStatus": "success",
+        "error": "",
+        "fetchedAt": "2026-12-15T19:38:53.260329+00:00",
+        "hasFields": true,
+        "resourceHints": [],
+        "identityConflicts": [],
+        "editionId": "7da5aa56276e10cf",
+        "identityState": "needs_review"
+       },
+       {
+        "url": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+        "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+        "date": "2026-12-15",
+        "state": "confirmed",
+        "fetchStatus": "success",
+        "error": "",
+        "fetchedAt": "2026-12-15T19:38:53.261388+00:00",
+        "hasFields": true,
+        "resourceHints": [],
+        "identityConflicts": [],
+        "editionId": "7da5aa56276e10cf",
+        "identityState": "needs_review"
+       },
        {
         "url": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
         "title": "关于组织开展第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛报名工作的通知",
@@ -97572,7 +97730,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:34.484886+00:00",
+        "fetchedAt": "2026-12-15T19:38:56.290607+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -98560,14 +98718,42 @@ window.SITE_DATA = {
     ],
     "hasRelatedNotice": true,
     "hasCurrentNotice": false,
-    "noticeCount": 18,
+    "noticeCount": 20,
     "currentNoticeCount": 0,
     "noticeCounts": {
-     "confirmed": 17,
+     "confirmed": 19,
      "fetch_failed": 1
     },
     "currentNoticeCounts": {},
     "notices": [
+     {
+      "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "date": "2026-12-15",
+      "state": "confirmed",
+      "fetchStatus": "success",
+      "error": "",
+      "fetchedAt": "2026-12-15T19:38:53.260329+00:00",
+      "hasFields": true,
+      "resourceHints": [],
+      "identityConflicts": [],
+      "editionId": "7da5aa56276e10cf",
+      "identityState": "needs_review"
+     },
+     {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "date": "2026-12-15",
+      "state": "confirmed",
+      "fetchStatus": "success",
+      "error": "",
+      "fetchedAt": "2026-12-15T19:38:53.261388+00:00",
+      "hasFields": true,
+      "resourceHints": [],
+      "identityConflicts": [],
+      "editionId": "7da5aa56276e10cf",
+      "identityState": "needs_review"
+     },
      {
       "url": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
       "title": "关于组织开展第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛报名工作的通知",
@@ -98875,7 +99061,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:34.484886+00:00",
+      "fetchedAt": "2026-12-15T19:38:56.290607+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -100574,246 +100760,59 @@ window.SITE_DATA = {
      }
     ]
    },
-   "noticeCount": 18,
+   "noticeCount": 20,
    "latestNotice": {
-    "title": "关于组织开展第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛报名工作的通知",
-    "date": "2026-09-29",
-    "url": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+    "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+    "date": "2026-12-15",
+    "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
     "competition": "全国大学生机械创新设计大赛",
     "moeNo": 8,
     "site": "实践教学中心",
     "sourceLabel": "实践教学中心",
     "dateUnavailableReason": "",
     "isCompetition": true,
-    "isCampus": false,
-    "deadline": "2026-10-16",
-    "deadlineScore": 4,
-    "deadlineEvent": {
-     "value": "2026-10-16",
-     "raw": "2.报名截止时间：2026年10月16日之前",
-     "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-     "location": {
-      "type": "body",
-      "start": 976,
-      "end": 998
-     },
-     "method": "rule",
-     "verification": "source_matched",
-     "flags": [],
-     "trackId": null,
-     "kind": "registration_deadline",
-     "time": null,
-     "timezone": "Asia/Shanghai",
-     "dateRaw": "2026年10月16日",
-     "endDate": null,
-     "superseded": false
-    },
+    "isCampus": true,
+    "deadline": "",
+    "deadlineScore": 0,
+    "deadlineEvent": null,
     "cat": "学科竞赛",
     "group": "学科竞赛",
     "fetchStatus": "success",
     "fetchError": "",
-    "fetchedAt": "2026-11-05T14:37:37.386469+00:00",
+    "fetchedAt": "2026-12-15T19:38:53.260329+00:00",
     "identitySources": [
      {
-      "raw": "第十二届全国大学生机械创新设计大赛的主题为“灵巧·智能，美好生活”，2027年挑战赛赛季的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。",
+      "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。",
       "location": {
        "type": "body",
-       "start": 16,
-       "end": 98
+       "start": 22,
+       "end": 151
       }
      },
      {
-      "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，现将大赛有关事项通知如下：",
+      "raw": "1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。",
       "location": {
        "type": "body",
-       "start": 285,
-       "end": 398
+       "start": 180,
+       "end": 230
       }
      },
      {
-      "raw": "第十二届全国大学生机械创新设计大赛的主题为“灵巧·智能，美好生活”。",
+      "raw": "3.竞赛时间：2026年12月20日8:00开始。",
       "location": {
        "type": "body",
-       "start": 414,
-       "end": 448
-      }
-     },
-     {
-      "raw": "2027年挑战赛赛季的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。",
-      "location": {
-       "type": "body",
-       "start": 448,
-       "end": 496
-      }
-     },
-     {
-      "raw": "1．参赛资格：1）获得第十二届全国大学生机械创新设计大赛省（直辖市、自治区）二等奖以上作品的学校，均可用此获奖作品组队报名参加本届数字孪生设计挑战赛；",
-      "location": {
-       "type": "body",
-       "start": 510,
-       "end": 585
-      }
-     },
-     {
-      "raw": "1.将“（组长名）组-第十二届机创大赛2027年数字孪生挑战赛报名表”（附件1）和“（组长名）组-第十二届机创大赛2027年数字孪生挑战赛小组信息登记表”（附件2）用电子邮件发至：guoting924@xjtu.edu.cn；",
-      "location": {
-       "type": "body",
-       "start": 840,
-       "end": 953
-      }
-     },
-     {
-      "raw": "QQ群：154153968（XJTU2027数字孪生挑战赛学生群）",
-      "location": {
-       "type": "body",
-       "start": 1218,
-       "end": 1251
+       "start": 262,
+       "end": 287
       }
      }
     ],
     "noticeReferences": [],
-    "resourceHints": [
-     {
-      "kind": "attachment",
-      "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404",
-      "name": "附件1：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛报名表.docx",
-      "state": "resource_pending",
-      "resourceStatus": "pending",
-      "error": "",
-      "fieldKeys": [
-       "registrationMethods",
-       "registrationLinks",
-       "requiredMaterials"
-      ],
-      "evidence": {
-       "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404",
-       "raw": "附件1：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛报名表.docx",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "link",
-        "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     },
-     {
-      "kind": "attachment",
-      "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405",
-      "name": "附件2：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛小组信息登记表.xlsx",
-      "state": "resource_pending",
-      "resourceStatus": "pending",
-      "error": "",
-      "fieldKeys": [
-       "registrationMethods",
-       "registrationLinks"
-      ],
-      "evidence": {
-       "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405",
-       "raw": "附件2：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛小组信息登记表.xlsx",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "link",
-        "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     },
-     {
-      "kind": "attachment",
-      "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314406",
-      "name": "附件3：关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季的通知（第5号通知）.pdf",
-      "state": "resource_pending",
-      "resourceStatus": "pending",
-      "error": "",
-      "fieldKeys": [
-       "deadline",
-       "audiences",
-       "registrationMethods",
-       "registrationLinks",
-       "requiredMaterials",
-       "contacts",
-       "groups"
-      ],
-      "evidence": {
-       "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314406",
-       "raw": "附件3：关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季的通知（第5号通知）.pdf",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "link",
-        "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314406"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     },
-     {
-      "kind": "attachment",
-      "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314407",
-      "name": "附件4：第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知.pdf",
-      "state": "resource_pending",
-      "resourceStatus": "pending",
-      "error": "",
-      "fieldKeys": [
-       "deadline",
-       "audiences",
-       "registrationMethods",
-       "registrationLinks",
-       "requiredMaterials",
-       "contacts",
-       "groups"
-      ],
-      "evidence": {
-       "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314407",
-       "raw": "附件4：第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知.pdf",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "link",
-        "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314407"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     },
-     {
-      "kind": "image",
-      "url": "http://pec.xjtu.edu.cn/__local/6/51/E6/5B03BFDFA328B8AF44034C0A7BD_81C69D5D_14A0B.png",
-      "name": "图片原件",
-      "state": "resource_pending",
-      "resourceStatus": "pending",
-      "error": "",
-      "fieldKeys": [
-       "groups"
-      ],
-      "evidence": {
-       "value": "http://pec.xjtu.edu.cn/__local/6/51/E6/5B03BFDFA328B8AF44034C0A7BD_81C69D5D_14A0B.png",
-       "raw": "QQ群：154153968（XJTU2027数字孪生挑战赛学生群）",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "image",
-        "url": "http://pec.xjtu.edu.cn/__local/6/51/E6/5B03BFDFA328B8AF44034C0A7BD_81C69D5D_14A0B.png"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     }
-    ],
-    "excerpt": "各学院（部、中心）及有关单位：\n第十二届全国大学生机械创新设计大赛的主题为“灵巧·智能，美好生活”，2027年挑战赛赛季的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。挑战赛提倡深度融合智能技术、数字（孪生）技术或5G+通信等技术，构建作品原型的多维度、多时空尺度、多学科交叉、多物理量耦合的数字孪生体，精准仿真与映射作品原型在真实应用场景中的属性、行为，实现数字孪生体与作品原型物理实体的连接与集成协同运行，并结合传感器实现物理感知与数字孪生体的实时映射互动。参赛队基于运行数据开展设计迭代优化与实体作品改进制作，提升作品技术、经济性能。\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，现将大赛有关事项通知如下：\n一、数字孪生设计挑战赛的内容\n第十二届全国大学生机械创新设计大赛的主题为“灵巧·智能，美好生活”。2027年挑战赛赛季的内容为“第十二届大赛常规赛获奖作品及企业选…",
+    "resourceHints": [],
+    "excerpt": "各学院（部、中心）及有关单位，各参赛学生：\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下：\n一、竞赛主题、形式及具体时间\n1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。\n2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。\n3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知）\n二、参赛要求\n1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。（注：电子版文件命名方式为“组长名+…",
     "excerptEvidence": {
-     "value": "各学院（部、中心）及有关单位：\n第十二届全国大学生机械创新设计大赛的主题为“灵巧·智能，美好生活”，2027年挑战赛赛季的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。挑战赛提倡深度融合智能技术、数字（孪生）技术或5G+通信等技术，构建作品原型的多维度、多时空尺度、多学科交叉、多物理量耦合的数字孪生体，精准仿真与映射作品原型在真实应用场景中的属性、行为，实现数字孪生体与作品原型物理实体的连接与集成协同运行，并结合传感器实现物理感知与数字孪生体的实时映射互动。参赛队基于运行数据开展设计迭代优化与实体作品改进制作，提升作品技术、经济性能。\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，现将大赛有关事项通知如下：\n一、数字孪生设计挑战赛的内容\n第十二届全国大学生机械创新设计大赛的主题为“灵巧·智能，美好生活”。2027年挑战赛赛季的内容为“第十二届大赛常规赛获奖作品及企业选",
-     "raw": "各学院（部、中心）及有关单位：\n第十二届全国大学生机械创新设计大赛的主题为“灵巧·智能，美好生活”，2027年挑战赛赛季的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。挑战赛提倡深度融合智能技术、数字（孪生）技术或5G+通信等技术，构建作品原型的多维度、多时空尺度、多学科交叉、多物理量耦合的数字孪生体，精准仿真与映射作品原型在真实应用场景中的属性、行为，实现数字孪生体与作品原型物理实体的连接与集成协同运行，并结合传感器实现物理感知与数字孪生体的实时映射互动。参赛队基于运行数据开展设计迭代优化与实体作品改进制作，提升作品技术、经济性能。\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，现将大赛有关事项通知如下：\n一、数字孪生设计挑战赛的内容\n第十二届全国大学生机械创新设计大赛的主题为“灵巧·智能，美好生活”。2027年挑战赛赛季的内容为“第十二届大赛常规赛获奖作品及企业选",
-     "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+     "value": "各学院（部、中心）及有关单位，各参赛学生：\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下：\n一、竞赛主题、形式及具体时间\n1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。\n2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。\n3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知）\n二、参赛要求\n1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。（注：电子版文件命名方式为“组长名+",
+     "raw": "各学院（部、中心）及有关单位，各参赛学生：\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下：\n一、竞赛主题、形式及具体时间\n1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。\n2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。\n3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知）\n二、参赛要求\n1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。（注：电子版文件命名方式为“组长名+",
+     "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
      "location": {
       "type": "body",
       "start": 0,
@@ -100824,93 +100823,20 @@ window.SITE_DATA = {
      "flags": [],
      "trackId": null
     },
-    "links": [
-     {
-      "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404",
-      "text": "附件1：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛报名表.docx",
-      "kind": "form",
-      "evidence": {
-       "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404",
-       "raw": "附件1：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛报名表.docx",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "link",
-        "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     },
-     {
-      "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405",
-      "text": "附件2：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛小组信息登记表.xlsx",
-      "kind": "form",
-      "evidence": {
-       "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405",
-       "raw": "附件2：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛小组信息登记表.xlsx",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "link",
-        "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     },
-     {
-      "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404",
-      "text": "附件1：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛报名表.docx",
-      "kind": "file",
-      "evidence": {
-       "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404",
-       "raw": "附件1：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛报名表.docx",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "link",
-        "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     },
-     {
-      "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405",
-      "text": "附件2：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛小组信息登记表.xlsx",
-      "kind": "file",
-      "evidence": {
-       "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405",
-       "raw": "附件2：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛小组信息登记表.xlsx",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "link",
-        "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     }
-    ],
+    "links": [],
     "fields": {
      "schemaVersion": 2,
-     "contentHash": "305c9e677c2a88d9b3e89cfbc49490645d8b22dd5983b322d074829b36913e8f",
-     "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+     "contentHash": "00b8bf9d4fc98b07b914e624791ccf07ad459b8381dcccb6cae522a4b3014453",
+     "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
      "competitionNames": [
       {
-       "value": "第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛",
-       "raw": "关于组织开展第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛报名工作的通知",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+       "value": "第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛",
+       "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 44
+        "end": 41
        },
        "method": "rule",
        "verification": "source_matched",
@@ -100921,12 +100847,12 @@ window.SITE_DATA = {
      "editions": [
       {
        "value": "第十二届",
-       "raw": "关于组织开展第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛报名工作的通知",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+       "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 44
+        "end": 41
        },
        "method": "rule",
        "verification": "source_matched",
@@ -100934,280 +100860,62 @@ window.SITE_DATA = {
        "trackId": null
       }
      ],
-     "audiences": [
-      {
-       "value": "1．参赛资格：1）获得第十二届全国大学生机械创新设计大赛省（直辖市、自治区）二等奖以上作品的学校，均可用此获奖作品组队报名参加本届数字孪生设计挑战赛；",
-       "raw": "1．参赛资格：1）获得第十二届全国大学生机械创新设计大赛省（直辖市、自治区）二等奖以上作品的学校，均可用此获奖作品组队报名参加本届数字孪生设计挑战赛；",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 510,
-        "end": 585
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "2）开设“智能制造工程专业”和“数字孪生设计微专业”高校的学生，结合企业需求的选题可申请报名参赛，经审查同意后方有资格正式报名参赛。",
-       "raw": "2）开设“智能制造工程专业”和“数字孪生设计微专业”高校的学生，结合企业需求的选题可申请报名参赛，经审查同意后方有资格正式报名参赛。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 585,
-        "end": 651
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "大赛组委会将严格控制这类参赛作品的占比不超过全部参赛作品的10%。",
-       "raw": "大赛组委会将严格控制这类参赛作品的占比不超过全部参赛作品的10%。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 651,
-        "end": 684
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "2．参赛条件：获得参赛资格高校的在校研究生、本科生、专科生（含2027届毕业生）均可根据获奖作品组队，通过学校报名参赛。",
-       "raw": "2．参赛条件：获得参赛资格高校的在校研究生、本科生、专科生（含2027届毕业生）均可根据获奖作品组队，通过学校报名参赛。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 685,
-        "end": 745
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "每个参赛队学生人数不得多于6人（可更换原获奖作品参赛人员），指导教师不多于2人。",
-       "raw": "每个参赛队学生人数不得多于6人（可更换原获奖作品参赛人员），指导教师不多于2人。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 745,
-        "end": 785
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "每个学生只能参加一个作品的数字孪生设计挑战赛，每位教师指导的作品进入全国决赛的数量不超过3项。",
-       "raw": "每个学生只能参加一个作品的数字孪生设计挑战赛，每位教师指导的作品进入全国决赛的数量不超过3项。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 785,
-        "end": 832
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     ],
+     "audiences": [],
      "tracks": [],
-     "registrationMethods": [
-      {
-       "value": "2．参赛条件：获得参赛资格高校的在校研究生、本科生、专科生（含2027届毕业生）均可根据获奖作品组队，通过学校报名参赛。",
-       "raw": "2．参赛条件：获得参赛资格高校的在校研究生、本科生、专科生（含2027届毕业生）均可根据获奖作品组队，通过学校报名参赛。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 685,
-        "end": 745
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "1.将“（组长名）组-第十二届机创大赛2027年数字孪生挑战赛报名表”（附件1）和“（组长名）组-第十二届机创大赛2027年数字孪生挑战赛小组信息登记表”（附件2）用电子邮件发至：guoting924@xjtu.edu.cn；",
-       "raw": "1.将“（组长名）组-第十二届机创大赛2027年数字孪生挑战赛报名表”（附件1）和“（组长名）组-第十二届机创大赛2027年数字孪生挑战赛小组信息登记表”（附件2）用电子邮件发至：guoting924@xjtu.edu.cn；",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 840,
-        "end": 953
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "将纸质版报名表提交至西2楼西137郭老师处。",
-       "raw": "将纸质版报名表提交至西2楼西137郭老师处。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 953,
-        "end": 975
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "2.报名截止时间：2026年10月16日之前",
-       "raw": "2.报名截止时间：2026年10月16日之前",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 976,
-        "end": 998
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "3.未在截至日期前按要求提交报名表和登记表的队伍，将无法参加后续组织的校赛。",
-       "raw": "3.未在截至日期前按要求提交报名表和登记表的队伍，将无法参加后续组织的校赛。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 999,
-        "end": 1037
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "本通知未尽事宜及后续相关补充信息，将通过指定的QQ群（群号：154153968）统一发布，不再另行单独通知。",
-       "raw": "本通知未尽事宜及后续相关补充信息，将通过指定的QQ群（群号：154153968）统一发布，不再另行单独通知。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 1038,
-        "end": 1092
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "请相关人员务必及时加入公告中所列的官方QQ群，并密切关注群内动态。",
-       "raw": "请相关人员务必及时加入公告中所列的官方QQ群，并密切关注群内动态。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 1092,
-        "end": 1125
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "因个人原因未能及时获取信息而造成的后果，由本人自行承担。",
-       "raw": "因个人原因未能及时获取信息而造成的后果，由本人自行承担。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 1125,
-        "end": 1153
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     ],
-     "registrationLinks": [
-      {
-       "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404",
-       "raw": "附件1：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛报名表.docx",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "link",
-        "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314404"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405",
-       "raw": "附件2：（组长姓名）组-第十二届机创大赛2027年数字孪生挑战赛小组信息登记表.xlsx",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "link",
-        "url": "http://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18314405"
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     ],
-     "requiredMaterials": [
-      {
-       "value": "3.未在截至日期前按要求提交报名表和登记表的队伍，将无法参加后续组织的校赛。",
-       "raw": "3.未在截至日期前按要求提交报名表和登记表的队伍，将无法参加后续组织的校赛。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 999,
-        "end": 1037
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     ],
+     "registrationMethods": [],
+     "registrationLinks": [],
+     "requiredMaterials": [],
      "timeline": [
       {
-       "value": "2026-10-16",
-       "raw": "2.报名截止时间：2026年10月16日之前",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+       "value": "2026-12-20",
+       "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
        "location": {
         "type": "body",
-        "start": 976,
-        "end": 998
+        "start": 262,
+        "end": 287
        },
        "method": "rule",
        "verification": "source_matched",
        "flags": [],
        "trackId": null,
-       "kind": "registration_deadline",
-       "time": null,
+       "kind": "competition",
+       "time": "08:00",
        "timezone": "Asia/Shanghai",
-       "dateRaw": "2026年10月16日",
+       "dateRaw": "2026年12月20日",
        "endDate": null,
        "superseded": false
       },
       {
-       "value": "2026-09-29",
-       "raw": "2026年9月29日",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+       "value": "2026-12-18",
+       "raw": "电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
        "location": {
         "type": "body",
-        "start": 1264,
-        "end": 1274
+        "start": 404,
+        "end": 462
+       },
+       "method": "rule",
+       "verification": "needs_review",
+       "flags": [
+        "missing_year"
+       ],
+       "trackId": null,
+       "kind": "submission",
+       "time": "17:00",
+       "timezone": "Asia/Shanghai",
+       "dateRaw": "12月18日",
+       "endDate": null,
+       "superseded": false
+      },
+      {
+       "value": "2026-12-15",
+       "raw": "2026年12月15日",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+       "location": {
+        "type": "body",
+        "start": 893,
+        "end": 904
        },
        "method": "rule",
        "verification": "source_matched",
@@ -101216,7 +100924,7 @@ window.SITE_DATA = {
        "kind": "other",
        "time": null,
        "timezone": "Asia/Shanghai",
-       "dateRaw": "2026年9月29日",
+       "dateRaw": "2026年12月15日",
        "endDate": null,
        "superseded": false
       }
@@ -101227,12 +100935,12 @@ window.SITE_DATA = {
        "kind": "qq",
        "number": {
         "value": "154153968",
-        "raw": "本通知未尽事宜及后续相关补充信息，将通过指定的QQ群（群号：154153968）统一发布，不再另行单独通知。",
-        "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+        "raw": "学校官方QQ群：154153968（通知发布群，请参赛同学务必进群）",
+        "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
         "location": {
          "type": "body",
-         "start": 1038,
-         "end": 1092
+         "start": 794,
+         "end": 828
         },
         "method": "rule",
         "verification": "source_matched",
@@ -101241,47 +100949,6 @@ window.SITE_DATA = {
        },
        "images": [],
        "trackId": null
-      },
-      {
-       "kind": "qq",
-       "number": {
-        "value": "154153968",
-        "raw": "QQ群：154153968（XJTU2027数字孪生挑战赛学生群）",
-        "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-        "location": {
-         "type": "body",
-         "start": 1218,
-         "end": 1251
-        },
-        "method": "rule",
-        "verification": "source_matched",
-        "flags": [],
-        "trackId": null
-       },
-       "images": [],
-       "trackId": null
-      },
-      {
-       "kind": "qq",
-       "number": null,
-       "trackId": null,
-       "images": [
-        {
-         "value": "http://pec.xjtu.edu.cn/__local/6/51/E6/5B03BFDFA328B8AF44034C0A7BD_81C69D5D_14A0B.png",
-         "raw": "QQ群：154153968（XJTU2027数字孪生挑战赛学生群）",
-         "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-         "location": {
-          "type": "image",
-          "url": "http://pec.xjtu.edu.cn/__local/6/51/E6/5B03BFDFA328B8AF44034C0A7BD_81C69D5D_14A0B.png"
-         },
-         "method": "rule",
-         "verification": "needs_review",
-         "flags": [
-          "image_requires_review"
-         ],
-         "trackId": null
-        }
-       ]
       }
      ],
      "model": {
@@ -101296,19 +100963,19 @@ window.SITE_DATA = {
      "edition": 12,
      "editionLabel": "第十二届",
      "ambiguous": false,
-     "phase": null,
+     "phase": "campus",
      "stage": null,
-     "noticeType": "registration",
+     "noticeType": "announcement",
      "evidence": [],
      "editionEvidence": [
       {
        "value": "第十二届",
-       "raw": "关于组织开展第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛报名工作的通知",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+       "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 44
+        "end": 41
        },
        "method": "rule",
        "verification": "source_matched",
@@ -101317,12 +100984,12 @@ window.SITE_DATA = {
       },
       {
        "value": "第十二届",
-       "raw": "第十二届全国大学生机械创新设计大赛的主题为“灵巧·智能，美好生活”，2027年挑战赛赛季的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+       "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
        "location": {
         "type": "body",
-        "start": 16,
-        "end": 98
+        "start": 22,
+        "end": 151
        },
        "method": "rule",
        "verification": "source_matched",
@@ -101331,54 +100998,12 @@ window.SITE_DATA = {
       },
       {
        "value": "第十二届",
-       "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，现将大赛有关事项通知如下：",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+       "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
        "location": {
         "type": "body",
-        "start": 285,
-        "end": 398
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "第十二届",
-       "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，现将大赛有关事项通知如下：",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 285,
-        "end": 398
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "第十二届",
-       "raw": "第十二届全国大学生机械创新设计大赛的主题为“灵巧·智能，美好生活”。",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 414,
-        "end": 448
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      },
-      {
-       "value": "第十二届",
-       "raw": "1．参赛资格：1）获得第十二届全国大学生机械创新设计大赛省（直辖市、自治区）二等奖以上作品的学校，均可用此获奖作品组队报名参加本届数字孪生设计挑战赛；",
-       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-       "location": {
-        "type": "body",
-        "start": 510,
-        "end": 585
+        "start": 22,
+        "end": 151
        },
        "method": "rule",
        "verification": "source_matched",
@@ -101386,15 +101011,28 @@ window.SITE_DATA = {
        "trackId": null
       }
      ],
-     "phaseEvidence": null,
-     "typeEvidence": {
-      "value": "registration",
-      "raw": "关于组织开展第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛报名工作的通知",
-      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+     "phaseEvidence": {
+      "value": "校赛",
+      "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
       "location": {
        "type": "title",
        "start": 0,
-       "end": 44
+       "end": 41
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     "typeEvidence": {
+      "value": "announcement",
+      "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 41
       },
       "method": "rule",
       "verification": "source_matched",
@@ -101408,17 +101046,22 @@ window.SITE_DATA = {
      "resultTrack": null,
      "editionLabelResolved": "第12届"
     },
-    "displayGroupUrl": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
+    "displayGroupUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
     "repostSources": [
      {
-      "url": "http://pec.xjtu.edu.cn/info/1191/5533.htm",
-      "date": "2026-09-29",
+      "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "date": "2026-12-15",
       "sourceLabel": "实践教学中心"
+     },
+     {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "date": "2026-12-15",
+      "sourceLabel": "教务处"
      }
     ],
     "revisionLinks": []
    },
-   "campusNoticeCount": 7,
+   "campusNoticeCount": 9,
    "openDeadline": "",
    "openNoticeUrl": "",
    "isOpen": false,
@@ -101432,7 +101075,8 @@ window.SITE_DATA = {
      "3": 6,
      "4": 4,
      "5": 4,
-     "9": 2
+     "9": 2,
+     "12": 2
     },
     "stableMonths": [
      3,
@@ -101443,7 +101087,7 @@ window.SITE_DATA = {
     "windowEnd": 5,
     "windowLabel": "三月–五月",
     "yearsObserved": 10,
-    "coverage": 0.778,
+    "coverage": 0.7,
     "confidence": "high"
    }
   },
@@ -167377,7 +167021,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:36.507929+00:00",
+        "fetchedAt": "2026-12-15T19:38:57.992693+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168542,7 +168186,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:38.659492+00:00",
+        "fetchedAt": "2026-12-15T19:39:00.032068+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168911,7 +168555,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:38.669025+00:00",
+        "fetchedAt": "2026-12-15T19:39:01.367815+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -175070,7 +174714,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:35.488057+00:00",
+        "fetchedAt": "2026-12-15T19:38:57.777206+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -181891,7 +181535,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:36.804446+00:00",
+        "fetchedAt": "2026-12-15T19:38:59.032660+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -184356,7 +184000,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:38.422274+00:00",
+        "fetchedAt": "2026-12-15T19:38:59.882041+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -186765,7 +186409,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:35.488057+00:00",
+      "fetchedAt": "2026-12-15T19:38:57.777206+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186779,7 +186423,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:36.507929+00:00",
+      "fetchedAt": "2026-12-15T19:38:57.992693+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187101,7 +186745,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:36.804446+00:00",
+      "fetchedAt": "2026-12-15T19:38:59.032660+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187115,7 +186759,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:38.422274+00:00",
+      "fetchedAt": "2026-12-15T19:38:59.882041+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187486,7 +187130,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:38.659492+00:00",
+      "fetchedAt": "2026-12-15T19:39:00.032068+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -188108,7 +187752,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:38.669025+00:00",
+      "fetchedAt": "2026-12-15T19:39:01.367815+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240073,7 +239717,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:31.937419+00:00",
+        "fetchedAt": "2026-12-15T19:38:53.262781+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240475,7 +240119,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-14T14:18:31.937833+00:00",
+        "fetchedAt": "2026-12-15T19:38:54.151053+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240521,7 +240165,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:31.937419+00:00",
+      "fetchedAt": "2026-12-15T19:38:53.262781+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240535,7 +240179,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-14T14:18:31.937833+00:00",
+      "fetchedAt": "2026-12-15T19:38:54.151053+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240767,7 +240411,7 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-14T14:18:31.937419+00:00",
+    "fetchedAt": "2026-12-15T19:38:53.262781+00:00",
     "association": {
      "year": 2028,
      "yearEnd": 2028,
@@ -240879,7 +240523,774 @@ window.SITE_DATA = {
  ],
  "notices": [
   {
-   "title": "关于公布2025-2026学年第一学期线性代数与解析几何串讲辅导安排的通知",
+   "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+   "date": "2026-12-15",
+   "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+   "competition": "全国大学生机械创新设计大赛",
+   "moeNo": 8,
+   "site": "实践教学中心",
+   "sourceLabel": "实践教学中心",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": true,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "学科竞赛",
+   "group": "学科竞赛",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-15T19:38:53.260329+00:00",
+   "identitySources": [
+    {
+     "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。",
+     "location": {
+      "type": "body",
+      "start": 22,
+      "end": 151
+     }
+    },
+    {
+     "raw": "1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。",
+     "location": {
+      "type": "body",
+      "start": 180,
+      "end": 230
+     }
+    },
+    {
+     "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+     "location": {
+      "type": "body",
+      "start": 262,
+      "end": 287
+     }
+    }
+   ],
+   "noticeReferences": [],
+   "resourceHints": [],
+   "excerpt": "各学院（部、中心）及有关单位，各参赛学生：\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下：\n一、竞赛主题、形式及具体时间\n1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。\n2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。\n3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知）\n二、参赛要求\n1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。（注：电子版文件命名方式为“组长名+…",
+   "excerptEvidence": {
+    "value": "各学院（部、中心）及有关单位，各参赛学生：\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下：\n一、竞赛主题、形式及具体时间\n1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。\n2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。\n3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知）\n二、参赛要求\n1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。（注：电子版文件命名方式为“组长名+",
+    "raw": "各学院（部、中心）及有关单位，各参赛学生：\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下：\n一、竞赛主题、形式及具体时间\n1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。\n2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。\n3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知）\n二、参赛要求\n1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。（注：电子版文件命名方式为“组长名+",
+    "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "00b8bf9d4fc98b07b914e624791ccf07ad459b8381dcccb6cae522a4b3014453",
+    "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+    "competitionNames": [
+     {
+      "value": "第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛",
+      "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 41
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editions": [
+     {
+      "value": "第十二届",
+      "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 41
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-20",
+      "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "location": {
+       "type": "body",
+       "start": 262,
+       "end": 287
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": "08:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月20日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-18",
+      "raw": "电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "location": {
+       "type": "body",
+       "start": 404,
+       "end": 462
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year"
+      ],
+      "trackId": null,
+      "kind": "submission",
+      "time": "17:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "12月18日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-15",
+      "raw": "2026年12月15日",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "location": {
+       "type": "body",
+       "start": 893,
+       "end": 904
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月15日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [
+     {
+      "kind": "qq",
+      "number": {
+       "value": "154153968",
+       "raw": "学校官方QQ群：154153968（通知发布群，请参赛同学务必进群）",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+       "location": {
+        "type": "body",
+        "start": 794,
+        "end": 828
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "images": [],
+      "trackId": null
+     }
+    ],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "year": null,
+    "yearEnd": null,
+    "edition": 12,
+    "editionLabel": "第十二届",
+    "ambiguous": false,
+    "phase": "campus",
+    "stage": null,
+    "noticeType": "announcement",
+    "evidence": [],
+    "editionEvidence": [
+     {
+      "value": "第十二届",
+      "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 41
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "第十二届",
+      "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "location": {
+       "type": "body",
+       "start": 22,
+       "end": 151
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "第十二届",
+      "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+      "location": {
+       "type": "body",
+       "start": 22,
+       "end": 151
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "phaseEvidence": {
+     "value": "校赛",
+     "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+     "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 41
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "typeEvidence": {
+     "value": "announcement",
+     "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+     "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 41
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "identityConflicts": [],
+    "identityMethod": "title_body",
+    "competitionMethod": "catalogue_match",
+    "editionId": "7da5aa56276e10cf",
+    "resultTrack": null,
+    "editionLabelResolved": "第12届"
+   },
+   "displayGroupUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+   "repostSources": [
+    {
+     "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+     "date": "2026-12-15",
+     "sourceLabel": "实践教学中心"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+     "date": "2026-12-15",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+   "date": "2026-12-15",
+   "url": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+   "competition": "全国大学生机械创新设计大赛",
+   "moeNo": 8,
+   "site": "教务处",
+   "sourceLabel": "教务处",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": true,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "学科竞赛",
+   "group": "学科竞赛",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-15T19:38:53.261388+00:00",
+   "identitySources": [
+    {
+     "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。",
+     "location": {
+      "type": "body",
+      "start": 22,
+      "end": 151
+     }
+    },
+    {
+     "raw": "1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。",
+     "location": {
+      "type": "body",
+      "start": 180,
+      "end": 230
+     }
+    },
+    {
+     "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+     "location": {
+      "type": "body",
+      "start": 262,
+      "end": 287
+     }
+    }
+   ],
+   "noticeReferences": [],
+   "resourceHints": [],
+   "excerpt": "各学院（部、中心）及有关单位，各参赛学生：\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下：\n一、竞赛主题、形式及具体时间\n1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。\n2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。\n3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知）\n二、参赛要求\n1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。（注：电子版文件命名方式为“组长名+…",
+   "excerptEvidence": {
+    "value": "各学院（部、中心）及有关单位，各参赛学生：\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下：\n一、竞赛主题、形式及具体时间\n1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。\n2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。\n3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知）\n二、参赛要求\n1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。（注：电子版文件命名方式为“组长名+",
+    "raw": "各学院（部、中心）及有关单位，各参赛学生：\n根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下：\n一、竞赛主题、形式及具体时间\n1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。\n2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。\n3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知）\n二、参赛要求\n1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。（注：电子版文件命名方式为“组长名+",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "00b8bf9d4fc98b07b914e624791ccf07ad459b8381dcccb6cae522a4b3014453",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+    "competitionNames": [
+     {
+      "value": "第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛",
+      "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 41
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editions": [
+     {
+      "value": "第十二届",
+      "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 41
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-20",
+      "raw": "3.竞赛时间：2026年12月20日8:00开始。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "location": {
+       "type": "body",
+       "start": 262,
+       "end": 287
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": "08:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月20日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-18",
+      "raw": "电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "location": {
+       "type": "body",
+       "start": 404,
+       "end": 462
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year"
+      ],
+      "trackId": null,
+      "kind": "submission",
+      "time": "17:00",
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "12月18日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-15",
+      "raw": "2026年12月15日",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "location": {
+       "type": "body",
+       "start": 893,
+       "end": 904
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月15日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [
+     {
+      "kind": "qq",
+      "number": {
+       "value": "154153968",
+       "raw": "学校官方QQ群：154153968（通知发布群，请参赛同学务必进群）",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+       "location": {
+        "type": "body",
+        "start": 794,
+        "end": 828
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "images": [],
+      "trackId": null
+     }
+    ],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "year": null,
+    "yearEnd": null,
+    "edition": 12,
+    "editionLabel": "第十二届",
+    "ambiguous": false,
+    "phase": "campus",
+    "stage": null,
+    "noticeType": "announcement",
+    "evidence": [],
+    "editionEvidence": [
+     {
+      "value": "第十二届",
+      "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 41
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "第十二届",
+      "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "location": {
+       "type": "body",
+       "start": 22,
+       "end": 151
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "第十二届",
+      "raw": "根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+      "location": {
+       "type": "body",
+       "start": 22,
+       "end": 151
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "phaseEvidence": {
+     "value": "校赛",
+     "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+     "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 41
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "typeEvidence": {
+     "value": "announcement",
+     "raw": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+     "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 41
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "identityConflicts": [],
+    "identityMethod": "title_body",
+    "competitionMethod": "catalogue_match",
+    "editionId": "7da5aa56276e10cf",
+    "resultTrack": null,
+    "editionLabelResolved": "第12届"
+   },
+   "displayGroupUrl": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+   "repostSources": [
+    {
+     "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
+     "date": "2026-12-15",
+     "sourceLabel": "实践教学中心"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
+     "date": "2026-12-15",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+   "date": "2026-12-15",
+   "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+   "competition": "Robomasters全国大学生机器人大赛",
+   "moeNo": null,
+   "site": "RoboMaster官网",
+   "sourceLabel": "RoboMaster · 官方公告",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "其他",
+   "group": "其他",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-15T19:38:53.262108+00:00",
+   "identitySources": [],
+   "noticeReferences": [
+    {
+     "value": "https://bbs.robomaster.com/wiki/20204847/2290105?source=7",
+     "raw": "https://bbs.robomaster.com/wiki/20204847/2290105?source=7",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+     "location": {
+      "type": "link",
+      "url": "https://bbs.robomaster.com/wiki/20204847/2290105?source=7"
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    }
+   ],
+   "resourceHints": [],
+   "excerpt": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单\n2026-12-15\nRoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评须知：https://bbs.robomaster.com/wiki/20204847/2290105?source=7\n序号 学校名称 队伍名称 赛项\n3V3对抗赛 步兵对抗赛\n1 安徽大学 Supremacy √ √\n2 安徽开放大学 徽云御算\n√\n3 安徽理工大学 鸿烈 √ √\n4 安徽信息工程学院 Artisans √\n5 澳门理工大学 九霄 √ √\n6 北部湾大学 飞虎 √ √\n7 北方工业大学 DreamTeam √\n8 北华航天工业学院 问天\n√\n9 北京工业大学 PIP √\n10 北京航空航天大学 Transistor √ √\n11 北京化工大学 百花 √ √\n12 北京交通大学 BNGU √ √\n13 北京科技大学 Reborn √\n14 北京科技职业大学 Jaeger机甲猎人\n√\n15 北京理工大学 追梦 √\n16 北京理工大学（珠海） 毅恒 √\n17 北京林业大学…",
+   "excerptEvidence": {
+    "value": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单\n2026-12-15\nRoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评须知：https://bbs.robomaster.com/wiki/20204847/2290105?source=7\n序号 学校名称 队伍名称 赛项\n3V3对抗赛 步兵对抗赛\n1 安徽大学 Supremacy √ √\n2 安徽开放大学 徽云御算\n√\n3 安徽理工大学 鸿烈 √ √\n4 安徽信息工程学院 Artisans √\n5 澳门理工大学 九霄 √ √\n6 北部湾大学 飞虎 √ √\n7 北方工业大学 DreamTeam √\n8 北华航天工业学院 问天\n√\n9 北京工业大学 PIP √\n10 北京航空航天大学 Transistor √ √\n11 北京化工大学 百花 √ √\n12 北京交通大学 BNGU √ √\n13 北京科技大学 Reborn √\n14 北京科技职业大学 Jaeger机甲猎人\n√\n15 北京理工大学 追梦 √\n16 北京理工大学（珠海） 毅恒 √\n17 北京林业大学",
+    "raw": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单\n2026-12-15\nRoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评须知：https://bbs.robomaster.com/wiki/20204847/2290105?source=7\n序号 学校名称 队伍名称 赛项\n3V3对抗赛 步兵对抗赛\n1 安徽大学 Supremacy √ √\n2 安徽开放大学 徽云御算\n√\n3 安徽理工大学 鸿烈 √ √\n4 安徽信息工程学院 Artisans √\n5 澳门理工大学 九霄 √ √\n6 北部湾大学 飞虎 √ √\n7 北方工业大学 DreamTeam √\n8 北华航天工业学院 问天\n√\n9 北京工业大学 PIP √\n10 北京航空航天大学 Transistor √ √\n11 北京化工大学 百花 √ √\n12 北京交通大学 BNGU √ √\n13 北京科技大学 Reborn √\n14 北京科技职业大学 Jaeger机甲猎人\n√\n15 北京理工大学 追梦 √\n16 北京理工大学（珠海） 毅恒 √\n17 北京林业大学",
+    "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "9c217b89dcac56d842407dbb845f92ca835cda7d369bb48db7e624c65005723b",
+    "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [
+     {
+      "value": "序号 学校名称 队伍名称 赛项",
+      "raw": "序号 学校名称 队伍名称 赛项",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+      "location": {
+       "type": "body",
+       "start": 143,
+       "end": 158
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "id": "track-95de03d5b8"
+     }
+    ],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-15",
+      "raw": "2026-12-15",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+      "location": {
+       "type": "body",
+       "start": 38,
+       "end": 48
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026-12-15",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "year": 2027,
+    "yearEnd": 2027,
+    "edition": null,
+    "editionLabel": null,
+    "ambiguous": false,
+    "phase": null,
+    "stage": null,
+    "noticeType": "announcement",
+    "evidence": [
+     {
+      "value": "2027",
+      "raw": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 37
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editionEvidence": [],
+    "phaseEvidence": null,
+    "typeEvidence": {
+     "value": "announcement",
+     "raw": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 37
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "identityConflicts": [],
+    "identityMethod": "title",
+    "competitionMethod": "catalogue_match",
+    "editionId": "f34e2bfba342c41b",
+    "resultTrack": null,
+    "editionLabelResolved": "2027 年"
+   },
+   "displayGroupUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+   "repostSources": [
+    {
+     "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
+     "date": "2026-12-15",
+     "sourceLabel": "RoboMaster · 官方公告"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "关于公布2026-2027学年第一学期线性代数与解析几何串讲辅导安排的通知",
    "date": "2026-12-14",
    "url": "https://jwc.xjtu.edu.cn/info/1093/10712.htm",
    "competition": "",
@@ -246017,7 +246428,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:31.937419+00:00",
+   "fetchedAt": "2026-12-15T19:38:53.262781+00:00",
    "association": {
     "year": 2028,
     "yearEnd": 2028,
@@ -253898,7 +254309,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:31.937833+00:00",
+   "fetchedAt": "2026-12-15T19:38:54.151053+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -280225,7 +280636,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:33.154042+00:00",
+   "fetchedAt": "2026-12-15T19:38:54.600740+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -282495,7 +282906,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:33.415380+00:00",
+   "fetchedAt": "2026-12-15T19:38:54.783308+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -285349,7 +285760,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:33.487741+00:00",
+   "fetchedAt": "2026-12-15T19:38:54.856380+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -301363,7 +301774,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-14T14:18:33.713904+00:00",
+   "fetchedAt": "2026-12-15T19:38:56.158016+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -306244,7 +306655,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:34.471988+00:00",
+   "fetchedAt": "2026-12-15T19:38:56.290065+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -462269,7 +462680,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:34.484886+00:00",
+   "fetchedAt": "2026-12-15T19:38:56.290607+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -555878,7 +556289,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-14T14:18:34.966479+00:00",
+   "fetchedAt": "2026-12-15T19:38:56.291280+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -584974,7 +585385,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:35.065519+00:00",
+   "fetchedAt": "2026-12-15T19:38:57.570434+00:00",
    "association": {
     "year": 2025,
     "yearEnd": 2025,
@@ -684813,7 +685224,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:35.488057+00:00",
+   "fetchedAt": "2026-12-15T19:38:57.777206+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -693833,7 +694244,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:36.507929+00:00",
+   "fetchedAt": "2026-12-15T19:38:57.992693+00:00",
    "association": {
     "year": 2021,
     "yearEnd": 2021,
@@ -720185,7 +720596,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:36.804446+00:00",
+   "fetchedAt": "2026-12-15T19:38:59.032660+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -725402,7 +725813,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:38.422274+00:00",
+   "fetchedAt": "2026-12-15T19:38:59.882041+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -728475,7 +728886,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:38.659492+00:00",
+   "fetchedAt": "2026-12-15T19:39:00.032068+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -742953,7 +743364,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:38.669025+00:00",
+   "fetchedAt": "2026-12-15T19:39:01.367815+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -827351,7 +827762,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "empty",
    "fetchError": "empty_content",
-   "fetchedAt": "2026-12-14T14:18:40.688757+00:00",
+   "fetchedAt": "2026-12-15T19:39:01.687133+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -828492,7 +828903,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-14T14:18:40.700762+00:00",
+   "fetchedAt": "2026-12-15T19:39:02.079141+00:00",
    "association": {
     "year": 2026,
     "yearEnd": 2026,
@@ -828564,7 +828975,7 @@ window.SITE_DATA = {
   "9": 222,
   "10": 226,
   "11": 217,
-  "12": 196
+  "12": 199
  },
  "cadenceCount": 51,
  "quickLinks": [
