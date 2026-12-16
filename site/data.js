@@ -1,12 +1,12 @@
 // 由 scripts/build_site_data.py 自动生成, 请勿手工编辑
-// 生成时间: 2026-12-16 03:41
+// 生成时间: 2026-12-16 19:52
 window.SITE_DATA = {
- "generatedAt": "2026-12-16 03:41",
+ "generatedAt": "2026-12-16 19:52",
  "stats": {
   "competitions": 94,
-  "notices": 2481,
-  "noticesMatched": 546,
-  "noticesCompetition": 903,
+  "notices": 2484,
+  "noticesMatched": 547,
+  "noticesCompetition": 906,
   "noticesCampus": 150,
   "noticesWithDeadline": 182,
   "competitionsOpen": 0,
@@ -14,7 +14,7 @@ window.SITE_DATA = {
   "competitionsRecruiting": 0,
   "today": "2026-12-16",
   "noticeFrom": "2003-12-19",
-  "noticeTo": "2026-12-15",
+  "noticeTo": "2026-12-16",
   "eeDist": {
    "5": 10,
    "4": 10,
@@ -30,7 +30,7 @@ window.SITE_DATA = {
    "C类": 8
   },
   "noticeCat": {
-   "学科竞赛": 823,
+   "学科竞赛": 826,
    "其他": 900,
    "教学信息": 305,
    "社会实践": 212,
@@ -39,7 +39,7 @@ window.SITE_DATA = {
    "文体竞赛": 65
   },
   "noticeGroup": {
-   "学科竞赛": 890,
+   "学科竞赛": 893,
    "其他": 900,
    "教学信息": 305,
    "社会实践": 212,
@@ -50,14 +50,14 @@ window.SITE_DATA = {
   "xjtuKnown": 27,
   "crawledPages": 106,
   "bySite": {
-   "实践教学中心": 405,
-   "教务处": 552,
+   "ROBOCON官网": 15,
+   "实践教学中心": 406,
+   "教务处": 553,
    "RoboMaster官网": 31,
    "电气学院": 237,
    "能动学院": 71,
    "中国电工技术学会": 4,
    "校团委": 1054,
-   "ROBOCON官网": 14,
    "研究生院": 76,
    "西交新闻网": 3,
    "电工数学建模赛事官网": 20,
@@ -117,31 +117,31 @@ window.SITE_DATA = {
     "conflict": 1
    },
    "relatedCoverage": {
-    "total": 546,
+    "total": 547,
     "success": 526,
-    "failed": 15,
+    "failed": 16,
     "empty": 0,
     "pending": 5,
     "withFields": 526,
-    "successRate": 0.9634
+    "successRate": 0.9616
    },
    "currentCoverage": {
-    "total": 107,
+    "total": 108,
     "success": 101,
-    "failed": 6,
+    "failed": 7,
     "empty": 0,
     "pending": 0,
     "withFields": 101,
-    "successRate": 0.9439
+    "successRate": 0.9352
    },
    "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
     "total": 21,
     "byStatus": {
-     "success": 3,
+     "success": 2,
      "empty": 1,
-     "failed": 17,
+     "failed": 18,
      "pending": 0
     }
    }
@@ -7760,7 +7760,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:57.570434+00:00",
+        "fetchedAt": "2026-12-16T11:49:58.350202+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -13255,7 +13255,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:57.570434+00:00",
+      "fetchedAt": "2026-12-16T11:49:58.350202+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -63459,6 +63459,12 @@ window.SITE_DATA = {
      },
      "notices": [
       {
+       "url": "https://www.robocon.org.cn/sys-nd/141.html",
+       "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+       "date": "2026-12-16",
+       "hasBody": false
+      },
+      {
        "url": "https://www.robocon.org.cn/sys-nd/135.html",
        "title": "2027年足式机器人挑战赛-V2.0",
        "date": "2026-10-29",
@@ -63516,10 +63522,24 @@ window.SITE_DATA = {
        "groups": "fetch_failed"
       },
       "noticeCounts": {
-       "fetch_failed": 4,
+       "fetch_failed": 5,
        "confirmed": 3
       },
       "notices": [
+       {
+        "url": "https://www.robocon.org.cn/sys-nd/141.html",
+        "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+        "date": "2026-12-16",
+        "state": "fetch_failed",
+        "fetchStatus": "failed",
+        "error": "ValueError:body_not_found: no configured article selector matched",
+        "fetchedAt": "2026-12-16T11:49:54.851631+00:00",
+        "hasFields": false,
+        "resourceHints": [],
+        "identityConflicts": [],
+        "editionId": "ceaca09d32d5a8f7",
+        "identityState": "confirmed"
+       },
        {
         "url": "https://www.robocon.org.cn/sys-nd/135.html",
         "title": "2027年足式机器人挑战赛-V2.0",
@@ -63527,7 +63547,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:54.600740+00:00",
+        "fetchedAt": "2026-12-16T11:49:56.005292+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63541,7 +63561,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:54.783308+00:00",
+        "fetchedAt": "2026-12-16T11:49:56.194564+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63555,7 +63575,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:54.856380+00:00",
+        "fetchedAt": "2026-12-16T11:49:57.072480+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63569,7 +63589,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:56.290065+00:00",
+        "fetchedAt": "2026-12-16T11:49:57.329300+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -64952,17 +64972,31 @@ window.SITE_DATA = {
     ],
     "hasRelatedNotice": true,
     "hasCurrentNotice": true,
-    "noticeCount": 18,
-    "currentNoticeCount": 7,
+    "noticeCount": 19,
+    "currentNoticeCount": 8,
     "noticeCounts": {
-     "confirmed": 14,
-     "fetch_failed": 4
+     "fetch_failed": 5,
+     "confirmed": 14
     },
     "currentNoticeCounts": {
-     "fetch_failed": 4,
+     "fetch_failed": 5,
      "confirmed": 3
     },
     "notices": [
+     {
+      "url": "https://www.robocon.org.cn/sys-nd/141.html",
+      "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+      "date": "2026-12-16",
+      "state": "fetch_failed",
+      "fetchStatus": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fetchedAt": "2026-12-16T11:49:54.851631+00:00",
+      "hasFields": false,
+      "resourceHints": [],
+      "identityConflicts": [],
+      "editionId": "ceaca09d32d5a8f7",
+      "identityState": "confirmed"
+     },
      {
       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
       "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
@@ -64998,7 +65032,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:54.600740+00:00",
+      "fetchedAt": "2026-12-16T11:49:56.005292+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65012,7 +65046,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:54.783308+00:00",
+      "fetchedAt": "2026-12-16T11:49:56.194564+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65026,7 +65060,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:54.856380+00:00",
+      "fetchedAt": "2026-12-16T11:49:57.072480+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65040,7 +65074,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:56.290065+00:00",
+      "fetchedAt": "2026-12-16T11:49:57.329300+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65930,158 +65964,45 @@ window.SITE_DATA = {
      }
     ]
    },
-   "noticeCount": 18,
+   "noticeCount": 19,
    "latestNotice": {
-    "title": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
-    "date": "2026-12-08",
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+    "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+    "date": "2026-12-16",
+    "url": "https://www.robocon.org.cn/sys-nd/141.html",
     "competition": "全国大学生机器人大赛",
     "moeNo": 19,
-    "site": "RoboMaster官网",
-    "sourceLabel": "RoboMaster · 官方公告",
+    "site": "ROBOCON官网",
+    "sourceLabel": "ROBOCON · 赛事官网",
     "dateUnavailableReason": "",
     "isCompetition": true,
     "isCampus": false,
     "deadline": "",
     "deadlineScore": 0,
     "deadlineEvent": null,
-    "cat": "其他",
-    "group": "其他",
-    "fetchStatus": "success",
-    "fetchError": "",
-    "fetchedAt": "2026-12-08T11:02:47.932598+00:00",
-    "identitySources": [],
-    "noticeReferences": [
-     {
-      "value": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915",
-      "raw": "《DJI 大疆 ROBOCON AWARD 2026 评选公告》",
-      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
-      "location": {
-       "type": "link",
-       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1915"
-      },
-      "method": "rule",
-      "verification": "source_matched",
-      "flags": [],
-      "trackId": null
-     }
-    ],
-    "resourceHints": [],
-    "excerpt": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 获奖人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校\nDJI RC AWARD（技术） 机械 潘英超 河北工程大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\nDJI RC AWARD（管理） 管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人…",
-    "excerptEvidence": {
-     "value": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 获奖人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校\nDJI RC AWARD（技术） 机械 潘英超 河北工程大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\nDJI RC AWARD（管理） 管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人",
-     "raw": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示\n2026-12-08\nDJI 大疆 ROBOCON AWARD 2026 获奖人公示\n根据《DJI 大疆 ROBOCON AWARD 2026 评选公告》 ，DJI 大疆 ROBOCON AWARD 2026（以下简称“DJI RC AWARD 2026”）的22名候选人经过面试评审流程后，以下5名 DJI RC AWARD 2026 获奖人已通过所有评审环节，进入公示阶段：\n获奖类别 获奖方向 姓名 学校\nDJI RC AWARD（技术） 机械 潘英超 河北工程大学\n控制 潘芳莹 北京科技大学\n嵌入式 文洪顺 电子科技大学\nDJI RC AWARD（管理） 管理 牛正阳 华中科技大学\n管理 荣旭 哈尔滨工业大学\n注：以上排名不分先后。\n公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。在此期间，任何队伍或个人均可通过邮件形式向深圳市大疆创新科技有限公司指定邮箱（robomaster@dji.com）提出异议。公示期结束后，无异议或异议不成立的获奖人",
-     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
-     "location": {
-      "type": "body",
-      "start": 0,
-      "end": 480
-     },
-     "method": "rule",
-     "verification": "source_matched",
-     "flags": [],
-     "trackId": null
-    },
-    "links": [],
-    "fields": {
-     "schemaVersion": 2,
-     "contentHash": "8aa3766d6ce41c874befdc7a04e7568c752ba9672dddc927f05ef87b127ba67b",
-     "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
-     "competitionNames": [],
-     "editions": [],
-     "audiences": [],
-     "tracks": [],
-     "registrationMethods": [],
-     "registrationLinks": [],
-     "requiredMaterials": [],
-     "timeline": [
-      {
-       "value": "2026-12-08",
-       "raw": "2026-12-08",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
-       "location": {
-        "type": "body",
-        "start": 32,
-        "end": 42
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null,
-       "kind": "other",
-       "time": null,
-       "timezone": "Asia/Shanghai",
-       "dateRaw": "2026-12-08",
-       "endDate": null,
-       "superseded": false
-      },
-      {
-       "value": "2026-12-11",
-       "raw": "公示期为三个工作日，自公告发布之日起计算（截止至2026年12月11日15:00）。",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
-       "location": {
-        "type": "body",
-        "start": 355,
-        "end": 397
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null,
-       "kind": "other",
-       "time": "15:00",
-       "timezone": "Asia/Shanghai",
-       "dateRaw": "2026年12月11日",
-       "endDate": null,
-       "superseded": false
-      },
-      {
-       "value": "2026-12-08",
-       "raw": "2026年12月8日",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
-       "location": {
-        "type": "body",
-        "start": 548,
-        "end": 558
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null,
-       "kind": "other",
-       "time": null,
-       "timezone": "Asia/Shanghai",
-       "dateRaw": "2026年12月8日",
-       "endDate": null,
-       "superseded": false
-      }
-     ],
-     "contacts": [],
-     "groups": [],
-     "model": {
-      "status": "disabled",
-      "error": ""
-     }
-    },
-    "resources": [],
+    "cat": "学科竞赛",
+    "group": "学科竞赛",
+    "fetchStatus": "failed",
+    "fetchError": "ValueError:body_not_found: no configured article selector matched",
+    "fetchedAt": "2026-12-16T11:49:54.851631+00:00",
     "association": {
-     "year": 2026,
-     "yearEnd": 2026,
-     "edition": null,
-     "editionLabel": null,
+     "year": null,
+     "yearEnd": null,
+     "edition": 26,
+     "editionLabel": "第二十六届",
      "ambiguous": false,
      "phase": null,
      "stage": null,
-     "noticeType": "results",
-     "evidence": [
+     "noticeType": "announcement",
+     "evidence": [],
+     "editionEvidence": [
       {
-       "value": "2026",
-       "raw": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
-       "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+       "value": "第二十六届",
+       "raw": "关于举办第二十六届全国大学生机器人大赛的通知",
+       "sourceUrl": "https://www.robocon.org.cn/sys-nd/141.html",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 31
+        "end": 22
        },
        "method": "rule",
        "verification": "source_matched",
@@ -66089,16 +66010,15 @@ window.SITE_DATA = {
        "trackId": null
       }
      ],
-     "editionEvidence": [],
      "phaseEvidence": null,
      "typeEvidence": {
-      "value": "results",
-      "raw": "DJI 大疆 ROBOCON AWARD 2026 获奖人公示",
-      "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+      "value": "announcement",
+      "raw": "关于举办第二十六届全国大学生机器人大赛的通知",
+      "sourceUrl": "https://www.robocon.org.cn/sys-nd/141.html",
       "location": {
        "type": "title",
        "start": 0,
-       "end": 31
+       "end": 22
       },
       "method": "rule",
       "verification": "source_matched",
@@ -66108,17 +66028,17 @@ window.SITE_DATA = {
      "identityConflicts": [],
      "identityMethod": "explicit_anchor",
      "competitionMethod": "catalogue_match",
-     "editionId": "b8816d716e6ed54d",
+     "editionId": "ceaca09d32d5a8f7",
      "resultTrack": null,
      "anchorEvidence": [
       {
-       "value": "2026",
-       "raw": "2026年仿生足式机器人挑战赛-图册",
-       "sourceUrl": "https://www.robocon.org.cn/sys-nd/73.html",
+       "value": "2027",
+       "raw": "Robocon_2027_Rulebook_v1-1",
+       "sourceUrl": "https://www.robocon.org.cn/sys-nd/129.html",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 18
+        "end": 26
        },
        "method": "rule",
        "verification": "source_matched",
@@ -66126,13 +66046,13 @@ window.SITE_DATA = {
        "trackId": null
       },
       {
-       "value": "第二十五届",
-       "raw": "上一篇 第二十五届全国大学生机器人大赛ROBOCON图册V3",
-       "sourceUrl": "https://www.robocon.org.cn/sys-nd/73.html",
+       "value": "第二十六届",
+       "raw": "上一篇 第二十六届全国大学生机器人大赛女娲补天竞技赛规则V0",
+       "sourceUrl": "https://www.robocon.org.cn/sys-nd/129.html",
        "location": {
         "type": "body",
-        "start": 195,
-        "end": 225
+        "start": 220,
+        "end": 250
        },
        "method": "rule",
        "verification": "source_matched",
@@ -66140,14 +66060,14 @@ window.SITE_DATA = {
        "trackId": null
       }
      ],
-     "editionLabelResolved": "2026 年 · 第25届"
+     "editionLabelResolved": "2027 年 · 第26届"
     },
-    "displayGroupUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
+    "displayGroupUrl": "https://www.robocon.org.cn/sys-nd/141.html",
     "repostSources": [
      {
-      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1958",
-      "date": "2026-12-08",
-      "sourceLabel": "RoboMaster · 官方公告"
+      "url": "https://www.robocon.org.cn/sys-nd/141.html",
+      "date": "2026-12-16",
+      "sourceLabel": "ROBOCON · 赛事官网"
      }
     ],
     "revisionLinks": []
@@ -66168,7 +66088,7 @@ window.SITE_DATA = {
      "9": 1,
      "10": 6,
      "11": 2,
-     "12": 2
+     "12": 3
     },
     "stableMonths": [
      10
@@ -66177,7 +66097,7 @@ window.SITE_DATA = {
     "windowEnd": 1,
     "windowLabel": "十月–一月",
     "yearsObserved": 3,
-    "coverage": 0.611,
+    "coverage": 0.632,
     "confidence": "medium"
    }
   },
@@ -92334,7 +92254,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:39:02.079141+00:00",
+        "fetchedAt": "2026-12-16T11:50:02.666144+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -93153,7 +93073,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:39:02.079141+00:00",
+      "fetchedAt": "2026-12-16T11:50:02.666144+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -97730,7 +97650,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:56.290607+00:00",
+        "fetchedAt": "2026-12-16T11:49:57.344465+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -99061,7 +98981,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:56.290607+00:00",
+      "fetchedAt": "2026-12-16T11:49:57.344465+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -167021,7 +166941,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:57.992693+00:00",
+        "fetchedAt": "2026-12-16T11:49:59.124513+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168186,7 +168106,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:39:00.032068+00:00",
+        "fetchedAt": "2026-12-16T11:50:00.875199+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168555,7 +168475,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:39:01.367815+00:00",
+        "fetchedAt": "2026-12-16T11:50:01.657795+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -174714,7 +174634,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:57.777206+00:00",
+        "fetchedAt": "2026-12-16T11:49:58.519934+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -181535,7 +181455,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:59.032660+00:00",
+        "fetchedAt": "2026-12-16T11:49:59.630812+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -184000,7 +183920,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:59.882041+00:00",
+        "fetchedAt": "2026-12-16T11:50:00.246205+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -186409,7 +186329,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:57.777206+00:00",
+      "fetchedAt": "2026-12-16T11:49:58.519934+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186423,7 +186343,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:57.992693+00:00",
+      "fetchedAt": "2026-12-16T11:49:59.124513+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186745,7 +186665,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:59.032660+00:00",
+      "fetchedAt": "2026-12-16T11:49:59.630812+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -186759,7 +186679,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:59.882041+00:00",
+      "fetchedAt": "2026-12-16T11:50:00.246205+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187130,7 +187050,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:39:00.032068+00:00",
+      "fetchedAt": "2026-12-16T11:50:00.875199+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187752,7 +187672,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:39:01.367815+00:00",
+      "fetchedAt": "2026-12-16T11:50:01.657795+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -239717,7 +239637,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:53.262781+00:00",
+        "fetchedAt": "2026-12-16T11:49:54.854289+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240119,7 +240039,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-15T19:38:54.151053+00:00",
+        "fetchedAt": "2026-12-16T11:49:55.722343+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240165,7 +240085,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:53.262781+00:00",
+      "fetchedAt": "2026-12-16T11:49:54.854289+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240179,7 +240099,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-15T19:38:54.151053+00:00",
+      "fetchedAt": "2026-12-16T11:49:55.722343+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240411,7 +240331,7 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-15T19:38:53.262781+00:00",
+    "fetchedAt": "2026-12-16T11:49:54.854289+00:00",
     "association": {
      "year": 2028,
      "yearEnd": 2028,
@@ -240522,6 +240442,783 @@ window.SITE_DATA = {
   }
  ],
  "notices": [
+  {
+   "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+   "date": "2026-12-16",
+   "url": "https://www.robocon.org.cn/sys-nd/141.html",
+   "competition": "全国大学生机器人大赛",
+   "moeNo": 19,
+   "site": "ROBOCON官网",
+   "sourceLabel": "ROBOCON · 赛事官网",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "学科竞赛",
+   "group": "学科竞赛",
+   "fetchStatus": "failed",
+   "fetchError": "ValueError:body_not_found: no configured article selector matched",
+   "fetchedAt": "2026-12-16T11:49:54.851631+00:00",
+   "association": {
+    "year": null,
+    "yearEnd": null,
+    "edition": 26,
+    "editionLabel": "第二十六届",
+    "ambiguous": false,
+    "phase": null,
+    "stage": null,
+    "noticeType": "announcement",
+    "evidence": [],
+    "editionEvidence": [
+     {
+      "value": "第二十六届",
+      "raw": "关于举办第二十六届全国大学生机器人大赛的通知",
+      "sourceUrl": "https://www.robocon.org.cn/sys-nd/141.html",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 22
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "phaseEvidence": null,
+    "typeEvidence": {
+     "value": "announcement",
+     "raw": "关于举办第二十六届全国大学生机器人大赛的通知",
+     "sourceUrl": "https://www.robocon.org.cn/sys-nd/141.html",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 22
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "identityConflicts": [],
+    "identityMethod": "explicit_anchor",
+    "competitionMethod": "catalogue_match",
+    "editionId": "ceaca09d32d5a8f7",
+    "resultTrack": null,
+    "anchorEvidence": [
+     {
+      "value": "2027",
+      "raw": "Robocon_2027_Rulebook_v1-1",
+      "sourceUrl": "https://www.robocon.org.cn/sys-nd/129.html",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 26
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "第二十六届",
+      "raw": "上一篇 第二十六届全国大学生机器人大赛女娲补天竞技赛规则V0",
+      "sourceUrl": "https://www.robocon.org.cn/sys-nd/129.html",
+      "location": {
+       "type": "body",
+       "start": 220,
+       "end": 250
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editionLabelResolved": "2027 年 · 第26届"
+   },
+   "displayGroupUrl": "https://www.robocon.org.cn/sys-nd/141.html",
+   "repostSources": [
+    {
+     "url": "https://www.robocon.org.cn/sys-nd/141.html",
+     "date": "2026-12-16",
+     "sourceLabel": "ROBOCON · 赛事官网"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+   "date": "2026-12-16",
+   "url": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "实践教学中心",
+   "sourceLabel": "实践教学中心",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "学科竞赛",
+   "group": "学科竞赛",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-16T11:49:54.852795+00:00",
+   "identitySources": [
+    {
+     "raw": "2027年第九届码蹄杯大赛正式开启报名工作。",
+     "location": {
+      "type": "body",
+      "start": 16,
+      "end": 38
+     }
+    },
+    {
+     "raw": "大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。",
+     "location": {
+      "type": "body",
+      "start": 38,
+      "end": 80
+     }
+    }
+   ],
+   "noticeReferences": [],
+   "resourceHints": [],
+   "excerpt": "各学院（部、中心）及有关单位：\n2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：\n一、赛事说明\n(一)参赛对象:\n1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。\n2.每位学生可报一名指导老师,指导老师不参与竞赛。\n(二)报名要求:\n按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。\n(三)竞赛内容:\n大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。\n(四)竞赛阶段:\n1.本次大赛共分为初赛(省赛)、决赛…",
+   "excerptEvidence": {
+    "value": "各学院（部、中心）及有关单位：\n2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：\n一、赛事说明\n(一)参赛对象:\n1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。\n2.每位学生可报一名指导老师,指导老师不参与竞赛。\n(二)报名要求:\n按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。\n(三)竞赛内容:\n大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。\n(四)竞赛阶段:\n1.本次大赛共分为初赛(省赛)、决赛",
+    "raw": "各学院（部、中心）及有关单位：\n2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：\n一、赛事说明\n(一)参赛对象:\n1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。\n2.每位学生可报一名指导老师,指导老师不参与竞赛。\n(二)报名要求:\n按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。\n(三)竞赛内容:\n大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。\n(四)竞赛阶段:\n1.本次大赛共分为初赛(省赛)、决赛",
+    "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "https://matiji.net/matibei进行报名和获取最新信息",
+     "text": "关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。",
+     "kind": "form",
+     "evidence": {
+      "value": "https://matiji.net/matibei进行报名和获取最新信息",
+      "raw": "关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "body",
+       "start": 1079,
+       "end": 1123
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "2fa7466e6d414094e6bd699af260fd7d634d684aa987c5908b3f7133d4d01d78",
+    "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+    "competitionNames": [
+     {
+      "value": "2027年第九届码蹄杯全国大学生程序设计大赛",
+      "raw": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 24
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editions": [
+     {
+      "value": "第九届",
+      "raw": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 24
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "audiences": [
+     {
+      "value": "1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。",
+      "raw": "1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "body",
+       "start": 174,
+       "end": 216
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "2.每位学生可报一名指导老师,指导老师不参与竞赛。",
+      "raw": "2.每位学生可报一名指导老师,指导老师不参与竞赛。",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "body",
+       "start": 217,
+       "end": 242
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [
+     {
+      "value": "https://matiji.net/matibei进行报名和获取最新信息",
+      "raw": "关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "body",
+       "start": 1079,
+       "end": 1123
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "requiredMaterials": [
+     {
+      "value": "按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。",
+      "raw": "按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "body",
+       "start": 252,
+       "end": 283
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "timeline": [
+     {
+      "value": "2027-03-07",
+      "raw": "初赛第一场2027年3月7日；",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "body",
+       "start": 838,
+       "end": 853
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年3月7日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2027-04-04",
+      "raw": "初赛第二场2027年4月4日；",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "body",
+       "start": 854,
+       "end": 869
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年4月4日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2027-05-16",
+      "raw": "初赛第三场2027年5月16日。",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "body",
+       "start": 870,
+       "end": 886
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年5月16日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-16",
+      "raw": "2026年12月16日",
+      "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "location": {
+       "type": "body",
+       "start": 1195,
+       "end": 1206
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月16日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [
+     {
+      "name": {
+       "value": "张老师",
+       "raw": "校内联系人：张老师，zyl@xjtu.edu.cn。",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+       "location": {
+        "type": "body",
+        "start": 1124,
+        "end": 1150
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [],
+      "emails": [
+       {
+        "value": "zyl@xjtu.edu.cn",
+        "raw": "校内联系人：张老师，zyl@xjtu.edu.cn。",
+        "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+        "location": {
+         "type": "body",
+         "start": 1124,
+         "end": 1150
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "qq": [],
+      "trackId": null
+     }
+    ],
+    "groups": [
+     {
+      "kind": "qq",
+      "number": {
+       "value": "822587077",
+       "raw": "QQ群：822587077（西交蓝桥），后续群内通知。",
+       "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+       "location": {
+        "type": "body",
+        "start": 1151,
+        "end": 1178
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "images": [],
+      "trackId": null
+     }
+    ],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+   "repostSources": [
+    {
+     "url": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+     "date": "2026-12-16",
+     "sourceLabel": "实践教学中心"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+   "date": "2026-12-16",
+   "url": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "教务处",
+   "sourceLabel": "教务处",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "学科竞赛",
+   "group": "学科竞赛",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-16T11:49:54.853466+00:00",
+   "identitySources": [
+    {
+     "raw": "2027年第九届码蹄杯大赛正式开启报名工作。",
+     "location": {
+      "type": "body",
+      "start": 16,
+      "end": 38
+     }
+    },
+    {
+     "raw": "大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。",
+     "location": {
+      "type": "body",
+      "start": 38,
+      "end": 80
+     }
+    }
+   ],
+   "noticeReferences": [],
+   "resourceHints": [],
+   "excerpt": "各学院（部、中心）及有关单位：\n2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：\n一、赛事说明\n(一)参赛对象:\n1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。\n2.每位学生可报一名指导老师,指导老师不参与竞赛。\n(二)报名要求:\n按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。\n(三)竞赛内容:\n大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。\n(四)竞赛阶段:\n1.本次大赛共分为初赛(省赛)、决赛…",
+   "excerptEvidence": {
+    "value": "各学院（部、中心）及有关单位：\n2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：\n一、赛事说明\n(一)参赛对象:\n1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。\n2.每位学生可报一名指导老师,指导老师不参与竞赛。\n(二)报名要求:\n按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。\n(三)竞赛内容:\n大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。\n(四)竞赛阶段:\n1.本次大赛共分为初赛(省赛)、决赛",
+    "raw": "各学院（部、中心）及有关单位：\n2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：\n一、赛事说明\n(一)参赛对象:\n1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。\n2.每位学生可报一名指导老师,指导老师不参与竞赛。\n(二)报名要求:\n按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。\n(三)竞赛内容:\n大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。\n(四)竞赛阶段:\n1.本次大赛共分为初赛(省赛)、决赛",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "https://matiji.net/matibei进行报名和获取最新信息",
+     "text": "关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。",
+     "kind": "form",
+     "evidence": {
+      "value": "https://matiji.net/matibei进行报名和获取最新信息",
+      "raw": "关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "body",
+       "start": 1079,
+       "end": 1123
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "2fa7466e6d414094e6bd699af260fd7d634d684aa987c5908b3f7133d4d01d78",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+    "competitionNames": [
+     {
+      "value": "2027年第九届码蹄杯全国大学生程序设计大赛",
+      "raw": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 24
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "editions": [
+     {
+      "value": "第九届",
+      "raw": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 24
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "audiences": [
+     {
+      "value": "1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。",
+      "raw": "1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "body",
+       "start": 174,
+       "end": 216
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     },
+     {
+      "value": "2.每位学生可报一名指导老师,指导老师不参与竞赛。",
+      "raw": "2.每位学生可报一名指导老师,指导老师不参与竞赛。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "body",
+       "start": 217,
+       "end": 242
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [
+     {
+      "value": "https://matiji.net/matibei进行报名和获取最新信息",
+      "raw": "关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "body",
+       "start": 1079,
+       "end": 1123
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "requiredMaterials": [
+     {
+      "value": "按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。",
+      "raw": "按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "body",
+       "start": 252,
+       "end": 283
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "timeline": [
+     {
+      "value": "2027-03-07",
+      "raw": "初赛第一场2027年3月7日；",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "body",
+       "start": 838,
+       "end": 853
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年3月7日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2027-04-04",
+      "raw": "初赛第二场2027年4月4日；",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "body",
+       "start": 854,
+       "end": 869
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年4月4日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2027-05-16",
+      "raw": "初赛第三场2027年5月16日。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "body",
+       "start": 870,
+       "end": 886
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "competition",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2027年5月16日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-16",
+      "raw": "2026年12月16日",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "location": {
+       "type": "body",
+       "start": 1195,
+       "end": 1206
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月16日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [
+     {
+      "name": {
+       "value": "张老师",
+       "raw": "校内联系人：张老师，zyl@xjtu.edu.cn。",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+       "location": {
+        "type": "body",
+        "start": 1124,
+        "end": 1150
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [],
+      "emails": [
+       {
+        "value": "zyl@xjtu.edu.cn",
+        "raw": "校内联系人：张老师，zyl@xjtu.edu.cn。",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+        "location": {
+         "type": "body",
+         "start": 1124,
+         "end": 1150
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "qq": [],
+      "trackId": null
+     }
+    ],
+    "groups": [
+     {
+      "kind": "qq",
+      "number": {
+       "value": "822587077",
+       "raw": "QQ群：822587077（西交蓝桥），后续群内通知。",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+       "location": {
+        "type": "body",
+        "start": 1151,
+        "end": 1178
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "images": [],
+      "trackId": null
+     }
+    ],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+   "repostSources": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+     "date": "2026-12-16",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
   {
    "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
    "date": "2026-12-15",
@@ -246428,7 +247125,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:53.262781+00:00",
+   "fetchedAt": "2026-12-16T11:49:54.854289+00:00",
    "association": {
     "year": 2028,
     "yearEnd": 2028,
@@ -254309,7 +255006,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:54.151053+00:00",
+   "fetchedAt": "2026-12-16T11:49:55.722343+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -280636,7 +281333,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:54.600740+00:00",
+   "fetchedAt": "2026-12-16T11:49:56.005292+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -282906,7 +283603,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:54.783308+00:00",
+   "fetchedAt": "2026-12-16T11:49:56.194564+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -285760,7 +286457,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:54.856380+00:00",
+   "fetchedAt": "2026-12-16T11:49:57.072480+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -301774,7 +302471,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-15T19:38:56.158016+00:00",
+   "fetchedAt": "2026-12-16T11:49:57.201406+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -306655,7 +307352,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:56.290065+00:00",
+   "fetchedAt": "2026-12-16T11:49:57.329300+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -462680,7 +463377,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:56.290607+00:00",
+   "fetchedAt": "2026-12-16T11:49:57.344465+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -556289,7 +556986,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-15T19:38:56.291280+00:00",
+   "fetchedAt": "2026-12-16T11:49:58.201394+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -585385,7 +586082,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:57.570434+00:00",
+   "fetchedAt": "2026-12-16T11:49:58.350202+00:00",
    "association": {
     "year": 2025,
     "yearEnd": 2025,
@@ -685224,7 +685921,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:57.777206+00:00",
+   "fetchedAt": "2026-12-16T11:49:58.519934+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -694244,7 +694941,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:57.992693+00:00",
+   "fetchedAt": "2026-12-16T11:49:59.124513+00:00",
    "association": {
     "year": 2021,
     "yearEnd": 2021,
@@ -720596,7 +721293,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:59.032660+00:00",
+   "fetchedAt": "2026-12-16T11:49:59.630812+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -725813,7 +726510,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:38:59.882041+00:00",
+   "fetchedAt": "2026-12-16T11:50:00.246205+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -728886,7 +729583,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:39:00.032068+00:00",
+   "fetchedAt": "2026-12-16T11:50:00.875199+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -743364,7 +744061,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:39:01.367815+00:00",
+   "fetchedAt": "2026-12-16T11:50:01.657795+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -827762,7 +828459,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "empty",
    "fetchError": "empty_content",
-   "fetchedAt": "2026-12-15T19:39:01.687133+00:00",
+   "fetchedAt": "2026-12-16T11:50:01.982795+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -828903,7 +829600,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-15T19:39:02.079141+00:00",
+   "fetchedAt": "2026-12-16T11:50:02.666144+00:00",
    "association": {
     "year": 2026,
     "yearEnd": 2026,
@@ -828975,7 +829672,7 @@ window.SITE_DATA = {
   "9": 222,
   "10": 226,
   "11": 217,
-  "12": 199
+  "12": 202
  },
  "cadenceCount": 51,
  "quickLinks": [

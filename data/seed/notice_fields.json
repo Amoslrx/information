@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1344,
+  "count": 1347,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -473,6 +473,539 @@
         "schemaVersion": 2,
         "contentHash": "",
         "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+      "date": "2026-12-16",
+      "contentHash": "2fa7466e6d414094e6bd699af260fd7d634d684aa987c5908b3f7133d4d01d78",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "2fa7466e6d414094e6bd699af260fd7d634d684aa987c5908b3f7133d4d01d78",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+        "competitionNames": [
+          {
+            "value": "2027年第九届码蹄杯全国大学生程序设计大赛",
+            "raw": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 24
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [
+          {
+            "value": "第九届",
+            "raw": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 24
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [
+          {
+            "value": "1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。",
+            "raw": "1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+            "location": {
+              "type": "body",
+              "start": 174,
+              "end": 216
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "2.每位学生可报一名指导老师,指导老师不参与竞赛。",
+            "raw": "2.每位学生可报一名指导老师,指导老师不参与竞赛。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+            "location": {
+              "type": "body",
+              "start": 217,
+              "end": 242
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "https://matiji.net/matibei进行报名和获取最新信息",
+            "raw": "关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+            "location": {
+              "type": "body",
+              "start": 1079,
+              "end": 1123
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [
+          {
+            "value": "按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。",
+            "raw": "按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+            "location": {
+              "type": "body",
+              "start": 252,
+              "end": 283
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2027-03-07",
+            "raw": "初赛第一场2027年3月7日；",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+            "location": {
+              "type": "body",
+              "start": 838,
+              "end": 853
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月7日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-04-04",
+            "raw": "初赛第二场2027年4月4日；",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+            "location": {
+              "type": "body",
+              "start": 854,
+              "end": 869
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年4月4日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-05-16",
+            "raw": "初赛第三场2027年5月16日。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+            "location": {
+              "type": "body",
+              "start": 870,
+              "end": 886
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年5月16日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-16",
+            "raw": "2026年12月16日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+            "location": {
+              "type": "body",
+              "start": 1195,
+              "end": 1206
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月16日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "张老师",
+              "raw": "校内联系人：张老师，zyl@xjtu.edu.cn。",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+              "location": {
+                "type": "body",
+                "start": 1124,
+                "end": 1150
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [
+              {
+                "value": "zyl@xjtu.edu.cn",
+                "raw": "校内联系人：张老师，zyl@xjtu.edu.cn。",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1124,
+                  "end": 1150
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [
+          {
+            "kind": "qq",
+            "number": {
+              "value": "822587077",
+              "raw": "QQ群：822587077（西交蓝桥），后续群内通知。",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+              "location": {
+                "type": "body",
+                "start": 1151,
+                "end": 1178
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          }
+        ],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+      "date": "2026-12-16",
+      "contentHash": "2fa7466e6d414094e6bd699af260fd7d634d684aa987c5908b3f7133d4d01d78",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "2fa7466e6d414094e6bd699af260fd7d634d684aa987c5908b3f7133d4d01d78",
+        "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+        "competitionNames": [
+          {
+            "value": "2027年第九届码蹄杯全国大学生程序设计大赛",
+            "raw": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 24
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [
+          {
+            "value": "第九届",
+            "raw": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 24
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [
+          {
+            "value": "1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。",
+            "raw": "1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+            "location": {
+              "type": "body",
+              "start": 174,
+              "end": 216
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "2.每位学生可报一名指导老师,指导老师不参与竞赛。",
+            "raw": "2.每位学生可报一名指导老师,指导老师不参与竞赛。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+            "location": {
+              "type": "body",
+              "start": 217,
+              "end": 242
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "https://matiji.net/matibei进行报名和获取最新信息",
+            "raw": "关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+            "location": {
+              "type": "body",
+              "start": 1079,
+              "end": 1123
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [
+          {
+            "value": "按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。",
+            "raw": "按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+            "location": {
+              "type": "body",
+              "start": 252,
+              "end": 283
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2027-03-07",
+            "raw": "初赛第一场2027年3月7日；",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+            "location": {
+              "type": "body",
+              "start": 838,
+              "end": 853
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月7日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-04-04",
+            "raw": "初赛第二场2027年4月4日；",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+            "location": {
+              "type": "body",
+              "start": 854,
+              "end": 869
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年4月4日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-05-16",
+            "raw": "初赛第三场2027年5月16日。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+            "location": {
+              "type": "body",
+              "start": 870,
+              "end": 886
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年5月16日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-16",
+            "raw": "2026年12月16日",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+            "location": {
+              "type": "body",
+              "start": 1195,
+              "end": 1206
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月16日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "张老师",
+              "raw": "校内联系人：张老师，zyl@xjtu.edu.cn。",
+              "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+              "location": {
+                "type": "body",
+                "start": 1124,
+                "end": 1150
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [
+              {
+                "value": "zyl@xjtu.edu.cn",
+                "raw": "校内联系人：张老师，zyl@xjtu.edu.cn。",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1124,
+                  "end": 1150
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [
+          {
+            "kind": "qq",
+            "number": {
+              "value": "822587077",
+              "raw": "QQ群：822587077（西交蓝桥），后续群内通知。",
+              "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+              "location": {
+                "type": "body",
+                "start": 1151,
+                "end": 1178
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          }
+        ],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.robocon.org.cn/sys-nd/141.html",
+      "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+      "date": "2026-12-16",
+      "contentHash": "",
+      "status": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "",
+        "sourceUrl": "https://www.robocon.org.cn/sys-nd/141.html",
         "competitionNames": [],
         "editions": [],
         "audiences": [],

@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1344,
+  "count": 1347,
   "with_deadline": 182,
   "items": [
     {
@@ -43107,6 +43107,100 @@
       ],
       "bodyLen": 904,
       "snippet": "各学院（部、中心）及有关单位，各参赛学生： 根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下： 一、竞赛主题、形式及具体时间 1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。 2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。 3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知） 二、参赛要求 1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。"
+    },
+    {
+      "url": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+      "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+      "noticeDate": "2026-12-16",
+      "contentHash": "2fa7466e6d414094e6bd699af260fd7d634d684aa987c5908b3f7133d4d01d78",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-03-07",
+          "raw": "初赛第一场2027年3月7日；",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+          "location": {
+            "type": "body",
+            "start": 838,
+            "end": 853
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月7日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-04-04",
+          "raw": "初赛第二场2027年4月4日；",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+          "location": {
+            "type": "body",
+            "start": 854,
+            "end": 869
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年4月4日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-05-16",
+          "raw": "初赛第三场2027年5月16日。",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+          "location": {
+            "type": "body",
+            "start": 870,
+            "end": 886
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年5月16日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-16",
+          "raw": "2026年12月16日",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+          "location": {
+            "type": "body",
+            "start": 1195,
+            "end": 1206
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月16日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1206,
+      "snippet": "各学院（部、中心）及有关单位： 2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下： 一、赛事说明 (一)参赛对象: 1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。 2.每位学生可报一名指导老师,指导老师不参与竞赛。 (二)报名要求: 按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。 (三)竞赛内容: 大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。"
     },
     {
       "url": "https://ee.xjtu.edu.cn/info/1382/13498.htm",
@@ -111562,6 +111656,100 @@
       "snippet": "各学院（部、中心）及有关单位，各参赛学生： 根据《关于启动第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛季与赛事安排的通知》（以下简称第5号通知）和《第十二届全国大学生机械创新设计大赛2027年数字孪生设计挑战赛参赛须知》精神，学校已完成比赛预报名，以预报名名单为准，不再接受新增报名。现将校赛相关安排通知如下： 一、竞赛主题、形式及具体时间 1.竞赛主题：本届挑战赛的内容为“第十二届大赛常规赛获奖作品及企业选题作品数字孪生设计与改进制作”。 2.竞赛形式：所有作品均须进行现场演示，并参加线下答辩评审。 3.竞赛时间：2026年12月20日8:00开始。（具体时间及地点安排将在官方QQ群中通知） 二、参赛要求 1.作品要求和资料提交：（1）第一阶段研究报告（纸质版及电子版各一份）；（2） 研究工作视频，时长不超过2分钟，须有解说（电子版）；（3）各参赛队伍的校赛答辩PPT（电子版）。电子版资料提交至471051243@qq.com，纸质版提交至西二西137，提交时间截止至12月18日17:00前。"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+      "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+      "noticeDate": "2026-12-16",
+      "contentHash": "2fa7466e6d414094e6bd699af260fd7d634d684aa987c5908b3f7133d4d01d78",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-03-07",
+          "raw": "初赛第一场2027年3月7日；",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+          "location": {
+            "type": "body",
+            "start": 838,
+            "end": 853
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月7日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-04-04",
+          "raw": "初赛第二场2027年4月4日；",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+          "location": {
+            "type": "body",
+            "start": 854,
+            "end": 869
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年4月4日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-05-16",
+          "raw": "初赛第三场2027年5月16日。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+          "location": {
+            "type": "body",
+            "start": 870,
+            "end": 886
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年5月16日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-16",
+          "raw": "2026年12月16日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+          "location": {
+            "type": "body",
+            "start": 1195,
+            "end": 1206
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月16日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1206,
+      "snippet": "各学院（部、中心）及有关单位： 2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下： 一、赛事说明 (一)参赛对象: 1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。 2.每位学生可报一名指导老师,指导老师不参与竞赛。 (二)报名要求: 按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。 (三)竞赛内容: 大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1172/6689.htm",
       "title": "2014年5月全国大学英语四、六级网考报名通知",
       "noticeDate": "2014-04-21",
@@ -149412,6 +149600,13 @@
     },
     {
       "url": "https://www.robocon.org.cn/sys-nd/135.html",
+      "deadline": null,
+      "score": 0,
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "schemaVersion": 2
+    },
+    {
+      "url": "https://www.robocon.org.cn/sys-nd/141.html",
       "deadline": null,
       "score": 0,
       "error": "ValueError:body_not_found: no configured article selector matched",

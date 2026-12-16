@@ -9,18 +9,18 @@
   "retries": 1,
   "targets": [
    {
-    "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
-    "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+    "url": "https://www.robocon.org.cn/sys-nd/141.html",
+    "title": "关于举办第二十六届全国大学生机器人大赛的通知",
     "priority": null
    },
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1172/10714.htm",
-    "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
+    "url": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+    "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
     "priority": null
    },
    {
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
-    "title": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
+    "url": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+    "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
     "priority": null
    },
    {
@@ -115,19 +115,19 @@
    }
   ],
   "byStatus": {
-   "success": 3,
+   "success": 2,
    "empty": 1,
-   "failed": 17,
+   "failed": 18,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1326,
+  "success": 1328,
   "empty": 1,
-  "failed": 17
+  "failed": 18
  },
- "count": 1344,
- "withBody": 1326,
+ "count": 1347,
+ "withBody": 1328,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -135,7 +135,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-15T19:39:02.079141+00:00",
+   "fetchedAt": "2026-12-16T11:50:02.666144+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -156,11 +156,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:30.324447+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -185,9 +180,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:39:02.079141+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:50:02.666144+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -195,7 +195,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-15T19:39:01.687133+00:00",
+   "fetchedAt": "2026-12-16T11:50:01.982795+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -216,11 +216,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-10T14:35:30.317638+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -245,9 +240,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-15T19:39:01.687133+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-16T11:50:01.982795+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -255,7 +255,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-15T19:39:01.367815+00:00",
+   "fetchedAt": "2026-12-16T11:50:01.657795+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -276,11 +276,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:28.627559+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -305,9 +300,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:39:01.367815+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:50:01.657795+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -315,7 +315,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-15T19:39:00.032068+00:00",
+   "fetchedAt": "2026-12-16T11:50:00.875199+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -336,11 +336,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:28.318612+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -365,9 +360,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:39:00.032068+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:50:00.875199+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -375,7 +375,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-15T19:38:59.882041+00:00",
+   "fetchedAt": "2026-12-16T11:50:00.246205+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -396,11 +396,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:28.293069+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -425,9 +420,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:59.882041+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:50:00.246205+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -435,7 +435,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-15T19:38:59.032660+00:00",
+   "fetchedAt": "2026-12-16T11:49:59.630812+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -456,11 +456,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:26.148077+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -485,9 +480,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:59.032660+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:59.630812+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -495,7 +495,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-15T19:38:57.992693+00:00",
+   "fetchedAt": "2026-12-16T11:49:59.124513+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -516,11 +516,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:25.952060+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -545,9 +540,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:57.992693+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:59.124513+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -555,7 +555,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-15T19:38:57.777206+00:00",
+   "fetchedAt": "2026-12-16T11:49:58.519934+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -576,11 +576,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:23.759497+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -605,9 +600,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:57.777206+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:58.519934+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -615,7 +615,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-15T19:38:57.570434+00:00",
+   "fetchedAt": "2026-12-16T11:49:58.350202+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -636,11 +636,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:23.697087+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -665,9 +660,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:57.570434+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:58.350202+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -675,7 +675,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-15T19:38:56.291280+00:00",
+   "fetchedAt": "2026-12-16T11:49:58.201394+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -696,11 +696,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-10T14:35:23.650363+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -725,9 +720,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-15T19:38:56.291280+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-16T11:49:58.201394+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -735,7 +735,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-15T19:38:56.290607+00:00",
+   "fetchedAt": "2026-12-16T11:49:57.344465+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -756,11 +756,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:23.643181+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -785,9 +780,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:56.290607+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:57.344465+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -795,7 +795,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-15T19:38:56.290065+00:00",
+   "fetchedAt": "2026-12-16T11:49:57.329300+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -816,11 +816,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:22.241680+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -845,9 +840,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:56.290065+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:57.329300+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -855,7 +855,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-15T19:38:56.158016+00:00",
+   "fetchedAt": "2026-12-16T11:49:57.201406+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -876,11 +876,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-10T14:35:22.222058+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -905,9 +900,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-15T19:38:56.158016+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-16T11:49:57.201406+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -915,7 +915,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-15T19:38:54.856380+00:00",
+   "fetchedAt": "2026-12-16T11:49:57.072480+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -936,11 +936,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:22.130189+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -965,9 +960,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:54.856380+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:57.072480+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -975,7 +975,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-15T19:38:54.783308+00:00",
+   "fetchedAt": "2026-12-16T11:49:56.194564+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -996,11 +996,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:22.050920+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1025,9 +1020,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:54.783308+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:56.194564+00:00"
     }
    ],
-   "totalAttempts": 40
+   "totalAttempts": 41
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1035,7 +1035,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-15T19:38:54.600740+00:00",
+   "fetchedAt": "2026-12-16T11:49:56.005292+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1056,11 +1056,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:20.462705+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1085,9 +1080,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:54.600740+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:56.005292+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1095,7 +1095,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-15T19:38:54.151053+00:00",
+   "fetchedAt": "2026-12-16T11:49:55.722343+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1116,11 +1116,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:20.459384+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1145,9 +1140,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:54.151053+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:55.722343+00:00"
     }
    ],
-   "totalAttempts": 13
+   "totalAttempts": 14
   },
   {
    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
@@ -1155,7 +1155,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-09",
    "source": "ces",
-   "fetchedAt": "2026-12-15T19:38:53.262781+00:00",
+   "fetchedAt": "2026-12-16T11:49:54.854289+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1176,11 +1176,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-10T14:35:20.457324+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1205,9 +1200,433 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-15T19:38:53.262781+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:54.854289+00:00"
     }
    ],
-   "totalAttempts": 7
+   "totalAttempts": 8
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
+   "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+   "site": "教务处",
+   "date": "2026-12-16",
+   "source": "jwc_jsap",
+   "fetchedAt": "2026-12-16T11:49:54.853466+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "2fa7466e6d414094e6bd699af260fd7d634d684aa987c5908b3f7133d4d01d78",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：\n一、赛事说明\n(一)参赛对象:\n1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。\n2.每位学生可报一名指导老师,指导老师不参与竞赛。\n(二)报名要求:\n按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。\n(三)竞赛内容:\n大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。\n(四)竞赛阶段:\n1.本次大赛共分为初赛(省赛)、决赛(国赛)两个阶段。\n初赛由各院校统筹安排，采用线下集中考试或线上作答的方式开展;决赛形式待定。\n2.本科院校赛道和青少年挑战赛道提高组共享一套题,同台竞技,分开评奖;职业院校赛道和青少年挑战赛道入门组共享一套题,同台竞技,分开评奖。\n3.除“AI辅助编程”赛道外，各赛道初赛均设三场，每名参赛者根据自己时间安排，可选报一场、两场或三场。参加两场初赛及以上的选手，每场都有获奖证书（如获奖）。\n4.初赛获奖比例为50%，金奖：银奖：铜奖=1：2：2，各场金奖银奖获得者晋级决赛，即初赛晋级比例为30%。决赛获奖比例为60%，金奖：银奖：铜奖=1：2：3。前述比例仅作为参考，组委会将根据比赛实际情况，如赛题难易程度和参赛者过题情况，设定各奖项最低分数线，未达到获奖最低分数线者不得奖。\n5.时间安排:即日起启动报名。\n初赛第一场2027年3月7日；\n初赛第二场2027年4月4日；\n初赛第三场2027年5月16日。\n初赛时间均为14:00-17:00。决赛时间另行通知。\n6.“AI辅助编程”赛道本届试行，其省赛面向其他赛道参赛选手免费开放，具体竞赛规则和时间后续另行公布。\n二、奖项设置\n大赛分别对省赛及国赛各获奖选手设置金奖、银奖、铜奖，颁发获奖证书；对获奖选手的教练颁发“优秀教练”证书；对参赛人数较多、成绩优秀的单位颁发“优秀组织奖”；决赛还将设置“优秀奖”等奖项。\n三、比赛官网及竞赛报名\n关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。\n校内联系人：张老师，zyl@xjtu.edu.cn。\nQQ群：822587077（西交蓝桥），后续群内通知。\n电信学部软件学院\n实践教学中心\n2026年12月16日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p class=\"vsbcontent_start\">各学院（部、中心）及有关单位：</p> \r\n   <p>2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，<span style=\"font-size: 18.6667px; text-indent: 37.3333px;\">全国高等学校计算机教育</span>研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：</p> \r\n   <p><strong>一、赛事说明</strong></p> \r\n   <p>(一)参赛对象:</p> \r\n   <p>1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。</p> \r\n   <p>2.每位学生可报一名指导老师,指导老师不参与竞赛。</p> \r\n   <p>(二)报名要求:</p> \r\n   <p>按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。</p> \r\n   <p>(三)竞赛内容:</p> \r\n   <p>大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。</p> \r\n   <p>(四)竞赛阶段:</p> \r\n   <p>1.本次大赛共分为初赛(省赛)、决赛(国赛)两个阶段。</p> \r\n   <p>初赛由各院校统筹安排，采用线下集中考试或线上作答的方式开展;决赛形式待定。</p> \r\n   <p>2.本科院校赛道和青少年挑战赛道提高组共享一套题,同台竞技,分开评奖;职业院校赛道和青少年挑战赛道入门组共享一套题,同台竞技,分开评奖。</p> \r\n   <p>3.除“AI辅助编程”赛道外，各赛道初赛均设三场，每名参赛者根据自己时间安排，可选报一场、两场或三场。参加两场初赛及以上的选手，每场都有获奖证书（如获奖）。</p> \r\n   <p>4.初赛获奖比例为50%，金奖：银奖：铜奖=1：2：2，各场金奖银奖获得者晋级决赛，即初赛晋级比例为30%。决赛获奖比例为60%，金奖：银奖：铜奖=1：2：3。前述比例仅作为参考，组委会将根据比赛实际情况，如赛题难易程度和参赛者过题情况，设定各奖项最低分数线，未达到获奖最低分数线者不得奖。</p> \r\n   <p>5.时间安排:<strong>即日起启动报名</strong>。</p> \r\n   <p>初赛第一场2027年3月7日；</p> \r\n   <p>初赛第二场2027年4月4日；</p> \r\n   <p>初赛第三场2027年5月16日。</p> \r\n   <p>初赛时间均为14:00-17:00。决赛时间另行通知。</p> \r\n   <p>6.“AI辅助编程”赛道本届试行，其省赛面向其他赛道参赛选手免费开放，具体竞赛规则和时间后续另行公布。</p> \r\n   <p><strong>二、奖项设置</strong></p> \r\n   <p>大赛分别对省赛及国赛各获奖选手设置金奖、银奖、铜奖，颁发获奖证书；对获奖选手的教练颁发“优秀教练”证书；对参赛人数较多、成绩优秀的单位颁发“优秀组织奖”；决赛还将设置“优秀奖”等奖项。</p> \r\n   <p><strong>三、比赛官网及竞赛报名</strong></p> \r\n   <p>关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。</p> \r\n   <p>校内联系人：张老师，zyl@xjtu.edu.cn。</p> \r\n   <p><a></a><a></a>QQ群：822587077（西交蓝桥），后续群内通知。</p> \r\n   <p><br></p> \r\n   <p style=\"text-align: right;\">电信学部软件学院</p> \r\n   <p style=\"text-align: right;\">实践教学中心</p> \r\n   <p class=\"vsbcontent_end\">2026年12月16日</p> \r\n  </div>",
+   "bodyLen": 1206,
+   "excerpt": "各学院（部、中心）及有关单位： 2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下： 一、赛事说明 (一)参赛对象: 1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。 2.每位学生可报一名指导老师,指导老师不参与竞赛。 (二)报名要求: 按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。 (三)竞赛内容: 大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：",
+    "一、赛事说明",
+    "(一)参赛对象:",
+    "1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。",
+    "2.每位学生可报一名指导老师,指导老师不参与竞赛。",
+    "(二)报名要求:",
+    "按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。",
+    "(三)竞赛内容:",
+    "大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。",
+    "(四)竞赛阶段:",
+    "1.本次大赛共分为初赛(省赛)、决赛(国赛)两个阶段。",
+    "初赛由各院校统筹安排，采用线下集中考试或线上作答的方式开展;决赛形式待定。",
+    "2.本科院校赛道和青少年挑战赛道提高组共享一套题,同台竞技,分开评奖;职业院校赛道和青少年挑战赛道入门组共享一套题,同台竞技,分开评奖。",
+    "3.除“AI辅助编程”赛道外，各赛道初赛均设三场，每名参赛者根据自己时间安排，可选报一场、两场或三场。参加两场初赛及以上的选手，每场都有获奖证书（如获奖）。",
+    "4.初赛获奖比例为50%，金奖：银奖：铜奖=1：2：2，各场金奖银奖获得者晋级决赛，即初赛晋级比例为30%。决赛获奖比例为60%，金奖：银奖：铜奖=1：2：3。前述比例仅作为参考，组委会将根据比赛实际情况，如赛题难易程度和参赛者过题情况，设定各奖项最低分数线，未达到获奖最低分数线者不得奖。",
+    "5.时间安排:即日起启动报名。",
+    "初赛第一场2027年3月7日；",
+    "初赛第二场2027年4月4日；",
+    "初赛第三场2027年5月16日。",
+    "初赛时间均为14:00-17:00。决赛时间另行通知。",
+    "6.“AI辅助编程”赛道本届试行，其省赛面向其他赛道参赛选手免费开放，具体竞赛规则和时间后续另行公布。",
+    "二、奖项设置",
+    "大赛分别对省赛及国赛各获奖选手设置金奖、银奖、铜奖，颁发获奖证书；对获奖选手的教练颁发“优秀教练”证书；对参赛人数较多、成绩优秀的单位颁发“优秀组织奖”；决赛还将设置“优秀奖”等奖项。",
+    "三、比赛官网及竞赛报名",
+    "关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。",
+    "校内联系人：张老师，zyl@xjtu.edu.cn。",
+    "QQ群：822587077（西交蓝桥），后续群内通知。",
+    "电信学部软件学院",
+    "实践教学中心",
+    "2026年12月16日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "张老师",
+   "phone": "",
+   "email": "zyl@xjtu.edu.cn",
+   "qq": "822587077",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-16T11:49:54.853466+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
+   "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
+   "site": "实践教学中心",
+   "date": "2026-12-16",
+   "source": "pec",
+   "fetchedAt": "2026-12-16T11:49:54.852795+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "2fa7466e6d414094e6bd699af260fd7d634d684aa987c5908b3f7133d4d01d78",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：\n一、赛事说明\n(一)参赛对象:\n1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。\n2.每位学生可报一名指导老师,指导老师不参与竞赛。\n(二)报名要求:\n按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。\n(三)竞赛内容:\n大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。\n(四)竞赛阶段:\n1.本次大赛共分为初赛(省赛)、决赛(国赛)两个阶段。\n初赛由各院校统筹安排，采用线下集中考试或线上作答的方式开展;决赛形式待定。\n2.本科院校赛道和青少年挑战赛道提高组共享一套题,同台竞技,分开评奖;职业院校赛道和青少年挑战赛道入门组共享一套题,同台竞技,分开评奖。\n3.除“AI辅助编程”赛道外，各赛道初赛均设三场，每名参赛者根据自己时间安排，可选报一场、两场或三场。参加两场初赛及以上的选手，每场都有获奖证书（如获奖）。\n4.初赛获奖比例为50%，金奖：银奖：铜奖=1：2：2，各场金奖银奖获得者晋级决赛，即初赛晋级比例为30%。决赛获奖比例为60%，金奖：银奖：铜奖=1：2：3。前述比例仅作为参考，组委会将根据比赛实际情况，如赛题难易程度和参赛者过题情况，设定各奖项最低分数线，未达到获奖最低分数线者不得奖。\n5.时间安排:即日起启动报名。\n初赛第一场2027年3月7日；\n初赛第二场2027年4月4日；\n初赛第三场2027年5月16日。\n初赛时间均为14:00-17:00。决赛时间另行通知。\n6.“AI辅助编程”赛道本届试行，其省赛面向其他赛道参赛选手免费开放，具体竞赛规则和时间后续另行公布。\n二、奖项设置\n大赛分别对省赛及国赛各获奖选手设置金奖、银奖、铜奖，颁发获奖证书；对获奖选手的教练颁发“优秀教练”证书；对参赛人数较多、成绩优秀的单位颁发“优秀组织奖”；决赛还将设置“优秀奖”等奖项。\n三、比赛官网及竞赛报名\n关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。\n校内联系人：张老师，zyl@xjtu.edu.cn。\nQQ群：822587077（西交蓝桥），后续群内通知。\n电信学部软件学院\n实践教学中心\n2026年12月16日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p class=\"vsbcontent_start\">各学院（部、中心）及有关单位：</p> \r\n   <p>2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，<span style=\"font-size: 18.6667px; text-indent: 37.3333px;\">全国高等学校计算机教育</span>研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：</p> \r\n   <p><strong>一、赛事说明</strong></p> \r\n   <p>(一)参赛对象:</p> \r\n   <p>1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。</p> \r\n   <p>2.每位学生可报一名指导老师,指导老师不参与竞赛。</p> \r\n   <p>(二)报名要求:</p> \r\n   <p>按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。</p> \r\n   <p>(三)竞赛内容:</p> \r\n   <p>大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。</p> \r\n   <p>(四)竞赛阶段:</p> \r\n   <p>1.本次大赛共分为初赛(省赛)、决赛(国赛)两个阶段。</p> \r\n   <p>初赛由各院校统筹安排，采用线下集中考试或线上作答的方式开展;决赛形式待定。</p> \r\n   <p>2.本科院校赛道和青少年挑战赛道提高组共享一套题,同台竞技,分开评奖;职业院校赛道和青少年挑战赛道入门组共享一套题,同台竞技,分开评奖。</p> \r\n   <p>3.除“AI辅助编程”赛道外，各赛道初赛均设三场，每名参赛者根据自己时间安排，可选报一场、两场或三场。参加两场初赛及以上的选手，每场都有获奖证书（如获奖）。</p> \r\n   <p>4.初赛获奖比例为50%，金奖：银奖：铜奖=1：2：2，各场金奖银奖获得者晋级决赛，即初赛晋级比例为30%。决赛获奖比例为60%，金奖：银奖：铜奖=1：2：3。前述比例仅作为参考，组委会将根据比赛实际情况，如赛题难易程度和参赛者过题情况，设定各奖项最低分数线，未达到获奖最低分数线者不得奖。</p> \r\n   <p>5.时间安排:<strong>即日起启动报名</strong>。</p> \r\n   <p>初赛第一场2027年3月7日；</p> \r\n   <p>初赛第二场2027年4月4日；</p> \r\n   <p>初赛第三场2027年5月16日。</p> \r\n   <p>初赛时间均为14:00-17:00。决赛时间另行通知。</p> \r\n   <p>6.“AI辅助编程”赛道本届试行，其省赛面向其他赛道参赛选手免费开放，具体竞赛规则和时间后续另行公布。</p> \r\n   <p><strong>二、奖项设置</strong></p> \r\n   <p>大赛分别对省赛及国赛各获奖选手设置金奖、银奖、铜奖，颁发获奖证书；对获奖选手的教练颁发“优秀教练”证书；对参赛人数较多、成绩优秀的单位颁发“优秀组织奖”；决赛还将设置“优秀奖”等奖项。</p> \r\n   <p><strong>三、比赛官网及竞赛报名</strong></p> \r\n   <p>关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。</p> \r\n   <p>校内联系人：张老师，zyl@xjtu.edu.cn。</p> \r\n   <p><a></a><a></a>QQ群：822587077（西交蓝桥），后续群内通知。</p> \r\n   <p><br></p> \r\n   <p style=\"text-align: right;\">电信学部软件学院</p> \r\n   <p style=\"text-align: right;\">实践教学中心</p> \r\n   <p class=\"vsbcontent_end\">2026年12月16日</p> \r\n  </div>",
+   "bodyLen": 1206,
+   "excerpt": "各学院（部、中心）及有关单位： 2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下： 一、赛事说明 (一)参赛对象: 1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。 2.每位学生可报一名指导老师,指导老师不参与竞赛。 (二)报名要求: 按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。 (三)竞赛内容: 大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下：",
+    "一、赛事说明",
+    "(一)参赛对象:",
+    "1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。",
+    "2.每位学生可报一名指导老师,指导老师不参与竞赛。",
+    "(二)报名要求:",
+    "按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。",
+    "(三)竞赛内容:",
+    "大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。",
+    "(四)竞赛阶段:",
+    "1.本次大赛共分为初赛(省赛)、决赛(国赛)两个阶段。",
+    "初赛由各院校统筹安排，采用线下集中考试或线上作答的方式开展;决赛形式待定。",
+    "2.本科院校赛道和青少年挑战赛道提高组共享一套题,同台竞技,分开评奖;职业院校赛道和青少年挑战赛道入门组共享一套题,同台竞技,分开评奖。",
+    "3.除“AI辅助编程”赛道外，各赛道初赛均设三场，每名参赛者根据自己时间安排，可选报一场、两场或三场。参加两场初赛及以上的选手，每场都有获奖证书（如获奖）。",
+    "4.初赛获奖比例为50%，金奖：银奖：铜奖=1：2：2，各场金奖银奖获得者晋级决赛，即初赛晋级比例为30%。决赛获奖比例为60%，金奖：银奖：铜奖=1：2：3。前述比例仅作为参考，组委会将根据比赛实际情况，如赛题难易程度和参赛者过题情况，设定各奖项最低分数线，未达到获奖最低分数线者不得奖。",
+    "5.时间安排:即日起启动报名。",
+    "初赛第一场2027年3月7日；",
+    "初赛第二场2027年4月4日；",
+    "初赛第三场2027年5月16日。",
+    "初赛时间均为14:00-17:00。决赛时间另行通知。",
+    "6.“AI辅助编程”赛道本届试行，其省赛面向其他赛道参赛选手免费开放，具体竞赛规则和时间后续另行公布。",
+    "二、奖项设置",
+    "大赛分别对省赛及国赛各获奖选手设置金奖、银奖、铜奖，颁发获奖证书；对获奖选手的教练颁发“优秀教练”证书；对参赛人数较多、成绩优秀的单位颁发“优秀组织奖”；决赛还将设置“优秀奖”等奖项。",
+    "三、比赛官网及竞赛报名",
+    "关注比赛官网https://matiji.net/matibei进行报名和获取最新信息。",
+    "校内联系人：张老师，zyl@xjtu.edu.cn。",
+    "QQ群：822587077（西交蓝桥），后续群内通知。",
+    "电信学部软件学院",
+    "实践教学中心",
+    "2026年12月16日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "张老师",
+   "phone": "",
+   "email": "zyl@xjtu.edu.cn",
+   "qq": "822587077",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-16T11:49:54.852795+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://www.robocon.org.cn/sys-nd/141.html",
+   "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+   "site": "ROBOCON官网",
+   "date": "2026-12-16",
+   "source": "robocon",
+   "fetchedAt": "2026-12-16T11:49:54.851631+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:54.851631+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
