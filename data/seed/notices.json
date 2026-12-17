@@ -180,9 +180,9 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2484,
+  "count": 2487,
   "matched_count": 547,
-  "competition_related_count": 906,
+  "competition_related_count": 908,
   "by_site": {
     "ROBOCON官网": 15,
     "实践教学中心": 406,
@@ -191,7 +191,7 @@
     "电气学院": 237,
     "能动学院": 71,
     "中国电工技术学会": 4,
-    "校团委": 1054,
+    "校团委": 1057,
     "研究生院": 76,
     "西交新闻网": 3,
     "电工数学建模赛事官网": 20,
@@ -205,8 +205,8 @@
     "实践教学中心": 335,
     "教务处": 186,
     "中国电工技术学会": 3,
+    "校团委": 210,
     "RoboMaster官网": 12,
-    "校团委": 208,
     "电气学院": 22,
     "研究生院": 67,
     "能动学院": 32,
@@ -458,6 +458,17 @@
     },
     {
       "date": "2026-12-08",
+      "title": "腾飞赛事 | 关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": true
+    },
+    {
+      "date": "2026-12-08",
       "title": "关于首批项目制教学改革专题研究项目答辩安排的预通知",
       "url": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
       "source": "jwc",
@@ -516,6 +527,28 @@
       "moe_no": "",
       "matched_keyword": "",
       "is_competition": false
+    },
+    {
+      "date": "2026-12-07",
+      "title": "祝贺！西安交大2个集体荣获全国青年文明号",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4818",
+      "source": "tuanwei_news",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-07",
+      "title": "基础学科辅导团｜2026秋季学期陪伴学习活动报名开始啦！",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": true
     },
     {
       "date": "2026-12-07",

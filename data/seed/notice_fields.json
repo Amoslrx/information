@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1347,
+  "count": 1350,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -463,6 +463,662 @@
       }
     },
     {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+      "title": "基础学科辅导团｜2026秋季学期陪伴学习活动报名开始啦！",
+      "date": "2026-12-07",
+      "contentHash": "98e3ad67a5cf47ceee2ec0c5aa54feb3ef5db7b544e3882330df34fcfa6c6122",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "98e3ad67a5cf47ceee2ec0c5aa54feb3ef5db7b544e3882330df34fcfa6c6122",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [
+          {
+            "value": "报名填写需要辅导的科目即可，我们将严格保护个人隐私，请放心报名。",
+            "raw": "报名填写需要辅导的科目即可，我们将严格保护个人隐私，请放心报名。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+            "location": {
+              "type": "body",
+              "start": 1007,
+              "end": 1039
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "扫描下方二维码填写报名问卷，等待志愿者匹配对接；",
+            "raw": "扫描下方二维码填写报名问卷，等待志愿者匹配对接；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+            "location": {
+              "type": "body",
+              "start": 1045,
+              "end": 1069
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "registrationLinks": [
+          {
+            "value": "https://f.wps.cn/g/XwI8G0vZ",
+            "raw": "https://f.wps.cn/g/XwI8G0vZ",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/9edccb9c-16ab-49ac-83df-297fa0c8e835.jpg",
+            "location": {
+              "type": "resource",
+              "resourceId": "3765bd3cf3cf0b3d47937968b45602c78905104d04496945a4318815612a9d9b",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 27
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          },
+          {
+            "value": "https://qm.qq.com/q/KYO9L4G0YA",
+            "raw": "https://qm.qq.com/q/KYO9L4G0YA",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/45495838-9056-4bf8-8925-e6d67c84f8fd.jpg",
+            "location": {
+              "type": "resource",
+              "resourceId": "92ba007371b7bdcce6558340fb04bd1ebea874af6f388d6abc83d976509d57e1",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 30
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-10",
+            "raw": "报名截止时间:12月10日(第13周周四)中午12:00",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+            "location": {
+              "type": "body",
+              "start": 1109,
+              "end": 1137
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "registration_deadline",
+            "time": "12:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月10日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4818",
+      "title": "祝贺！西安交大2个集体荣获全国青年文明号",
+      "date": "2026-12-07",
+      "contentHash": "4129bdfe9e2c054bdd27fe51a292afa517c4d7df62e2dc167ba7a13c80026333",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "4129bdfe9e2c054bdd27fe51a292afa517c4d7df62e2dc167ba7a13c80026333",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4818",
+        "competitionNames": [],
+        "editions": [
+          {
+            "value": "第22届",
+            "raw": "近日，共青团中央发布关于命名第22届全国青年文明号的决定，表彰了一批在科技创新、乡村振兴、绿色发展、社会服务、卫国戍边等各领域政治过硬、作风优良、业绩突出的先进集体，并命名为第22届全国青年文明号。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4818",
+            "location": {
+              "type": "body",
+              "start": 22,
+              "end": 121
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-10-20",
+            "raw": "院 1 Ik 外科 2026.10.20",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/c4b5e64d-012a-40ec-b0d4-ec75c8e0948d.jpg",
+            "location": {
+              "type": "resource",
+              "resourceId": "29ba2911d094686ddd8b6942b385aaf7eeb4b21fb53b0cb10043cb6dba5c3507",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 0,
+              "end": 20
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication",
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026.10.20",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+      "title": "腾飞赛事 | 关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+      "date": "2026-12-08",
+      "contentHash": "27caa35c8bd978c2317dae9515927eb103bf72a3f80013f94eaf70e2d507c02e",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "27caa35c8bd978c2317dae9515927eb103bf72a3f80013f94eaf70e2d507c02e",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+        "competitionNames": [
+          {
+            "value": "创新创业大赛",
+            "raw": "腾飞赛事 | 关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 50
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [
+          {
+            "value": "第38届",
+            "raw": "腾飞赛事 | 关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 50
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [
+          {
+            "value": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+            "raw": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 288,
+              "end": 357
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "tracks": [
+          {
+            "value": "01 科创实践赛道",
+            "raw": "01 科创实践赛道",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 812,
+              "end": 821
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "id": "track-a3d5e1d797"
+          },
+          {
+            "value": "02 自然科学类学术论文赛道",
+            "raw": "02 自然科学类学术论文赛道",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 1157,
+              "end": 1171
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "id": "track-51b82dc5e4"
+          },
+          {
+            "value": "03 哲学社会科学类社会调查报告赛道",
+            "raw": "03 哲学社会科学类社会调查报告赛道",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 1268,
+              "end": 1286
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "id": "track-1300c4914b"
+          }
+        ],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "https://qm.qq.com/q/KUSSkNKfM4",
+            "raw": "https://qm.qq.com/q/KUSSkNKfM4",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/96430ec3-f31a-44cd-b508-c830aa2db41e.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "fcdd4eeccae86ba71cf065a31ac3b10409fd1ace9c3318272e5ad6700c07f194",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 30
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          },
+          {
+            "value": "https://qm.qq.com/q/PTEclG9deM",
+            "raw": "https://qm.qq.com/q/PTEclG9deM",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/a540b69d-ea30-498c-9a64-7a4da0c0a218.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "9d888e876199eb473859b136a3cda106f23008e804f05577c4e1a0ac1ba3e44b",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 30
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [
+          {
+            "value": "各院可推选本院参赛作品的前80%至校级赛事（各院提交作品总数以系统信息为准），其中前50%将参与校级更高奖项的争夺，其余30%拟授校级优秀奖。",
+            "raw": "各院可推选本院参赛作品的前80%至校级赛事（各院提交作品总数以系统信息为准），其中前50%将参与校级更高奖项的争夺，其余30%拟授校级优秀奖。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 2304,
+              "end": 2375
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2027-06-01",
+            "raw": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 288,
+              "end": 357
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年6月1日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2025-06-01",
+            "raw": "申报参赛的作品必须是2025年6月1日以后完成的学生主导的创新创业成果，参赛项目应有较高立意，应符合国家相关法律法规规定、政策导向。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 594,
+              "end": 660
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication"
+            ],
+            "trackId": null,
+            "kind": "submission",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2025年6月1日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-06-01",
+            "raw": "硕博连读生若在2027年6月1日以前未通过博士资格考试的，可以按硕士生学历申报作品。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 1767,
+              "end": 1809
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年6月1日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-16",
+            "raw": "各院成立院级工作组，并将竞赛工作组信息于2026年12月16日前通过如下链接填写上报。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 2004,
+              "end": 2047
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月16日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-01-08",
+            "raw": "1.参赛报名（2027年1月8日前）",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 2090,
+              "end": 2108
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年1月8日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-02-22",
+            "raw": "2.作品申报（2027年2月22日前）",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 2162,
+              "end": 2181
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "submission",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年2月22日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-03-08",
+            "raw": "3.院级选推（2027年3月8日前）",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 2252,
+              "end": 2270
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月8日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-03-15",
+            "raw": "4.校级初赛（2027年3月15日前）",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 2376,
+              "end": 2395
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月15日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-03-31",
+            "raw": "5.校级决赛（2027年3月31日前）",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+            "location": {
+              "type": "body",
+              "start": 2438,
+              "end": 2457
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "competition",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月31日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "牟泽润",
+              "raw": "牟泽润 15840943727",
+              "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+              "location": {
+                "type": "body",
+                "start": 3902,
+                "end": 3917
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "15840943727",
+                "raw": "牟泽润 15840943727",
+                "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+                "location": {
+                  "type": "body",
+                  "start": 3902,
+                  "end": 3917
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "边老师",
+              "raw": "边老师 82668261",
+              "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+              "location": {
+                "type": "body",
+                "start": 3923,
+                "end": 3935
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82668261",
+                "raw": "边老师 82668261",
+                "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+                "location": {
+                  "type": "body",
+                  "start": 3923,
+                  "end": 3935
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [
+          {
+            "kind": "unknown",
+            "number": {
+              "value": "1106159003",
+              "raw": "XJTU第38届“腾飞杯”，群号1106159003、1106452408",
+              "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+              "location": {
+                "type": "body",
+                "start": 4013,
+                "end": 4050
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          },
+          {
+            "kind": "unknown",
+            "number": {
+              "value": "1106452408",
+              "raw": "XJTU第38届“腾飞杯”，群号1106159003、1106452408",
+              "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+              "location": {
+                "type": "body",
+                "start": 4013,
+                "end": 4050
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          }
+        ],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
       "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
       "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
       "date": "2026-12-09",
@@ -473,6 +1129,33 @@
         "schemaVersion": 2,
         "contentHash": "",
         "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.robocon.org.cn/sys-nd/141.html",
+      "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+      "date": "2026-12-16",
+      "contentHash": "",
+      "status": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "",
+        "sourceUrl": "https://www.robocon.org.cn/sys-nd/141.html",
         "competitionNames": [],
         "editions": [],
         "audiences": [],
@@ -989,33 +1672,6 @@
             "trackId": null
           }
         ],
-        "model": {
-          "status": "disabled",
-          "error": ""
-        }
-      }
-    },
-    {
-      "url": "https://www.robocon.org.cn/sys-nd/141.html",
-      "title": "关于举办第二十六届全国大学生机器人大赛的通知",
-      "date": "2026-12-16",
-      "contentHash": "",
-      "status": "failed",
-      "error": "ValueError:body_not_found: no configured article selector matched",
-      "fields": {
-        "schemaVersion": 2,
-        "contentHash": "",
-        "sourceUrl": "https://www.robocon.org.cn/sys-nd/141.html",
-        "competitionNames": [],
-        "editions": [],
-        "audiences": [],
-        "tracks": [],
-        "registrationMethods": [],
-        "registrationLinks": [],
-        "requiredMaterials": [],
-        "timeline": [],
-        "contacts": [],
-        "groups": [],
         "model": {
           "status": "disabled",
           "error": ""

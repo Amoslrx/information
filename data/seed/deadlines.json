@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1347,
+  "count": 1350,
   "with_deadline": 182,
   "items": [
     {
@@ -149080,6 +149080,278 @@
       ],
       "bodyLen": 106,
       "snippet": "回顾十一月的精彩时刻！ 赛场捧杯传薪火，跑道逐光向复兴！ 十一月的时光，被一场场活动填得充实而有序。 当寒意渐深，这些积累正慢慢沉淀为青春的色彩。 愿这份热忱陪着我们走过岁末， 在下一段路上，继续交出青春的答卷。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4818",
+      "title": "祝贺！西安交大2个集体荣获全国青年文明号",
+      "noticeDate": "2026-12-07",
+      "contentHash": "4129bdfe9e2c054bdd27fe51a292afa517c4d7df62e2dc167ba7a13c80026333",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-10-20",
+          "raw": "院 1 Ik 外科 2026.10.20",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/c4b5e64d-012a-40ec-b0d4-ec75c8e0948d.jpg",
+          "location": {
+            "type": "resource",
+            "resourceId": "29ba2911d094686ddd8b6942b385aaf7eeb4b21fb53b0cb10043cb6dba5c3507",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 0,
+            "end": 20
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication",
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026.10.20",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1701,
+      "snippet": "点赞！交大两个集体荣获 全国青年文明号称号 近日，共青团中央发布关于命名第22届全国青年文明号的决定，表彰了一批在科技创新、乡村振兴、绿色发展、社会服务、卫国戍边等各领域政治过硬、作风优良、业绩突出的先进集体，并命名为第22届全国青年文明号。 ● 西安交通大学第一附属医院泌尿外科 ● 西安交通大学西迁精神青语先锋队 两个集体成功入选。 入选名单 西安交通大学第一附属医院泌尿外科 西安交通大学第一附属医院泌尿外科创立于1956年，历经七十载薪火相传，已发展为国内一流、西部领先，集医疗、教学、科研、预防与区域辐射于一体的泌尿外科疾病诊疗与学术创新高地，是西北地区唯一同时获评国家重点学科、国家临床重点专科的泌尿外科，同时获批多项国家级培训基地。 ■ 科室现有职工190人，35岁以下青年113人，高级职称31人，近10年先后有8人获批国家级人才（国家杰青1人，国家优青4人，海外优青3人），3人获批陕西省中青年科技创新领军人才，2人获批陕西省青年科技新星。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+      "title": "基础学科辅导团｜2026秋季学期陪伴学习活动报名开始啦！",
+      "noticeDate": "2026-12-07",
+      "contentHash": "98e3ad67a5cf47ceee2ec0c5aa54feb3ef5db7b544e3882330df34fcfa6c6122",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-10",
+          "raw": "报名截止时间:12月10日(第13周周四)中午12:00",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+          "location": {
+            "type": "body",
+            "start": 1109,
+            "end": 1137
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "registration_deadline",
+          "time": "12:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月10日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1501,
+      "snippet": "Dear.仙交er： 期中考试过后，你是否会有这样的困扰：做题思路混乱，明明知识点有所了解，但落到卷面却难以拿到理想分数…… 不必焦虑！考试后的迷茫，恰恰提醒我们需要调整学习方法，寻找同伴并肩前行。 秋季学期陪伴学习项目，就是为处在这一阶段的你准备的学业支持平台。无论你想要突破瓶颈，还是暂时迷失学习方向，都欢迎参与进来。我们将陪伴你稳住学习节奏，扫清学业阻碍，帮你重建学习信心。 猜你想问 01 “陪伴学习”是什么？ 项目集结校内各科成绩优异的同学组建朋辈帮扶队伍，面向存在学业困惑、遭遇学习瓶颈的同学提供针对性学业指导。支持日常答疑、长期陪伴跟进；开设一对一精准辅导、一对多精讲带学、小组互助共学多种模式，助力大家规避学习误区，提升学习效率。 无论是高等数学、大学物理、概率论，还是大学计算机基础等课程，志愿者会带你梳理知识框架，夯实学科基础，循序渐进实现成绩提升！ 02 我们取得了什么成就？ 在2026年暑期共集结83名志愿者参与点对点学业帮扶，累计服务工时1092小时，完成68对结对匹配，线上线下累计答疑1000余条。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+      "title": "腾飞赛事 | 关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+      "noticeDate": "2026-12-08",
+      "contentHash": "27caa35c8bd978c2317dae9515927eb103bf72a3f80013f94eaf70e2d507c02e",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-06-01",
+          "raw": "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+          "location": {
+            "type": "body",
+            "start": 288,
+            "end": 357
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年6月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2025-06-01",
+          "raw": "申报参赛的作品必须是2025年6月1日以后完成的学生主导的创新创业成果，参赛项目应有较高立意，应符合国家相关法律法规规定、政策导向。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+          "location": {
+            "type": "body",
+            "start": 594,
+            "end": 660
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2025年6月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-06-01",
+          "raw": "硕博连读生若在2027年6月1日以前未通过博士资格考试的，可以按硕士生学历申报作品。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+          "location": {
+            "type": "body",
+            "start": 1767,
+            "end": 1809
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年6月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-16",
+          "raw": "各院成立院级工作组，并将竞赛工作组信息于2026年12月16日前通过如下链接填写上报。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+          "location": {
+            "type": "body",
+            "start": 2004,
+            "end": 2047
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月16日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-01-08",
+          "raw": "1.参赛报名（2027年1月8日前）",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+          "location": {
+            "type": "body",
+            "start": 2090,
+            "end": 2108
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-02-22",
+          "raw": "2.作品申报（2027年2月22日前）",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+          "location": {
+            "type": "body",
+            "start": 2162,
+            "end": 2181
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年2月22日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-03-08",
+          "raw": "3.院级选推（2027年3月8日前）",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+          "location": {
+            "type": "body",
+            "start": 2252,
+            "end": 2270
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-03-15",
+          "raw": "4.校级初赛（2027年3月15日前）",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+          "location": {
+            "type": "body",
+            "start": 2376,
+            "end": 2395
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月15日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-03-31",
+          "raw": "5.校级决赛（2027年3月31日前）",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+          "location": {
+            "type": "body",
+            "start": 2438,
+            "end": 2457
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "competition",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月31日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 4150,
+      "snippet": "关于举办西安交通大学第38届 “腾飞杯”创新创业大赛 暨2027年“挑战杯”国赛选拔的通知 各书院、学院（部、中心）： 为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下： 一、参赛对象 2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。 二、工作机构 学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。 三、竞赛内容及要求 竞赛设主体赛和企业专项赛。"
     },
     {
       "url": "https://tuanwei.xjtu.edu.cn/passage?id=51",

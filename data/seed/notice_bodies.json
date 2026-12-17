@@ -14,18 +14,23 @@
     "priority": null
    },
    {
-    "url": "http://pec.xjtu.edu.cn/info/1191/5639.htm",
-    "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
-    "priority": null
-   },
-   {
-    "url": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
-    "title": "2027年第九届码蹄杯全国大学生程序设计大赛通知",
-    "priority": null
-   },
-   {
     "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
     "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+    "priority": null
+   },
+   {
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+    "title": "腾飞赛事 | 关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+    "priority": null
+   },
+   {
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4818",
+    "title": "祝贺！西安交大2个集体荣获全国青年文明号",
+    "priority": null
+   },
+   {
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+    "title": "基础学科辅导团｜2026秋季学期陪伴学习活动报名开始啦！",
     "priority": null
    },
    {
@@ -115,19 +120,19 @@
    }
   ],
   "byStatus": {
-   "success": 2,
+   "success": 3,
    "empty": 1,
    "failed": 18,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1328,
+  "success": 1331,
   "empty": 1,
   "failed": 18
  },
- "count": 1347,
- "withBody": 1328,
+ "count": 1350,
+ "withBody": 1331,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -135,7 +140,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-16T11:50:02.666144+00:00",
+   "fetchedAt": "2026-12-17T06:00:15.029422+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -156,11 +161,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:42.015217+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -185,9 +185,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:50:02.666144+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:15.029422+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -195,7 +200,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-16T11:50:01.982795+00:00",
+   "fetchedAt": "2026-12-17T06:00:14.695470+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -216,11 +221,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-11T15:16:40.955702+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -245,9 +245,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-16T11:50:01.982795+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-17T06:00:14.695470+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -255,7 +260,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-16T11:50:01.657795+00:00",
+   "fetchedAt": "2026-12-17T06:00:13.908578+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -276,11 +281,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:40.426268+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -305,9 +305,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:50:01.657795+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:13.908578+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -315,7 +320,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-16T11:50:00.875199+00:00",
+   "fetchedAt": "2026-12-17T06:00:13.052735+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -336,11 +341,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:40.083391+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -365,9 +365,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:50:00.875199+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:13.052735+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -375,7 +380,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-16T11:50:00.246205+00:00",
+   "fetchedAt": "2026-12-17T06:00:12.695264+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -396,11 +401,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:39.082160+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -425,9 +425,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:50:00.246205+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:12.695264+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -435,7 +440,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-16T11:49:59.630812+00:00",
+   "fetchedAt": "2026-12-17T06:00:11.900326+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -456,11 +461,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:38.545179+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -485,9 +485,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:59.630812+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:11.900326+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -495,7 +500,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-16T11:49:59.124513+00:00",
+   "fetchedAt": "2026-12-17T06:00:11.060692+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -516,11 +521,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:38.197839+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -545,9 +545,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:59.124513+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:11.060692+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -555,7 +560,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-16T11:49:58.519934+00:00",
+   "fetchedAt": "2026-12-17T06:00:10.977517+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -576,11 +581,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:37.215128+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -605,9 +605,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:58.519934+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:10.977517+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -615,7 +620,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-16T11:49:58.350202+00:00",
+   "fetchedAt": "2026-12-17T06:00:09.397906+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -636,11 +641,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:37.126069+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -665,9 +665,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:58.350202+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:09.397906+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -675,7 +680,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-16T11:49:58.201394+00:00",
+   "fetchedAt": "2026-12-17T06:00:07.857645+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -696,11 +701,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-11T15:16:36.788824+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -725,9 +725,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-16T11:49:58.201394+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-17T06:00:07.857645+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -735,7 +740,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-16T11:49:57.344465+00:00",
+   "fetchedAt": "2026-12-17T06:00:07.857216+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -756,11 +761,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:36.714259+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -785,9 +785,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:57.344465+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:07.857216+00:00"
     }
    ],
-   "totalAttempts": 42
+   "totalAttempts": 43
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -795,7 +800,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-16T11:49:57.329300+00:00",
+   "fetchedAt": "2026-12-17T06:00:07.856796+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -816,11 +821,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:36.056626+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -845,9 +845,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:57.329300+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:07.856796+00:00"
     }
    ],
-   "totalAttempts": 42
+   "totalAttempts": 43
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -855,7 +860,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-16T11:49:57.201406+00:00",
+   "fetchedAt": "2026-12-17T06:00:07.476360+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -876,11 +881,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-11T15:16:35.852114+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -905,9 +905,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-16T11:49:57.201406+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-17T06:00:07.476360+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -915,7 +920,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-16T11:49:57.072480+00:00",
+   "fetchedAt": "2026-12-17T06:00:06.479917+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -936,11 +941,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:35.523511+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -965,9 +965,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:57.072480+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:06.479917+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -975,7 +980,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-16T11:49:56.194564+00:00",
+   "fetchedAt": "2026-12-17T06:00:06.414279+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -996,11 +1001,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:35.296781+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1025,9 +1025,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:56.194564+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:06.414279+00:00"
     }
    ],
-   "totalAttempts": 41
+   "totalAttempts": 42
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1035,7 +1040,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-16T11:49:56.005292+00:00",
+   "fetchedAt": "2026-12-17T06:00:06.104075+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1056,11 +1061,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:34.313393+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1085,9 +1085,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:56.005292+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:06.104075+00:00"
     }
    ],
-   "totalAttempts": 42
+   "totalAttempts": 43
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1095,7 +1100,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-16T11:49:55.722343+00:00",
+   "fetchedAt": "2026-12-17T06:00:05.757690+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1116,11 +1121,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:34.311566+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1145,9 +1145,954 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:55.722343+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:05.757690+00:00"
     }
    ],
-   "totalAttempts": 14
+   "totalAttempts": 15
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+   "title": "基础学科辅导团｜2026秋季学期陪伴学习活动报名开始啦！",
+   "site": "校团委",
+   "date": "2026-12-07",
+   "source": "https://mp.weixin.qq.com/s/g2hNOIdakfR_0FrPupO7_g",
+   "fetchedAt": "2026-12-17T06:00:05.323274+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "d2a12269084882567c4d2ab949be07c69c11ea5d87e4d56af8674b34a087049c",
+   "contentParserVersion": 2,
+   "body": "Dear.仙交er：\n期中考试过后，你是否会有这样的困扰：做题思路混乱，明明知识点有所了解，但落到卷面却难以拿到理想分数……\n不必焦虑！考试后的迷茫，恰恰提醒我们需要调整学习方法，寻找同伴并肩前行。\n秋季学期陪伴学习项目，就是为处在这一阶段的你准备的学业支持平台。无论你想要突破瓶颈，还是暂时迷失学习方向，都欢迎参与进来。我们将陪伴你稳住学习节奏，扫清学业阻碍，帮你重建学习信心。\n猜你想问\n01 “陪伴学习”是什么？\n项目集结校内各科成绩优异的同学组建朋辈帮扶队伍，面向存在学业困惑、遭遇学习瓶颈的同学提供针对性学业指导。支持日常答疑、长期陪伴跟进；开设一对一精准辅导、一对多精讲带学、小组互助共学多种模式，助力大家规避学习误区，提升学习效率。\n无论是高等数学、大学物理、概率论，还是大学计算机基础等课程，志愿者会带你梳理知识框架，夯实学科基础，循序渐进实现成绩提升！\n02 我们取得了什么成就？\n在2026年暑期共集结83名志愿者参与点对点学业帮扶，累计服务工时1092小时，完成68对结对匹配，线上线下累计答疑1000余条。\n帮扶覆盖学业预警、存在挂科补考需求的各年级同学，涉及高等数学、大学物理学、概率论、电工电子技术、大学计算机基础等核心基础学科。\n经过暑期系统性结对辅导，被帮扶同学补考通过率提升至78%，整体反馈满意率高达90%；多名同学实现学业预警降级，部分同学解除学业警告，走出学业困境，不少同学实现成绩明显进步，重拾学习动力。\n03 我们能提供什么？\n小班教学\n针对重点科目集中讲授，拆解理解重难点知识。\n线下答疑\n面对面定位知识漏洞，梳理解题逻辑。\n陪同自习\n结对伙伴共同学习，高效备考，不再孤军奋战。\n专属学习计划\n定制个性化学习方案，稳步推进学业提升。\n04 听听被帮扶小伙伴怎么说\n同学：科目——高等数学一\n“一个暑假的帮扶，见证了许多实实在在的改变：从畏惧提问到主动探讨问题，从无从下手到敢于尝试解题，这些点滴变化，是这个暑假最宝贵的收获。”\n同学：科目——大学物理一\n“上学期期末课程考试失利，暑假本打算自主补学，却越拖延越感到焦虑。志愿者协助我制定学习规划，线上辅导之余还会安排练习检测掌握情况，目前我的复习进度过半，知识掌握程度也好了很多，十分感谢提供的帮助。”\n往期帮扶成果展示\n如何加入我们？\n报名条件\n只要你在学科学习上遇到困难，希望获得专业的朋辈学业帮扶，均可报名参与。报名填写需要辅导的科目即可，我们将严格保护个人隐私，请放心报名。\n报名流程\n扫描下方二维码填写报名问卷，等待志愿者匹配对接；完成问卷后扫描问卷内二维码加入被帮扶同学群聊，正式开启陪伴学习。\n报名截止时间\n报名截止时间:12月10日(第13周周四)中午12:00\n关于我们\n基础学科辅导团是受西安交通大学团委指导，由西安交通大学学生会组织的“朋辈”学业辅导团，通过招募相关学科优秀学生来帮助在基础学科学习过程中有困难的同学，让同学们在互帮互助中学有所获、习有所成。\n基础学科辅导团聚焦基础学科课程采取朋辈答疑等方式，以基础学科能力提升为目的，让学习不囿于课堂之内，也不限于师生之间，使得朋辈互助辅导式学习与师生课堂教授式学习彼此互补，达成互利共赢。在此基础上，基础学科辅导团聘任全体优秀学生标兵候选人组成标兵学业辅导团，国家奖学金获得同学组成国奖学业辅导团，为朋辈学业辅导注入优秀新力量。\n同时，基础学科辅导团联合各个书院学业辅导中心举办讲座，助力同学成长成才，搭建起赋能学生发展腾飞的坚实平台。\n以下是基础学科辅导团线上云端答疑群，汇聚朋辈力量，纾解同学疑难，基础学科辅导团期待你的加入！",
+   "bodyHtml": "<p><strong>   Dear.仙交er：</strong></p>\n<p>   期中考试过后，你是否会有这样的困扰：做题思路混乱，明明知识点有所了解，但落到卷面却难以拿到理想分数……</p>\n<p><strong>   不必焦虑！</strong>考试后的迷茫，恰恰提醒我们需要调整学习方法，寻找同伴并肩前行。</p>\n<p><strong>   秋季学期陪伴学习</strong>项目，就是为处在这一阶段的你准备的学业支持平台。无论你想要突破瓶颈，还是暂时迷失学习方向，都欢迎参与进来。我们将陪伴你稳住学习节奏，扫清学业阻碍，帮你重建学习信心。</p>\n<p style=\"text-align: center;\"><strong>猜你想问</strong></p>\n<section>\n<section class=\"\" data-lazy-bgimg=\"https://mmbiz.qpic.cn/mmbiz_gif/ySeB8jBqGGIMlHaicyCicJ1librqwBwVSWcicGMxnFftkwVWf5t3UIUqQ8ibImMSX9zWWBibnyYN8MSM7D8K48zOlXa1c2dg1cSiarfxKPCibN1pV0g/640?from=appmsg\" data-fail=\"0\">\n<section>\n<section>\n<p><strong>   01 “陪伴学习”是什么？</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p>   项目集结校内各科成绩优异的同学组建朋辈帮扶队伍，面向存在学业困惑、遭遇学习瓶颈的同学提供针对性学业指导。支持日常答疑、长期陪伴跟进；开设一对一精准辅导、一对多精讲带学、小组互助共学多种模式，助力大家规避学习误区，提升学习效率。</p>\n<p>   无论是高等数学、大学物理、概率论，还是大学计算机基础等课程，志愿者会带你梳理知识框架，夯实学科基础，循序渐进实现成绩提升！</p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section class=\"\" data-lazy-bgimg=\"https://mmbiz.qpic.cn/mmbiz_gif/ySeB8jBqGGIMlHaicyCicJ1librqwBwVSWcicGMxnFftkwVWf5t3UIUqQ8ibImMSX9zWWBibnyYN8MSM7D8K48zOlXa1c2dg1cSiarfxKPCibN1pV0g/640?from=appmsg\" data-fail=\"0\">\n<section>\n<section>\n<p><strong>   02 我们取得了什么成就？</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p>   在2026年暑期共集结83名志愿者参与点对点学业帮扶，累计服务工时1092小时，完成68对结对匹配，线上线下累计答疑1000余条。</p>\n<p>   帮扶覆盖学业预警、存在挂科补考需求的各年级同学，涉及高等数学、<span class=\"\">大学物理学</span>、概率论、电工电子技术、大学计算机基础等核心基础学科。</p>\n<p>   经过暑期系统性结对辅导，被帮扶同学补考通过率提升至78%，整体反馈满意率高达90%；多名同学实现学业预警降级，部分同学解除学业警告，走出学业困境，不少同学实现成绩明显进步，重拾学习动力。</p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section class=\"\" data-lazy-bgimg=\"https://mmbiz.qpic.cn/mmbiz_gif/ySeB8jBqGGIMlHaicyCicJ1librqwBwVSWcicGMxnFftkwVWf5t3UIUqQ8ibImMSX9zWWBibnyYN8MSM7D8K48zOlXa1c2dg1cSiarfxKPCibN1pV0g/640?from=appmsg\" data-fail=\"0\">\n<section>\n<section>\n<p><strong>   03 我们能提供什么？</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   小班教学</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p>   针对重点科目集中讲授，拆解理解重难点知识。</p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   线下答疑</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p>   面对面定位知识漏洞，梳理解题逻辑。</p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   陪同自习</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p>   结对伙伴共同学习，高效备考，不再孤军奋战。</p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   专属学习计划</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p>   定制个性化学习方案，稳步推进学业提升。</p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section class=\"\" data-lazy-bgimg=\"https://mmbiz.qpic.cn/mmbiz_gif/ySeB8jBqGGIMlHaicyCicJ1librqwBwVSWcicGMxnFftkwVWf5t3UIUqQ8ibImMSX9zWWBibnyYN8MSM7D8K48zOlXa1c2dg1cSiarfxKPCibN1pV0g/640?from=appmsg\" data-fail=\"0\">\n<section>\n<section>\n<p><strong>   04 听听被帮扶小伙伴怎么说</strong></p>\n<section>\n<p>   同学：科目——高等数学一</p>\n<p>   “一个暑假的帮扶，见证了许多实实在在的改变：从畏惧提问到主动探讨问题，从无从下手到敢于尝试解题，这些点滴变化，是这个暑假最宝贵的收获。”</p>\n<p>   同学：科目——大学物理一</p>\n<p>   “上学期期末课程考试失利，暑假本打算自主补学，却越拖延越感到焦虑。志愿者协助我制定学习规划，线上辅导之余还会安排练习检测掌握情况，目前我的复习进度过半，知识掌握程度也好了很多，十分感谢提供的帮助。”</p>\n<section>\n<section>\n<section>\n<section>\n<section class=\"\" data-lazy-bgimg=\"https://mmbiz.qpic.cn/sz_mmbiz_png/xg5GdPbrnvfYz0fVnIzsvIbrzn6GYjjicl9ibbZcBA4nC8tLDOPuSV31WORxHcHuDQphCpu2YjEQDiakHF6nIWriaroHt6rsqBTerndx9KtSClo/640?from=appmsg\" data-fail=\"0\">\n<section>\n<section>\n<p style=\"text-align: center;\"><strong>往</strong><strong>期</strong><strong>帮</strong><strong>扶</strong><strong>成</strong><strong>果</strong><strong>展</strong><strong>示</strong></p>\n<p style=\"text-align: center;\"><strong><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261217/e7856a79-39b1-44d1-9496-9498bc99567a.png\" width=\"600\"></strong></p>\n<p style=\"text-align: center;\"><strong>如何加入我们？</strong></p>\n<section>\n<section class=\"\" data-lazy-bgimg=\"https://mmbiz.qpic.cn/mmbiz_gif/ySeB8jBqGGIMlHaicyCicJ1librqwBwVSWcicGMxnFftkwVWf5t3UIUqQ8ibImMSX9zWWBibnyYN8MSM7D8K48zOlXa1c2dg1cSiarfxKPCibN1pV0g/640?from=appmsg\" data-fail=\"0\">\n<section>\n<section>\n<p><strong>   报名条件</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p>   只要你在学科学习上遇到困难，希望获得专业的朋辈学业帮扶，均可报名参与。报名填写需要辅导的科目即可，我们将严格保护个人隐私，请放心报名。</p>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section class=\"\" data-lazy-bgimg=\"https://mmbiz.qpic.cn/mmbiz_gif/ySeB8jBqGGIMlHaicyCicJ1librqwBwVSWcicGMxnFftkwVWf5t3UIUqQ8ibImMSX9zWWBibnyYN8MSM7D8K48zOlXa1c2dg1cSiarfxKPCibN1pV0g/640?from=appmsg\" data-fail=\"0\">\n<section>\n<section>\n<p><strong>   报名流程</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p>   扫描下方二维码填写报名问卷，等待志愿者匹配对接；完成问卷后扫描问卷内二维码加入被帮扶同学群聊，正式开启陪伴学习。</p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261217/9edccb9c-16ab-49ac-83df-297fa0c8e835.jpg\" width=\"600\"></p>\n<section>\n<section class=\"\" data-lazy-bgimg=\"https://mmbiz.qpic.cn/mmbiz_gif/ySeB8jBqGGIMlHaicyCicJ1librqwBwVSWcicGMxnFftkwVWf5t3UIUqQ8ibImMSX9zWWBibnyYN8MSM7D8K48zOlXa1c2dg1cSiarfxKPCibN1pV0g/640?from=appmsg\" data-fail=\"0\">\n<section>\n<section>\n<p><strong>   报名截止时间</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p>   报名截止时间:12月10日(第13周周四)中午12:00</p>\n<p style=\"text-align: center;\"><strong>关于我们</strong></p>\n<p>   基础学科辅导团是受西安交通大学团委指导，由西安交通大学学生会组织的“朋辈”学业辅导团，通过招募相关学科优秀学生来帮助在基础学科学习过程中有困难的同学，让同学们在互帮互助中学有所获、习有所成。</p>\n<p>   基础学科辅导团聚焦基础学科课程采取朋辈答疑等方式，以基础学科能力提升为目的，让学习不囿于课堂之内，也不限于师生之间，使得朋辈互助辅导式学习与师生课堂教授式学习彼此互补，达成互利共赢。在此基础上，基础学科辅导团聘任全体优秀学生标兵候选人组成标兵学业辅导团，国家奖学金获得同学组成国奖学业辅导团，为朋辈学业辅导注入优秀新力量。</p>\n<p>   同时，基础学科辅导团联合各个书院学业辅导中心举办讲座，助力同学成长成才，搭建起赋能学生发展腾飞的坚实平台。</p>\n<p>   以下是基础学科辅导团线上云端答疑群，汇聚朋辈力量，纾解同学疑难，基础学科辅导团期待你的加入！</p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261217/45495838-9056-4bf8-8925-e6d67c84f8fd.jpg\" width=\"600\"></p>\n<p> </p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>",
+   "bodyLen": 1501,
+   "excerpt": "Dear.仙交er： 期中考试过后，你是否会有这样的困扰：做题思路混乱，明明知识点有所了解，但落到卷面却难以拿到理想分数…… 不必焦虑！考试后的迷茫，恰恰提醒我们需要调整学习方法，寻找同伴并肩前行。 秋季学期陪伴学习项目，就是为处在这一阶段的你准备的学业支持平台。无论你想要突破瓶颈，还是暂时迷失学习方向，都欢迎参与进来。我们将陪伴你稳住学习节奏，扫清学业阻碍，帮你重建学习信心。 猜你想问 01 “陪伴学习”是什么？ 项目集结校内各科成绩优异的同学组建朋辈帮扶队伍，面向存在学业困惑、遭遇学习瓶颈的同学提供针对性学业指导。支持日常答疑、长期陪伴跟进；开设一对一精准辅导、一对多精讲带学、小组互助共学多种模式，助力大家规避学习误区，提升学习效率。 无论是高等数学、大学物理、概率论，还是大学计算机基础等课程，志愿者会带你梳理知识框架，夯实学科基础，循序渐进实现成绩提升！ 02 我们取得了什么成就？ 在2026年暑期共集结83名志愿者参与点对点学业帮扶，累计服务工时1092小时，完成68对结对匹配，线上线下累计答疑1000余条。",
+   "paragraphs": [
+    "Dear.仙交er：",
+    "期中考试过后，你是否会有这样的困扰：做题思路混乱，明明知识点有所了解，但落到卷面却难以拿到理想分数……",
+    "不必焦虑！考试后的迷茫，恰恰提醒我们需要调整学习方法，寻找同伴并肩前行。",
+    "秋季学期陪伴学习项目，就是为处在这一阶段的你准备的学业支持平台。无论你想要突破瓶颈，还是暂时迷失学习方向，都欢迎参与进来。我们将陪伴你稳住学习节奏，扫清学业阻碍，帮你重建学习信心。",
+    "猜你想问",
+    "01 “陪伴学习”是什么？",
+    "项目集结校内各科成绩优异的同学组建朋辈帮扶队伍，面向存在学业困惑、遭遇学习瓶颈的同学提供针对性学业指导。支持日常答疑、长期陪伴跟进；开设一对一精准辅导、一对多精讲带学、小组互助共学多种模式，助力大家规避学习误区，提升学习效率。",
+    "无论是高等数学、大学物理、概率论，还是大学计算机基础等课程，志愿者会带你梳理知识框架，夯实学科基础，循序渐进实现成绩提升！",
+    "02 我们取得了什么成就？",
+    "在2026年暑期共集结83名志愿者参与点对点学业帮扶，累计服务工时1092小时，完成68对结对匹配，线上线下累计答疑1000余条。",
+    "帮扶覆盖学业预警、存在挂科补考需求的各年级同学，涉及高等数学、大学物理学、概率论、电工电子技术、大学计算机基础等核心基础学科。",
+    "经过暑期系统性结对辅导，被帮扶同学补考通过率提升至78%，整体反馈满意率高达90%；多名同学实现学业预警降级，部分同学解除学业警告，走出学业困境，不少同学实现成绩明显进步，重拾学习动力。",
+    "03 我们能提供什么？",
+    "小班教学",
+    "针对重点科目集中讲授，拆解理解重难点知识。",
+    "线下答疑",
+    "面对面定位知识漏洞，梳理解题逻辑。",
+    "陪同自习",
+    "结对伙伴共同学习，高效备考，不再孤军奋战。",
+    "专属学习计划",
+    "定制个性化学习方案，稳步推进学业提升。",
+    "04 听听被帮扶小伙伴怎么说",
+    "同学：科目——高等数学一",
+    "“一个暑假的帮扶，见证了许多实实在在的改变：从畏惧提问到主动探讨问题，从无从下手到敢于尝试解题，这些点滴变化，是这个暑假最宝贵的收获。”",
+    "同学：科目——大学物理一",
+    "“上学期期末课程考试失利，暑假本打算自主补学，却越拖延越感到焦虑。志愿者协助我制定学习规划，线上辅导之余还会安排练习检测掌握情况，目前我的复习进度过半，知识掌握程度也好了很多，十分感谢提供的帮助。”",
+    "往期帮扶成果展示",
+    "如何加入我们？",
+    "报名条件",
+    "只要你在学科学习上遇到困难，希望获得专业的朋辈学业帮扶，均可报名参与。报名填写需要辅导的科目即可，我们将严格保护个人隐私，请放心报名。",
+    "报名流程",
+    "扫描下方二维码填写报名问卷，等待志愿者匹配对接；完成问卷后扫描问卷内二维码加入被帮扶同学群聊，正式开启陪伴学习。",
+    "报名截止时间",
+    "报名截止时间:12月10日(第13周周四)中午12:00",
+    "关于我们",
+    "基础学科辅导团是受西安交通大学团委指导，由西安交通大学学生会组织的“朋辈”学业辅导团，通过招募相关学科优秀学生来帮助在基础学科学习过程中有困难的同学，让同学们在互帮互助中学有所获、习有所成。",
+    "基础学科辅导团聚焦基础学科课程采取朋辈答疑等方式，以基础学科能力提升为目的，让学习不囿于课堂之内，也不限于师生之间，使得朋辈互助辅导式学习与师生课堂教授式学习彼此互补，达成互利共赢。在此基础上，基础学科辅导团聘任全体优秀学生标兵候选人组成标兵学业辅导团，国家奖学金获得同学组成国奖学业辅导团，为朋辈学业辅导注入优秀新力量。",
+    "同时，基础学科辅导团联合各个书院学业辅导中心举办讲座，助力同学成长成才，搭建起赋能学生发展腾飞的坚实平台。",
+    "以下是基础学科辅导团线上云端答疑群，汇聚朋辈力量，纾解同学疑难，基础学科辅导团期待你的加入！"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    },
+    {
+     "type": "paragraph",
+     "index": 35
+    },
+    {
+     "type": "paragraph",
+     "index": 36
+    },
+    {
+     "type": "paragraph",
+     "index": 37
+    },
+    {
+     "type": "paragraph",
+     "index": 38
+    }
+   ],
+   "images": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/e7856a79-39b1-44d1-9496-9498bc99567a.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/9edccb9c-16ab-49ac-83df-297fa0c8e835.jpg",
+     "alt": "",
+     "context": "扫描下方二维码填写报名问卷，等待志愿者匹配对接；完成问卷后扫描问卷内二维码加入被帮扶同学群聊，正式开启陪伴学习。"
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/45495838-9056-4bf8-8925-e6d67c84f8fd.jpg",
+     "alt": "",
+     "context": "以下是基础学科辅导团线上云端答疑群，汇聚朋辈力量，纾解同学疑难，基础学科辅导团期待你的加入！"
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-17T06:00:05.323274+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4818",
+   "title": "祝贺！西安交大2个集体荣获全国青年文明号",
+   "site": "校团委",
+   "date": "2026-12-07",
+   "source": "https://mp.weixin.qq.com/s/kH-MFluy3_Z8IJ1M32tcMw",
+   "fetchedAt": "2026-12-17T06:00:04.166511+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "289419b31605e649ef3e7a25033c5f6666e3248ff93270e93125ad20df5758d1",
+   "contentParserVersion": 2,
+   "body": "点赞！交大两个集体荣获\n全国青年文明号称号\n近日，共青团中央发布关于命名第22届全国青年文明号的决定，表彰了一批在科技创新、乡村振兴、绿色发展、社会服务、卫国戍边等各领域政治过硬、作风优良、业绩突出的先进集体，并命名为第22届全国青年文明号。\n● 西安交通大学第一附属医院泌尿外科\n● 西安交通大学西迁精神青语先锋队\n两个集体成功入选。\n入选名单\n西安交通大学第一附属医院泌尿外科\n西安交通大学第一附属医院泌尿外科创立于1956年，历经七十载薪火相传，已发展为国内一流、西部领先，集医疗、教学、科研、预防与区域辐射于一体的泌尿外科疾病诊疗与学术创新高地，是西北地区唯一同时获评国家重点学科、国家临床重点专科的泌尿外科，同时获批多项国家级培训基地。\n■ 科室现有职工190人，35岁以下青年113人，高级职称31人，近10年先后有8人获批国家级人才（国家杰青1人，国家优青4人，海外优青3人），3人获批陕西省中青年科技创新领军人才，2人获批陕西省青年科技新星。\n■ 科室构建了涵盖14个亚专业方向的完备诊疗体系，年门诊量超16万人次，年手术量近8000台次，近5年累计完成各类复杂微创手术近1万例，其中机器人手术3600余台，前列腺癌根治、复杂肾肿瘤保肾等核心技术达到国内领先水平。\n■ 科室近5年来主持国家重点研发计划、重大专项、重点项目、面上和青年项目等29项，以第一及通讯作者在Cancer Cell、Nature Cell Biology、Cell Metabolism、《中华医学杂志》等高水平期刊发表论文320余篇（其中IF＞10分39篇），研发了国际首创蓝激光手术设备并成功应用于临床，完成2项第三类医疗器械的成果转化。\n作为国家级人才培育基地，科室通过亚专业化定向培养、外派深造、举办国际学术论坛等方式为青年医师搭建广阔成长平台，培养出多名省级科技创新领军人才与青年科技新星，形成了梯队合理、后劲充足的青年人才队伍。\n西安交通大学西迁精神青语先锋队\n西安交通大学西迁精神青语先锋队是党委宣传部青年工作集体，以传承弘扬西迁精神为核心使命，开展理论研究、主题宣讲、思政育人、融媒宣传、文化活动等工作，是一支兼具理论素养与青春活力的奋进集体。\n团队搭建“理论+宣讲+育人+传播”四维工作体系，推动西迁精神成为引领广大青年爱国奋斗的鲜明精神旗帜。\n■ 一是深耕理论研究阐释。立足青年视角参与西迁精神学习梳理与研究阐释，参与撰写主题专著编撰与理论文章，挖掘阐释西迁精神的时代价值。\n■ 二是建强全域宣讲矩阵。构建涵盖领军学者、领导干部、理论专家、青年讲师团、辅导员、学生微宣讲团的六类宣讲体系；“西迁人”爱国奋斗先进事迹报告团走进人民大会堂开展宣讲。学生微宣讲团成立八年来，汇聚800名交大学子，组建5个宣讲联盟，建成23个宣讲基地，宣讲足迹遍布23个省（区、市），累计开展宣讲1500余场，获评全国基层理论宣讲先进集体。\n■ 三是厚植思政育人根基。开设特色课程、策划专题主题展览，持续深化“文明交大”宣传品牌，推出“大先生”系列话剧，承办的全国“青春华章・向西而歌”网络大思政课荣获陕西省网络正能量主题活动精品项目。\n■ 四是创新融媒传播范式。培育“西迁新传人”“校馆弦歌”等50余个融媒体品牌，开设21个特色主题专栏，年均刊发主题报道4000余条，推动西迁精神走近广大青年。\n手术台救死扶伤，宣讲台传递薪火；实验室攻坚克难，文化一线播撒微光。\n西安交大两个集体立足岗位、深耕不辍、挺膺担当，以脚踏实地的行动，彰显青年文明号的时代风采。\n全校广大青年将以先进集体为榜样，胸怀报国之志，勤练过硬本领，以青春之我、奋斗之我奔赴时代使命，在服务国家战略、回应人民期盼的征程中接力奋进，挥写意气昂扬的新时代青春答卷。\n拓展阅读\n全国青年文明号创建活动自1994年启动实施，由共青团中央联合相关部门组织开展，以“敬业、协作、创优、奉献”为共同理念，面向全国各行业基层青年集体开展创建评选，是具有过硬政治素质、高超专业技能、突出岗位业绩的新时代青年先锋集体荣誉，以其评选严格、含金量高而备受广大青年集体推崇。",
+   "bodyHtml": "<p style=\"text-align: center;\"><strong>点赞！交大两个集体荣获</strong></p>\n<p style=\"text-align: center;\"><strong>全国青年文明号称号</strong></p>\n<section>\n<section>\n<section class=\"js_darkmode__3\">\n<p>   近日，共青团中央发布关于命名第22届<span class=\"\">全国青年文明号</span>的决定，表彰了一批在科技创新、乡村振兴、绿色发展、社会服务、卫国戍边等各领域政治过硬、作风优良、业绩突出的先进集体，并命名为第22届全国青年文明号。</p>\n</section>\n</section>\n</section>\n<section>\n<section class=\"js_darkmode__4\">\n<section>\n<section>\n<section class=\"js_darkmode__5\">\n<p><strong class=\"js_darkmode__6\">   ● </strong><strong class=\"js_darkmode__7\">西安交通大学第一附属医院泌尿外科</strong></p>\n<p><span class=\"js_darkmode__8\"><strong>   ● </strong></span><span class=\"js_darkmode__9\"><strong>西安交通大学西迁精神青语先锋队</strong></span></p>\n<p>   两个集体成功入选。</p>\n<p style=\"text-align: center;\"><strong>入选名单</strong></p>\n<p style=\"text-align: center;\"><strong><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261217/940e1eea-3e29-43da-8753-73ea0165091d.png\" width=\"600\"></strong></p>\n<p style=\"text-align: center;\"><strong>西安交通大学第一附属医院泌尿外科</strong></p>\n<p style=\"text-align: center;\"><strong><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261217/c4b5e64d-012a-40ec-b0d4-ec75c8e0948d.jpg\" width=\"600\"></strong></p>\n<p>   西安交通大学第一附属医院泌尿外科创立于1956年，历经七十载薪火相传，已发展为国内一流、西部领先，集医疗、教学、科研、预防与区域辐射于一体的泌尿外科疾病诊疗与学术创新高地，是西北地区唯一同时获评国家重点学科、国家临床重点专科的泌尿外科，同时获批多项国家级培训基地。</p>\n<p><span class=\"js_darkmode__17\">   ■ </span>科室现有职工190人，35岁以下青年113人，高级职称31人，近10年先后有8人获批国家级人才（国家杰青1人，国家优青4人，海外优青3人），3人获批陕西省中青年科技创新领军人才，2人获批陕西省青年科技新星。</p>\n<p><span class=\"js_darkmode__18\">   ■ </span>科室构建了涵盖14个亚专业方向的完备诊疗体系，年门诊量超16万人次，年手术量近8000台次，近5年累计完成各类复杂微创手术近1万例，其中机器人手术3600余台，前列腺癌根治、复杂肾肿瘤保肾等核心技术达到国内领先水平。</p>\n<p><span class=\"js_darkmode__19\">   ■ </span>科室近5年来主持国家重点研发计划、重大专项、重点项目、面上和青年项目等29项，以第一及通讯作者在<span class=\"\">Cancer Cell</span>、Nature Cell Biology、Cell Metabolism、《中华医学杂志》等高水平期刊发表论文320余篇（其中IF＞10分39篇），研发了国际首创蓝激光手术设备并成功应用于临床，完成2项<span class=\"\">第三类医疗器械</span>的成果转化。</p>\n<p>   作为国家级人才培育基地，科室通过亚专业化定向培养、外派深造、举办国际学术论坛等方式为青年医师搭建广阔成长平台，培养出多名省级科技创新领军人才与青年科技新星，形成了梯队合理、后劲充足的青年人才队伍。</p>\n<p style=\"text-align: center;\"><strong>西安交通大学西迁精神青语先锋队</strong></p>\n<p style=\"text-align: center;\"><strong><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261217/0118ed4f-3cb1-470d-b9a9-b42d5a38dc99.jpg\" width=\"600\"></strong></p>\n<p><span class=\"js_darkmode__23\">   西安交通大学西迁精神青语先锋队是党委宣传部青年工作集体，以传承弘扬西迁精神为核心使命，开展理论研究、主题宣讲、思政育人、融媒宣传、文化活动等工作，是一支兼具理论素养与青春活力的奋进集体。</span></p>\n<p><span class=\"js_darkmode__24\">   团队搭建“理论+宣讲+育人+传播”四维工作体系，推动西迁精神成为引领广大青年爱国奋斗的鲜明精神旗帜。</span></p>\n<p><span class=\"js_darkmode__25\">   ■ <span class=\"js_darkmode__26\">一是深耕理论研究阐释。</span><span class=\"js_darkmode__27\">立足青年视角参与西迁精神学习梳理与研究阐释，参与撰写主题专著编撰与理论文章，挖掘阐释西迁精神的时代价值。</span></span></p>\n<p>   ■ <span class=\"js_darkmode__28\">二是建强全域宣讲矩阵。</span><span class=\"js_darkmode__29\">构建涵盖领军学者、领导干部、理论专家、青年讲师团、辅导员、学生微宣讲团的六类宣讲体系；“西迁人”爱国奋斗先进事迹报告团走进人民大会堂开展宣讲。学生微宣讲团成立八年来，汇聚800名交大学子，组建5个宣讲联盟，建成23个宣讲基地，宣讲足迹遍布23个省（区、市），累计开展宣讲1500余场，获评全国基层理论宣讲先进集体。</span></p>\n<p>   ■ <span class=\"js_darkmode__30\">三是厚植思政育人根基。</span><span class=\"js_darkmode__31\">开设特色课程、策划专题主题展览，持续深化“文明交大”宣传品牌，推出“大先生”系列话剧，承办的全国“青春华章・向西而歌”网络大思政课荣获陕西省网络正能量主题活动精品项目。</span></p>\n<p>   ■ <span class=\"js_darkmode__32\">四是创新融媒传播范式。</span><span class=\"js_darkmode__33\">培育“西迁新传人”“校馆弦歌”等50余个融媒体品牌，开设21个特色主题专栏，年均刊发主题报道4000余条，推动西迁精神走近广大青年。</span></p>\n<p><strong>   手术台救死扶伤，宣讲台传递薪火；实验室攻坚克难，文化一线播撒微光。</strong></p>\n<p>   西安交大两个集体立足岗位、深耕不辍、挺膺担当，以脚踏实地的行动，彰显青年文明号的时代风采。</p>\n<p>   全校广大青年将以先进集体为榜样，胸怀报国之志，勤练过硬本领，以青春之我、奋斗之我奔赴时代使命，在服务国家战略、回应人民期盼的征程中接力奋进，挥写意气昂扬的新时代青春答卷。</p>\n<p style=\"text-align: center;\"><strong>拓展阅读</strong></p>\n<p style=\"text-align: left;\"><strong>   全国青年文明号创建活动自1994年启动实施，由共青团中央联合相关部门组织开展，以“敬业、协作、创优、奉献”为共同理念，面向全国各行业基层青年集体开展创建评选，是具有过硬政治素质、高超专业技能、突出岗位业绩的新时代青年先锋集体荣誉，以其评选严格、含金量高而备受广大青年集体推崇。</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>",
+   "bodyLen": 1701,
+   "excerpt": "点赞！交大两个集体荣获 全国青年文明号称号 近日，共青团中央发布关于命名第22届全国青年文明号的决定，表彰了一批在科技创新、乡村振兴、绿色发展、社会服务、卫国戍边等各领域政治过硬、作风优良、业绩突出的先进集体，并命名为第22届全国青年文明号。 ● 西安交通大学第一附属医院泌尿外科 ● 西安交通大学西迁精神青语先锋队 两个集体成功入选。 入选名单 西安交通大学第一附属医院泌尿外科 西安交通大学第一附属医院泌尿外科创立于1956年，历经七十载薪火相传，已发展为国内一流、西部领先，集医疗、教学、科研、预防与区域辐射于一体的泌尿外科疾病诊疗与学术创新高地，是西北地区唯一同时获评国家重点学科、国家临床重点专科的泌尿外科，同时获批多项国家级培训基地。 ■ 科室现有职工190人，35岁以下青年113人，高级职称31人，近10年先后有8人获批国家级人才（国家杰青1人，国家优青4人，海外优青3人），3人获批陕西省中青年科技创新领军人才，2人获批陕西省青年科技新星。",
+   "paragraphs": [
+    "点赞！交大两个集体荣获",
+    "全国青年文明号称号",
+    "近日，共青团中央发布关于命名第22届全国青年文明号的决定，表彰了一批在科技创新、乡村振兴、绿色发展、社会服务、卫国戍边等各领域政治过硬、作风优良、业绩突出的先进集体，并命名为第22届全国青年文明号。",
+    "● 西安交通大学第一附属医院泌尿外科",
+    "● 西安交通大学西迁精神青语先锋队",
+    "两个集体成功入选。",
+    "入选名单",
+    "西安交通大学第一附属医院泌尿外科",
+    "西安交通大学第一附属医院泌尿外科创立于1956年，历经七十载薪火相传，已发展为国内一流、西部领先，集医疗、教学、科研、预防与区域辐射于一体的泌尿外科疾病诊疗与学术创新高地，是西北地区唯一同时获评国家重点学科、国家临床重点专科的泌尿外科，同时获批多项国家级培训基地。",
+    "■ 科室现有职工190人，35岁以下青年113人，高级职称31人，近10年先后有8人获批国家级人才（国家杰青1人，国家优青4人，海外优青3人），3人获批陕西省中青年科技创新领军人才，2人获批陕西省青年科技新星。",
+    "■ 科室构建了涵盖14个亚专业方向的完备诊疗体系，年门诊量超16万人次，年手术量近8000台次，近5年累计完成各类复杂微创手术近1万例，其中机器人手术3600余台，前列腺癌根治、复杂肾肿瘤保肾等核心技术达到国内领先水平。",
+    "■ 科室近5年来主持国家重点研发计划、重大专项、重点项目、面上和青年项目等29项，以第一及通讯作者在Cancer Cell、Nature Cell Biology、Cell Metabolism、《中华医学杂志》等高水平期刊发表论文320余篇（其中IF＞10分39篇），研发了国际首创蓝激光手术设备并成功应用于临床，完成2项第三类医疗器械的成果转化。",
+    "作为国家级人才培育基地，科室通过亚专业化定向培养、外派深造、举办国际学术论坛等方式为青年医师搭建广阔成长平台，培养出多名省级科技创新领军人才与青年科技新星，形成了梯队合理、后劲充足的青年人才队伍。",
+    "西安交通大学西迁精神青语先锋队",
+    "西安交通大学西迁精神青语先锋队是党委宣传部青年工作集体，以传承弘扬西迁精神为核心使命，开展理论研究、主题宣讲、思政育人、融媒宣传、文化活动等工作，是一支兼具理论素养与青春活力的奋进集体。",
+    "团队搭建“理论+宣讲+育人+传播”四维工作体系，推动西迁精神成为引领广大青年爱国奋斗的鲜明精神旗帜。",
+    "■ 一是深耕理论研究阐释。立足青年视角参与西迁精神学习梳理与研究阐释，参与撰写主题专著编撰与理论文章，挖掘阐释西迁精神的时代价值。",
+    "■ 二是建强全域宣讲矩阵。构建涵盖领军学者、领导干部、理论专家、青年讲师团、辅导员、学生微宣讲团的六类宣讲体系；“西迁人”爱国奋斗先进事迹报告团走进人民大会堂开展宣讲。学生微宣讲团成立八年来，汇聚800名交大学子，组建5个宣讲联盟，建成23个宣讲基地，宣讲足迹遍布23个省（区、市），累计开展宣讲1500余场，获评全国基层理论宣讲先进集体。",
+    "■ 三是厚植思政育人根基。开设特色课程、策划专题主题展览，持续深化“文明交大”宣传品牌，推出“大先生”系列话剧，承办的全国“青春华章・向西而歌”网络大思政课荣获陕西省网络正能量主题活动精品项目。",
+    "■ 四是创新融媒传播范式。培育“西迁新传人”“校馆弦歌”等50余个融媒体品牌，开设21个特色主题专栏，年均刊发主题报道4000余条，推动西迁精神走近广大青年。",
+    "手术台救死扶伤，宣讲台传递薪火；实验室攻坚克难，文化一线播撒微光。",
+    "西安交大两个集体立足岗位、深耕不辍、挺膺担当，以脚踏实地的行动，彰显青年文明号的时代风采。",
+    "全校广大青年将以先进集体为榜样，胸怀报国之志，勤练过硬本领，以青春之我、奋斗之我奔赴时代使命，在服务国家战略、回应人民期盼的征程中接力奋进，挥写意气昂扬的新时代青春答卷。",
+    "拓展阅读",
+    "全国青年文明号创建活动自1994年启动实施，由共青团中央联合相关部门组织开展，以“敬业、协作、创优、奉献”为共同理念，面向全国各行业基层青年集体开展创建评选，是具有过硬政治素质、高超专业技能、突出岗位业绩的新时代青年先锋集体荣誉，以其评选严格、含金量高而备受广大青年集体推崇。"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    }
+   ],
+   "images": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/940e1eea-3e29-43da-8753-73ea0165091d.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/c4b5e64d-012a-40ec-b0d4-ec75c8e0948d.jpg",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/0118ed4f-3cb1-470d-b9a9-b42d5a38dc99.jpg",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-17T06:00:04.166511+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+   "title": "腾飞赛事 | 关于举办西安交通大学第38届“腾飞杯”创新创业大赛暨2027年“挑战杯”国赛选拔的通知",
+   "site": "校团委",
+   "date": "2026-12-08",
+   "source": "https://mp.weixin.qq.com/s/G8GMdtCaydjNrI_lbDGzuQ",
+   "fetchedAt": "2026-12-17T06:00:04.165636+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "b7ad1cb3693b2dcf305368e8969a540d2824369f0ae9bbe68d76c93fb727a60f",
+   "contentParserVersion": 2,
+   "body": "关于举办西安交通大学第38届\n“腾飞杯”创新创业大赛\n暨2027年“挑战杯”国赛选拔的通知\n各书院、学院（部、中心）：\n为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下：\n一、参赛对象\n2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。\n二、工作机构\n学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。\n三、竞赛内容及要求\n竞赛设主体赛和企业专项赛。其中主体赛设科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道。\n科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道包含院赛、校赛两阶段，企业专项赛只设校赛。\n申报参赛的作品必须是2025年6月1日以后完成的学生主导的创新创业成果，参赛项目应有较高立意，应符合国家相关法律法规规定、政策导向。\n参赛项目须为参赛团队自主研发的真实原创项目，不得侵犯他人知识产权，不得冒用、盗用他人项目参赛；不得在无实质性创新与核心进展的前提下，复用往届参赛项目重复参赛。\n若经查实存在剽窃盗用、提供虚假材料或违反相关法律法规等违规情形，将立即取消其参赛资格及相关权益，由此产生的全部责任与后果由参赛团队自行承担。\n01 科创实践赛道\n1.创新组\n（1）各种类型的发明创造，包括硬件制作和软件编写。\n（2）必须是以学生为主的构思发明，运用现代化科技，制作精细，作品应用价值大。\n（3）根据学科划分，参赛作品设五个组别：机械控制类、信息技术类、数理类、生命科学类、能源化工类。\n2.创业组\n（1）参赛创业计划作品应针对一项发明创造、技术专利或服务创新。作品应来源于参赛团队成员主导或参与的发明创造、专利技术或课外制作。\n（2）参赛团队应在广泛进行市场调研、认真进行企业分析的基础上，完成一份把产品或服务推向市场的完整、具体、有实施可能的创业计划。\n（3）参赛作品设八个组别：先进制造、新一代信息技术、生物医药与健康科技、新能源新材料、现代农业与食品科技、新消费与文化创意、现代服务与社会治理、国际交流合作。\n02 自然科学类学术论文赛道\n（1）自然科学类学术论文作者仅限本科学生。\n（2）论文观点新颖，逻辑严密，具有现实指导意义。\n（3）根据学科划分，参赛作品设五个组别：机械控制类、信息技术类、数理类、生命科学类、能源化工类。\n03 哲学社会科学类社会调查报告赛道\n（1）作品应结合社会实际，体现社会热点，把报告论文写在祖国大地上。\n（2）哲学社会科学类参赛作品中可包含被采用了的为党政部门、企事业单位所做的各类发展规划、改革方案和咨询报告。此类作品请同时附上原件及采用单位使用证明的复印件和有关鉴定材料。\n（3）哲学社会科学类支持围绕经济、政治、文化、社会、生态文明建设等5个组别形成社会调查报告。\n（4）哲学社会科学类社会调查报告每份参赛作品需在15000字以内。\n四、申报要求\n1.科创实践赛道、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道申报参赛作品包含项目介绍PPT、作品文本、附件支撑材料，模板详见附件1、附件2、附件3。毕业设计（论文）、学位论文等均不在申报范围之列。企业专项赛详见各专项赛具体通知。\n2.每个参赛项目团队人数原则上不超过8人、不少于3人，指导教师原则上不超过3人、不少于1人。为保证参赛作品质量，每位同学在主体赛单个赛道中参赛项目不得超过2项；主体赛参赛项目不超过3项，其中作为负责人申报的项目不得超过1项。\n3.根据项目团队成员最高学历，划分为本科生组、硕士研究生组、博士研究生组。硕博连读生若在2027年6月1日以前未通过博士资格考试的，可以按硕士生学历申报作品。直博生前两年可以按硕士学历申报作品。学历组仅适用于科创实践赛道与哲社类调查报告赛道。\n4.鼓励2026年立项的、符合“挑战杯”竞赛要求的省级与国家级大学生创新创业训练计划项目，2026年假期“三下乡”“返家乡”社会实践活动中立项并开展社会调查的项目参赛。\n5.鼓励参与教师研究课题的学生，特别是本科生，从课题研究中选择符合竞赛要求的部分参赛。\n五、具体流程\n01 成立学院、书院竞赛工作组\n各院成立院级工作组，并将竞赛工作组信息于2026年12月16日前通过如下链接填写上报。\n上报链接：https://f.wps.cn/g/xoJHhDOs/\n02 参赛流程\n1.参赛报名（2027年1月8日前）\n本届大赛依托专用赛事系统开展，需在截止日期前登录西安交通大学第38届“腾飞杯”创新创业大赛赛事系统报名。\n2.作品申报（2027年2月22日前）\n需在截止日期前通过赛事系统根据各赛道要求申报参赛作品。参赛作品在赛事系统中将提交至项目申报人所在学院（研究生）/书院（本科生）的院级平台。\n3.院级选推（2027年3月8日前）\n各院需对申报作品进行审核，对审核通过的作品开展文本评审、路演问辩。各院可推选本院参赛作品的前80%至校级赛事（各院提交作品总数以系统信息为准），其中前50%将参与校级更高奖项的争夺，其余30%拟授校级优秀奖。\n4.校级初赛（2027年3月15日前）\n大赛组委会将组织专家对推荐至校赛的申报作品文本材料进行线上评审，确定决赛入围名单。\n5.校级决赛（2027年3月31日前）\n通过项目路演、专家问辩、公开展示等形式，确定最终的获奖项目名单。\n特别注意：主体赛院赛流程及时间安排以各院具体通知为准；企业专项赛流程及时间安排以各专项赛具体通知为准；校赛如遇调整，以组委会另行通知为准。\n六、表彰奖励\n1.对于科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道各设特等奖、一等奖、二等奖、三等奖若干。各等次奖项分别约占推报至校级参赛作品（不含拟授优秀奖）总数的3%、8%、15%和25%。对于企业专项赛事，参赛作品奖项设置及获奖比例将根据各赛事单独设置。\n2.根据《西安交通大学本科生综合素质测评内容及评分标准》，凡在“腾飞杯”校赛获奖者可在本科生综合素质测评成绩认定中获得德育加分。\n3.在主体赛各赛道获特、一等奖的项目，在符合2027年“挑战杯”章程要求的前提下，具有参加2027年“挑战杯”陕西省赛校内选拔赛的资格。各资格项目需根据选拔赛要求准备相应材料参与选拔。根据《西安交通大学鼓励学生参加学科/科技竞赛实施办法》，凡在国赛获奖者将获得科技竞赛奖学金的申请资格，满足特定要求可在研究生推免综合成绩中获得加分。\n4.在“腾飞杯”取得优异成绩的参赛团队可推荐至2027年中国国际大学生创新大赛、全国大学生节能减排社会实践与科技竞赛等A类竞赛校内选拔。\n5.主体赛以学院/书院为单位计算“决赛作品得分”并排序，最高荣誉为“腾飞杯”，授予“决赛作品得分”最高的学院/书院，如遇得分并列第一，以获特等奖的数量总和排序，以此类推至三等奖。设“优胜杯”若干，分别授予获“腾飞杯”荣誉之外的特定数量的学院/书院，荣誉奖杯评选书院与学院分开进行。具体计分细则将在后续公布。\n6.依据院级赛事组织情况，将面向书院、学院工作组评选本届大赛优秀组织单位、先进工作者，具体评选细则将在后续公布。\n七、工作要求\n1.高度重视，加强领导。\n各院团委落实本通知要求，将“腾飞杯”大赛列为重点工作抓紧抓好，积极成立竞赛工作组，加强赛事组织领导。\n2.全面发动，精心组织。\n各院工作组要突出竞赛的学术性和群众性，发挥好专任教师的作用，做好对参赛作品的组织、指导和院级初评工作。运用多渠道发布竞赛消息，广泛动员、全面发动，进一步扩大竞赛的参与面。要认真组织院级竞赛活动，全面权衡，好中选优，遴选本院优秀作品参赛。\n3.广泛动员，营造氛围。\n各院工作组要运用多媒体宣传方式，全方位、多层次、有重点地做好竞赛宣传工作，同时要广泛宣传竞赛中涌现的优秀作品和典型团队，引导和激励更多青年学生投身科技学术实践，努力在校园中营造热爱学习、崇尚学术、追求真理、敢于创新的浓厚氛围，更好地服务校园学风建设。\n4.本研衔接，学科交叉。\n为加强本科生与研究生的科研对接，鼓励学院与书院联合办赛，鼓励学院优先与本院本科生所在书院联合办赛。为促进学科交叉，鼓励不同学院联合办赛。\n5.企业互动，产学研融合。\n各院工作组要积极组织院赛参赛师生与企业的对接互动，鼓励院赛工作组与相关企业联合开展企业专项赛，校赛工作组将为院级企业专项赛开展提供赛事系统等资源支撑。\n6.严格审核，杜绝虚假。\n各院工作组应认真学习大赛方案及流程要求，做好过程管理，严格作品审核。各院推荐的作品如存在剽窃、盗用、提供虚假材料或违反相关法律法规，一经发现将取消所推荐学院或书院的评优奖励或资格。\n八、其他\n有关竞赛未尽事宜请致电或访问相关网站、QQ交流群、微信平台获取相关信息。\n联系人：\n团委科技创新指导中心：\n牟泽润 15840943727\n校团委：\n边老师 82668261\n竞赛网站：\nhttp://icms.fanyu.com/#/login/xjtu\n官方微信公众号：\nXJTU-Youth、xjtukczx\nQQ交流群：\nXJTU第38届“腾飞杯”，群号1106159003、1106452408\n（注：两群通知相同，加任一群均可，加群申请备注：学号+姓名+班级）\n附件一：作品文本模板-自然科学类学术论文.doc\n附件二：作品文本模板-科创实践类创业组.docx\n附件三：支撑材料模板.docx",
+   "bodyHtml": "<p style=\"text-align: center;\"><strong>关于举办西安交通大学第38届</strong></p>\n<p style=\"text-align: center;\"><strong>“腾飞杯”创新创业大赛</strong></p>\n<p style=\"text-align: center;\"><strong>暨2027年“挑战杯”国赛选拔的通知</strong></p>\n<section>\n<section>\n<section>\n<p><strong>   各书院、学院（部、中心）：</strong></p>\n</section>\n</section>\n</section>\n<section>\n<section>\n<p>   为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为<strong>2027年“挑战杯”“国创赛”等A、B类赛事</strong>选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下：</p>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   一、参赛对象</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   2027年6月1</strong><strong>日</strong>前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。</p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   二、工作机构</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p>   学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。</p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section class=\"\" data-lazy-bgimg=\"https://mmbiz.qpic.cn/sz_mmbiz_png/wmEMfNRfuerTzyWeDsEoFiaibwMIMd7MgAtqlTyPPgeq0OggQgX9ib7XQIiase8gAiaoKvKviaEvk9ib4lukiaVxnrcz7WN2BW4tqjIpzfZfKcHhLdU/640?from=appmsg\" data-fail=\"0\">\n<section>\n<section>\n<section>\n<section>\n<p><strong>   三、竞赛内容及要求</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p>   竞赛设<strong>主体赛和企业专项赛</strong>。其中主体赛设<strong>科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道。</strong></p>\n<p><strong>   科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道包含院赛、校赛两阶段，企业专项赛只设校赛。</strong></p>\n<p>   申报参赛的作品必须是<strong>2025年6月1日以后</strong>完成的学生主导的创新创业成果，参赛项目应有较高立意，应符合国家相关法律法规规定、政策导向。</p>\n<p>   参赛项目须为参赛团队自主研发的真实原创项目，不得侵犯他人知识产权，<strong>不得冒用、盗用他人项目参赛；不得在无实质性创新与核心进展的前提下，复用往届参赛项目重复参赛。</strong></p>\n<p>   若经查实存在剽窃盗用、提供虚假材料或违反相关法律法规等违规情形，将立即取消其参赛资格及相关权益，由此产生的全部责任与后果由参赛团队自行承担。</p>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   01 </strong><strong>科创实践赛道</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<p><strong>   1.创新组</strong></p>\n<p>   （1）各种类型的发明创造，包括硬件制作和软件编写。</p>\n<p>   （2）必须是以学生为主的构思发明，运用现代化科技，制作精细，作品应用价值大。</p>\n<p>   （3）根据学科划分，参赛作品设五个组别：<strong>机械控制类、信息技术类、数理类、生命科学类、能源化工类。</strong></p>\n<p><strong>   2.创业组</strong></p>\n<p>   （1）参赛创业计划作品应针对一项发明创造、技术专利或服务创新。作品应来源于参赛团队成员主导或参与的发明创造、专利技术或课外制作。</p>\n<p>   （2）参赛团队应在广泛进行市场调研、认真进行企业分析的基础上，完成一份把产品或服务推向市场的完整、具体、有实施可能的创业计划。</p>\n<p>   （3）参赛作品设八个组别：<strong>先进制造、新一代信息技术、生物医药与健康科技、新能源新材料、现代农业与食品科技、新消费与文化创意、现代服务与社会治理、国际交流合作。</strong></p>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   02 </strong><strong>自然科学类学术论文赛道</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<p>   （1）自然科学类学术论文作者仅限本科学生。</p>\n<p>   （2）论文观点新颖，逻辑严密，具有现实指导意义。</p>\n<p>   （3）根据学科划分，参赛作品设五个组别：<strong>机械控制类、信息技术类、数理类、生命科学类、能源化工类。</strong></p>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   03 </strong><strong>哲学社会科学类社会调查报告赛道</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<p>   （1）作品应结合社会实际，体现社会热点，把报告论文写在祖国大地上。</p>\n<p>   （2）哲学社会科学类参赛作品中可包含被采用了的为党政部门、企事业单位所做的各类发展规划、改革方案和咨询报告。此类作品请同时附上原件及采用单位使用证明的复印件和有关鉴定材料。</p>\n<p>   （3）哲学社会科学类支持围绕<strong>经济、政治、文化、社会、生态文明建设</strong>等5个组别形成社会调查报告。</p>\n<p>   （4）哲学社会科学类社会调查报告每份参赛作品需在<strong>15000字以内</strong>。</p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   四、申报要求</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p>   1.科创实践赛道、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道申报参赛作品包含<strong>项目介绍PPT、作品文本、附件支撑材料</strong>，模板详见附件1、附件2、附件3。毕业设计（论文）、学位论文等均不在申报范围之列。企业专项赛详见各专项赛具体通知。</p>\n<p>   2.每个参赛项目团队人数原则上不超过8人、不少于3人，指导教师原则上不超过3人、不少于1人。为保证参赛作品质量，<strong>每位同学在主体赛单个赛道中参赛项目不得超过2项；主体赛参赛项目不超过3项，其中作为负责人申报的项目不得超过1项。</strong></p>\n<p>   3.根据项目团队成员最高学历，划分为本科生组、硕士研究生组、博士研究生组。硕博连读生若在2027年6月1日以前未通过博士资格考试的，可以按硕士生学历申报作品。直博生前两年可以按硕士学历申报作品。学历组仅适用于科创实践赛道与哲社类调查报告赛道。</p>\n<p>   4.鼓励2026年立项的、符合“挑战杯”竞赛要求的省级与国家级大学生创新创业训练计划项目，2026年假期“三下乡”“返家乡”社会实践活动中立项并开展社会调查的项目参赛。</p>\n<p>   5.鼓励参与教师研究课题的学生，特别是本科生，从课题研究中选择符合竞赛要求的部分参赛。</p>\n<p><strong>   五、具体流程</strong></p>\n<p><strong>   01 </strong><strong>成立学院、书院竞赛工作组</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<section>\n<p>   各院成立院级工作组，并将竞赛工作组信息于2026年12月16日前通过如下链接填写上报。</p>\n<p>   上报链接：https://f.wps.cn/g/xoJHhDOs/ </p>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   02 </strong><strong>参赛流程</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<p><strong>   1.参赛报名（2027年1月8日前）</strong></p>\n<p>   本届大赛依托专用赛事系统开展，需在截止日期前登录西安交通大学第38届“腾飞杯”创新创业大赛赛事系统报名。</p>\n<p><strong>   2.作品申报（2027年2月22日前）</strong></p>\n<p>   需在截止日期前通过赛事系统根据各赛道要求申报参赛作品。参赛作品在赛事系统中将提交至项目申报人所在学院（研究生）/书院（本科生）的院级平台。</p>\n<p><strong>   3.院级选推（2027年3月8日前）</strong></p>\n<p>   各院需对申报作品进行审核，对审核通过的作品开展文本评审、路演问辩。<strong>各院可推选本院参赛作品的前80%至校级赛事（各院提交作品总数以系统信息为准），其中前50%将参与校级更高奖项的争夺，其余30%拟授校级优秀奖。</strong></p>\n<p><strong>   4.校级初赛（2027年3月15日前）</strong></p>\n<p>   大赛组委会将组织专家对推荐至校赛的申报作品文本材料进行线上评审，确定决赛入围名单。</p>\n<p><strong>   5.校级决赛（2027年3月31日前）</strong></p>\n<p>   通过项目路演、专家问辩、公开展示等形式，确定最终的获奖项目名单。</p>\n<p><strong>   特别注意：主体赛院赛流程及时间安排以各院具体通知为准；企业专项赛流程及时间安排以各专项赛具体通知为准；校赛如遇调整，以组委会另行通知为准。</strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   六、表彰奖励</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<section>\n<p>   1.<strong>对于科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道</strong>各设特等奖、一等奖、二等奖、三等奖若干。各等次奖项分别约占推报至校级参赛作品（不含拟授优秀奖）总数的<strong>3%、8%、15%和25%</strong>。对于<strong>企业专项赛事</strong>，参赛作品奖项设置及获奖比例将根据各赛事单独设置。</p>\n<p>   2.根据《西安交通大学本科生综合素质测评内容及评分标准》，凡在“腾飞杯”校赛获奖者可在本科生综合素质测评成绩认定中获得德育加分。</p>\n<p>   3.<strong>在主体赛各赛道获特、一等奖的项目，在符合2027年“挑战杯”章程要求的前提下，具有参加2027年“挑战杯”陕西省赛校内选拔赛的资格。</strong>各资格项目需根据选拔赛要求准备相应材料参与选拔。根据《西安交通大学鼓励学生参加学科/科技竞赛实施办法》，凡在国赛获奖者将获得科技竞赛奖学金的申请资格，满足特定要求可在研究生推免综合成绩中获得加分。</p>\n<p>   4.在“腾飞杯”取得优异成绩的参赛团队可推荐至2027年中国国际大学生创新大赛、全国大学生节能减排社会实践与科技竞赛等A类竞赛校内选拔。</p>\n<p>   5.主体赛以学院/书院为单位计算“决赛作品得分”并排序，最高荣誉为“腾飞杯”，授予“决赛作品得分”最高的学院/书院，如遇得分并列第一，以获特等奖的数量总和排序，以此类推至三等奖。设“优胜杯”若干，分别授予获“腾飞杯”荣誉之外的特定数量的学院/书院，荣誉奖杯评选书院与学院分开进行。具体计分细则将在后续公布。</p>\n<p>   6.依据院级赛事组织情况，将面向书院、学院工作组评选本届大赛优秀组织单位、先进工作者，具体评选细则将在后续公布。</p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   七、工作要求</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   1.高度重视，加强领导。</strong></p>\n<p>   各院团委落实本通知要求，将“腾飞杯”大赛列为重点工作抓紧抓好，积极成立竞赛工作组，加强赛事组织领导。</p>\n<p><strong>   2.全面发动，精心组织。</strong></p>\n<p>   各院工作组要突出竞赛的学术性和群众性，发挥好专任教师的作用，做好对参赛作品的组织、指导和院级初评工作。运用多渠道发布竞赛消息，广泛动员、全面发动，进一步扩大竞赛的参与面。要认真组织院级竞赛活动，全面权衡，好中选优，遴选本院优秀作品参赛。</p>\n<p><strong>   3.广泛动员，营造氛围。</strong></p>\n<p>   各院工作组要运用多媒体宣传方式，全方位、多层次、有重点地做好竞赛宣传工作，同时要广泛宣传竞赛中涌现的优秀作品和典型团队，引导和激励更多青年学生投身科技学术实践，努力在校园中营造热爱学习、崇尚学术、追求真理、敢于创新的浓厚氛围，更好地服务校园学风建设。</p>\n<p><strong>   4.本研衔接，学科交叉。</strong></p>\n<p>   为加强本科生与研究生的科研对接，鼓励学院与书院联合办赛，鼓励学院优先与本院本科生所在书院联合办赛。为促进学科交叉，鼓励不同学院联合办赛。</p>\n<p><strong>   5.企业互动，产学研融合。</strong></p>\n<p>   各院工作组要积极组织院赛参赛师生与企业的对接互动，鼓励院赛工作组与相关企业联合开展企业专项赛，校赛工作组将为院级企业专项赛开展提供赛事系统等资源支撑。</p>\n<p><strong>   6.严格审核，杜绝虚假。</strong></p>\n<p>   各院工作组应认真学习大赛方案及流程要求，做好过程管理，严格作品审核。各院推荐的作品如存在剽窃、盗用、提供虚假材料或违反相关法律法规，一经发现将取消所推荐学院或书院的评优奖励或资格。</p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><strong>   八、其他</strong></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p>   有关竞赛未尽事宜请致电或访问相关网站、QQ交流群、微信平台获取相关信息。</p>\n<p><strong>   联系人：</strong></p>\n<p>   团委科技创新指导中心：</p>\n<p>   牟泽润 15840943727</p>\n<p>   校团委：</p>\n<p>   边老师 82668261</p>\n<p><strong>   竞赛网站：</strong></p>\n<p>   http://icms.fanyu.com/#/login/xjtu </p>\n<p><strong>   官方微信公众号：</strong></p>\n<p>   XJTU-Youth、xjtukczx</p>\n<p><strong>   QQ交流群：</strong></p>\n<p>   XJTU第38届“腾飞杯”，群号1106159003、1106452408</p>\n<p>   （注：两群通知相同，加任一群均可，加群申请备注：学号+姓名+班级）</p>\n<p style=\"text-align: center;\"><strong><a class=\"weapp_text_link js_weapp_entry wx_tap_link js_wx_tap_highlight\" href=\"https://mp.weixin.qq.com/s?__biz=MzIyMzgyNTk5OQ==&amp;mid=2247820898&amp;idx=1&amp;sn=4fb984f3fdb6e67ede660f63a868ac2e&amp;chksm=e9f5a1c3e965a6767b8d8b46377bae35b987bc07a7ce58f0ce06e2f1c1f9ba4f13b0af421eec&amp;mpshare=1&amp;scene=1&amp;srcid=1208rNiBRoYFf2erkMTnhwty&amp;sharer_shareinfo=db2b0648543e53ff171f00f55e160c7c&amp;sharer_shareinfo_first=db2b0648543e53ff171f00f55e160c7c&amp;click_id=1181778102&amp;key=daf9bdc5abc4e8d0129d825c55a376850a9dfd51c686c09abc321c2eb36e76e9bc0fcaf69edde6df6f302c91ad5a40222988c0face6078c7c16dc1243a1113b4195b7f7096a48a1edaab0f940f44305be658fbcce70b2330092178613f8e98c3048b050d97b53fea61435174c1327a36958ab8ff5f68d3c314e6014fbf8fd113&amp;ascene=1&amp;uin=MzA2MjQzMjA5NQ%3D%3D&amp;devicetype=UnifiedPCWindows&amp;version=f2542108&amp;lang=zh_CN&amp;countrycode=CN&amp;exportkey=n_ChQIAhIQ5aNkCi%2Bf125k1wSKoJLD6BLoAQIE97dBBAEAAAAAAGGqJT6lCgIAAAAOpnltbLcz9gKNyK89dVj0JV%2B9NqP2aIHe7CJ9vrFMfMbCNKbeCBvxAh8cuDJGw3n8RX5RAG2gf3RsQ96ObnTav0%2BXnSDJZBySsDZzne0BogPy0UOlSg5UDbfeyiVIpY9evgZpqPdTz12MJb2ZaC1oZRxa92Eqgyo1siHNKkjtkrB5I0JljaBnsLmNjpqfGHfVoJo4HkHbmoip7QcKC82AU0qV9DTi%2F1lwe9NSkZH6S%2BjzE9ddLOa%2FFNk%2FVNckRsddJ6XkF%2Bfn0Hc5Kkyd67%2BjxRo%3D&amp;acctmode=0&amp;pass_ticket=BxNWnRgY1XTddSh64ilh%2BB68WWZkp9dy6RxYnBBLxMwf8e%2B%2BbUzXnYI51IYFoqNEcxJPkBq6IGI%2BX9vJyOmRvQ%3D%3D&amp;wx_header=0&amp;fasttmpl_type=0&amp;fasttmpl_fullversion=8567431-zh_CN-html&amp;from_xworker=1\" data-miniprogram-type=\"text\" data-miniprogram-appid=\"wxf40d457cb9b7ec56\" data-miniprogram-path=\"/pages/file/detail?fid=275606863574339584&amp;sid=40594279\" data-miniprogram-nickname=\"图文管家\" data-miniprogram-servicetype=\"\">附件一：作品文本模板-自然科学类学术论文.doc</a></strong></p>\n<p style=\"text-align: center;\"><strong><a class=\"weapp_text_link js_weapp_entry wx_tap_link js_wx_tap_highlight\" href=\"https://mp.weixin.qq.com/s?__biz=MzIyMzgyNTk5OQ==&amp;mid=2247820898&amp;idx=1&amp;sn=4fb984f3fdb6e67ede660f63a868ac2e&amp;chksm=e9f5a1c3e965a6767b8d8b46377bae35b987bc07a7ce58f0ce06e2f1c1f9ba4f13b0af421eec&amp;mpshare=1&amp;scene=1&amp;srcid=1208rNiBRoYFf2erkMTnhwty&amp;sharer_shareinfo=db2b0648543e53ff171f00f55e160c7c&amp;sharer_shareinfo_first=db2b0648543e53ff171f00f55e160c7c&amp;click_id=1181778102&amp;key=daf9bdc5abc4e8d0129d825c55a376850a9dfd51c686c09abc321c2eb36e76e9bc0fcaf69edde6df6f302c91ad5a40222988c0face6078c7c16dc1243a1113b4195b7f7096a48a1edaab0f940f44305be658fbcce70b2330092178613f8e98c3048b050d97b53fea61435174c1327a36958ab8ff5f68d3c314e6014fbf8fd113&amp;ascene=1&amp;uin=MzA2MjQzMjA5NQ%3D%3D&amp;devicetype=UnifiedPCWindows&amp;version=f2542108&amp;lang=zh_CN&amp;countrycode=CN&amp;exportkey=n_ChQIAhIQ5aNkCi%2Bf125k1wSKoJLD6BLoAQIE97dBBAEAAAAAAGGqJT6lCgIAAAAOpnltbLcz9gKNyK89dVj0JV%2B9NqP2aIHe7CJ9vrFMfMbCNKbeCBvxAh8cuDJGw3n8RX5RAG2gf3RsQ96ObnTav0%2BXnSDJZBySsDZzne0BogPy0UOlSg5UDbfeyiVIpY9evgZpqPdTz12MJb2ZaC1oZRxa92Eqgyo1siHNKkjtkrB5I0JljaBnsLmNjpqfGHfVoJo4HkHbmoip7QcKC82AU0qV9DTi%2F1lwe9NSkZH6S%2BjzE9ddLOa%2FFNk%2FVNckRsddJ6XkF%2Bfn0Hc5Kkyd67%2BjxRo%3D&amp;acctmode=0&amp;pass_ticket=BxNWnRgY1XTddSh64ilh%2BB68WWZkp9dy6RxYnBBLxMwf8e%2B%2BbUzXnYI51IYFoqNEcxJPkBq6IGI%2BX9vJyOmRvQ%3D%3D&amp;wx_header=0&amp;fasttmpl_type=0&amp;fasttmpl_fullversion=8567431-zh_CN-html&amp;from_xworker=1\" data-miniprogram-type=\"text\" data-miniprogram-appid=\"wxf40d457cb9b7ec56\" data-miniprogram-path=\"/pages/file/detail?fid=275607186883874816&amp;sid=40594279\" data-miniprogram-nickname=\"图文管家\" data-miniprogram-servicetype=\"\">附件二：作品文本模板-科创实践类创业组.docx</a></strong></p>\n<p style=\"text-align: center;\"><strong><a class=\"weapp_text_link js_weapp_entry wx_tap_link js_wx_tap_highlight\" href=\"https://mp.weixin.qq.com/s?__biz=MzIyMzgyNTk5OQ==&amp;mid=2247820898&amp;idx=1&amp;sn=4fb984f3fdb6e67ede660f63a868ac2e&amp;chksm=e9f5a1c3e965a6767b8d8b46377bae35b987bc07a7ce58f0ce06e2f1c1f9ba4f13b0af421eec&amp;mpshare=1&amp;scene=1&amp;srcid=1208rNiBRoYFf2erkMTnhwty&amp;sharer_shareinfo=db2b0648543e53ff171f00f55e160c7c&amp;sharer_shareinfo_first=db2b0648543e53ff171f00f55e160c7c&amp;click_id=1181778102&amp;key=daf9bdc5abc4e8d0129d825c55a376850a9dfd51c686c09abc321c2eb36e76e9bc0fcaf69edde6df6f302c91ad5a40222988c0face6078c7c16dc1243a1113b4195b7f7096a48a1edaab0f940f44305be658fbcce70b2330092178613f8e98c3048b050d97b53fea61435174c1327a36958ab8ff5f68d3c314e6014fbf8fd113&amp;ascene=1&amp;uin=MzA2MjQzMjA5NQ%3D%3D&amp;devicetype=UnifiedPCWindows&amp;version=f2542108&amp;lang=zh_CN&amp;countrycode=CN&amp;exportkey=n_ChQIAhIQ5aNkCi%2Bf125k1wSKoJLD6BLoAQIE97dBBAEAAAAAAGGqJT6lCgIAAAAOpnltbLcz9gKNyK89dVj0JV%2B9NqP2aIHe7CJ9vrFMfMbCNKbeCBvxAh8cuDJGw3n8RX5RAG2gf3RsQ96ObnTav0%2BXnSDJZBySsDZzne0BogPy0UOlSg5UDbfeyiVIpY9evgZpqPdTz12MJb2ZaC1oZRxa92Eqgyo1siHNKkjtkrB5I0JljaBnsLmNjpqfGHfVoJo4HkHbmoip7QcKC82AU0qV9DTi%2F1lwe9NSkZH6S%2BjzE9ddLOa%2FFNk%2FVNckRsddJ6XkF%2Bfn0Hc5Kkyd67%2BjxRo%3D&amp;acctmode=0&amp;pass_ticket=BxNWnRgY1XTddSh64ilh%2BB68WWZkp9dy6RxYnBBLxMwf8e%2B%2BbUzXnYI51IYFoqNEcxJPkBq6IGI%2BX9vJyOmRvQ%3D%3D&amp;wx_header=0&amp;fasttmpl_type=0&amp;fasttmpl_fullversion=8567431-zh_CN-html&amp;from_xworker=1\" data-miniprogram-type=\"text\" data-miniprogram-appid=\"wxf40d457cb9b7ec56\" data-miniprogram-path=\"/pages/file/detail?fid=275607266382712832&amp;sid=40594279\" data-miniprogram-nickname=\"图文管家\" data-miniprogram-servicetype=\"\">附件三：支撑材料模板.docx</a></strong></p>\n<p style=\"text-align: center;\"><strong><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261217/96430ec3-f31a-44cd-b508-c830aa2db41e.png\"></strong></p>\n<p style=\"text-align: center;\"><strong><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261217/a540b69d-ea30-498c-9a64-7a4da0c0a218.png\"></strong></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>",
+   "bodyLen": 4150,
+   "excerpt": "关于举办西安交通大学第38届 “腾飞杯”创新创业大赛 暨2027年“挑战杯”国赛选拔的通知 各书院、学院（部、中心）： 为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下： 一、参赛对象 2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。 二、工作机构 学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。 三、竞赛内容及要求 竞赛设主体赛和企业专项赛。",
+   "paragraphs": [
+    "关于举办西安交通大学第38届",
+    "“腾飞杯”创新创业大赛",
+    "暨2027年“挑战杯”国赛选拔的通知",
+    "各书院、学院（部、中心）：",
+    "为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下：",
+    "一、参赛对象",
+    "2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。",
+    "二、工作机构",
+    "学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。",
+    "三、竞赛内容及要求",
+    "竞赛设主体赛和企业专项赛。其中主体赛设科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道。",
+    "科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道包含院赛、校赛两阶段，企业专项赛只设校赛。",
+    "申报参赛的作品必须是2025年6月1日以后完成的学生主导的创新创业成果，参赛项目应有较高立意，应符合国家相关法律法规规定、政策导向。",
+    "参赛项目须为参赛团队自主研发的真实原创项目，不得侵犯他人知识产权，不得冒用、盗用他人项目参赛；不得在无实质性创新与核心进展的前提下，复用往届参赛项目重复参赛。",
+    "若经查实存在剽窃盗用、提供虚假材料或违反相关法律法规等违规情形，将立即取消其参赛资格及相关权益，由此产生的全部责任与后果由参赛团队自行承担。",
+    "01 科创实践赛道",
+    "1.创新组",
+    "（1）各种类型的发明创造，包括硬件制作和软件编写。",
+    "（2）必须是以学生为主的构思发明，运用现代化科技，制作精细，作品应用价值大。",
+    "（3）根据学科划分，参赛作品设五个组别：机械控制类、信息技术类、数理类、生命科学类、能源化工类。",
+    "2.创业组",
+    "（1）参赛创业计划作品应针对一项发明创造、技术专利或服务创新。作品应来源于参赛团队成员主导或参与的发明创造、专利技术或课外制作。",
+    "（2）参赛团队应在广泛进行市场调研、认真进行企业分析的基础上，完成一份把产品或服务推向市场的完整、具体、有实施可能的创业计划。",
+    "（3）参赛作品设八个组别：先进制造、新一代信息技术、生物医药与健康科技、新能源新材料、现代农业与食品科技、新消费与文化创意、现代服务与社会治理、国际交流合作。",
+    "02 自然科学类学术论文赛道",
+    "（1）自然科学类学术论文作者仅限本科学生。",
+    "（2）论文观点新颖，逻辑严密，具有现实指导意义。",
+    "（3）根据学科划分，参赛作品设五个组别：机械控制类、信息技术类、数理类、生命科学类、能源化工类。",
+    "03 哲学社会科学类社会调查报告赛道",
+    "（1）作品应结合社会实际，体现社会热点，把报告论文写在祖国大地上。",
+    "（2）哲学社会科学类参赛作品中可包含被采用了的为党政部门、企事业单位所做的各类发展规划、改革方案和咨询报告。此类作品请同时附上原件及采用单位使用证明的复印件和有关鉴定材料。",
+    "（3）哲学社会科学类支持围绕经济、政治、文化、社会、生态文明建设等5个组别形成社会调查报告。",
+    "（4）哲学社会科学类社会调查报告每份参赛作品需在15000字以内。",
+    "四、申报要求",
+    "1.科创实践赛道、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道申报参赛作品包含项目介绍PPT、作品文本、附件支撑材料，模板详见附件1、附件2、附件3。毕业设计（论文）、学位论文等均不在申报范围之列。企业专项赛详见各专项赛具体通知。",
+    "2.每个参赛项目团队人数原则上不超过8人、不少于3人，指导教师原则上不超过3人、不少于1人。为保证参赛作品质量，每位同学在主体赛单个赛道中参赛项目不得超过2项；主体赛参赛项目不超过3项，其中作为负责人申报的项目不得超过1项。",
+    "3.根据项目团队成员最高学历，划分为本科生组、硕士研究生组、博士研究生组。硕博连读生若在2027年6月1日以前未通过博士资格考试的，可以按硕士生学历申报作品。直博生前两年可以按硕士学历申报作品。学历组仅适用于科创实践赛道与哲社类调查报告赛道。",
+    "4.鼓励2026年立项的、符合“挑战杯”竞赛要求的省级与国家级大学生创新创业训练计划项目，2026年假期“三下乡”“返家乡”社会实践活动中立项并开展社会调查的项目参赛。",
+    "5.鼓励参与教师研究课题的学生，特别是本科生，从课题研究中选择符合竞赛要求的部分参赛。",
+    "五、具体流程",
+    "01 成立学院、书院竞赛工作组",
+    "各院成立院级工作组，并将竞赛工作组信息于2026年12月16日前通过如下链接填写上报。",
+    "上报链接：https://f.wps.cn/g/xoJHhDOs/",
+    "02 参赛流程",
+    "1.参赛报名（2027年1月8日前）",
+    "本届大赛依托专用赛事系统开展，需在截止日期前登录西安交通大学第38届“腾飞杯”创新创业大赛赛事系统报名。",
+    "2.作品申报（2027年2月22日前）",
+    "需在截止日期前通过赛事系统根据各赛道要求申报参赛作品。参赛作品在赛事系统中将提交至项目申报人所在学院（研究生）/书院（本科生）的院级平台。",
+    "3.院级选推（2027年3月8日前）",
+    "各院需对申报作品进行审核，对审核通过的作品开展文本评审、路演问辩。各院可推选本院参赛作品的前80%至校级赛事（各院提交作品总数以系统信息为准），其中前50%将参与校级更高奖项的争夺，其余30%拟授校级优秀奖。",
+    "4.校级初赛（2027年3月15日前）",
+    "大赛组委会将组织专家对推荐至校赛的申报作品文本材料进行线上评审，确定决赛入围名单。",
+    "5.校级决赛（2027年3月31日前）",
+    "通过项目路演、专家问辩、公开展示等形式，确定最终的获奖项目名单。",
+    "特别注意：主体赛院赛流程及时间安排以各院具体通知为准；企业专项赛流程及时间安排以各专项赛具体通知为准；校赛如遇调整，以组委会另行通知为准。",
+    "六、表彰奖励",
+    "1.对于科创实践赛道（创新组、创业组）、自然科学类学术论文赛道、哲学社会科学类社会调查报告赛道各设特等奖、一等奖、二等奖、三等奖若干。各等次奖项分别约占推报至校级参赛作品（不含拟授优秀奖）总数的3%、8%、15%和25%。对于企业专项赛事，参赛作品奖项设置及获奖比例将根据各赛事单独设置。",
+    "2.根据《西安交通大学本科生综合素质测评内容及评分标准》，凡在“腾飞杯”校赛获奖者可在本科生综合素质测评成绩认定中获得德育加分。",
+    "3.在主体赛各赛道获特、一等奖的项目，在符合2027年“挑战杯”章程要求的前提下，具有参加2027年“挑战杯”陕西省赛校内选拔赛的资格。各资格项目需根据选拔赛要求准备相应材料参与选拔。根据《西安交通大学鼓励学生参加学科/科技竞赛实施办法》，凡在国赛获奖者将获得科技竞赛奖学金的申请资格，满足特定要求可在研究生推免综合成绩中获得加分。",
+    "4.在“腾飞杯”取得优异成绩的参赛团队可推荐至2027年中国国际大学生创新大赛、全国大学生节能减排社会实践与科技竞赛等A类竞赛校内选拔。",
+    "5.主体赛以学院/书院为单位计算“决赛作品得分”并排序，最高荣誉为“腾飞杯”，授予“决赛作品得分”最高的学院/书院，如遇得分并列第一，以获特等奖的数量总和排序，以此类推至三等奖。设“优胜杯”若干，分别授予获“腾飞杯”荣誉之外的特定数量的学院/书院，荣誉奖杯评选书院与学院分开进行。具体计分细则将在后续公布。",
+    "6.依据院级赛事组织情况，将面向书院、学院工作组评选本届大赛优秀组织单位、先进工作者，具体评选细则将在后续公布。",
+    "七、工作要求",
+    "1.高度重视，加强领导。",
+    "各院团委落实本通知要求，将“腾飞杯”大赛列为重点工作抓紧抓好，积极成立竞赛工作组，加强赛事组织领导。",
+    "2.全面发动，精心组织。",
+    "各院工作组要突出竞赛的学术性和群众性，发挥好专任教师的作用，做好对参赛作品的组织、指导和院级初评工作。运用多渠道发布竞赛消息，广泛动员、全面发动，进一步扩大竞赛的参与面。要认真组织院级竞赛活动，全面权衡，好中选优，遴选本院优秀作品参赛。",
+    "3.广泛动员，营造氛围。",
+    "各院工作组要运用多媒体宣传方式，全方位、多层次、有重点地做好竞赛宣传工作，同时要广泛宣传竞赛中涌现的优秀作品和典型团队，引导和激励更多青年学生投身科技学术实践，努力在校园中营造热爱学习、崇尚学术、追求真理、敢于创新的浓厚氛围，更好地服务校园学风建设。",
+    "4.本研衔接，学科交叉。",
+    "为加强本科生与研究生的科研对接，鼓励学院与书院联合办赛，鼓励学院优先与本院本科生所在书院联合办赛。为促进学科交叉，鼓励不同学院联合办赛。",
+    "5.企业互动，产学研融合。",
+    "各院工作组要积极组织院赛参赛师生与企业的对接互动，鼓励院赛工作组与相关企业联合开展企业专项赛，校赛工作组将为院级企业专项赛开展提供赛事系统等资源支撑。",
+    "6.严格审核，杜绝虚假。",
+    "各院工作组应认真学习大赛方案及流程要求，做好过程管理，严格作品审核。各院推荐的作品如存在剽窃、盗用、提供虚假材料或违反相关法律法规，一经发现将取消所推荐学院或书院的评优奖励或资格。",
+    "八、其他",
+    "有关竞赛未尽事宜请致电或访问相关网站、QQ交流群、微信平台获取相关信息。",
+    "联系人：",
+    "团委科技创新指导中心：",
+    "牟泽润 15840943727",
+    "校团委：",
+    "边老师 82668261",
+    "竞赛网站：",
+    "http://icms.fanyu.com/#/login/xjtu",
+    "官方微信公众号：",
+    "XJTU-Youth、xjtukczx",
+    "QQ交流群：",
+    "XJTU第38届“腾飞杯”，群号1106159003、1106452408",
+    "（注：两群通知相同，加任一群均可，加群申请备注：学号+姓名+班级）",
+    "附件一：作品文本模板-自然科学类学术论文.doc",
+    "附件二：作品文本模板-科创实践类创业组.docx",
+    "附件三：支撑材料模板.docx"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    },
+    {
+     "type": "paragraph",
+     "index": 35
+    },
+    {
+     "type": "paragraph",
+     "index": 36
+    },
+    {
+     "type": "paragraph",
+     "index": 37
+    },
+    {
+     "type": "paragraph",
+     "index": 38
+    },
+    {
+     "type": "paragraph",
+     "index": 39
+    },
+    {
+     "type": "paragraph",
+     "index": 40
+    },
+    {
+     "type": "paragraph",
+     "index": 41
+    },
+    {
+     "type": "paragraph",
+     "index": 42
+    },
+    {
+     "type": "paragraph",
+     "index": 43
+    },
+    {
+     "type": "paragraph",
+     "index": 44
+    },
+    {
+     "type": "paragraph",
+     "index": 45
+    },
+    {
+     "type": "paragraph",
+     "index": 46
+    },
+    {
+     "type": "paragraph",
+     "index": 47
+    },
+    {
+     "type": "paragraph",
+     "index": 48
+    },
+    {
+     "type": "paragraph",
+     "index": 49
+    },
+    {
+     "type": "paragraph",
+     "index": 50
+    },
+    {
+     "type": "paragraph",
+     "index": 51
+    },
+    {
+     "type": "paragraph",
+     "index": 52
+    },
+    {
+     "type": "paragraph",
+     "index": 53
+    },
+    {
+     "type": "paragraph",
+     "index": 54
+    },
+    {
+     "type": "paragraph",
+     "index": 55
+    },
+    {
+     "type": "paragraph",
+     "index": 56
+    },
+    {
+     "type": "paragraph",
+     "index": 57
+    },
+    {
+     "type": "paragraph",
+     "index": 58
+    },
+    {
+     "type": "paragraph",
+     "index": 59
+    },
+    {
+     "type": "paragraph",
+     "index": 60
+    },
+    {
+     "type": "paragraph",
+     "index": 61
+    },
+    {
+     "type": "paragraph",
+     "index": 62
+    },
+    {
+     "type": "paragraph",
+     "index": 63
+    },
+    {
+     "type": "paragraph",
+     "index": 64
+    },
+    {
+     "type": "paragraph",
+     "index": 65
+    },
+    {
+     "type": "paragraph",
+     "index": 66
+    },
+    {
+     "type": "paragraph",
+     "index": 67
+    },
+    {
+     "type": "paragraph",
+     "index": 68
+    },
+    {
+     "type": "paragraph",
+     "index": 69
+    },
+    {
+     "type": "paragraph",
+     "index": 70
+    },
+    {
+     "type": "paragraph",
+     "index": 71
+    },
+    {
+     "type": "paragraph",
+     "index": 72
+    },
+    {
+     "type": "paragraph",
+     "index": 73
+    },
+    {
+     "type": "paragraph",
+     "index": 74
+    },
+    {
+     "type": "paragraph",
+     "index": 75
+    },
+    {
+     "type": "paragraph",
+     "index": 76
+    },
+    {
+     "type": "paragraph",
+     "index": 77
+    },
+    {
+     "type": "paragraph",
+     "index": 78
+    },
+    {
+     "type": "paragraph",
+     "index": 79
+    },
+    {
+     "type": "paragraph",
+     "index": 80
+    },
+    {
+     "type": "paragraph",
+     "index": 81
+    },
+    {
+     "type": "paragraph",
+     "index": 82
+    },
+    {
+     "type": "paragraph",
+     "index": 83
+    },
+    {
+     "type": "paragraph",
+     "index": 84
+    },
+    {
+     "type": "paragraph",
+     "index": 85
+    },
+    {
+     "type": "paragraph",
+     "index": 86
+    },
+    {
+     "type": "paragraph",
+     "index": 87
+    },
+    {
+     "type": "paragraph",
+     "index": 88
+    },
+    {
+     "type": "paragraph",
+     "index": 89
+    },
+    {
+     "type": "paragraph",
+     "index": 90
+    },
+    {
+     "type": "paragraph",
+     "index": 91
+    }
+   ],
+   "images": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/96430ec3-f31a-44cd-b508-c830aa2db41e.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/a540b69d-ea30-498c-9a64-7a4da0c0a218.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [
+    {
+     "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzgyNTk5OQ==&mid=2247820898&idx=1&sn=4fb984f3fdb6e67ede660f63a868ac2e&chksm=e9f5a1c3e965a6767b8d8b46377bae35b987bc07a7ce58f0ce06e2f1c1f9ba4f13b0af421eec&mpshare=1&scene=1&srcid=1208rNiBRoYFf2erkMTnhwty&sharer_shareinfo=db2b0648543e53ff171f00f55e160c7c&sharer_shareinfo_first=db2b0648543e53ff171f00f55e160c7c&click_id=1181778102&key=daf9bdc5abc4e8d0129d825c55a376850a9dfd51c686c09abc321c2eb36e76e9bc0fcaf69edde6df6f302c91ad5a40222988c0face6078c7c16dc1243a1113b4195b7f7096a48a1edaab0f940f44305be658fbcce70b2330092178613f8e98c3048b050d97b53fea61435174c1327a36958ab8ff5f68d3c314e6014fbf8fd113&ascene=1&uin=MzA2MjQzMjA5NQ%3D%3D&devicetype=UnifiedPCWindows&version=f2542108&lang=zh_CN&countrycode=CN&exportkey=n_ChQIAhIQ5aNkCi%2Bf125k1wSKoJLD6BLoAQIE97dBBAEAAAAAAGGqJT6lCgIAAAAOpnltbLcz9gKNyK89dVj0JV%2B9NqP2aIHe7CJ9vrFMfMbCNKbeCBvxAh8cuDJGw3n8RX5RAG2gf3RsQ96ObnTav0%2BXnSDJZBySsDZzne0BogPy0UOlSg5UDbfeyiVIpY9evgZpqPdTz12MJb2ZaC1oZRxa92Eqgyo1siHNKkjtkrB5I0JljaBnsLmNjpqfGHfVoJo4HkHbmoip7QcKC82AU0qV9DTi%2F1lwe9NSkZH6S%2BjzE9ddLOa%2FFNk%2FVNckRsddJ6XkF%2Bfn0Hc5Kkyd67%2BjxRo%3D&acctmode=0&pass_ticket=BxNWnRgY1XTddSh64ilh%2BB68WWZkp9dy6RxYnBBLxMwf8e%2B%2BbUzXnYI51IYFoqNEcxJPkBq6IGI%2BX9vJyOmRvQ%3D%3D&wx_header=0&fasttmpl_type=0&fasttmpl_fullversion=8567431-zh_CN-html&from_xworker=1",
+     "text": "附件三：支撑材料模板.docx",
+     "kind": "link"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-17T06:00:04.165636+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
@@ -1155,7 +2100,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-09",
    "source": "ces",
-   "fetchedAt": "2026-12-16T11:49:54.854289+00:00",
+   "fetchedAt": "2026-12-17T06:00:04.164731+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1176,11 +2121,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-11T15:16:34.303147+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1205,9 +2145,54 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-16T11:49:54.854289+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:04.164731+00:00"
     }
    ],
-   "totalAttempts": 8
+   "totalAttempts": 9
+  },
+  {
+   "url": "https://www.robocon.org.cn/sys-nd/141.html",
+   "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+   "site": "ROBOCON官网",
+   "date": "2026-12-16",
+   "source": "robocon",
+   "fetchedAt": "2026-12-17T06:00:04.163717+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:54.851631+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:04.163717+00:00"
+    }
+   ],
+   "totalAttempts": 2
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1172/10715.htm",
@@ -1589,41 +2574,6 @@
      "status": "success",
      "error": "",
      "fetchedAt": "2026-12-16T11:49:54.852795+00:00"
-    }
-   ],
-   "totalAttempts": 1
-  },
-  {
-   "url": "https://www.robocon.org.cn/sys-nd/141.html",
-   "title": "关于举办第二十六届全国大学生机器人大赛的通知",
-   "site": "ROBOCON官网",
-   "date": "2026-12-16",
-   "source": "robocon",
-   "fetchedAt": "2026-12-16T11:49:54.851631+00:00",
-   "status": "failed",
-   "error": "ValueError:body_not_found: no configured article selector matched",
-   "contentHash": "",
-   "contentParserVersion": 2,
-   "body": "",
-   "bodyHtml": "",
-   "bodyLen": 0,
-   "excerpt": "",
-   "paragraphs": [],
-   "tables": [],
-   "blocks": [],
-   "images": [],
-   "attachments": [],
-   "links": [],
-   "contact": "",
-   "phone": "",
-   "email": "",
-   "qq": "",
-   "attempts": 1,
-   "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:54.851631+00:00"
     }
    ],
    "totalAttempts": 1

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 200,
+  "count": 208,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -70585,7 +70585,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-16T11:50:10.018577+00:00",
+      "fetchedAt": "2026-12-17T06:00:44.321691+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -70605,7 +70605,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-16T11:50:11.157797+00:00",
+      "fetchedAt": "2026-12-17T06:00:45.715618+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -70771,6 +70771,4379 @@
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
       "chunks": [],
       "images": []
+    },
+    {
+      "id": "fdf65f9fd6cda70e1f8df9cca779c102621ed99f080136de283a47c6dfe78007",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/e7856a79-39b1-44d1-9496-9498bc99567a.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "d2a12269084882567c4d2ab949be07c69c11ea5d87e4d56af8674b34a087049c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-17T06:00:19.719450+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "电磁场重点\n8\n商等数学性是训练 xs\nanes, acy rw\nZED ings\nPr\nw dade i ER ep ED rH -iBodeel!\nyz\n得 MS Fie ga\nWeer Eber flys tlm\n2a ee, i al =A[6% f- 16-F. F§s\n下 -pm =NL\nChapter 入 2，\nFas 党 - fi blu\n2 R=, SEER\nTae [g\nSoe Pe mss dt\nSA MPA — Quasistatic Lilectromagnetic Field\nLEAT\n1 NMDA FM DAG (Electroquasistatic) fHAY EQS\nC—O",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/a68f2efae9ed2b5b0c61dc7db7563b6c44aa8699021c0603b60f12b5f2549a1a/image.jpg",
+          "textHash": "954d2866563b693de25e3d5cf51fe077db6bd6d9085feec0cb8e9f528291e975",
+          "previewUrl": "media/bc3768fe8cf19d9ebc16d621b56c8ef28e0ee147ac4662a6440defbb7746b3c2.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/a68f2efae9ed2b5b0c61dc7db7563b6c44aa8699021c0603b60f12b5f2549a1a/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "电磁 场 重点",
+                "words": [
+                  {
+                    "text": "电磁",
+                    "confidence": 0.7958663199999999,
+                    "bbox": [
+                      692,
+                      39,
+                      66,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "场",
+                    "confidence": 0.9067077600000001,
+                    "bbox": [
+                      724,
+                      31,
+                      15,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "重点",
+                    "confidence": 0.9693019900000001,
+                    "bbox": [
+                      738,
+                      39,
+                      20,
+                      11
+                    ]
+                  }
+                ],
+                "confidence": 0.7958663199999999
+              },
+              {
+                "text": "8",
+                "words": [
+                  {
+                    "text": "8",
+                    "confidence": 0.8355809000000001,
+                    "bbox": [
+                      713,
+                      74,
+                      18,
+                      23
+                    ]
+                  }
+                ],
+                "confidence": 0.8355809000000001
+              },
+              {
+                "text": "商 等 数学 性 是 训练 xs",
+                "words": [
+                  {
+                    "text": "商",
+                    "confidence": 0.49964989000000004,
+                    "bbox": [
+                      990,
+                      59,
+                      16,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "等",
+                    "confidence": 0.93622208,
+                    "bbox": [
+                      1011,
+                      59,
+                      5,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "数学",
+                    "confidence": 0.81253181,
+                    "bbox": [
+                      1022,
+                      59,
+                      17,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "性",
+                    "confidence": 0.47790146,
+                    "bbox": [
+                      1043,
+                      59,
+                      5,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "是",
+                    "confidence": 0.25764322,
+                    "bbox": [
+                      1047,
+                      49,
+                      11,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "训练",
+                    "confidence": 0.45594841,
+                    "bbox": [
+                      1057,
+                      59,
+                      24,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "xs",
+                    "confidence": 0.19032679000000002,
+                    "bbox": [
+                      1080,
+                      49,
+                      11,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.19032679000000002
+              },
+              {
+                "text": "anes, acy rw",
+                "words": [
+                  {
+                    "text": "anes,",
+                    "confidence": 0.23172588000000002,
+                    "bbox": [
+                      981,
+                      77,
+                      35,
+                      7
+                    ]
+                  },
+                  {
+                    "text": "acy",
+                    "confidence": 0.22649012,
+                    "bbox": [
+                      1030,
+                      77,
+                      31,
+                      7
+                    ]
+                  },
+                  {
+                    "text": "rw",
+                    "confidence": 0.22661423,
+                    "bbox": [
+                      1068,
+                      77,
+                      23,
+                      6
+                    ]
+                  }
+                ],
+                "confidence": 0.22649012
+              },
+              {
+                "text": "ZED ings",
+                "words": [
+                  {
+                    "text": "ZED",
+                    "confidence": 0.30628729,
+                    "bbox": [
+                      18,
+                      119,
+                      277,
+                      76
+                    ]
+                  },
+                  {
+                    "text": "ings",
+                    "confidence": 0.0,
+                    "bbox": [
+                      358,
+                      121,
+                      195,
+                      93
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "Pr",
+                "words": [
+                  {
+                    "text": "Pr",
+                    "confidence": 0.35069595,
+                    "bbox": [
+                      641,
+                      158,
+                      125,
+                      14
+                    ]
+                  }
+                ],
+                "confidence": 0.35069595
+              },
+              {
+                "text": "w dade i ER ep ED rH -iBodeel!",
+                "words": [
+                  {
+                    "text": "w",
+                    "confidence": 0.64900475,
+                    "bbox": [
+                      27,
+                      164,
+                      92,
+                      107
+                    ]
+                  },
+                  {
+                    "text": "dade",
+                    "confidence": 0.0,
+                    "bbox": [
+                      111,
+                      226,
+                      82,
+                      50
+                    ]
+                  },
+                  {
+                    "text": "i",
+                    "confidence": 0.49874172,
+                    "bbox": [
+                      150,
+                      216,
+                      34,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "ER",
+                    "confidence": 0.44707680000000005,
+                    "bbox": [
+                      238,
+                      214,
+                      69,
+                      57
+                    ]
+                  },
+                  {
+                    "text": "ep",
+                    "confidence": 0.20332397,
+                    "bbox": [
+                      364,
+                      205,
+                      263,
+                      68
+                    ]
+                  },
+                  {
+                    "text": "ED",
+                    "confidence": 0.19704866,
+                    "bbox": [
+                      470,
+                      182,
+                      89,
+                      89
+                    ]
+                  },
+                  {
+                    "text": "rH",
+                    "confidence": 0.26970711,
+                    "bbox": [
+                      690,
+                      258,
+                      46,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "-iBodeel!",
+                    "confidence": 0.0,
+                    "bbox": [
+                      744,
+                      236,
+                      97,
+                      44
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "yz",
+                "words": [
+                  {
+                    "text": "yz",
+                    "confidence": 0.03066254,
+                    "bbox": [
+                      692,
+                      295,
+                      79,
+                      27
+                    ]
+                  }
+                ],
+                "confidence": 0.03066254
+              },
+              {
+                "text": "得 MS Fie ga",
+                "words": [
+                  {
+                    "text": "得",
+                    "confidence": 0.36888081,
+                    "bbox": [
+                      220,
+                      294,
+                      35,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "MS",
+                    "confidence": 0.61813187,
+                    "bbox": [
+                      273,
+                      214,
+                      198,
+                      134
+                    ]
+                  },
+                  {
+                    "text": "Fie",
+                    "confidence": 0.39476166,
+                    "bbox": [
+                      458,
+                      301,
+                      87,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "ga",
+                    "confidence": 0.32620818999999995,
+                    "bbox": [
+                      577,
+                      317,
+                      83,
+                      29
+                    ]
+                  }
+                ],
+                "confidence": 0.32620818999999995
+              },
+              {
+                "text": "Weer Eber flys tlm",
+                "words": [
+                  {
+                    "text": "Weer",
+                    "confidence": 0.5913111099999999,
+                    "bbox": [
+                      195,
+                      348,
+                      73,
+                      37
+                    ]
+                  },
+                  {
+                    "text": "Eber",
+                    "confidence": 0.12471209,
+                    "bbox": [
+                      273,
+                      351,
+                      62,
+                      23
+                    ]
+                  },
+                  {
+                    "text": "flys",
+                    "confidence": 0.0369092,
+                    "bbox": [
+                      396,
+                      353,
+                      29,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "tlm",
+                    "confidence": 0.28033843999999997,
+                    "bbox": [
+                      469,
+                      348,
+                      52,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.0369092
+              },
+              {
+                "text": "2a ee, i al =A[6% f- 16-F. F§s",
+                "words": [
+                  {
+                    "text": "2a",
+                    "confidence": 0.21222839000000002,
+                    "bbox": [
+                      46,
+                      403,
+                      56,
+                      29
+                    ]
+                  },
+                  {
+                    "text": "ee,",
+                    "confidence": 0.0,
+                    "bbox": [
+                      120,
+                      397,
+                      91,
+                      60
+                    ]
+                  },
+                  {
+                    "text": "i",
+                    "confidence": 0.28889513,
+                    "bbox": [
+                      218,
+                      390,
+                      21,
+                      59
+                    ]
+                  },
+                  {
+                    "text": "al",
+                    "confidence": 0.5168976200000001,
+                    "bbox": [
+                      264,
+                      394,
+                      42,
+                      64
+                    ]
+                  },
+                  {
+                    "text": "=A[6%",
+                    "confidence": 0.0,
+                    "bbox": [
+                      315,
+                      400,
+                      77,
+                      40
+                    ]
+                  },
+                  {
+                    "text": "f-",
+                    "confidence": 0.45844535999999997,
+                    "bbox": [
+                      474,
+                      395,
+                      28,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "16-F.",
+                    "confidence": 0.0,
+                    "bbox": [
+                      510,
+                      395,
+                      48,
+                      29
+                    ]
+                  },
+                  {
+                    "text": "F§s",
+                    "confidence": 0.0,
+                    "bbox": [
+                      586,
+                      398,
+                      47,
+                      24
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "下 -pm =NL",
+                "words": [
+                  {
+                    "text": "下",
+                    "confidence": 0.40334366000000005,
+                    "bbox": [
+                      123,
+                      434,
+                      13,
+                      23
+                    ]
+                  },
+                  {
+                    "text": "-pm",
+                    "confidence": 0.35677734,
+                    "bbox": [
+                      138,
+                      434,
+                      31,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "=NL",
+                    "confidence": 0.21149353,
+                    "bbox": [
+                      177,
+                      436,
+                      37,
+                      19
+                    ]
+                  }
+                ],
+                "confidence": 0.21149353
+              },
+              {
+                "text": "Chapter 入 2，",
+                "words": [
+                  {
+                    "text": "Chapter",
+                    "confidence": 0.6454142,
+                    "bbox": [
+                      32,
+                      501,
+                      212,
+                      80
+                    ]
+                  },
+                  {
+                    "text": "入",
+                    "confidence": 0.15306559,
+                    "bbox": [
+                      269,
+                      488,
+                      61,
+                      68
+                    ]
+                  },
+                  {
+                    "text": "2，",
+                    "confidence": 0.06070852,
+                    "bbox": [
+                      351,
+                      497,
+                      318,
+                      83
+                    ]
+                  }
+                ],
+                "confidence": 0.06070852
+              },
+              {
+                "text": "Fas 党 - fi blu",
+                "words": [
+                  {
+                    "text": "Fas",
+                    "confidence": 0.59794903,
+                    "bbox": [
+                      556,
+                      546,
+                      49,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "党",
+                    "confidence": 0.64032265,
+                    "bbox": [
+                      619,
+                      550,
+                      20,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "-",
+                    "confidence": 0.64032265,
+                    "bbox": [
+                      653,
+                      567,
+                      5,
+                      1
+                    ]
+                  },
+                  {
+                    "text": "fi",
+                    "confidence": 0.51445904,
+                    "bbox": [
+                      667,
+                      518,
+                      23,
+                      63
+                    ]
+                  },
+                  {
+                    "text": "blu",
+                    "confidence": 0.54749786,
+                    "bbox": [
+                      698,
+                      557,
+                      38,
+                      19
+                    ]
+                  }
+                ],
+                "confidence": 0.51445904
+              },
+              {
+                "text": "2 R=, SEER",
+                "words": [
+                  {
+                    "text": "2",
+                    "confidence": 0.75011185,
+                    "bbox": [
+                      961,
+                      640,
+                      4,
+                      5
+                    ]
+                  },
+                  {
+                    "text": "R=,",
+                    "confidence": 0.0250535,
+                    "bbox": [
+                      976,
+                      638,
+                      25,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "SEER",
+                    "confidence": 0.0,
+                    "bbox": [
+                      1012,
+                      638,
+                      106,
+                      8
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "Tae [g",
+                "words": [
+                  {
+                    "text": "Tae",
+                    "confidence": 0.0,
+                    "bbox": [
+                      777,
+                      810,
+                      58,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "[g",
+                    "confidence": 0.0,
+                    "bbox": [
+                      818,
+                      806,
+                      20,
+                      39
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "Soe Pe mss dt",
+                "words": [
+                  {
+                    "text": "Soe",
+                    "confidence": 0.44405617,
+                    "bbox": [
+                      666,
+                      879,
+                      33,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "Pe",
+                    "confidence": 0.0,
+                    "bbox": [
+                      707,
+                      878,
+                      28,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "mss",
+                    "confidence": 0.35826855,
+                    "bbox": [
+                      764,
+                      873,
+                      51,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "dt",
+                    "confidence": 0.6778654500000001,
+                    "bbox": [
+                      824,
+                      884,
+                      16,
+                      18
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "SA MPA — Quasistatic Lilectromagnetic Field",
+                "words": [
+                  {
+                    "text": "SA",
+                    "confidence": 0.36932125,
+                    "bbox": [
+                      253,
+                      1165,
+                      45,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "MPA",
+                    "confidence": 0.21314255,
+                    "bbox": [
+                      309,
+                      1165,
+                      88,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "—",
+                    "confidence": 0.38608494,
+                    "bbox": [
+                      407,
+                      1160,
+                      7,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "Quasistatic",
+                    "confidence": 0.85310631,
+                    "bbox": [
+                      417,
+                      1165,
+                      69,
+                      15
+                    ]
+                  },
+                  {
+                    "text": "Lilectromagnetic",
+                    "confidence": 0.0,
+                    "bbox": [
+                      490,
+                      1164,
+                      102,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "Field",
+                    "confidence": 0.93385857,
+                    "bbox": [
+                      597,
+                      1164,
+                      31,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "LEAT",
+                "words": [
+                  {
+                    "text": "LEAT",
+                    "confidence": 0.51783031,
+                    "bbox": [
+                      256,
+                      1205,
+                      59,
+                      11
+                    ]
+                  }
+                ],
+                "confidence": 0.51783031
+              },
+              {
+                "text": "1 NMDA FM DAG (Electroquasistatic) fHAY EQS",
+                "words": [
+                  {
+                    "text": "1",
+                    "confidence": 0.36630081,
+                    "bbox": [
+                      258,
+                      1237,
+                      4,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "NMDA",
+                    "confidence": 0.02071123,
+                    "bbox": [
+                      269,
+                      1236,
+                      164,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "FM",
+                    "confidence": 0.30534271,
+                    "bbox": [
+                      350,
+                      1227,
+                      35,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "DAG",
+                    "confidence": 0.0,
+                    "bbox": [
+                      392,
+                      1227,
+                      41,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "(Electroquasistatic)",
+                    "confidence": 0.34410725,
+                    "bbox": [
+                      443,
+                      1235,
+                      127,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "fHAY",
+                    "confidence": 0.0,
+                    "bbox": [
+                      584,
+                      1234,
+                      29,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "EQS",
+                    "confidence": 0.79038376,
+                    "bbox": [
+                      618,
+                      1235,
+                      29,
+                      15
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "C—O",
+                "words": [
+                  {
+                    "text": "C—O",
+                    "confidence": 0.0,
+                    "bbox": [
+                      257,
+                      1258,
+                      361,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              }
+            ],
+            "text": "电磁场重点\n8\n商等数学性是训练 xs\nanes, acy rw\nZED ings\nPr\nw dade i ER ep ED rH -iBodeel!\nyz\n得 MS Fie ga\nWeer Eber flys tlm\n2a ee, i al =A[6% f- 16-F. F§s\n下 -pm =NL\nChapter 入 2，\nFas 党 - fi blu\n2 R=, SEER\nTae [g\nSoe Pe mss dt\nSA MPA — Quasistatic Lilectromagnetic Field\nLEAT\n1 NMDA FM DAG (Electroquasistatic) fHAY EQS\nC—O",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1514,
+            "height": 1279
+          },
+          "qr": [],
+          "previewUrl": "media/bc3768fe8cf19d9ebc16d621b56c8ef28e0ee147ac4662a6440defbb7746b3c2.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/a68f2efae9ed2b5b0c61dc7db7563b6c44aa8699021c0603b60f12b5f2549a1a.img",
+        "sha256": "a68f2efae9ed2b5b0c61dc7db7563b6c44aa8699021c0603b60f12b5f2549a1a",
+        "bytes": 1299201,
+        "filename": "e7856a79-39b1-44d1-9496-9498bc99567a.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/e7856a79-39b1-44d1-9496-9498bc99567a.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "3765bd3cf3cf0b3d47937968b45602c78905104d04496945a4318815612a9d9b",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/9edccb9c-16ab-49ac-83df-297fa0c8e835.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+      "kind": "image",
+      "name": "",
+      "context": "扫描下方二维码填写报名问卷，等待志愿者匹配对接；完成问卷后扫描问卷内二维码加入被帮扶同学群聊，正式开启陪伴学习。",
+      "noticeBodyHash": "d2a12269084882567c4d2ab949be07c69c11ea5d87e4d56af8674b34a087049c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-17T06:00:24.775737+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "PR EAE RE",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/8f0bb1507287ad208d89879d84331e590d24ec9459cb39007f7a426b18451115/image.jpg",
+          "textHash": "5b6de2f8e8b72ad7e020fb17ee5bd53d1efb287faccd4cf2c1f32c065b3fb704",
+          "previewUrl": "media/673355d364dcd786f3dc282239c41dff069974ae26ceb616a946bac8d4f20076.jpg"
+        },
+        {
+          "id": "image-qr-0",
+          "page": null,
+          "text": "https://f.wps.cn/g/XwI8G0vZ",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/8f0bb1507287ad208d89879d84331e590d24ec9459cb39007f7a426b18451115/image.jpg",
+          "textHash": "f7bf5b63da621f89b44dd59c6c6836406a8852c426376a6d56dc7f2b55aa4ca3",
+          "previewUrl": "media/673355d364dcd786f3dc282239c41dff069974ae26ceb616a946bac8d4f20076.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/8f0bb1507287ad208d89879d84331e590d24ec9459cb39007f7a426b18451115/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "success",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "PR EAE RE",
+                "words": [
+                  {
+                    "text": "PR",
+                    "confidence": 0.49048313,
+                    "bbox": [
+                      117,
+                      57,
+                      83,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "EAE",
+                    "confidence": 0.26492853,
+                    "bbox": [
+                      215,
+                      57,
+                      32,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "RE",
+                    "confidence": 0.4262878,
+                    "bbox": [
+                      257,
+                      56,
+                      55,
+                      23
+                    ]
+                  }
+                ],
+                "confidence": 0.26492853
+              }
+            ],
+            "text": "PR EAE RE",
+            "normalization": "join_cjk_word_spaces",
+            "width": 433,
+            "height": 511
+          },
+          "qr": [
+            {
+              "text": "https://f.wps.cn/g/XwI8G0vZ",
+              "format": "QR Code",
+              "position": "76x117 356x117 356x397 76x397"
+            }
+          ],
+          "previewUrl": "media/673355d364dcd786f3dc282239c41dff069974ae26ceb616a946bac8d4f20076.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/8f0bb1507287ad208d89879d84331e590d24ec9459cb39007f7a426b18451115.img",
+        "sha256": "8f0bb1507287ad208d89879d84331e590d24ec9459cb39007f7a426b18451115",
+        "bytes": 26804,
+        "filename": "9edccb9c-16ab-49ac-83df-297fa0c8e835.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/9edccb9c-16ab-49ac-83df-297fa0c8e835.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "92ba007371b7bdcce6558340fb04bd1ebea874af6f388d6abc83d976509d57e1",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/45495838-9056-4bf8-8925-e6d67c84f8fd.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4819",
+      "kind": "image",
+      "name": "",
+      "context": "以下是基础学科辅导团线上云端答疑群，汇聚朋辈力量，纾解同学疑难，基础学科辅导团期待你的加入！",
+      "noticeBodyHash": "d2a12269084882567c4d2ab949be07c69c11ea5d87e4d56af8674b34a087049c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-17T06:00:27.025318+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "基础学科辅导团\n号 : 323098788\n群",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/c3b648f433293cfe709eda2350ef29732141d880b5e6f9d5e19401dfc3eda89b/image.jpg",
+          "textHash": "23217c0108c5117a820f4e812305b92cef2b30e2a2eba4c840b8239c1d48ee69",
+          "previewUrl": "media/6b59b9f4e928d4f1434153d3b6284fe00582b02ab61c57ec6845174e4662cd63.jpg"
+        },
+        {
+          "id": "image-qr-0",
+          "page": null,
+          "text": "https://qm.qq.com/q/KYO9L4G0YA",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/c3b648f433293cfe709eda2350ef29732141d880b5e6f9d5e19401dfc3eda89b/image.jpg",
+          "textHash": "c506dc57c3f6759228d3429665ba0ea492adf4bd759967810afa491a8f39ca70",
+          "previewUrl": "media/6b59b9f4e928d4f1434153d3b6284fe00582b02ab61c57ec6845174e4662cd63.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/c3b648f433293cfe709eda2350ef29732141d880b5e6f9d5e19401dfc3eda89b/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "success",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "基础 学 科 辅 导 团",
+                "words": [
+                  {
+                    "text": "基础",
+                    "confidence": 0.96439522,
+                    "bbox": [
+                      179,
+                      61,
+                      222,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.93127113,
+                    "bbox": [
+                      259,
+                      57,
+                      30,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "科",
+                    "confidence": 0.92166275,
+                    "bbox": [
+                      289,
+                      57,
+                      33,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "辅",
+                    "confidence": 0.9292993199999999,
+                    "bbox": [
+                      322,
+                      57,
+                      30,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "导",
+                    "confidence": 0.93278496,
+                    "bbox": [
+                      352,
+                      57,
+                      27,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "团",
+                    "confidence": 0.90982185,
+                    "bbox": [
+                      379,
+                      57,
+                      24,
+                      48
+                    ]
+                  }
+                ],
+                "confidence": 0.90982185
+              },
+              {
+                "text": "号 : 323098788",
+                "words": [
+                  {
+                    "text": "号",
+                    "confidence": 0.9315370199999999,
+                    "bbox": [
+                      201,
+                      107,
+                      27,
+                      20
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.87196716,
+                    "bbox": [
+                      228,
+                      92,
+                      10,
+                      46
+                    ]
+                  },
+                  {
+                    "text": "323098788",
+                    "confidence": 0.9605605300000001,
+                    "bbox": [
+                      238,
+                      108,
+                      119,
+                      17
+                    ]
+                  }
+                ],
+                "confidence": 0.87196716
+              },
+              {
+                "text": "群",
+                "words": [
+                  {
+                    "text": "群",
+                    "confidence": 0.91206322,
+                    "bbox": [
+                      178,
+                      106,
+                      21,
+                      21
+                    ]
+                  }
+                ],
+                "confidence": 0.91206322
+              }
+            ],
+            "text": "基础学科辅导团\n号 : 323098788\n群",
+            "normalization": "join_cjk_word_spaces",
+            "width": 564,
+            "height": 713
+          },
+          "qr": [
+            {
+              "text": "https://qm.qq.com/q/KYO9L4G0YA",
+              "format": "QR Code",
+              "position": "60x218 509x218 509x667 60x667"
+            }
+          ],
+          "previewUrl": "media/6b59b9f4e928d4f1434153d3b6284fe00582b02ab61c57ec6845174e4662cd63.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/c3b648f433293cfe709eda2350ef29732141d880b5e6f9d5e19401dfc3eda89b.img",
+        "sha256": "c3b648f433293cfe709eda2350ef29732141d880b5e6f9d5e19401dfc3eda89b",
+        "bytes": 47048,
+        "filename": "45495838-9056-4bf8-8925-e6d67c84f8fd.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/45495838-9056-4bf8-8925-e6d67c84f8fd.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "f0d408771224d0b59e2e705e17b21ba020ae57be3fc1d67e54cdf77bfba22b27",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/940e1eea-3e29-43da-8753-73ea0165091d.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4818",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "289419b31605e649ef3e7a25033c5f6666e3248ff93270e93125ad20df5758d1",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-17T06:00:30.172286+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "陕西省\n中国航空工业集团有限公司第一飞机设计研究院结构设计研\n究所运动妖面结构设计研究室\n中国航天科技集团有限公司第九研究院第七七一研究所新集\n成电路事业部新 “ 班组\n陕西师范大学边境国门学校 “ 红烛苗轩 ”教育成边青年先\n笑队\n宝鸡市中心医院急诊科\n陕西汽车控股集团有限公司汽车工程研究院 “ 芯 ”动力青年\n突击队\n西安交通大学第一附属医院淡尿外科\n陕西省中医医院脑病病院病区\n西北工业大学自主水下航行器创新团队\n西北大学秦岭金丝猴研究团队\n西安交通大学西迁精神青语先锋队\n铜川市照金消防救援队\n成阳市甸双县消防救援大队\n商洛市中心医院急诊医学科\n西安市儿童医院特需病区\n汉中市汉台区兴汉路消防救援站\n陕西交通控股集团有限公司西汉分公司秦岭朱雀花道管理中\n心专职消防救援队",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/995408d3ce3dd2aa7ea92d9b7747165d6733ef9f3558b8d0ec4a460cabfad7c3/image.jpg",
+          "textHash": "259c86176b9aa86d3b61e0cbc8b6f22a00ea07ded5101a4eb2ca29ee58354c7b",
+          "previewUrl": "media/cd3a83b168e988dbcc3949c7a06947dc3515e1f5f85b9502654766cfdd488293.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/995408d3ce3dd2aa7ea92d9b7747165d6733ef9f3558b8d0ec4a460cabfad7c3/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "陕西 省",
+                "words": [
+                  {
+                    "text": "陕西",
+                    "confidence": 0.9650711099999999,
+                    "bbox": [
+                      48,
+                      15,
+                      45,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "省",
+                    "confidence": 0.9617571300000001,
+                    "bbox": [
+                      86,
+                      10,
+                      11,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.9617571300000001
+              },
+              {
+                "text": "中 国航 空 工业 集团 有 限 公 司 第 一 飞机 设计 研究 院 结构 设计 研",
+                "words": [
+                  {
+                    "text": "中",
+                    "confidence": 0.96960548,
+                    "bbox": [
+                      50,
+                      44,
+                      10,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "国航",
+                    "confidence": 0.61152863,
+                    "bbox": [
+                      67,
+                      45,
+                      36,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "空",
+                    "confidence": 0.9147689099999999,
+                    "bbox": [
+                      111,
+                      46,
+                      9,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "工业",
+                    "confidence": 0.96931923,
+                    "bbox": [
+                      119,
+                      40,
+                      30,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "集团",
+                    "confidence": 0.95217224,
+                    "bbox": [
+                      159,
+                      40,
+                      21,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "有",
+                    "confidence": 0.93299232,
+                    "bbox": [
+                      179,
+                      45,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "限",
+                    "confidence": 0.9292570499999999,
+                    "bbox": [
+                      192,
+                      45,
+                      9,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.9328466799999999,
+                    "bbox": [
+                      208,
+                      45,
+                      9,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "司",
+                    "confidence": 0.9310962700000001,
+                    "bbox": [
+                      224,
+                      45,
+                      7,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "第",
+                    "confidence": 0.96984711,
+                    "bbox": [
+                      241,
+                      44,
+                      7,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "一",
+                    "confidence": 0.96926735,
+                    "bbox": [
+                      257,
+                      45,
+                      17,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "飞机",
+                    "confidence": 0.96317947,
+                    "bbox": [
+                      273,
+                      40,
+                      30,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "设计",
+                    "confidence": 0.9679278600000001,
+                    "bbox": [
+                      303,
+                      44,
+                      24,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "研究",
+                    "confidence": 0.86100105,
+                    "bbox": [
+                      333,
+                      44,
+                      25,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "院",
+                    "confidence": 0.9324724600000001,
+                    "bbox": [
+                      366,
+                      45,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "结构",
+                    "confidence": 0.95869156,
+                    "bbox": [
+                      382,
+                      44,
+                      23,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "设计",
+                    "confidence": 0.93165451,
+                    "bbox": [
+                      413,
+                      45,
+                      23,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "研",
+                    "confidence": 0.89317009,
+                    "bbox": [
+                      442,
+                      45,
+                      10,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.61152863
+              },
+              {
+                "text": "究 所 运动 妖 面 结构 设计 研究 室",
+                "words": [
+                  {
+                    "text": "究",
+                    "confidence": 0.39226421,
+                    "bbox": [
+                      19,
+                      74,
+                      10,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "所",
+                    "confidence": 0.9293370799999999,
+                    "bbox": [
+                      36,
+                      74,
+                      9,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "运动",
+                    "confidence": 0.9317460599999999,
+                    "bbox": [
+                      52,
+                      74,
+                      35,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "妖",
+                    "confidence": 0.0,
+                    "bbox": [
+                      96,
+                      74,
+                      6,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "面",
+                    "confidence": 0.37349129,
+                    "bbox": [
+                      111,
+                      74,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "结构",
+                    "confidence": 0.9445714599999999,
+                    "bbox": [
+                      126,
+                      74,
+                      23,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "设计",
+                    "confidence": 0.95575272,
+                    "bbox": [
+                      148,
+                      70,
+                      22,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "研究",
+                    "confidence": 0.93266312,
+                    "bbox": [
+                      177,
+                      74,
+                      23,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "室",
+                    "confidence": 0.9290069599999999,
+                    "bbox": [
+                      208,
+                      74,
+                      8,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "中 国航 天 科技 集团 有 限 公 司 第 九 研究 院 第 七 七 一 研究 所 新 集",
+                "words": [
+                  {
+                    "text": "中",
+                    "confidence": 0.96856667,
+                    "bbox": [
+                      50,
+                      103,
+                      10,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "国航",
+                    "confidence": 0.9060738399999999,
+                    "bbox": [
+                      67,
+                      103,
+                      26,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "天",
+                    "confidence": 0.9678401200000001,
+                    "bbox": [
+                      99,
+                      104,
+                      8,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "科技",
+                    "confidence": 0.96397987,
+                    "bbox": [
+                      114,
+                      103,
+                      35,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "集团",
+                    "confidence": 0.9596419500000001,
+                    "bbox": [
+                      159,
+                      99,
+                      21,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "有",
+                    "confidence": 0.9324279,
+                    "bbox": [
+                      179,
+                      103,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "限",
+                    "confidence": 0.92579437,
+                    "bbox": [
+                      192,
+                      104,
+                      9,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "公",
+                    "confidence": 0.9327211,
+                    "bbox": [
+                      208,
+                      104,
+                      9,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "司",
+                    "confidence": 0.93120987,
+                    "bbox": [
+                      224,
+                      103,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "第",
+                    "confidence": 0.93219124,
+                    "bbox": [
+                      241,
+                      103,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "九",
+                    "confidence": 0.93123306,
+                    "bbox": [
+                      257,
+                      104,
+                      17,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "研究",
+                    "confidence": 0.9318968200000001,
+                    "bbox": [
+                      273,
+                      99,
+                      22,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "院",
+                    "confidence": 0.93109848,
+                    "bbox": [
+                      304,
+                      103,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "第",
+                    "confidence": 0.9693821699999999,
+                    "bbox": [
+                      319,
+                      103,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "七",
+                    "confidence": 0.96682739,
+                    "bbox": [
+                      335,
+                      103,
+                      19,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "七",
+                    "confidence": 0.9316778600000001,
+                    "bbox": [
+                      362,
+                      109,
+                      6,
+                      2
+                    ]
+                  },
+                  {
+                    "text": "一",
+                    "confidence": 0.96183395,
+                    "bbox": [
+                      377,
+                      104,
+                      7,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "研究",
+                    "confidence": 0.96698494,
+                    "bbox": [
+                      384,
+                      99,
+                      20,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "所",
+                    "confidence": 0.9690740999999999,
+                    "bbox": [
+                      411,
+                      103,
+                      9,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "新",
+                    "confidence": 0.93231644,
+                    "bbox": [
+                      427,
+                      103,
+                      9,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "集",
+                    "confidence": 0.92879135,
+                    "bbox": [
+                      444,
+                      103,
+                      7,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.9060738399999999
+              },
+              {
+                "text": "成 电路 事业 部 新 “ 班组",
+                "words": [
+                  {
+                    "text": "成",
+                    "confidence": 0.9648033100000001,
+                    "bbox": [
+                      18,
+                      132,
+                      11,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "电路",
+                    "confidence": 0.9570961,
+                    "bbox": [
+                      38,
+                      133,
+                      23,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "事业",
+                    "confidence": 0.96672974,
+                    "bbox": [
+                      69,
+                      132,
+                      22,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "部",
+                    "confidence": 0.9681131700000001,
+                    "bbox": [
+                      100,
+                      133,
+                      18,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "新",
+                    "confidence": 0.9180039999999999,
+                    "bbox": [
+                      118,
+                      128,
+                      13,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "“",
+                    "confidence": 0.8189260899999999,
+                    "bbox": [
+                      133,
+                      134,
+                      6,
+                      3
+                    ]
+                  },
+                  {
+                    "text": "班组",
+                    "confidence": 0.9423825100000001,
+                    "bbox": [
+                      173,
+                      133,
+                      27,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.8189260899999999
+              },
+              {
+                "text": "陕西 师范 大 学 边境 国门 学 校 “ 红 烛 苗 轩 ”教育 成 边 青 年 先",
+                "words": [
+                  {
+                    "text": "陕西",
+                    "confidence": 0.83284599,
+                    "bbox": [
+                      49,
+                      162,
+                      39,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "师范",
+                    "confidence": 0.96983727,
+                    "bbox": [
+                      87,
+                      157,
+                      22,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.96833336,
+                    "bbox": [
+                      119,
+                      162,
+                      6,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.96019897,
+                    "bbox": [
+                      134,
+                      162,
+                      8,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "边境",
+                    "confidence": 0.96866264,
+                    "bbox": [
+                      151,
+                      162,
+                      24,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "国门",
+                    "confidence": 0.9674878699999999,
+                    "bbox": [
+                      183,
+                      162,
+                      36,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.93051491,
+                    "bbox": [
+                      228,
+                      162,
+                      12,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "校",
+                    "confidence": 0.93027962,
+                    "bbox": [
+                      239,
+                      157,
+                      14,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "“",
+                    "confidence": 0.9318248,
+                    "bbox": [
+                      252,
+                      163,
+                      5,
+                      3
+                    ]
+                  },
+                  {
+                    "text": "红",
+                    "confidence": 0.91474754,
+                    "bbox": [
+                      264,
+                      162,
+                      8,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "烛",
+                    "confidence": 0.80116478,
+                    "bbox": [
+                      279,
+                      162,
+                      10,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "苗",
+                    "confidence": 0.88838257,
+                    "bbox": [
+                      294,
+                      162,
+                      11,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "轩",
+                    "confidence": 0.75345573,
+                    "bbox": [
+                      311,
+                      162,
+                      9,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "”教育",
+                    "confidence": 0.0,
+                    "bbox": [
+                      326,
+                      162,
+                      57,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "成",
+                    "confidence": 0.84840393,
+                    "bbox": [
+                      390,
+                      162,
+                      10,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "边",
+                    "confidence": 0.90030495,
+                    "bbox": [
+                      399,
+                      157,
+                      14,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "青",
+                    "confidence": 0.9280452699999999,
+                    "bbox": [
+                      412,
+                      161,
+                      18,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "年",
+                    "confidence": 0.93087769,
+                    "bbox": [
+                      429,
+                      157,
+                      16,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "先",
+                    "confidence": 0.91752907,
+                    "bbox": [
+                      444,
+                      162,
+                      8,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "笑 队",
+                "words": [
+                  {
+                    "text": "笑",
+                    "confidence": 0.70960312,
+                    "bbox": [
+                      18,
+                      191,
+                      27,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "队",
+                    "confidence": 0.6895970199999999,
+                    "bbox": [
+                      35,
+                      187,
+                      14,
+                      26
+                    ]
+                  }
+                ],
+                "confidence": 0.6895970199999999
+              },
+              {
+                "text": "宝鸡 市 中 心 医院 急诊 科",
+                "words": [
+                  {
+                    "text": "宝鸡",
+                    "confidence": 0.6520575,
+                    "bbox": [
+                      49,
+                      220,
+                      27,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "市",
+                    "confidence": 0.96830803,
+                    "bbox": [
+                      85,
+                      220,
+                      17,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "中",
+                    "confidence": 0.93278381,
+                    "bbox": [
+                      101,
+                      216,
+                      16,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "心",
+                    "confidence": 0.92694489,
+                    "bbox": [
+                      116,
+                      222,
+                      7,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "医院",
+                    "confidence": 0.85149651,
+                    "bbox": [
+                      132,
+                      221,
+                      22,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "急诊",
+                    "confidence": 0.90638611,
+                    "bbox": [
+                      162,
+                      220,
+                      23,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "科",
+                    "confidence": 0.8731612400000001,
+                    "bbox": [
+                      191,
+                      220,
+                      10,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.6520575
+              },
+              {
+                "text": "陕西 汽车 控股 集团 有 限 公司 汽车 工程 研究 院 “ 芯 ”动力 青年",
+                "words": [
+                  {
+                    "text": "陕西",
+                    "confidence": 0.87168976,
+                    "bbox": [
+                      49,
+                      245,
+                      37,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "汽车",
+                    "confidence": 0.96903046,
+                    "bbox": [
+                      85,
+                      249,
+                      22,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "控股",
+                    "confidence": 0.96585396,
+                    "bbox": [
+                      116,
+                      250,
+                      33,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "集团",
+                    "confidence": 0.96627144,
+                    "bbox": [
+                      159,
+                      245,
+                      21,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "有",
+                    "confidence": 0.931819,
+                    "bbox": [
+                      179,
+                      250,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "限",
+                    "confidence": 0.93191498,
+                    "bbox": [
+                      192,
+                      250,
+                      9,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "公司",
+                    "confidence": 0.96499153,
+                    "bbox": [
+                      209,
+                      250,
+                      22,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "汽车",
+                    "confidence": 0.9689462299999999,
+                    "bbox": [
+                      241,
+                      250,
+                      23,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "工程",
+                    "confidence": 0.96746155,
+                    "bbox": [
+                      272,
+                      245,
+                      33,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "研究",
+                    "confidence": 0.93231499,
+                    "bbox": [
+                      305,
+                      250,
+                      33,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "院",
+                    "confidence": 0.92892738,
+                    "bbox": [
+                      337,
+                      245,
+                      16,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "“",
+                    "confidence": 0.92551018,
+                    "bbox": [
+                      353,
+                      250,
+                      6,
+                      4
+                    ]
+                  },
+                  {
+                    "text": "芯",
+                    "confidence": 0.0,
+                    "bbox": [
+                      366,
+                      250,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "”动力",
+                    "confidence": 0.82754738,
+                    "bbox": [
+                      379,
+                      249,
+                      52,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "青年",
+                    "confidence": 0.95925079,
+                    "bbox": [
+                      430,
+                      245,
+                      22,
+                      26
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "突击 队",
+                "words": [
+                  {
+                    "text": "突击",
+                    "confidence": 0.9274820699999999,
+                    "bbox": [
+                      18,
+                      279,
+                      42,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "队",
+                    "confidence": 0.93093826,
+                    "bbox": [
+                      51,
+                      275,
+                      12,
+                      26
+                    ]
+                  }
+                ],
+                "confidence": 0.9274820699999999
+              },
+              {
+                "text": "西安 交通 大 学 第 一 附属 医院 淡 尿 外 科",
+                "words": [
+                  {
+                    "text": "西安",
+                    "confidence": 0.9585891,
+                    "bbox": [
+                      49,
+                      304,
+                      35,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "交通",
+                    "confidence": 0.9687505299999999,
+                    "bbox": [
+                      84,
+                      308,
+                      23,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.96858948,
+                    "bbox": [
+                      114,
+                      308,
+                      8,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.96938332,
+                    "bbox": [
+                      129,
+                      308,
+                      9,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "第",
+                    "confidence": 0.9691538199999999,
+                    "bbox": [
+                      147,
+                      308,
+                      17,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "一",
+                    "confidence": 0.95607544,
+                    "bbox": [
+                      163,
+                      304,
+                      16,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "附属",
+                    "confidence": 0.96956223,
+                    "bbox": [
+                      178,
+                      308,
+                      22,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "医院",
+                    "confidence": 0.92886444,
+                    "bbox": [
+                      209,
+                      308,
+                      22,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "淡",
+                    "confidence": 0.30459713,
+                    "bbox": [
+                      240,
+                      308,
+                      17,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "尿",
+                    "confidence": 0.8128645299999999,
+                    "bbox": [
+                      256,
+                      304,
+                      15,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "外",
+                    "confidence": 0.93142326,
+                    "bbox": [
+                      270,
+                      308,
+                      8,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "科",
+                    "confidence": 0.8694249000000001,
+                    "bbox": [
+                      283,
+                      308,
+                      11,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.30459713
+              },
+              {
+                "text": "陕西 省 中 医 医 院 脑病 病院 病 区",
+                "words": [
+                  {
+                    "text": "陕西",
+                    "confidence": 0.8955574,
+                    "bbox": [
+                      49,
+                      338,
+                      39,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "省",
+                    "confidence": 0.96861137,
+                    "bbox": [
+                      97,
+                      337,
+                      5,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "中",
+                    "confidence": 0.93225548,
+                    "bbox": [
+                      101,
+                      333,
+                      16,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "医",
+                    "confidence": 0.92294228,
+                    "bbox": [
+                      116,
+                      338,
+                      6,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "医",
+                    "confidence": 0.93191841,
+                    "bbox": [
+                      131,
+                      338,
+                      6,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "院",
+                    "confidence": 0.93258888,
+                    "bbox": [
+                      147,
+                      338,
+                      17,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "脑病",
+                    "confidence": 0.965159,
+                    "bbox": [
+                      163,
+                      333,
+                      21,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "病院",
+                    "confidence": 0.9233178700000001,
+                    "bbox": [
+                      192,
+                      338,
+                      24,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "病",
+                    "confidence": 0.8985417200000001,
+                    "bbox": [
+                      223,
+                      338,
+                      8,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "区",
+                    "confidence": 0.9323481800000001,
+                    "bbox": [
+                      238,
+                      338,
+                      8,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.8955574
+              },
+              {
+                "text": "西北 工业 大 学 自主 水 下 航行 器 创新 团队",
+                "words": [
+                  {
+                    "text": "西北",
+                    "confidence": 0.9536624899999999,
+                    "bbox": [
+                      49,
+                      367,
+                      39,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "工业",
+                    "confidence": 0.96652878,
+                    "bbox": [
+                      87,
+                      363,
+                      20,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.9667139400000001,
+                    "bbox": [
+                      114,
+                      367,
+                      8,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.9693871300000001,
+                    "bbox": [
+                      131,
+                      367,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "自主",
+                    "confidence": 0.9683774599999999,
+                    "bbox": [
+                      147,
+                      367,
+                      33,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "水",
+                    "confidence": 0.96870285,
+                    "bbox": [
+                      189,
+                      367,
+                      6,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "下",
+                    "confidence": 0.9699917600000001,
+                    "bbox": [
+                      194,
+                      363,
+                      14,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "航行",
+                    "confidence": 0.2436565,
+                    "bbox": [
+                      207,
+                      367,
+                      35,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "器",
+                    "confidence": 0.92526581,
+                    "bbox": [
+                      251,
+                      367,
+                      6,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "创新",
+                    "confidence": 0.95447891,
+                    "bbox": [
+                      256,
+                      363,
+                      22,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "团队",
+                    "confidence": 0.9686509700000001,
+                    "bbox": [
+                      287,
+                      367,
+                      22,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.2436565
+              },
+              {
+                "text": "西北 大 学 秦岭 金丝猴 研究 团队",
+                "words": [
+                  {
+                    "text": "西北",
+                    "confidence": 0.96029251,
+                    "bbox": [
+                      49,
+                      392,
+                      35,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.96982155,
+                    "bbox": [
+                      84,
+                      396,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.9686792,
+                    "bbox": [
+                      100,
+                      396,
+                      7,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "秦岭",
+                    "confidence": 0.77853516,
+                    "bbox": [
+                      116,
+                      396,
+                      35,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "金丝猴",
+                    "confidence": 0.87772224,
+                    "bbox": [
+                      158,
+                      392,
+                      27,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "研究",
+                    "confidence": 0.96428444,
+                    "bbox": [
+                      192,
+                      396,
+                      24,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "团队",
+                    "confidence": 0.84012001,
+                    "bbox": [
+                      225,
+                      396,
+                      22,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.77853516
+              },
+              {
+                "text": "西安 交通 大 学 西 迁 精神 青 语 先锋 队",
+                "words": [
+                  {
+                    "text": "西安",
+                    "confidence": 0.951306,
+                    "bbox": [
+                      49,
+                      426,
+                      37,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "交通",
+                    "confidence": 0.9676206999999999,
+                    "bbox": [
+                      85,
+                      420,
+                      22,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.9677018,
+                    "bbox": [
+                      115,
+                      426,
+                      8,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.9296920799999999,
+                    "bbox": [
+                      130,
+                      425,
+                      19,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "西",
+                    "confidence": 0.91429474,
+                    "bbox": [
+                      157,
+                      426,
+                      7,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "迁",
+                    "confidence": 0.81666122,
+                    "bbox": [
+                      173,
+                      425,
+                      7,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "精神",
+                    "confidence": 0.93046501,
+                    "bbox": [
+                      189,
+                      420,
+                      21,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "青",
+                    "confidence": 0.91191673,
+                    "bbox": [
+                      209,
+                      425,
+                      17,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "语",
+                    "confidence": 0.93251762,
+                    "bbox": [
+                      225,
+                      420,
+                      16,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "先锋",
+                    "confidence": 0.92443192,
+                    "bbox": [
+                      241,
+                      425,
+                      22,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "队",
+                    "confidence": 0.93213814,
+                    "bbox": [
+                      269,
+                      426,
+                      9,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.81666122
+              },
+              {
+                "text": "铜川 市 照 金 消防 救援 队",
+                "words": [
+                  {
+                    "text": "铜川",
+                    "confidence": 0.8921105199999999,
+                    "bbox": [
+                      49,
+                      455,
+                      151,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "市",
+                    "confidence": 0.96703613,
+                    "bbox": [
+                      87,
+                      451,
+                      17,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "照",
+                    "confidence": 0.86417679,
+                    "bbox": [
+                      103,
+                      451,
+                      16,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "金",
+                    "confidence": 0.92790329,
+                    "bbox": [
+                      118,
+                      451,
+                      15,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "消防",
+                    "confidence": 0.96823029,
+                    "bbox": [
+                      132,
+                      451,
+                      32,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "救援",
+                    "confidence": 0.9227239199999999,
+                    "bbox": [
+                      163,
+                      451,
+                      30,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "队",
+                    "confidence": 0.92830528,
+                    "bbox": [
+                      192,
+                      451,
+                      13,
+                      26
+                    ]
+                  }
+                ],
+                "confidence": 0.86417679
+              },
+              {
+                "text": "成 阳 市 甸 双 县 消防 救援 大 队",
+                "words": [
+                  {
+                    "text": "成",
+                    "confidence": 0.9278006000000001,
+                    "bbox": [
+                      49,
+                      484,
+                      12,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "阳",
+                    "confidence": 0.93211014,
+                    "bbox": [
+                      67,
+                      485,
+                      9,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "市",
+                    "confidence": 0.93134308,
+                    "bbox": [
+                      85,
+                      484,
+                      16,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "甸",
+                    "confidence": 0.17045422,
+                    "bbox": [
+                      100,
+                      480,
+                      12,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "双",
+                    "confidence": 0.56560638,
+                    "bbox": [
+                      112,
+                      484,
+                      10,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "县",
+                    "confidence": 0.0,
+                    "bbox": [
+                      129,
+                      485,
+                      10,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "消防",
+                    "confidence": 0.96830223,
+                    "bbox": [
+                      147,
+                      484,
+                      33,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "救援",
+                    "confidence": 0.9424155399999999,
+                    "bbox": [
+                      188,
+                      484,
+                      23,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.92975449,
+                    "bbox": [
+                      210,
+                      480,
+                      13,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "队",
+                    "confidence": 0.92586128,
+                    "bbox": [
+                      222,
+                      484,
+                      9,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "商洛 市 中 心 医院 急诊 医学 科",
+                "words": [
+                  {
+                    "text": "商洛",
+                    "confidence": 0.9561889600000001,
+                    "bbox": [
+                      49,
+                      513,
+                      38,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "市",
+                    "confidence": 0.96877975,
+                    "bbox": [
+                      87,
+                      507,
+                      14,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "中",
+                    "confidence": 0.93221924,
+                    "bbox": [
+                      101,
+                      513,
+                      5,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "心",
+                    "confidence": 0.92954216,
+                    "bbox": [
+                      116,
+                      515,
+                      7,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "医院",
+                    "confidence": 0.96817734,
+                    "bbox": [
+                      132,
+                      514,
+                      22,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "急诊",
+                    "confidence": 0.33340145,
+                    "bbox": [
+                      162,
+                      513,
+                      23,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "医学",
+                    "confidence": 0.93260857,
+                    "bbox": [
+                      193,
+                      513,
+                      23,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "科",
+                    "confidence": 0.9212043799999999,
+                    "bbox": [
+                      223,
+                      513,
+                      9,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.33340145
+              },
+              {
+                "text": "西安 市 儿童 医院 特需 病 区",
+                "words": [
+                  {
+                    "text": "西安",
+                    "confidence": 0.9380733499999999,
+                    "bbox": [
+                      49,
+                      543,
+                      39,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "市",
+                    "confidence": 0.9657272299999999,
+                    "bbox": [
+                      87,
+                      538,
+                      14,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "儿童",
+                    "confidence": 0.9659623,
+                    "bbox": [
+                      100,
+                      543,
+                      35,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "医院",
+                    "confidence": 0.96485443,
+                    "bbox": [
+                      134,
+                      538,
+                      30,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "特需",
+                    "confidence": 0.63085712,
+                    "bbox": [
+                      163,
+                      538,
+                      22,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "病",
+                    "confidence": 0.8066458900000001,
+                    "bbox": [
+                      191,
+                      543,
+                      9,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "区",
+                    "confidence": 0.9311449399999999,
+                    "bbox": [
+                      207,
+                      543,
+                      8,
+                      12
+                    ]
+                  }
+                ],
+                "confidence": 0.63085712
+              },
+              {
+                "text": "汉中 市 汉 台 区 兴 汉 路 消防 救援 站",
+                "words": [
+                  {
+                    "text": "汉中",
+                    "confidence": 0.9633762400000001,
+                    "bbox": [
+                      49,
+                      572,
+                      26,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "市",
+                    "confidence": 0.93219376,
+                    "bbox": [
+                      84,
+                      572,
+                      16,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "汉",
+                    "confidence": 0.9322909500000001,
+                    "bbox": [
+                      101,
+                      573,
+                      6,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "台",
+                    "confidence": 0.90415535,
+                    "bbox": [
+                      113,
+                      572,
+                      9,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "区",
+                    "confidence": 0.92302498,
+                    "bbox": [
+                      129,
+                      573,
+                      9,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "兴",
+                    "confidence": 0.92559074,
+                    "bbox": [
+                      145,
+                      573,
+                      9,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "汉",
+                    "confidence": 0.9228881099999999,
+                    "bbox": [
+                      159,
+                      573,
+                      10,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "路",
+                    "confidence": 0.9691851,
+                    "bbox": [
+                      176,
+                      572,
+                      9,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "消防",
+                    "confidence": 0.96785133,
+                    "bbox": [
+                      193,
+                      572,
+                      34,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "救援",
+                    "confidence": 0.9347660799999999,
+                    "bbox": [
+                      226,
+                      568,
+                      21,
+                      25
+                    ]
+                  },
+                  {
+                    "text": "站",
+                    "confidence": 0.96882812,
+                    "bbox": [
+                      254,
+                      572,
+                      8,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.90415535
+              },
+              {
+                "text": "陕西 交通 控股 集团 有 限 公司 西汉 分 公司 秦岭 朱雀 花道 管理 中",
+                "words": [
+                  {
+                    "text": "陕西",
+                    "confidence": 0.85138313,
+                    "bbox": [
+                      49,
+                      597,
+                      35,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "交通",
+                    "confidence": 0.9692572800000001,
+                    "bbox": [
+                      84,
+                      601,
+                      24,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "控股",
+                    "confidence": 0.9663156100000001,
+                    "bbox": [
+                      114,
+                      601,
+                      35,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "集团",
+                    "confidence": 0.9669470200000001,
+                    "bbox": [
+                      159,
+                      597,
+                      21,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "有",
+                    "confidence": 0.93012894,
+                    "bbox": [
+                      179,
+                      601,
+                      7,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "限",
+                    "confidence": 0.93151573,
+                    "bbox": [
+                      192,
+                      602,
+                      9,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "公司",
+                    "confidence": 0.9697811900000001,
+                    "bbox": [
+                      209,
+                      602,
+                      22,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "西汉",
+                    "confidence": 0.9676226,
+                    "bbox": [
+                      241,
+                      602,
+                      22,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "分",
+                    "confidence": 0.96945045,
+                    "bbox": [
+                      272,
+                      601,
+                      8,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "公司",
+                    "confidence": 0.96889618,
+                    "bbox": [
+                      287,
+                      602,
+                      22,
+                      12
+                    ]
+                  },
+                  {
+                    "text": "秦岭",
+                    "confidence": 0.91790192,
+                    "bbox": [
+                      319,
+                      597,
+                      32,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "朱雀",
+                    "confidence": 0.6417095899999999,
+                    "bbox": [
+                      350,
+                      601,
+                      23,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "花道",
+                    "confidence": 0.0,
+                    "bbox": [
+                      383,
+                      601,
+                      33,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "管理",
+                    "confidence": 0.96681786,
+                    "bbox": [
+                      424,
+                      597,
+                      20,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "中",
+                    "confidence": 0.96803551,
+                    "bbox": [
+                      443,
+                      601,
+                      8,
+                      14
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "心 专职 消防 救援 队",
+                "words": [
+                  {
+                    "text": "心",
+                    "confidence": 0.92841339,
+                    "bbox": [
+                      17,
+                      631,
+                      23,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "专职",
+                    "confidence": 0.9689690400000001,
+                    "bbox": [
+                      40,
+                      626,
+                      21,
+                      24
+                    ]
+                  },
+                  {
+                    "text": "消防",
+                    "confidence": 0.9659412399999999,
+                    "bbox": [
+                      70,
+                      630,
+                      32,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "救援",
+                    "confidence": 0.89782234,
+                    "bbox": [
+                      111,
+                      626,
+                      21,
+                      24
+                    ]
+                  },
+                  {
+                    "text": "队",
+                    "confidence": 0.92900238,
+                    "bbox": [
+                      131,
+                      631,
+                      7,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.89782234
+              }
+            ],
+            "text": "陕西省\n中国航空工业集团有限公司第一飞机设计研究院结构设计研\n究所运动妖面结构设计研究室\n中国航天科技集团有限公司第九研究院第七七一研究所新集\n成电路事业部新 “ 班组\n陕西师范大学边境国门学校 “ 红烛苗轩 ”教育成边青年先\n笑队\n宝鸡市中心医院急诊科\n陕西汽车控股集团有限公司汽车工程研究院 “ 芯 ”动力青年\n突击队\n西安交通大学第一附属医院淡尿外科\n陕西省中医医院脑病病院病区\n西北工业大学自主水下航行器创新团队\n西北大学秦岭金丝猴研究团队\n西安交通大学西迁精神青语先锋队\n铜川市照金消防救援队\n成阳市甸双县消防救援大队\n商洛市中心医院急诊医学科\n西安市儿童医院特需病区\n汉中市汉台区兴汉路消防救援站\n陕西交通控股集团有限公司西汉分公司秦岭朱雀花道管理中\n心专职消防救援队",
+            "normalization": "join_cjk_word_spaces",
+            "width": 467,
+            "height": 650
+          },
+          "qr": [],
+          "previewUrl": "media/cd3a83b168e988dbcc3949c7a06947dc3515e1f5f85b9502654766cfdd488293.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/995408d3ce3dd2aa7ea92d9b7747165d6733ef9f3558b8d0ec4a460cabfad7c3.img",
+        "sha256": "995408d3ce3dd2aa7ea92d9b7747165d6733ef9f3558b8d0ec4a460cabfad7c3",
+        "bytes": 137381,
+        "filename": "940e1eea-3e29-43da-8753-73ea0165091d.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/940e1eea-3e29-43da-8753-73ea0165091d.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "29ba2911d094686ddd8b6942b385aaf7eeb4b21fb53b0cb10043cb6dba5c3507",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/c4b5e64d-012a-40ec-b0d4-ec75c8e0948d.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4818",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "289419b31605e649ef3e7a25033c5f6666e3248ff93270e93125ad20df5758d1",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-17T06:00:33.790161+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "院 1 Ik 外科 2026.10.20\n附属医\n>,\nr\n—",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/358b13318df3c588b1064e71ac60e418edfe5576c8af2558add8d077cf1200f6/image.jpg",
+          "textHash": "26b00c410579cc2b84849f7d374b8495ff596c79d98015e3c9b3615f63ec48d2",
+          "previewUrl": "media/5228137538249d0f42e4ee2add8aa14278f95df5a8614c062236042a1ea4f2ef.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/358b13318df3c588b1064e71ac60e418edfe5576c8af2558add8d077cf1200f6/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "院 1 Ik 外 科 2026.10.20",
+                "words": [
+                  {
+                    "text": "院",
+                    "confidence": 0.91267754,
+                    "bbox": [
+                      834,
+                      33,
+                      23,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "1",
+                    "confidence": 0.17231998,
+                    "bbox": [
+                      887,
+                      34,
+                      28,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "Ik",
+                    "confidence": 0.69983246,
+                    "bbox": [
+                      946,
+                      35,
+                      27,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "外",
+                    "confidence": 0.96379608,
+                    "bbox": [
+                      1004,
+                      34,
+                      28,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "科",
+                    "confidence": 0.9226308400000001,
+                    "bbox": [
+                      1064,
+                      34,
+                      26,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "2026.10.20",
+                    "confidence": 0.9005711399999999,
+                    "bbox": [
+                      1122,
+                      55,
+                      80,
+                      10
+                    ]
+                  }
+                ],
+                "confidence": 0.17231998
+              },
+              {
+                "text": "附 属 医",
+                "words": [
+                  {
+                    "text": "附",
+                    "confidence": 0.92104897,
+                    "bbox": [
+                      655,
+                      34,
+                      28,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "属",
+                    "confidence": 0.9033287799999999,
+                    "bbox": [
+                      714,
+                      34,
+                      27,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "医",
+                    "confidence": 0.8934852600000001,
+                    "bbox": [
+                      772,
+                      35,
+                      27,
+                      30
+                    ]
+                  }
+                ],
+                "confidence": 0.8934852600000001
+              },
+              {
+                "text": ">,",
+                "words": [
+                  {
+                    "text": ">,",
+                    "confidence": 0.19496136,
+                    "bbox": [
+                      492,
+                      34,
+                      12,
+                      10
+                    ]
+                  }
+                ],
+                "confidence": 0.19496136
+              },
+              {
+                "text": "r",
+                "words": [
+                  {
+                    "text": "r",
+                    "confidence": 0.7955706,
+                    "bbox": [
+                      490,
+                      47,
+                      18,
+                      19
+                    ]
+                  }
+                ],
+                "confidence": 0.7955706
+              },
+              {
+                "text": "—",
+                "words": [
+                  {
+                    "text": "—",
+                    "confidence": 0.29489422,
+                    "bbox": [
+                      708,
+                      106,
+                      17,
+                      44
+                    ]
+                  }
+                ],
+                "confidence": 0.29489422
+              }
+            ],
+            "text": "院 1 Ik 外科 2026.10.20\n附属医\n>,\nr\n—",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1280,
+            "height": 582
+          },
+          "qr": [],
+          "previewUrl": "media/5228137538249d0f42e4ee2add8aa14278f95df5a8614c062236042a1ea4f2ef.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/358b13318df3c588b1064e71ac60e418edfe5576c8af2558add8d077cf1200f6.img",
+        "sha256": "358b13318df3c588b1064e71ac60e418edfe5576c8af2558add8d077cf1200f6",
+        "bytes": 135665,
+        "filename": "c4b5e64d-012a-40ec-b0d4-ec75c8e0948d.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/c4b5e64d-012a-40ec-b0d4-ec75c8e0948d.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "4040f7f974918fb26323cdb7a4b7f456bce8ca82e52c97e8bbe9f5ae94f9ef17",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/0118ed4f-3cb1-470d-b9a9-b42d5a38dc99.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4818",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "289419b31605e649ef3e7a25033c5f6666e3248ff93270e93125ad20df5758d1",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-17T06:00:36.304643+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "er y)\n= ,> = . - 人\nSy he ! 一 Mae 4 7 LA\n~ %",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/55c3739953854f94e2e0319cce9fdc1f1d3550f77921b7017211c6948751c2ce/image.jpg",
+          "textHash": "43b5761fc3ddae86ac0f8f552933a230ee94ee380f0f5684e93f1a414b3c1012",
+          "previewUrl": "media/3bda3f943563eb8c4366cb61d63a6dadece97d68c6661e762812249b66c4bb8a.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/55c3739953854f94e2e0319cce9fdc1f1d3550f77921b7017211c6948751c2ce/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "er y)",
+                "words": [
+                  {
+                    "text": "er",
+                    "confidence": 0.31772591,
+                    "bbox": [
+                      775,
+                      16,
+                      44,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "y)",
+                    "confidence": 0.0,
+                    "bbox": [
+                      894,
+                      20,
+                      31,
+                      15
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "= ,> = . - 人",
+                "words": [
+                  {
+                    "text": "=",
+                    "confidence": 0.88574806,
+                    "bbox": [
+                      194,
+                      23,
+                      35,
+                      18
+                    ]
+                  },
+                  {
+                    "text": ",>",
+                    "confidence": 0.0,
+                    "bbox": [
+                      356,
+                      24,
+                      13,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "=",
+                    "confidence": 0.76576065,
+                    "bbox": [
+                      504,
+                      29,
+                      13,
+                      6
+                    ]
+                  },
+                  {
+                    "text": ".",
+                    "confidence": 0.47048305999999995,
+                    "bbox": [
+                      604,
+                      24,
+                      6,
+                      6
+                    ]
+                  },
+                  {
+                    "text": "-",
+                    "confidence": 0.53279537,
+                    "bbox": [
+                      651,
+                      23,
+                      16,
+                      6
+                    ]
+                  },
+                  {
+                    "text": "人",
+                    "confidence": 0.27383385,
+                    "bbox": [
+                      1032,
+                      19,
+                      3,
+                      6
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "Sy he ! 一 Mae 4 7 LA",
+                "words": [
+                  {
+                    "text": "Sy",
+                    "confidence": 0.21973038,
+                    "bbox": [
+                      181,
+                      46,
+                      3,
+                      3
+                    ]
+                  },
+                  {
+                    "text": "he",
+                    "confidence": 0.47060623,
+                    "bbox": [
+                      218,
+                      37,
+                      18,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "!",
+                    "confidence": 0.0020483000000000003,
+                    "bbox": [
+                      364,
+                      37,
+                      3,
+                      3
+                    ]
+                  },
+                  {
+                    "text": "一",
+                    "confidence": 0.3616745,
+                    "bbox": [
+                      476,
+                      35,
+                      27,
+                      8
+                    ]
+                  },
+                  {
+                    "text": "Mae",
+                    "confidence": 0.3105558,
+                    "bbox": [
+                      600,
+                      29,
+                      47,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "4",
+                    "confidence": 0.65122879,
+                    "bbox": [
+                      779,
+                      38,
+                      7,
+                      5
+                    ]
+                  },
+                  {
+                    "text": "7",
+                    "confidence": 0.89893776,
+                    "bbox": [
+                      906,
+                      37,
+                      5,
+                      4
+                    ]
+                  },
+                  {
+                    "text": "LA",
+                    "confidence": 0.19434319,
+                    "bbox": [
+                      1039,
+                      21,
+                      26,
+                      14
+                    ]
+                  }
+                ],
+                "confidence": 0.0020483000000000003
+              },
+              {
+                "text": "~ %",
+                "words": [
+                  {
+                    "text": "~",
+                    "confidence": 0.9020652,
+                    "bbox": [
+                      763,
+                      69,
+                      21,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "%",
+                    "confidence": 0.12308502,
+                    "bbox": [
+                      1066,
+                      66,
+                      3,
+                      4
+                    ]
+                  }
+                ],
+                "confidence": 0.12308502
+              }
+            ],
+            "text": "er y)\n= ,> = . - 人\nSy he ! 一 Mae 4 7 LA\n~ %",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1280,
+            "height": 963
+          },
+          "qr": [],
+          "previewUrl": "media/3bda3f943563eb8c4366cb61d63a6dadece97d68c6661e762812249b66c4bb8a.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/55c3739953854f94e2e0319cce9fdc1f1d3550f77921b7017211c6948751c2ce.img",
+        "sha256": "55c3739953854f94e2e0319cce9fdc1f1d3550f77921b7017211c6948751c2ce",
+        "bytes": 199934,
+        "filename": "0118ed4f-3cb1-470d-b9a9-b42d5a38dc99.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/0118ed4f-3cb1-470d-b9a9-b42d5a38dc99.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "fcdd4eeccae86ba71cf065a31ac3b10409fd1ace9c3318272e5ad6700c07f194",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/96430ec3-f31a-44cd-b508-c830aa2db41e.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "b7ad1cb3693b2dcf305368e8969a540d2824369f0ae9bbe68d76c93fb727a60f",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-17T06:00:38.990381+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "XJTU 第 38 届腾 …\nSU 群 8:10615 9003",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/29ee8005f4cf4c6ff0dc3db45555a09191391612c9a2fb7b6ee918bfa1a6a22e/image.jpg",
+          "textHash": "161241a23086673862fe10a8d7144ec6cb340434a0e3352e248782ec193f9dc0",
+          "previewUrl": "media/6900ceac82064872a6819baf78c4ef2a55391adf44b1a248ffa669618f8daa25.jpg"
+        },
+        {
+          "id": "image-qr-0",
+          "page": null,
+          "text": "https://qm.qq.com/q/KUSSkNKfM4",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/29ee8005f4cf4c6ff0dc3db45555a09191391612c9a2fb7b6ee918bfa1a6a22e/image.jpg",
+          "textHash": "4ff612dbe1d2802c12674deb281f48e80cde8881d6db0b2a4a7f9e97cd5d8d2a",
+          "previewUrl": "media/6900ceac82064872a6819baf78c4ef2a55391adf44b1a248ffa669618f8daa25.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/29ee8005f4cf4c6ff0dc3db45555a09191391612c9a2fb7b6ee918bfa1a6a22e/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "success",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "XJTU 第 38 届 腾 …",
+                "words": [
+                  {
+                    "text": "XJTU",
+                    "confidence": 0.92122398,
+                    "bbox": [
+                      100,
+                      19,
+                      145,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "第",
+                    "confidence": 0.9119246699999999,
+                    "bbox": [
+                      154,
+                      10,
+                      19,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "38",
+                    "confidence": 0.92387108,
+                    "bbox": [
+                      172,
+                      10,
+                      21,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "届",
+                    "confidence": 0.92555801,
+                    "bbox": [
+                      192,
+                      10,
+                      24,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "腾",
+                    "confidence": 0.73890137,
+                    "bbox": [
+                      215,
+                      10,
+                      16,
+                      36
+                    ]
+                  },
+                  {
+                    "text": "…",
+                    "confidence": 0.47397682,
+                    "bbox": [
+                      231,
+                      10,
+                      18,
+                      36
+                    ]
+                  }
+                ],
+                "confidence": 0.47397682
+              },
+              {
+                "text": "SU 群 8:10615 9003",
+                "words": [
+                  {
+                    "text": "SU",
+                    "confidence": 0.32358917,
+                    "bbox": [
+                      37,
+                      53,
+                      42,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "群",
+                    "confidence": 0.43449749,
+                    "bbox": [
+                      101,
+                      57,
+                      25,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "8:10615",
+                    "confidence": 0.35547671999999997,
+                    "bbox": [
+                      128,
+                      58,
+                      45,
+                      10
+                    ]
+                  },
+                  {
+                    "text": "9003",
+                    "confidence": 0.56831665,
+                    "bbox": [
+                      174,
+                      58,
+                      31,
+                      11
+                    ]
+                  }
+                ],
+                "confidence": 0.32358917
+              }
+            ],
+            "text": "XJTU 第 38 届腾 …\nSU 群 8:10615 9003",
+            "normalization": "join_cjk_word_spaces",
+            "width": 307,
+            "height": 421
+          },
+          "qr": [
+            {
+              "text": "https://qm.qq.com/q/KUSSkNKfM4",
+              "format": "QR Code",
+              "position": "24x139 280x139 280x396 24x396"
+            }
+          ],
+          "previewUrl": "media/6900ceac82064872a6819baf78c4ef2a55391adf44b1a248ffa669618f8daa25.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/29ee8005f4cf4c6ff0dc3db45555a09191391612c9a2fb7b6ee918bfa1a6a22e.img",
+        "sha256": "29ee8005f4cf4c6ff0dc3db45555a09191391612c9a2fb7b6ee918bfa1a6a22e",
+        "bytes": 182396,
+        "filename": "96430ec3-f31a-44cd-b508-c830aa2db41e.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/96430ec3-f31a-44cd-b508-c830aa2db41e.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "9d888e876199eb473859b136a3cda106f23008e804f05577c4e1a0ac1ba3e44b",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/a540b69d-ea30-498c-9a64-7a4da0c0a218.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4820",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "b7ad1cb3693b2dcf305368e8969a540d2824369f0ae9bbe68d76c93fb727a60f",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-17T06:00:41.797011+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-qr-0",
+          "page": null,
+          "text": "https://qm.qq.com/q/PTEclG9deM",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/e75d7cffa8d8a7f48349d9aaf48a18a523031bdea7cef44a794efa8bce4d9c05/image.jpg",
+          "textHash": "0492c39e0b47b4ecbcb901fd3f897a905668abd4bc703825c0d7fde33371ab46",
+          "previewUrl": "media/b85a021a1f6ca477874df8010f5db2de5d0bdbc36bc51af75237049101db09b1.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/e75d7cffa8d8a7f48349d9aaf48a18a523031bdea7cef44a794efa8bce4d9c05/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "success",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 307,
+            "height": 421
+          },
+          "qr": [
+            {
+              "text": "https://qm.qq.com/q/PTEclG9deM",
+              "format": "QR Code",
+              "position": "19x142 284x142 284x407 19x407"
+            }
+          ],
+          "previewUrl": "media/b85a021a1f6ca477874df8010f5db2de5d0bdbc36bc51af75237049101db09b1.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/e75d7cffa8d8a7f48349d9aaf48a18a523031bdea7cef44a794efa8bce4d9c05.img",
+        "sha256": "e75d7cffa8d8a7f48349d9aaf48a18a523031bdea7cef44a794efa8bce4d9c05",
+        "bytes": 189515,
+        "filename": "a540b69d-ea30-498c-9a64-7a4da0c0a218.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/a540b69d-ea30-498c-9a64-7a4da0c0a218.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
     }
   ]
 }
