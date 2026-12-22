@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 208,
+  "count": 218,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -75144,6 +75144,1563 @@
       "pageCount": null,
       "truncated": false,
       "errors": []
+    },
+    {
+      "id": "731a2598190a1f82676abc6efcdc3385e88a8909b720578fc70687e7d07ac650",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/84e106a2-9444-4011-8c46-29d39ad03043.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "4ca7ba34341c4bf8429bbec5b454d6ca8a99b14a746f57629d68793613fb8331",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-22T06:51:19.494419+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/edeaa90b56b203c5f8982a98f4ad2a8a33ad93dcad30eb368a0969a2ddd5346d/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1080,
+            "height": 552
+          },
+          "qr": [],
+          "previewUrl": "media/b22a2ccdc64d0861fc55fed56689c7fb2d8df5fa92ccdf52938175d8a96543c4.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/edeaa90b56b203c5f8982a98f4ad2a8a33ad93dcad30eb368a0969a2ddd5346d.img",
+        "sha256": "edeaa90b56b203c5f8982a98f4ad2a8a33ad93dcad30eb368a0969a2ddd5346d",
+        "bytes": 165274,
+        "filename": "84e106a2-9444-4011-8c46-29d39ad03043.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/84e106a2-9444-4011-8c46-29d39ad03043.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "ac08f13e72abb37ca60b5ce2a4190ef78f865ae28bb40df0726350a5ca4e01e3",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/7d88b9be-b1ca-478b-8ba0-92fd1d1360ae.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "4ca7ba34341c4bf8429bbec5b454d6ca8a99b14a746f57629d68793613fb8331",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-22T06:51:22.416535+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/b58f3de52a5c19aee0e7fc68a7eb0fe22de15c6a52be3f2c433bfd4bb307dfd2/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1080,
+            "height": 761
+          },
+          "qr": [],
+          "previewUrl": "media/92d0d138a19773cea2024a681c16dabf8653d5fdec33b813dfd71978c3e8461d.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/b58f3de52a5c19aee0e7fc68a7eb0fe22de15c6a52be3f2c433bfd4bb307dfd2.img",
+        "sha256": "b58f3de52a5c19aee0e7fc68a7eb0fe22de15c6a52be3f2c433bfd4bb307dfd2",
+        "bytes": 176231,
+        "filename": "7d88b9be-b1ca-478b-8ba0-92fd1d1360ae.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/7d88b9be-b1ca-478b-8ba0-92fd1d1360ae.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "da6fb0cad428438989c90bd031aa3ff2a4b82c241825b0d8dfaaebf0bdef069e",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/189f9f26-bfa8-4eff-a230-ed6892634b39.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "4ca7ba34341c4bf8429bbec5b454d6ca8a99b14a746f57629d68793613fb8331",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-22T06:51:25.006848+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/a908c0dd12cdc803cfdfb8b6328025fb003203f299c4cc409d64548896419778/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1080,
+            "height": 1708
+          },
+          "qr": [],
+          "previewUrl": "media/c3879551777dfde43408b0f8a07d035bd9668d8467847d84a3db941c363f27c5.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/a908c0dd12cdc803cfdfb8b6328025fb003203f299c4cc409d64548896419778.img",
+        "sha256": "a908c0dd12cdc803cfdfb8b6328025fb003203f299c4cc409d64548896419778",
+        "bytes": 278903,
+        "filename": "189f9f26-bfa8-4eff-a230-ed6892634b39.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/189f9f26-bfa8-4eff-a230-ed6892634b39.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "f2e8881a22182615f3d9c80db1546b1e6cd91076f4caa16d65f9e6052ce61559",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/a0b351c8-5f40-4af1-aca1-f5e074838a8e.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "4ca7ba34341c4bf8429bbec5b454d6ca8a99b14a746f57629d68793613fb8331",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-22T06:51:28.761569+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "会宁加油我们在一起\nWg",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/fc633dcae02a6c68346aae7931fada40458183b49901edeccd1cc35d8db1712b/image.jpg",
+          "textHash": "386468af43ca2de1b698da0ac894897669fddbec26312cacf043b7de60b8b900",
+          "previewUrl": "media/6f6166c5884a164b75d351f2aafe05d3a5d0167fb7a0632ff8499375a56b4c82.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/fc633dcae02a6c68346aae7931fada40458183b49901edeccd1cc35d8db1712b/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "会 宁 加 油 我 们 在 一 起",
+                "words": [
+                  {
+                    "text": "会",
+                    "confidence": 0.92892647,
+                    "bbox": [
+                      277,
+                      638,
+                      208,
+                      44
+                    ]
+                  },
+                  {
+                    "text": "宁",
+                    "confidence": 0.47822094,
+                    "bbox": [
+                      352,
+                      634,
+                      43,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "加",
+                    "confidence": 0.89981712,
+                    "bbox": [
+                      394,
+                      638,
+                      64,
+                      44
+                    ]
+                  },
+                  {
+                    "text": "油",
+                    "confidence": 0.9183421300000001,
+                    "bbox": [
+                      457,
+                      634,
+                      51,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "我",
+                    "confidence": 0.93198898,
+                    "bbox": [
+                      557,
+                      638,
+                      52,
+                      44
+                    ]
+                  },
+                  {
+                    "text": "们",
+                    "confidence": 0.92107056,
+                    "bbox": [
+                      616,
+                      639,
+                      20,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "在",
+                    "confidence": 0.9606534600000001,
+                    "bbox": [
+                      666,
+                      639,
+                      60,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "一",
+                    "confidence": 0.87359718,
+                    "bbox": [
+                      725,
+                      634,
+                      47,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "起",
+                    "confidence": 0.960261,
+                    "bbox": [
+                      771,
+                      638,
+                      30,
+                      44
+                    ]
+                  }
+                ],
+                "confidence": 0.47822094
+              },
+              {
+                "text": "Wg",
+                "words": [
+                  {
+                    "text": "Wg",
+                    "confidence": 0.2708952,
+                    "bbox": [
+                      440,
+                      715,
+                      80,
+                      33
+                    ]
+                  }
+                ],
+                "confidence": 0.2708952
+              }
+            ],
+            "text": "会宁加油我们在一起\nWg",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1080,
+            "height": 1818
+          },
+          "qr": [],
+          "previewUrl": "media/6f6166c5884a164b75d351f2aafe05d3a5d0167fb7a0632ff8499375a56b4c82.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/fc633dcae02a6c68346aae7931fada40458183b49901edeccd1cc35d8db1712b.img",
+        "sha256": "fc633dcae02a6c68346aae7931fada40458183b49901edeccd1cc35d8db1712b",
+        "bytes": 358487,
+        "filename": "a0b351c8-5f40-4af1-aca1-f5e074838a8e.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/a0b351c8-5f40-4af1-aca1-f5e074838a8e.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "c1e29fda57b1099f877dfdee81533bff68bf3677b767fe7e80d342ba6b005b58",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/2f27edb0-85c4-43ed-a78b-0ec6344858a5.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "b63b4cfe3170075803d6c0e741ecd2d8a8b464842e432e18504251df70f52ea5",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-22T06:51:32.212781+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "(i oS =\nBy) FFREKZ\nXUAN JIAOTONG UNIVERSITY\n港 i-HARBOUR\n年音乐会\nNew Year Concert\n2026/12/20\n19:30\n涵英楼\n5-2W203\nner SE\ndW\n主办 : 共青团西安交通大学委员会\n承办 : 西安交通大学研究生艺术团\n器乐团 & 伯交人伯乐含唱团\n共青团西安交通大学\n西安交通大学委员会学生艺术团 MRSA ”研究生艺术团器乐团",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/841641c44e7dbd282332fceb082087a9553623010bded337f41eaaede377f5df/image.jpg",
+          "textHash": "3fca8aa509ea80fe18b6c2ffc618853d6ee10e465b0dc5bab81497f8f8c89070",
+          "previewUrl": "media/de933dcce048ed52121c456282eb3a3ea3eb94aa649eb5af5fdb17181023944e.jpg"
+        },
+        {
+          "id": "image-qr-0",
+          "page": null,
+          "text": "http://weixin.qq.com/r/mp/ey80LIbE7duSrcJP93pp",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/841641c44e7dbd282332fceb082087a9553623010bded337f41eaaede377f5df/image.jpg",
+          "textHash": "e75936a8df7ee5480767a2fa86d2f33caf04d469f6f352a26d376e024fcd7b6c",
+          "previewUrl": "media/de933dcce048ed52121c456282eb3a3ea3eb94aa649eb5af5fdb17181023944e.jpg"
+        },
+        {
+          "id": "image-qr-1",
+          "page": null,
+          "text": "http://weixin.qq.com/r/mp/mTtyav3EG6BkrbkJ926L",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/841641c44e7dbd282332fceb082087a9553623010bded337f41eaaede377f5df/image.jpg",
+          "textHash": "ffa914378869c777d0fc8bfeb050e2a4724c2df0c6271e57ebf41b5e654406a2",
+          "previewUrl": "media/de933dcce048ed52121c456282eb3a3ea3eb94aa649eb5af5fdb17181023944e.jpg"
+        },
+        {
+          "id": "image-qr-2",
+          "page": null,
+          "text": "http://weixin.qq.com/r/mp/KxzRyQLEjl-xrUaq90k5",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/841641c44e7dbd282332fceb082087a9553623010bded337f41eaaede377f5df/image.jpg",
+          "textHash": "0590917e7c6f1d0540360dd95db0329e7bd692e597e8940552890cca753e46d0",
+          "previewUrl": "media/de933dcce048ed52121c456282eb3a3ea3eb94aa649eb5af5fdb17181023944e.jpg"
+        },
+        {
+          "id": "image-qr-3",
+          "page": null,
+          "text": "http://weixin.qq.com/r/mp/LRemvirEg3f8rW7d90I-",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/841641c44e7dbd282332fceb082087a9553623010bded337f41eaaede377f5df/image.jpg",
+          "textHash": "569272916a77093c080a476a83317966a927033eeb2731bec803071e84ad62bf",
+          "previewUrl": "media/de933dcce048ed52121c456282eb3a3ea3eb94aa649eb5af5fdb17181023944e.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/841641c44e7dbd282332fceb082087a9553623010bded337f41eaaede377f5df/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "success",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "(i oS =",
+                "words": [
+                  {
+                    "text": "(i",
+                    "confidence": 0.42453761999999995,
+                    "bbox": [
+                      119,
+                      71,
+                      34,
+                      29
+                    ]
+                  },
+                  {
+                    "text": "oS",
+                    "confidence": 0.37987652,
+                    "bbox": [
+                      172,
+                      71,
+                      27,
+                      29
+                    ]
+                  },
+                  {
+                    "text": "=",
+                    "confidence": 0.25569458,
+                    "bbox": [
+                      356,
+                      92,
+                      25,
+                      13
+                    ]
+                  }
+                ],
+                "confidence": 0.25569458
+              },
+              {
+                "text": "By) FFREKZ",
+                "words": [
+                  {
+                    "text": "By)",
+                    "confidence": 0.28427868,
+                    "bbox": [
+                      115,
+                      152,
+                      9,
+                      7
+                    ]
+                  },
+                  {
+                    "text": "FFREKZ",
+                    "confidence": 0.37164833,
+                    "bbox": [
+                      240,
+                      83,
+                      309,
+                      78
+                    ]
+                  }
+                ],
+                "confidence": 0.28427868
+              },
+              {
+                "text": "XUAN JIAOTONG UNIVERSITY",
+                "words": [
+                  {
+                    "text": "XUAN",
+                    "confidence": 0.09877777,
+                    "bbox": [
+                      241,
+                      169,
+                      50,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "JIAOTONG",
+                    "confidence": 0.9455023199999999,
+                    "bbox": [
+                      300,
+                      169,
+                      108,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "UNIVERSITY",
+                    "confidence": 0.9389843,
+                    "bbox": [
+                      417,
+                      169,
+                      122,
+                      11
+                    ]
+                  }
+                ],
+                "confidence": 0.09877777
+              },
+              {
+                "text": "港 i-HARBOUR",
+                "words": [
+                  {
+                    "text": "港",
+                    "confidence": 0.92581512,
+                    "bbox": [
+                      293,
+                      539,
+                      170,
+                      202
+                    ]
+                  },
+                  {
+                    "text": "i-HARBOUR",
+                    "confidence": 0.8061507400000001,
+                    "bbox": [
+                      500,
+                      613,
+                      391,
+                      132
+                    ]
+                  }
+                ],
+                "confidence": 0.8061507400000001
+              },
+              {
+                "text": "年 音乐 会",
+                "words": [
+                  {
+                    "text": "年",
+                    "confidence": 0.9624069199999999,
+                    "bbox": [
+                      309,
+                      785,
+                      325,
+                      206
+                    ]
+                  },
+                  {
+                    "text": "音乐",
+                    "confidence": 0.9382839199999999,
+                    "bbox": [
+                      702,
+                      786,
+                      357,
+                      205
+                    ]
+                  },
+                  {
+                    "text": "会",
+                    "confidence": 0.95008286,
+                    "bbox": [
+                      966,
+                      781,
+                      97,
+                      258
+                    ]
+                  }
+                ],
+                "confidence": 0.9382839199999999
+              },
+              {
+                "text": "New Year Concert",
+                "words": [
+                  {
+                    "text": "New",
+                    "confidence": 0.91964035,
+                    "bbox": [
+                      123,
+                      1036,
+                      154,
+                      73
+                    ]
+                  },
+                  {
+                    "text": "Year",
+                    "confidence": 0.92443855,
+                    "bbox": [
+                      307,
+                      1036,
+                      160,
+                      74
+                    ]
+                  },
+                  {
+                    "text": "Concert",
+                    "confidence": 0.89039749,
+                    "bbox": [
+                      499,
+                      1036,
+                      289,
+                      74
+                    ]
+                  }
+                ],
+                "confidence": 0.89039749
+              },
+              {
+                "text": "2026/12/20",
+                "words": [
+                  {
+                    "text": "2026/12/20",
+                    "confidence": 0.96465462,
+                    "bbox": [
+                      262,
+                      1281,
+                      288,
+                      41
+                    ]
+                  }
+                ],
+                "confidence": 0.96465462
+              },
+              {
+                "text": "19:30",
+                "words": [
+                  {
+                    "text": "19:30",
+                    "confidence": 0.96498734,
+                    "bbox": [
+                      263,
+                      1358,
+                      131,
+                      40
+                    ]
+                  }
+                ],
+                "confidence": 0.96498734
+              },
+              {
+                "text": "涵 英 楼",
+                "words": [
+                  {
+                    "text": "涵",
+                    "confidence": 0.89847412,
+                    "bbox": [
+                      258,
+                      1452,
+                      50,
+                      47
+                    ]
+                  },
+                  {
+                    "text": "英",
+                    "confidence": 0.90999855,
+                    "bbox": [
+                      331,
+                      1451,
+                      34,
+                      50
+                    ]
+                  },
+                  {
+                    "text": "楼",
+                    "confidence": 0.96549362,
+                    "bbox": [
+                      388,
+                      1451,
+                      37,
+                      49
+                    ]
+                  }
+                ],
+                "confidence": 0.89847412
+              },
+              {
+                "text": "5-2W203",
+                "words": [
+                  {
+                    "text": "5-2W203",
+                    "confidence": 0.92446495,
+                    "bbox": [
+                      259,
+                      1534,
+                      222,
+                      39
+                    ]
+                  }
+                ],
+                "confidence": 0.92446495
+              },
+              {
+                "text": "ner SE",
+                "words": [
+                  {
+                    "text": "ner",
+                    "confidence": 0.70135307,
+                    "bbox": [
+                      129,
+                      1441,
+                      57,
+                      117
+                    ]
+                  },
+                  {
+                    "text": "SE",
+                    "confidence": 0.043174460000000005,
+                    "bbox": [
+                      130,
+                      1266,
+                      55,
+                      138
+                    ]
+                  }
+                ],
+                "confidence": 0.043174460000000005
+              },
+              {
+                "text": "dW",
+                "words": [
+                  {
+                    "text": "dW",
+                    "confidence": 0.5756980899999999,
+                    "bbox": [
+                      132,
+                      1558,
+                      51,
+                      19
+                    ]
+                  }
+                ],
+                "confidence": 0.5756980899999999
+              },
+              {
+                "text": "主办 : 共青团 西安 交通 大 学 委员 会",
+                "words": [
+                  {
+                    "text": "主办",
+                    "confidence": 0.93294708,
+                    "bbox": [
+                      134,
+                      1727,
+                      114,
+                      43
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.91192841,
+                    "bbox": [
+                      234,
+                      1722,
+                      22,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "共青团",
+                    "confidence": 0.9300297500000001,
+                    "bbox": [
+                      284,
+                      1726,
+                      595,
+                      45
+                    ]
+                  },
+                  {
+                    "text": "西安",
+                    "confidence": 0.9475119,
+                    "bbox": [
+                      452,
+                      1722,
+                      97,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "交通",
+                    "confidence": 0.94445633,
+                    "bbox": [
+                      548,
+                      1722,
+                      106,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.96380699,
+                    "bbox": [
+                      653,
+                      1722,
+                      51,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.96769981,
+                    "bbox": [
+                      703,
+                      1722,
+                      47,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "委员",
+                    "confidence": 0.96463997,
+                    "bbox": [
+                      749,
+                      1722,
+                      93,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "会",
+                    "confidence": 0.96798096,
+                    "bbox": [
+                      841,
+                      1722,
+                      39,
+                      67
+                    ]
+                  }
+                ],
+                "confidence": 0.91192841
+              },
+              {
+                "text": "承办 : 西安 交通 大 学 研究 生 艺 术 团",
+                "words": [
+                  {
+                    "text": "承办",
+                    "confidence": 0.9322062699999999,
+                    "bbox": [
+                      132,
+                      1796,
+                      116,
+                      43
+                    ]
+                  },
+                  {
+                    "text": ":",
+                    "confidence": 0.78529037,
+                    "bbox": [
+                      236,
+                      1791,
+                      18,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "西安",
+                    "confidence": 0.92070633,
+                    "bbox": [
+                      299,
+                      1791,
+                      102,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "交通",
+                    "confidence": 0.9647391500000001,
+                    "bbox": [
+                      400,
+                      1796,
+                      80,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.9686198400000001,
+                    "bbox": [
+                      504,
+                      1796,
+                      25,
+                      42
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.9661228900000001,
+                    "bbox": [
+                      550,
+                      1795,
+                      28,
+                      45
+                    ]
+                  },
+                  {
+                    "text": "研究",
+                    "confidence": 0.93103386,
+                    "bbox": [
+                      601,
+                      1796,
+                      77,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "生",
+                    "confidence": 0.9307086200000001,
+                    "bbox": [
+                      701,
+                      1796,
+                      27,
+                      42
+                    ]
+                  },
+                  {
+                    "text": "艺",
+                    "confidence": 0.9241333,
+                    "bbox": [
+                      747,
+                      1796,
+                      28,
+                      42
+                    ]
+                  },
+                  {
+                    "text": "术",
+                    "confidence": 0.8722715,
+                    "bbox": [
+                      793,
+                      1795,
+                      36,
+                      45
+                    ]
+                  },
+                  {
+                    "text": "团",
+                    "confidence": 0.47052757,
+                    "bbox": [
+                      839,
+                      1796,
+                      36,
+                      43
+                    ]
+                  }
+                ],
+                "confidence": 0.47052757
+              },
+              {
+                "text": "器 乐团 & 伯 交 人 伯乐 含 唱 团",
+                "words": [
+                  {
+                    "text": "器",
+                    "confidence": 0.9135057799999999,
+                    "bbox": [
+                      279,
+                      1864,
+                      93,
+                      44
+                    ]
+                  },
+                  {
+                    "text": "乐团",
+                    "confidence": 0.9228759,
+                    "bbox": [
+                      383,
+                      1860,
+                      56,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "&",
+                    "confidence": 0.92803848,
+                    "bbox": [
+                      438,
+                      1867,
+                      23,
+                      38
+                    ]
+                  },
+                  {
+                    "text": "伯",
+                    "confidence": 0.53737064,
+                    "bbox": [
+                      476,
+                      1865,
+                      33,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "交",
+                    "confidence": 0.7504945399999999,
+                    "bbox": [
+                      522,
+                      1865,
+                      39,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "人",
+                    "confidence": 0.92926537,
+                    "bbox": [
+                      565,
+                      1865,
+                      19,
+                      43
+                    ]
+                  },
+                  {
+                    "text": "伯乐",
+                    "confidence": 0.0,
+                    "bbox": [
+                      580,
+                      1864,
+                      227,
+                      44
+                    ]
+                  },
+                  {
+                    "text": "含",
+                    "confidence": 0.22584366,
+                    "bbox": [
+                      693,
+                      1860,
+                      43,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "唱",
+                    "confidence": 0.74218628,
+                    "bbox": [
+                      735,
+                      1860,
+                      43,
+                      67
+                    ]
+                  },
+                  {
+                    "text": "团",
+                    "confidence": 0.58672413,
+                    "bbox": [
+                      777,
+                      1860,
+                      34,
+                      67
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "共青团 西安 交通 大 学",
+                "words": [
+                  {
+                    "text": "共青团",
+                    "confidence": 0.95165131,
+                    "bbox": [
+                      816,
+                      2149,
+                      63,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "西安",
+                    "confidence": 0.9522637199999999,
+                    "bbox": [
+                      986,
+                      2146,
+                      47,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "交通",
+                    "confidence": 0.9666654200000001,
+                    "bbox": [
+                      1033,
+                      2150,
+                      34,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.9691802199999999,
+                    "bbox": [
+                      1075,
+                      2151,
+                      12,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.96799545,
+                    "bbox": [
+                      1094,
+                      2150,
+                      14,
+                      19
+                    ]
+                  }
+                ],
+                "confidence": 0.95165131
+              },
+              {
+                "text": "西安 交通 大 学 委员 会 学 生 艺术 团 MRSA ”研究 生 艺 术 团 器 乐团",
+                "words": [
+                  {
+                    "text": "西安",
+                    "confidence": 0.9073262,
+                    "bbox": [
+                      752,
+                      2178,
+                      39,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "交通",
+                    "confidence": 0.9670574999999999,
+                    "bbox": [
+                      800,
+                      2178,
+                      36,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.9591632099999999,
+                    "bbox": [
+                      845,
+                      2178,
+                      12,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.96805122,
+                    "bbox": [
+                      866,
+                      2178,
+                      13,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "委员",
+                    "confidence": 0.90287308,
+                    "bbox": [
+                      889,
+                      2178,
+                      31,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "会",
+                    "confidence": 0.9666613,
+                    "bbox": [
+                      931,
+                      2178,
+                      14,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "学",
+                    "confidence": 0.89341278,
+                    "bbox": [
+                      996,
+                      2178,
+                      18,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "生",
+                    "confidence": 0.93119331,
+                    "bbox": [
+                      1023,
+                      2179,
+                      12,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "艺术",
+                    "confidence": 0.90619225,
+                    "bbox": [
+                      1044,
+                      2178,
+                      33,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "团",
+                    "confidence": 0.22833872,
+                    "bbox": [
+                      1083,
+                      2178,
+                      15,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "MRSA",
+                    "confidence": 0.38593224,
+                    "bbox": [
+                      1173,
+                      2163,
+                      144,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "”研究",
+                    "confidence": 0.50925781,
+                    "bbox": [
+                      1351,
+                      2163,
+                      186,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "生",
+                    "confidence": 0.92757973,
+                    "bbox": [
+                      1400,
+                      2159,
+                      20,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "艺",
+                    "confidence": 0.92096542,
+                    "bbox": [
+                      1419,
+                      2159,
+                      25,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "术",
+                    "confidence": 0.93269463,
+                    "bbox": [
+                      1443,
+                      2159,
+                      20,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "团",
+                    "confidence": 0.91767166,
+                    "bbox": [
+                      1462,
+                      2159,
+                      22,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "器",
+                    "confidence": 0.92784531,
+                    "bbox": [
+                      1483,
+                      2159,
+                      24,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "乐团",
+                    "confidence": 0.96671242,
+                    "bbox": [
+                      1506,
+                      2159,
+                      35,
+                      34
+                    ]
+                  }
+                ],
+                "confidence": 0.22833872
+              }
+            ],
+            "text": "(i oS =\nBy) FFREKZ\nXUAN JIAOTONG UNIVERSITY\n港 i-HARBOUR\n年音乐会\nNew Year Concert\n2026/12/20\n19:30\n涵英楼\n5-2W203\nner SE\ndW\n主办 : 共青团西安交通大学委员会\n承办 : 西安交通大学研究生艺术团\n器乐团 & 伯交人伯乐含唱团\n共青团西安交通大学\n西安交通大学委员会学生艺术团 MRSA ”研究生艺术团器乐团",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1587,
+            "height": 2245
+          },
+          "qr": [
+            {
+              "text": "http://weixin.qq.com/r/mp/ey80LIbE7duSrcJP93pp",
+              "format": "QR Code",
+              "position": "984x1978 1110x1978 1110x2105 984x2105"
+            },
+            {
+              "text": "http://weixin.qq.com/r/mp/mTtyav3EG6BkrbkJ926L",
+              "format": "QR Code",
+              "position": "787x1980 908x1980 909x2102 787x2101"
+            },
+            {
+              "text": "http://weixin.qq.com/r/mp/KxzRyQLEjl-xrUaq90k5",
+              "format": "QR Code",
+              "position": "1383x1980 1505x1980 1505x2102 1383x2101"
+            },
+            {
+              "text": "http://weixin.qq.com/r/mp/LRemvirEg3f8rW7d90I-",
+              "format": "QR Code",
+              "position": "1185x1981 1306x1981 1306x2102 1185x2101"
+            }
+          ],
+          "previewUrl": "media/de933dcce048ed52121c456282eb3a3ea3eb94aa649eb5af5fdb17181023944e.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/841641c44e7dbd282332fceb082087a9553623010bded337f41eaaede377f5df.img",
+        "sha256": "841641c44e7dbd282332fceb082087a9553623010bded337f41eaaede377f5df",
+        "bytes": 4764501,
+        "filename": "2f27edb0-85c4-43ed-a78b-0ec6344858a5.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/2f27edb0-85c4-43ed-a78b-0ec6344858a5.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "fb45451ab7ae831846b59ac995fa6bec5a051b378424525180e05a619544b0c6",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/6ce98acb-56fc-40ea-be2e-9efb11278fc6.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "b63b4cfe3170075803d6c0e741ecd2d8a8b464842e432e18504251df70f52ea5",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-22T06:51:39.442279+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/963d9c1606db5c62f281ebf955f4a5f3a63979d7855ac23a19edcdeb487b1771/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1280,
+            "height": 853
+          },
+          "qr": [],
+          "previewUrl": "media/e7969ac5116675d19c0198fa60d20c1b17a1b48e9db92fbb9c175096cafb2d2a.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/963d9c1606db5c62f281ebf955f4a5f3a63979d7855ac23a19edcdeb487b1771.img",
+        "sha256": "963d9c1606db5c62f281ebf955f4a5f3a63979d7855ac23a19edcdeb487b1771",
+        "bytes": 197335,
+        "filename": "6ce98acb-56fc-40ea-be2e-9efb11278fc6.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/6ce98acb-56fc-40ea-be2e-9efb11278fc6.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "ca8e343c7bacb850739aafb80e4052a44d1d74a3af9a42b0f450e1800ee7a873",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/e3e3eb32-7ca4-4584-85c5-3aa69fc84418.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "b63b4cfe3170075803d6c0e741ecd2d8a8b464842e432e18504251df70f52ea5",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-22T06:51:42.067164+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/e488986aa9a516ae97911f4be8f1751dcb573befb639a60ab7f9701412bdd14b/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1280,
+            "height": 719
+          },
+          "qr": [],
+          "previewUrl": "media/4cd5d6e6778b7b9ac2929e4920a8128f12891c6be1d822a44a69eac9716b328d.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/e488986aa9a516ae97911f4be8f1751dcb573befb639a60ab7f9701412bdd14b.img",
+        "sha256": "e488986aa9a516ae97911f4be8f1751dcb573befb639a60ab7f9701412bdd14b",
+        "bytes": 125094,
+        "filename": "e3e3eb32-7ca4-4584-85c5-3aa69fc84418.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/e3e3eb32-7ca4-4584-85c5-3aa69fc84418.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "c19f36e073f6956046293b9a1fe47ae935c1fa7269e6adc71bc481a32f365b89",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261217/69d619d9-3f26-483e-9951-1baddb15ff9e.jpg",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "b63b4cfe3170075803d6c0e741ecd2d8a8b464842e432e18504251df70f52ea5",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-22T06:51:44.841719+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/c1f1f8de924db98197943bacf1c2543c1f9b247b0301a4e757ae809cf2cfbf1d/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 1280,
+            "height": 853
+          },
+          "qr": [],
+          "previewUrl": "media/487f3908e5400516ed907989fa9083ddc228fe82bbc01a539143ebb03facc0ef.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/c1f1f8de924db98197943bacf1c2543c1f9b247b0301a4e757ae809cf2cfbf1d.img",
+        "sha256": "c1f1f8de924db98197943bacf1c2543c1f9b247b0301a4e757ae809cf2cfbf1d",
+        "bytes": 206440,
+        "filename": "69d619d9-3f26-483e-9951-1baddb15ff9e.jpg",
+        "mime": "image/jpeg",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/69d619d9-3f26-483e-9951-1baddb15ff9e.jpg"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "d9e3eaf18695a31e079c5a468fc06a7c49dfcf40fa02643f6175a466f8d65701",
+      "url": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E8%AE%BE%E5%A4%87%E5%80%9F%E7%94%A8%E6%89%BF%E8%AF%BA%E5%87%BD%EF%BC%8820261204%EF%BC%89%20(1).docx",
+      "noticeUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+      "kind": "attachment",
+      "name": "点击下载",
+      "context": "",
+      "noticeBodyHash": "a599db6e3a1cc76525334ee42813a1fb1aafc8210a89a2fc125fecb1acb3b9a2",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-22T06:51:47.544660+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "docx-text",
+          "page": null,
+          "text": "RoboMaster 机甲大师高校系列赛设备借用承诺函\n学校名称（以下称“承诺单位”或“我校”）：【请填写与所盖鲜章文字内容完全一致的学校与学院名】\n联系人：【*】\n联系电话：【*】\n联系邮箱：【*】\n致深圳市睿炽科技有限公司（“贵司”）：\n基于参加 RoboMaster 2027 机甲大师高校系列赛（以下简称“RMU 2027赛事”）的需要，我校拟向贵司租借比赛过程中需要使用到的设备材料（“设备”）。我校知悉该等设备价值昂贵，谨就设备租借及赛事素材授权等相关事宜向贵司作如下承诺：\n我校承诺，我校将严格遵守相关法律法规和贵司合规要求，所借用的设备将仅用于 RMU 2027 赛事本身及赛事相关活动（如 RMU 2027 赛事赛前线下校际交流赛），不作其他用途。\n我校知悉并承诺，将按照如下公告（以下称“公告”）中的借用流程（包括完成押金支付/支付宝免押租借流程）及详细清单向贵司进行设备租借：https://www.robomaster.com/zh-CN/resource/pages/announcement/1956。\n我校确认，贵司可按照我校在 RoboMaster 论坛报名系统（https://bbs.robomaster.com/team）中战队信息所登记的收货地址为我校寄送设备。我校队伍在签收设备后风险即转移至我校，由我司承担因货物运输产生的任何风险或损失。如我校队伍寄出设备运输过程中发生设备损毁、丢失等情况，我校将承担相应责任。\n我校知悉并同意，我校收货后，若发现设备存在任何问题，须在到货七天内通过贵司官方验收反馈流程（https://qingflow.com/f/cbjnlmtqgc02?exWsId=1SdM5_PB-NwUtnyPn2b8NA&qfVersion=mysql）进行处理，否则视为验收无误，后续出现无法完整归还的情况视为我校损坏，需赔偿相应损失。\n我校清楚知悉设备的使用方法、规则并保障其使用的安全性，将严格按照设备说明书和相关规定的安装、合法使用设备。我校将全部承担因使用设备造成的人身损害及财产损失。\n我校将在参加完本赛季比赛前或于贵司另行通知的归还日期，严格按照公告中的归还流程，完整归还所有租用设备。我校同意承担向贵司返还设备所产生的一切运输费用。\n我校承诺，在我校设备借用期间内，按相关要求合理地使用及维护设备，保证设备的完整性和功能完好，设备在归还时不会出现损毁或缺失（正常的使用损耗除外）。如发生相关非设备本身质量问题而导致的损坏（如使用不当、保存不当），贵司有权要求我校按照对应受损程度进行赔偿。如在我校归还设备时，相关设备不满足交付时状态（包括但不限于模块丢失、外观有大面积刮痕、贴纸或黏胶残留、防拆标签损坏达到可拆解模块的程度以及配件受到损害无法满足正常使用功能等），贵司有权要求我校按照模块全损程度进行赔偿。（设备定损赔付明细参考链接：https://www.robomaster.com/zh-CN/resource/pages/announcement/1956）。\n我校理解并保证，该等设备的所有权和其他相关权益仍由贵司享有，我校不会对贵司甲方的设备进行拆卸、反向工程、复制、翻译等任何有损于贵司知识产权的行为。\n我校承诺将 RMU 2027 赛事中的照片等活动素材向贵司提供（接收邮箱：robomaster@dji.com），贵司可享有对我校提供的活动素材的永久的、无偿的使用权，可以在任何与比赛相关的录影录像、宣传中无偿使用我校参赛选手在赛事中的肖像权。\n我校理解并同意，未经贵司书面同意，我校承诺对贵司的所有信息，包括但不限于商业秘密和技术秘密、经营信息、设备价格，进行保密并采取严格的保密措施。非经贵司书面允许，不得以任何形式使用、复制、披露或允许任何第三方使用、复制、披露贵司的商业秘密、技术信息等所有信息。\n我校理解并同意，除另有约定外，如若我校违反本承诺书中任何约定，贵司有权立即终止任何物资借用，并要求我校于收到贵司的通知之后3天内将全部设备予以退还。若我校未能在通知的归还日期完成全部设备的退还，我校同意贵司直接扣取押金或按免押租借违约进行申报处置。前述措施若不足以弥补我校给贵司所造成的损失，我校将赔偿贵司相应损失。\n若我校的行为导致贵司涉及纠纷、索赔、诉讼或行政处罚，我校承诺将对贵司偿付因应对或处理该纠纷、索赔、诉讼或行政程序的所有支出和遭受的损失，包括但不限于律师费、诉讼费、向第三方支付的赔偿额、罚款等。\n我校承诺，我校将与贵司积极友好协商解决因设备租借及素材授权等相关事宜产生的一切争议；若最终协商不成，我校或贵司均有权通过深圳市南山区人民法院进行诉讼解决。\n学校名称：【请填写与所盖鲜章文字内容完全一致的学校与学院名】\n盖章：（此处加盖公章）\n项目负责人：【请填写一名队伍指导老师】\n身份证号码：【请填写上面队伍指导老师的身份证号码】\n负责人签字：\n日期：【*】年 【*】月 【*】日",
+          "method": "attachment",
+          "engine": "ooxml",
+          "pageBasis": "not_paginated",
+          "textHash": "41fc15bbfa4cc977fe88b5f9f1459edf9a7319e998cfc6a3a6fd6b0993d8d81d"
+        }
+      ],
+      "images": [],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/7b3d8c0e82a418298071ab51b43408445cdfeb2e17bb7853351ed03f9d91c3e4.docx",
+        "sha256": "7b3d8c0e82a418298071ab51b43408445cdfeb2e17bb7853351ed03f9d91c3e4",
+        "bytes": 45504,
+        "filename": "RoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E8%AE%BE%E5%A4%87%E5%80%9F%E7%94%A8%E6%89%BF%E8%AF%BA%E5%87%BD%EF%BC%8820261204%EF%BC%89%20(1).docx",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "format": "docx",
+        "finalUrl": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E8%AE%BE%E5%A4%87%E5%80%9F%E7%94%A8%E6%89%BF%E8%AF%BA%E5%87%BD%EF%BC%8820261204%EF%BC%89%20(1).docx"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "2a3d4379ffb7538f18510a78bead111a2bbee05810822134a8026115443b515e",
+      "url": "https://confluence.djicorp.com/download/attachments/913680566/image2026-12-10_16-11-4.png?version=1&modificationDate=1796890265000&api=v2",
+      "noticeUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+      "kind": "image",
+      "name": "",
+      "context": "2、裁判系统模块借用&归还逻辑由于 RoboMaster 高校系列赛包含多项赛事，各赛事涉及的兵种及对应借用的裁判系统有重复，裁判系统借用及归还逻辑如下图。",
+      "noticeBodyHash": "a599db6e3a1cc76525334ee42813a1fb1aafc8210a89a2fc125fecb1acb3b9a2",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-22T06:51:48.744176+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "URLError:<urlopen error [Errno -2] Name or service not known>",
+      "chunks": [],
+      "images": []
     }
   ]
 }

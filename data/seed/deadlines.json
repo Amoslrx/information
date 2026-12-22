@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1350,
+  "count": 1366,
   "with_deadline": 182,
   "items": [
     {
@@ -43203,6 +43203,40 @@
       "snippet": "各学院（部、中心）及有关单位： 2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下： 一、赛事说明 (一)参赛对象: 1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。 2.每位学生可报一名指导老师,指导老师不参与竞赛。 (二)报名要求: 按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。 (三)竞赛内容: 大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。"
     },
     {
+      "url": "http://pec.xjtu.edu.cn/info/1191/5651.htm",
+      "title": "关于第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛推荐报名结果的通知",
+      "noticeDate": "2026-12-21",
+      "contentHash": "8fde6436c5811ffdffa381f17480b61ca6118427286599becddb41d00021cecc",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-21",
+          "raw": "2026年12月21日",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5651.htm",
+          "location": {
+            "type": "body",
+            "start": 254,
+            "end": 265
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月21日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 265,
+      "snippet": "各参赛队： 经现场问辩与设计答辩两个环节的评审，现将第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛（以下简称“挑战赛”）推荐正式报名有关事项通知如下： 一、评审结果 评委会评定，各参赛队均已完成挑战赛第一阶段任务要求，具备参赛资格。经研究，决定全额推荐各参赛队（共23组，名单见附件）正式报名参赛。 二、有关要求 （一）按时完成报名。请按全国组委会要求完成正式报名，确保信息准确。 （二）做好备赛工作。请对照评审意见完善设计方案。 特此通知。 附件：推荐参赛队伍名单（23组、不分先后） 实践教学中心 2026年12月21日"
+    },
+    {
       "url": "https://ee.xjtu.edu.cn/info/1382/13498.htm",
       "title": "第二十届全国大学生智能汽车竞赛报名通知",
       "noticeDate": "2025-03-05",
@@ -65675,6 +65709,53 @@
       "snippet": "各位同学： 按照《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现将2026年秋季学期研究生海外访学奖助金评定工作安排如下： 一、 申请 除违反外事管理纪律的研究生，或指导教师鉴定评语的评价等级为D的研究生不具备申请资格外,有一个月以上海外访学或实习经历,已于2026年11月30日前经学校批准按期回国返校,且未参加过海外访学奖助金评定的全日制研究生可申请参评海外访学奖助金。 研究生本人提出申请，填写《研究生海外访学奖助金申请表》(附件1)。请联系海外合作导师填写《研究生海外合作导师评价表》(附件2)后将电子版发给校内指导教师。其中，参加学校短期访学项目研究生已有的《研究生短期出国访学国外指导教师评价表》等同于《研究生海外合作导师评价表》，无须补填。【按照学业奖评定标准核算后的分数填写在申请表的右上角】 校内指导教师填写申请表中的指导教师鉴定评语，其中海外合作导师意见按照《研究生海外合作导师评价表》内容填写。 二、 评定 学院研究生奖助金评审委员会集中评定奖助金等级。"
     },
     {
+      "url": "https://epe.xjtu.edu.cn/info/1483/6070.htm",
+      "title": "K. C. Wong Postdoctoral Research Fellowship",
+      "noticeDate": "2026-12-18",
+      "contentHash": "5bf6ee59b2a8fdd6ab143095e37cf63748fda5bc27dc651acd0d61ba68e0a2d0",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [],
+      "bodyLen": 2799,
+      "snippet": "K. C. Wong Postdoctoral Research Fellowship Xi'an Jiaotong University – University of Edinburgh The University of Edinburgh and Xi'an Jiaotong University (XJTU) invite applications for a prestigious K. C. Wong Postdoctoral Research Fellowship, supported by the K. C. Wong Education Foundation. The Fellowship provides an outstanding early-career researcher from XJTU with the opportunity to undertake 12 months of research within the School of Engineering at the University of Edi…"
+    },
+    {
+      "url": "https://epe.xjtu.edu.cn/info/1483/6071.htm",
+      "title": "2026年秋季学期能动学院海外访学奖助金公示",
+      "noticeDate": "2026-12-18",
+      "contentHash": "021cd76eeecee7766ba19d440c06207fcd3927708f15504510896b594ed91009",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-24",
+          "raw": "根据《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现对能动学院2026年秋季学期研究生海外访学奖助金评定人选予以公示，如有异议，请于2026年12月24日前向学院反映。",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6071.htm",
+          "location": {
+            "type": "body",
+            "start": 0,
+            "end": 105
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月24日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 487,
+      "snippet": "根据《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现对能动学院2026年秋季学期研究生海外访学奖助金评定人选予以公示，如有异议，请于2026年12月24日前向学院反映。 联系地址：北二楼1303 联系电话：82668710 类别 学号 姓名 访学项目 奖助金等级 博士 4123103219 丁雯 CSC联合培养项目 一等奖 博士 4123303024 马宁 CSC联合培养项目 二等奖 博士 4123103058 刘泽锋 CSC联合培养项目 二等奖 博士 4123303038 张嘉睿 CSC联合培养项目 二等奖 博士 4123103072 王子彦 CSC联合培养项目 二等奖 博士 4123103115 陆定晟 CSC联合培养项目 二等奖 博士 4121103220 韩睿钰 CSC联合培养项目 二等奖 博士 4126103035 昝虹羽 其他 二等奖 博士 4125103051 林辉 其他 二等奖 博士 4123103122 张智鹏 CSC联合培养项目 二等奖 博士 4123303044 张伊欣 CSC联合培…"
+    },
+    {
       "url": "https://epe.xjtu.edu.cn/info/1518/2933.htm",
       "title": "第十届全国大学生节能减排大赛校内赛评审通知",
       "noticeDate": "2017-05-09",
@@ -84467,6 +84548,498 @@
       "snippet": "相关同学： 为帮助同学们解决在课程学习中遇到的问题，数学学院开设线性代数与解析几何串讲班，详细安排见下表： 日期 节次 科目 内容 授课 教师 地点 12月22日 19:00-22:00 线性代数与解析几何I 第1-4章 张芳 B-103 12月25日 19:00-22:00 线性代数与解析几何II 第1-4章 张芳 B-103 12月28日 19:00-22:00 线性代数与解析几何I 第5-8章 李换琴 B-103 12月30日 19:00-22:00 线性代数与解析几何II 第5-7章 李换琴 B-103 望同学们积极参加，预祝取得好成绩！ 数学与统计学院 2026年12月14日"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10722.htm",
+      "title": "关于2027年元旦放假及教学工作安排的通知",
+      "noticeDate": "2026-12-16",
+      "contentHash": "a63c20e47d9b21a1c46594f0dd6beeafc8a7ed226895bc2d010273ec48a03166",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-01-01",
+          "raw": "根据学校通知，2027年1月1日至1月3日放假，共3天。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10722.htm",
+          "location": {
+            "type": "body",
+            "start": 16,
+            "end": 44
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "date_range"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月1日",
+          "endDate": "2027-01-03",
+          "superseded": false
+        },
+        {
+          "value": "2027-01-03",
+          "raw": "根据学校通知，2027年1月1日至1月3日放假，共3天。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10722.htm",
+          "location": {
+            "type": "body",
+            "start": 16,
+            "end": 44
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "range_endpoint"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月3日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-04",
+          "raw": "1月4日（星期一）教职员工正常上班，学生正常上课。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10722.htm",
+          "location": {
+            "type": "body",
+            "start": 44,
+            "end": 69
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月4日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-01",
+          "raw": "1月1日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10722.htm",
+          "location": {
+            "type": "body",
+            "start": 105,
+            "end": 109
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-02",
+          "raw": "1月2日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10722.htm",
+          "location": {
+            "type": "body",
+            "start": 127,
+            "end": 131
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月2日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-03",
+          "raw": "1月3日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10722.htm",
+          "location": {
+            "type": "body",
+            "start": 145,
+            "end": 149
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月3日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-17",
+          "raw": "2026年12月17日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10722.htm",
+          "location": {
+            "type": "body",
+            "start": 236,
+            "end": 247
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月17日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 247,
+      "snippet": "各学院（部、中心）、有关单位： 根据学校通知，2027年1月1日至1月3日放假，共3天。1月4日（星期一）教职员工正常上班，学生正常上课。现将元旦放假调休期间教学有关工作安排如下： 日期 周次、星期 教学安排 1月1日 第16周星期五 法定节假日、停课 1月2日 第16周星期六 照常公休 1月3日 第16周星期日 照常公休 请各院（部、中心）、有关单位务必将以上教学安排通知到全体教师和学生，不得出现教学事故。 预祝老师们、同学们新年快乐、诸事顺遂！ 教务处 研究生院 2026年12月17日"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10723.htm",
+      "title": "关于2026年全国研究生入学考试期间调停课的通知",
+      "noticeDate": "2026-12-16",
+      "contentHash": "09df31fc4d2105937082a74e57380784b5b778a24daa83d7c191cbfd9a6c55be",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-19",
+          "raw": "根据国家统一安排，2026年全国研究生入学考试定于12月19-20日（第14周周末）进行。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10723.htm",
+          "location": {
+            "type": "body",
+            "start": 16,
+            "end": 61
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "date_range"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月19",
+          "endDate": "2026-12-20",
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "为保证西安交通大学考点考试顺利进行，学校将提前布置考场，12月18日（第14周周五）创新港校区四号巨构第5-11节，兴庆、雁塔校区第7-11节的部分本科生、研究生课程须调整授课地点。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10723.htm",
+          "location": {
+            "type": "body",
+            "start": 144,
+            "end": 235
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "postponed"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-19",
+          "raw": "12月19日（第14周周六）1-11节，12月20日（第14周周日）1-8节，停课安排如下：",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10723.htm",
+          "location": {
+            "type": "body",
+            "start": 399,
+            "end": 445
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月19日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-20",
+          "raw": "12月19日（第14周周六）1-11节，12月20日（第14周周日）1-8节，停课安排如下：",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10723.htm",
+          "location": {
+            "type": "body",
+            "start": 399,
+            "end": 445
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月20日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-17",
+          "raw": "2026年12月17日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10723.htm",
+          "location": {
+            "type": "body",
+            "start": 860,
+            "end": 871
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月17日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 871,
+      "snippet": "各学院（部、中心），有关单位： 根据国家统一安排，2026年全国研究生入学考试定于12月19-20日（第14周周末）进行。考试期间，我校兴庆校区、雁塔校区、创新港校区有关教室将被设为考场，教学楼实行封闭化管理。现将此期间本科生、研究生教学有关工作安排如下： 一、提前布置考场授课地点调整 为保证西安交通大学考点考试顺利进行，学校将提前布置考场，12月18日（第14周周五）创新港校区四号巨构第5-11节，兴庆、雁塔校区第7-11节的部分本科生、研究生课程须调整授课地点。 教务处、研究生院已联系相关开课学院，制定了需调整课程的调整方案，并已通知到授课教师，由授课教师通知学生。师生亦可登录教务处“本科教务系统（https://jwxt.xjtu.edu.cn）”“研究生管理信息系统（https://gs.xjtu.edu.cn/yjsywxgxtrk.htm）”查看课表。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
+      "title": "关于2026—2027学年第二学期本科生选课的通知",
+      "noticeDate": "2026-12-21",
+      "contentHash": "08094b8d0a9717ef6f986f1e44a090409169a3b56ee98219ae3bce4726f4adc9",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-28",
+          "raw": "1.第一轮预选（12月28日10:00-12月29日17：00）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
+          "location": {
+            "type": "body",
+            "start": 384,
+            "end": 416
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "10:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月28日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-29",
+          "raw": "1.第一轮预选（12月28日10:00-12月29日17：00）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
+          "location": {
+            "type": "body",
+            "start": 384,
+            "end": 416
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "17:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月29日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-30",
+          "raw": "2.第二轮正选（12月30日10:00-12月31日17:00）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
+          "location": {
+            "type": "body",
+            "start": 573,
+            "end": 605
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "10:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月30日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-31",
+          "raw": "2.第二轮正选（12月30日10:00-12月31日17:00）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
+          "location": {
+            "type": "body",
+            "start": 573,
+            "end": 605
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "17:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月31日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-02-21",
+          "raw": "3.第三轮正选（2月21日15:00-3月1日15:00）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
+          "location": {
+            "type": "body",
+            "start": 717,
+            "end": 746
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "15:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2月21日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-03-01",
+          "raw": "3.第三轮正选（2月21日15:00-3月1日15:00）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
+          "location": {
+            "type": "body",
+            "start": 717,
+            "end": 746
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "15:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "3月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-03-08",
+          "raw": "4.重修课程的选课延长至2026年3月8日12:00结束。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
+          "location": {
+            "type": "body",
+            "start": 844,
+            "end": 873
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication",
+            "postponed"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "12:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年3月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-02-22",
+          "raw": "1.请各学院、任课教师与选课学生于2027年2月22日前登录“教务处主页-综合教学服务平台-全校课表查询”界面，查询上课时间和地点，按时上课。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
+          "location": {
+            "type": "body",
+            "start": 2353,
+            "end": 2424
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年2月22日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 2796,
+      "snippet": "全校本科生，各学院（部、中心），有关教学单位： 我校本科生的所有课程均实行网上选课。现将有关选课事项通知如下： 一、选课对象 全校本科生（含2025级少年班学生，含休学和保留学籍后应于2026—2027学年第二学期返校上课学生）。 二、选课前准备工作 1.查询个人基本信息和课程信息 学生登录教务处“综合教学服务平台”（https://jwxt.xjtu.edu.cn）检查本人所在专业及班级信息是否正确，并查看2026—2027学年第二学期指导性教学计划规定的所有课程信息及选课学分。如有问题，请及时与学院教学秘书联系。 2.选课方式 （1）网页版（优先推荐）：请使用电脑登录教务处“选课端”（https://xkfw.xjtu.edu.cn）网址进行选课。 （2）手机版：请使用手机下载“移动交通大学”APP，使用学生账号登录并进行选课。 三、选课轮次与时间安排 1.第一轮预选（12月28日10:00-12月29日17：00） 本轮志愿选课。学生填报选课志愿，课程开设的教学班数量不等，每门课程最多可选5个不同的教学班，学生依次选择志愿等级。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1093/9594.htm",
       "title": "2025-2026学年第一学期“形势与政策”线上课开课通知",
       "noticeDate": "2025-12-31",
@@ -88036,6 +88609,80 @@
       ],
       "bodyLen": 852,
       "snippet": "全体本科生： 为做好学生火车票优惠购票工作、便利学生出行，国铁集团客运部发布《关于优化学生优惠票规则的通知》（客管电〔2025〕56 号）文件，对全国普通高等学校学生乘坐火车提供在线优惠资质核验服务，现将相关办理事项通知如下： 一、学生优惠资质说明 （一）国铁集团已实现与学信网信息对接，学信网已完成新生学籍注册和在校生学年注册的普通高校在读本科生，完成“铁路12306”APP线上优惠资质核验后，即可享受学生购票优惠。 （二）学生休学、保留学籍期间，不享受火车票优惠购票政策。 （三）自2026年秋季学期起，学校不再发放纸质火车票优惠卡，老生原有优惠卡统一转为“铁路12306”APP线上核验，学校不再提供线下学年充磁服务。 二、学生优惠资质核验程序 （一）优惠年度：每学年10月1日至次年9月30 日，每学年首次购票前须完成线上优惠资质核验。 （二）核验时间：建议避开每年9-10月学信网学籍集中注册期核验，避免因学信网学籍注册未完成，学籍信息未同步到铁路系统导致核验失败。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1095/10734.htm",
+      "title": "关于本科生补办学生证的通知",
+      "noticeDate": "2026-12-22",
+      "contentHash": "2558e5304e59007ebad947b1efddb87b3fee0cbe156402b90972cdf038b9497f",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-25",
+          "raw": "1. 2026年12月25日前，学生到学院教务办公室填写新学生证并粘贴1寸证件照。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1095/10734.htm",
+          "location": {
+            "type": "body",
+            "start": 48,
+            "end": 89
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月25日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-28",
+          "raw": "2.2026年12月28日前，学院填写“补办汇总表”（附件1），将加盖公章的纸质汇总表及学生证（信息填写完整，照片粘贴牢固）提交教务处。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1095/10734.htm",
+          "location": {
+            "type": "body",
+            "start": 90,
+            "end": 158
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月28日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-22",
+          "raw": "2026年12月22日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1095/10734.htm",
+          "location": {
+            "type": "body",
+            "start": 412,
+            "end": 423
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月22日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 423,
+      "snippet": "各学院（部）、中心： 本科生因学生证丢失或严重损坏无法使用，可申请补办。现将补办要求通知如下： 1. 2026年12月25日前，学生到学院教务办公室填写新学生证并粘贴1寸证件照。 2.2026年12月28日前，学院填写“补办汇总表”（附件1），将加盖公章的纸质汇总表及学生证（信息填写完整，照片粘贴牢固）提交教务处。 3.教务处审核并开具用印单后，学院凭用印单到校办用印。 注意事项： 1.国铁集团已实现与学信网信息对接，已在学信网注册学籍的在读本科生，购票前完成“铁路12306”APP线上优惠资质核验，即可享受学生购票优惠。 2.学生证未丢失，家庭居住地如有变更，可直接在“铁路12306”APP上修改，无需线下办理地址变更申请。 3.学生证是个人身份证件，应妥善保管，不得涂改损毁或借给他人使用，以免造成使用不便或其他严重后果,构成违规违纪者，学校将依据有关规定严肃处理。 附件1：2026年学生证补办汇总表 教务处 2026年12月22日"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1095/9190.htm",
@@ -92010,6 +92657,40 @@
       ],
       "bodyLen": 1635,
       "snippet": "各学院（部、中心）及有关单位： 根据《西安交通大学本科生科研训练和实践创新基金管理办法》的规定，学校完成了2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收工作。 经专家评审，动态调整，最终评定出国家级创新训练项目320项（附件1），省级创新训练项目426项（附件2）以及“本科生科研训练和实践创新基金项目”229项（附件3）。 现将以上评选结果予以公示。若对本次评选结果有异议或项目信息不准确，请于12月15日前联系各学院大创项目负责老师，以学院为单位反馈实践教学中心。 单位 联系人 联系方式 邮箱 数学学院 马老师 82663742 mapengbo@xjtu.edu.cn 物理学院 高老师 82668503 gaob@xjtu.edu.cn 化学学院 吕老师 15891750748 lvdongmei@xjtu.edu.cn 机械学院 权老师 82667984 quansl@xjtu.edu.cn 仪器学院 王老师 82663430 wanghongwei87@xjtu.edu.cn 电气学院…"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1099/10724.htm",
+      "title": "[竞赛大创]关于公布2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目...",
+      "noticeDate": "2026-12-17",
+      "contentHash": "5e9589c0cc5bb31fefe9324075dd8931cbe67734a37f6c2c6cfb220c0b710ca6",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-17",
+          "raw": "2026年12月17日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10724.htm",
+          "location": {
+            "type": "body",
+            "start": 322,
+            "end": 333
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月17日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 333,
+      "snippet": "各学院（部、中心）及有关单位： 根据《西安交通大学本科生科研训练和实践创新基金管理办法》的规定，学校完成了2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收工作。 经专家评审，动态调整，最终评定出国家级创新训练项目320项（附件1），省级创新训练项目426项（附件2）以及“本科生科研训练和实践创新基金项目”229项（附件3），现将评选结果予以公布。 附件1：2026年西安交通大学国家级“大学生创新训练项目”中期验收结果 附件2：2026年西安交通大学省级“大学生创新训练项目” 中期验收结果 附件3：2026年西安交通大学“本科生科研训练和实践创新基金项目” 中期验收结果 实践教学中心 2026年12月17日"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1099/7999.htm",
@@ -111750,6 +112431,40 @@
       "snippet": "各学院（部、中心）及有关单位： 2027年第九届码蹄杯大赛正式开启报名工作。大赛自2023年起正式入选中国高等教育学会“全国普通高校大学生竞赛排行榜”竞赛项目。本次大赛继续由全国高等学校计算机教育研究会指导，全国高等学校计算机教育研究会AI编程与算法教育分会、应用型人才教育分会共同承办。现将大赛有关事项通知如下： 一、赛事说明 (一)参赛对象: 1.本科院校赛道:各类本科院校全日制在籍学生(含本科生、硕士研究生、博士研究生等)。 2.每位学生可报一名指导老师,指导老师不参与竞赛。 (二)报名要求: 按要求正确提交学校、身份证等信息,确保填报信息真实、准确无误。发现信息造假,将取消比赛资格。具体详见报名缴费通知。 (三)竞赛内容: 大赛所有试题均为程序设计题,采用通用的在线判题(0n1ineJudge,0J)系统。参赛者可以在线提交基于多种语言(C、C++、python、Java)的程序源代码,系统对源代码进行编译和执行,并通过预埋的测试数据来检验程序源代码的正确性。具体详见竞赛形式说明通知。"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10732.htm",
+      "title": "关于第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛推荐报名结果的通知",
+      "noticeDate": "2026-12-21",
+      "contentHash": "e4ae3e57bdcd3edc523a2fb6e1deedd2ad787cc204e79ae68a851dcab80215ef",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-21",
+          "raw": "2026年12月21日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10732.htm",
+          "location": {
+            "type": "body",
+            "start": 254,
+            "end": 265
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月21日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 265,
+      "snippet": "各参赛队： 经现场问辩与设计答辩两个环节的评审，现将第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛（以下简称“挑战赛”）推荐正式报名有关事项通知如下： 一、评审结果 评委会评定，各参赛队均已完成挑战赛第一阶段任务要求，具备参赛资格。经研究，决定全额推荐各参赛队（共23组，名单见附件）正式报名参赛。 二、有关要求 （一）按时完成报名。请按全国组委会要求完成正式报名，确保信息准确。 （二）做好备赛工作。请对照评审意见完善设计方案。 特此通知。 附件：推荐参赛队伍名单（23组、不分先后） 实践教学中心 2026年12月21日"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1172/6689.htm",
       "title": "2014年5月全国大学英语四、六级网考报名通知",
       "noticeDate": "2014-04-21",
@@ -121283,6 +121998,40 @@
       ],
       "bodyLen": 1635,
       "snippet": "各学院（部、中心）及有关单位： 根据《西安交通大学本科生科研训练和实践创新基金管理办法》的规定，学校完成了2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收工作。 经专家评审，动态调整，最终评定出国家级创新训练项目320项（附件1），省级创新训练项目426项（附件2）以及“本科生科研训练和实践创新基金项目”229项（附件3）。 现将以上评选结果予以公示。若对本次评选结果有异议或项目信息不准确，请于12月15日前联系各学院大创项目负责老师，以学院为单位反馈实践教学中心。 单位 联系人 联系方式 邮箱 数学学院 马老师 82663742 mapengbo@xjtu.edu.cn 物理学院 高老师 82668503 gaob@xjtu.edu.cn 化学学院 吕老师 15891750748 lvdongmei@xjtu.edu.cn 机械学院 权老师 82667984 quansl@xjtu.edu.cn 仪器学院 王老师 82663430 wanghongwei87@xjtu.edu.cn 电气学院…"
+    },
+    {
+      "url": "https://pec.xjtu.edu.cn/info/1188/5641.htm",
+      "title": "关于公布2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收结果的通知",
+      "noticeDate": "2026-12-17",
+      "contentHash": "77a6a9717329695690f9134e21746644df4ce4d278591c9e78d4c5ea8c204173",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-17",
+          "raw": "2026年12月17日",
+          "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5641.htm",
+          "location": {
+            "type": "body",
+            "start": 322,
+            "end": 333
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月17日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 333,
+      "snippet": "各学院（部、中心）及有关单位： 根据《西安交通大学本科生科研训练和实践创新基金管理办法》的规定，学校完成了2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收工作。 经专家评审，动态调整，最终评定出国家级创新训练项目320项（附件1），省级创新训练项目426项（附件2）以及“本科生科研训练和实践创新基金项目”229项（附件3），现将评选结果予以公布。 附件1：2026年西安交通大学国家级“大学生创新训练项目”中期验收结果 附件2：2026年西安交通大学省级“大学生创新训练项目” 中期验收结果 附件3：2026年西安交通大学“本科生科研训练和实践创新基金项目” 中期验收结果 实践教学中心 2026年12月17日"
     },
     {
       "url": "https://rcccaa.drct-caa.org.cn/article_info.php?id=108",
@@ -149354,6 +150103,430 @@
       "snippet": "关于举办西安交通大学第38届 “腾飞杯”创新创业大赛 暨2027年“挑战杯”国赛选拔的通知 各书院、学院（部、中心）： 为深入贯彻落实党的二十大和二十届历次全会精神，认真学习贯彻习近平总书记给四所交通大学全体师生重要回信精神，引导和激励学生把握时代脉搏、弘扬西迁精神，推动产学研融合互促，为加快高水平科技自立自强、引领发展新质生产力注入青春力量，同时为2027年“挑战杯”“国创赛”等A、B类赛事选拔参赛作品，经科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位研究，决定举办西安交通大学第38届“腾飞杯”创新创业大赛。具体通知如下： 一、参赛对象 2027年6月1日前正式注册的西安交通大学的本科生（含少年班）、硕士研究生、博士研究生，需为全日制非成人教育在籍学生（均不含在职研究生）。 二、工作机构 学校设立第38届“腾飞杯”创新创业大赛组织委员会（以下简称组委会），由科研院、研究生院、教务处、学生处、就创中心、实践教学中心、科技园、团委等单位组成，竞赛组委会办公室设在团委。 三、竞赛内容及要求 竞赛设主体赛和企业专项赛。"
     },
     {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
+      "title": "冬衣募捐 ·情暖会宁——会宁暖冬衣物募捐联合倡议",
+      "noticeDate": "2026-12-14",
+      "contentHash": "5d795b1356781d6ccf16caba52deabe7acd5beb8694fb3fbaf14a621b6be3d03",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-14",
+          "raw": "据中国地震台网正式测定，2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
+          "location": {
+            "type": "body",
+            "start": 13,
+            "end": 69
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": "05:13",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月14日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-05-08",
+          "raw": "据中国地震台网正式测定，2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
+          "location": {
+            "type": "body",
+            "start": 13,
+            "end": 69
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "5.8",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-15",
+          "raw": "12月15日至12月18日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
+          "location": {
+            "type": "body",
+            "start": 442,
+            "end": 455
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "date_range"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月15日",
+          "endDate": "2026-12-18",
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "12月15日至12月18日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
+          "location": {
+            "type": "body",
+            "start": 442,
+            "end": 455
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "range_endpoint"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 779,
+      "snippet": "会宁暖冬衣物募捐联合倡议 据中国地震台网正式测定，2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。西安、兰州、天水、西宁等地均有明显震感——今天凌晨，不少同学在宿舍中感受到了晃动，而震中的人们，失去的却是整个家园。 灾区正值隆冬，降雪与低温天气叠加，夜间气温低至零下十度左右。受灾群众暂居帐篷和安置点，御寒衣物十分紧缺。 图片来源：人民日报 我们在行动 风雪挡不住交大人的温度 在此，学生社团指导中心联合红十字协会、唐仲英爱心社、英仔爱心社、学生文博社、学生扬帆社、环境协会、招生公益社、萤烛爱心社，启动“冬衣募捐 ·情暖会宁”会宁暖冬衣物募捐联合倡议，向全校同学发出倡议：一方有难，八方支援，让我们用实际行动，为灾区群众送去冬日里的温暖。 图片来源：央视新闻 你可以这样参与——衣物捐赠 也许你无法亲赴灾区，但一件干净整洁的御寒衣物，也能为灾区群众送去这个冬天里的温暖。我们倡议： 衣物捐赠：请捐赠干净整洁、可正常使用的御寒衣物。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
+      "title": "2027新港新年音乐会 | 祥音启岁，乐赴新港",
+      "noticeDate": "2026-12-15",
+      "contentHash": "05b5a9e558a714ea8a2d0a39c1042a89e31117f216d92a5279953d950560d183",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-20",
+          "raw": "2026年12月20日(星期日) 19:30",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
+          "location": {
+            "type": "body",
+            "start": 13,
+            "end": 35
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": "19:30",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月20日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": null,
+          "raw": "创新港爱乐乐团（i-HARBOUR Philharmonic Orchestra，iHBPO）成立于2022年9月，是由研究生、本科生中有管弦乐器特长与爱好的学生组成的团体，目前在编团员有30余人。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
+          "location": {
+            "type": "body",
+            "start": 84,
+            "end": 183
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "month_precision"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2022年9月",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": null,
+          "raw": "西安交通大学仙交仙乐合唱团成立于2024年9月，隶属于西安交通大学团委，现有女高、女中、男高、男低与钢伴共五十余人，并有陕西省歌舞剧院指导老师、旅意女高音歌唱家常驻指导。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
+          "location": {
+            "type": "body",
+            "start": 293,
+            "end": 378
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "month_precision"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2024年9月",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": null,
+          "raw": "创新港民乐团于2022年9月份正式成立，包含有古筝，琵琶，竹笛，二胡，民打鼓等丰富的传统民族管弦乐及打击乐器。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
+          "location": {
+            "type": "body",
+            "start": 518,
+            "end": 573
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "month_precision"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2022年9月",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-18",
+          "raw": "周五 12月18日 中午12:00开始",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
+          "location": {
+            "type": "body",
+            "start": 705,
+            "end": 724
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "12:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月18日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-20",
+          "raw": "2026/12/20",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261217/2f27edb0-85c4-43ed-a78b-0ec6344858a5.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "c1e29fda57b1099f877dfdee81533bff68bf3677b767fe7e80d342ba6b005b58",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 78,
+            "end": 88
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026/12/20",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 793,
+      "snippet": "01 演出信息 演出时间 2026年12月20日(星期日) 19:30 演出地点 中国西部科技创新港 涵英楼（五号巨构）5-2W203 02 团体介绍 创新港爱乐乐团 创新港爱乐乐团（i-HARBOUR Philharmonic Orchestra，iHBPO）成立于2022年9月，是由研究生、本科生中有管弦乐器特长与爱好的学生组成的团体，目前在编团员有30余人。经过数年的沉淀与新鲜血液的加入，现乐团编制趋于正规交响乐团配置。乐团演出曲目风格多样，并积极与合唱团、民乐团等友团联络与合作，共同完成合作曲目，合奏与小重奏积极活跃于校内演出，为大家带来丰富的艺术体验。 仙交仙乐合唱团 西安交通大学仙交仙乐合唱团成立于2024年9月，隶属于西安交通大学团委，现有女高、女中、男高、男低与钢伴共五十余人，并有陕西省歌舞剧院指导老师、旅意女高音歌唱家常驻指导。 仙交仙乐合唱团以建设专业化、多元化的一流合唱团体为目标，致力于演绎经典与原创的混声、同声合唱作品，向国内优秀合唱团不断学习进步，积淀艺术底蕴、传播人文价值，传递合唱艺术热爱，矢志迈向更广阔的舞台。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4823",
+      "title": "首雁振翅护平安 青春担当筑安全 | “首雁计划” 11月工作纪实",
+      "noticeDate": "2026-12-17",
+      "contentHash": "1398772ec0a9dfe87fcbc11d98e5cf67abec6612e627c1e77f5d75d3d6c98080",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [],
+      "bodyLen": 1325,
+      "snippet": "初冬渐寒，劲头不松。\"首雁计划\" 志愿服务团紧扣日常实验室安全服务主线，扎实推进推优评先、数据统计与活动策划等各项工作。各部门同向发力，以 \"夯实基础 + 规范运转\" 双线并行筑牢团队根基，用责任担当铺就校园安全服务之路。现将十一月整体工作汇总，一起来回顾我们的阶段性成果吧！ 学习推优强引领 台账建设夯基础 组织建设，坚实有力 本月，组织部完成“云长征”线上主题学习活动通知发布，引导团内成员在主题学习中厚植信念、凝聚共识。同时，完成网格员志愿者十月工时统计工作，按月核对登记志愿时长，为团队规范运转提供坚实保障。 数据为基，台账提质 组织部完成11月学生网格员总名单整理，并制作首雁计划核心数据总台账（2026年） ，系统梳理人员信息与工作数据，为后续分区管理、进度管控和资源调配提供坚实的数据底座。同步开展2026年陕西省青年志愿服务线上公开培训（第二期）通知工作，推动志愿者队伍专业化建设。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4824",
+      "title": "悦生活 | 邀您12月21日共赴《飞天》音乐会",
+      "noticeDate": "2026-12-17",
+      "contentHash": "986bc4596a52a68c3f23aa5089de3c97102aec3aed80b68ac9c99a94f3f8e103",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-21",
+          "raw": "12月21日周一晚19:00，工会悦生活特邀无锡交响乐团、西安交响乐团将飞天之声，奏响交大。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4824",
+          "location": {
+            "type": "body",
+            "start": 72,
+            "end": 118
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月21日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-21",
+          "raw": "2026年12月21日，著名指挥家陈彦霖将执棒双团，近百位乐手同台探索宇宙浩瀚。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4824",
+          "location": {
+            "type": "body",
+            "start": 169,
+            "end": 209
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月21日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-21",
+          "raw": "2026 年 12 月 21 日（周一）19:00",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4824",
+          "location": {
+            "type": "body",
+            "start": 223,
+            "end": 248
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": "19:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026 年 12 月 21 日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-15",
+          "raw": "预约时间：12月15日18:00",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4824",
+          "location": {
+            "type": "body",
+            "start": 342,
+            "end": 358
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "18:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月15日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-21",
+          "raw": "12 月 21 日晚，宪梓堂，让我们一同聆听属于中国的交响诗篇。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4824",
+          "location": {
+            "type": "body",
+            "start": 1232,
+            "end": 1264
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12 月 21 日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1264,
+      "snippet": "当敦煌壁画里的飞天飘带，穿越千年，与新时代逐梦苍穹的浪漫相逢。由青年作曲家李劭晟创作的交响组曲《飞天》以交响之声，诉说中国人亘古不变的飞天梦。 12月21日周一晚19:00，工会悦生活特邀无锡交响乐团、西安交响乐团将飞天之声，奏响交大。 这一次，无锡交响乐团将携手西安交响乐团，奏响交响组曲《飞天》，用音符连接天地，奏响宇宙的宏伟乐章。 2026年12月21日，著名指挥家陈彦霖将执棒双团，近百位乐手同台探索宇宙浩瀚。 01 演出详情 演出时间 2026 年 12 月 21 日（周一）19:00 演出地点 西安交通大学兴庆校区 宪梓堂 演出团体 无锡交响乐团&西安交响乐团 指挥：陈彦霖 唢呐：张倩渊 男高音：薛皓垠 无锡交响乐团 报名方式 扫描二维码报名， 名额有限，约完即止！"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4825",
+      "title": "西安交通大学2026年“攀登计划” AI校园创新黑客松举行 ——从AI使用者到AI创造者",
+      "noticeDate": "2026-12-18",
+      "contentHash": "418761b77ed0150b57b41913131d1543eb9d3b1843a04c27c56651ab4acca2bd",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-13",
+          "raw": "为推动人工智能通识教育与创新创业教育深度融合，引导青年学子运用人工智能技术解决学习、科研和校园生活中的实际问题，12月13日下午，西安交通大学2026年“攀登计划”AI校园创新黑客松项目展示活动在兴庆校区钱学森图书馆星空报告厅举行。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4825",
+          "location": {
+            "type": "body",
+            "start": 0,
+            "end": 116
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月13日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1474,
+      "snippet": "为推动人工智能通识教育与创新创业教育深度融合，引导青年学子运用人工智能技术解决学习、科研和校园生活中的实际问题，12月13日下午，西安交通大学2026年“攀登计划”AI校园创新黑客松项目展示活动在兴庆校区钱学森图书馆星空报告厅举行。活动由学校团委、学工部、研工部主办，讯飞开放平台、AI大学堂、词元星火提供支持。 本次活动是学校2026年“攀登计划”AI训练营的后续实战开发阶段。今年11月，学校团委、学工部、研工部、科技园与科大讯飞集团AI大学堂联合推出AI训练营，设置行业研究、办公提效、Skill开发、检索增强生成（RAG）四个主题，来自全校不同学科的师生累计参与学习4494人次。 心愿设题，赛题源于校园真实需求 “如何从一学期的课件中梳理出知识脉络？怎样根据个人学习进度安排复习？”训练营面向全校开展“心愿Skill”需求征集，共征集心愿清单211条，记录下同学们希望用人工智能解决的实际问题。 本次黑客松设置智能学习、科研创新、西交生活、开放创新四个赛道，赛题于周五晚发布，各参赛团队经一天限时开发，于周日上午完成作品提交，随后登台亮相。"
+    },
+    {
       "url": "https://tuanwei.xjtu.edu.cn/passage?id=51",
       "title": "第二十五届“校园之春”陕西省大学生文化艺术节校园原创歌曲大赛总决赛",
       "noticeDate": "2014-10-31",
@@ -159509,6 +160682,120 @@
       ],
       "bodyLen": 2644,
       "snippet": "RoboMaster 2027 机甲大师超级对抗赛赛季规划通过名单 2026-12-02 RMUC 2027 赛季规划须知：https://bbs.robomaster.com/wiki/20204847/1970971?source=7 一、最佳赛季规划奖申请 最佳赛季规划奖申请截止时间延长至【2026年12月4日 15:00】，各队伍可通过 RM奖项申请入口 进行补申请。 二、赛季规划通过名单 学校 队伍名称 文档评级 安徽信息工程学院 Artisans B 澳门理工大学 九霄 C 北方工业大学 DreamTeam C 北京工业大学 PIP B 北京航空航天大学 Transistor B 北京化工大学 百花 C 北京交通大学 BNGU B 北京科技大学 Reborn B 北京理工大学 追梦 B 北京理工大学（珠海） 毅恒 C 北京信息科技大学 星辰 B 常州大学 Climber B 成都大学 Ultra C 成都信息工程大学 风信子 C 大连理工大学 凌BUG C 电子科技大学成都学院 微城市 B 电子科技大学中山学院 RoboBraver…"
+    },
+    {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+      "title": "RoboMaster 2027 机甲大师高校系列赛裁判系统借用申请流程",
+      "noticeDate": "2026-12-17",
+      "contentHash": "29e55bd55d1fd94e667761c2c6e470df81dd2b339a12087727ad1ff17c25de96",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-17",
+          "raw": "2026-12-17",
+          "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+          "location": {
+            "type": "body",
+            "start": 36,
+            "end": 46
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026-12-17",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-01-25",
+          "raw": "*本赛季实际借用清单，将通过轻流系统进行公示，在本赛季首批裁判系统发放前，高校赛务企业微信号将同步轻流账户至赛事群，请各参赛队务必在2027年1月25日前完成轻流账号交接及绑定",
+          "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+          "location": {
+            "type": "body",
+            "start": 444,
+            "end": 532
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月25日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-01-10",
+          "raw": "1.【2027年1月10日】将承诺函原件寄至组委会",
+          "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+          "location": {
+            "type": "body",
+            "start": 1618,
+            "end": 1643
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月10日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-01-10",
+          "raw": "2.若无法在2027年1月10日前将承诺函盖章邮寄至组委会，请联系高校赛务企业微信号沟通并说明具体情况，后续补交",
+          "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+          "location": {
+            "type": "body",
+            "start": 1644,
+            "end": 1700
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月10日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-01-25",
+          "raw": "裁判系统寄出时，将会在轻流系统上进行提醒，请各参赛队务必在2027年1月25日前完成轻流账号的交接及绑定，注意查收",
+          "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+          "location": {
+            "type": "body",
+            "start": 2081,
+            "end": 2138
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月25日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 3563,
+      "snippet": "RoboMaster 2027 机甲大师高校系列赛裁判系统借用申请流程 2026-12-17 RoboMaster 机甲大师高校系列赛中，裁判系统机载端是裁判系统的重要组成部分，其具有监测机器人功率、弹丸发射和伤害等功能，裁判系统用户手册及各模块说明书详见：https://bbs.robomaster.com/wiki/20204847/804679?source=7。 裁判系统机载端由组委会提供借用，且仅当赛季借用的模块可以在正式比赛中使用。参赛队伍可通过各赛事技术评审获得裁判系统机载端借用权限，详见参考各赛事《参赛手册》的“赛季日程”。"
     },
     {
       "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1957",

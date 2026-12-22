@@ -26,8 +26,8 @@
     "fetch_failed": 3,
     "body_empty": 0,
     "fields_pending": 0,
-    "resource_pending": 16,
-    "resource_failed": 0,
+    "resource_pending": 15,
+    "resource_failed": 1,
     "not_extracted": 7,
     "needs_review": 5,
     "conflict": 1,
@@ -42,29 +42,29 @@
     "fetch_failed": 3,
     "body_empty": 0,
     "fields_pending": 0,
-    "resource_pending": 16,
-    "resource_failed": 0,
+    "resource_pending": 15,
+    "resource_failed": 1,
     "not_extracted": 11,
     "needs_review": 13,
     "conflict": 1
   },
   "relatedCoverage": {
-    "total": 547,
-    "success": 526,
+    "total": 550,
+    "success": 529,
     "failed": 16,
     "empty": 0,
     "pending": 5,
-    "withFields": 526,
-    "successRate": 0.9616
+    "withFields": 529,
+    "successRate": 0.9618
   },
   "currentCoverage": {
-    "total": 108,
-    "success": 101,
+    "total": 109,
+    "success": 102,
     "failed": 7,
     "empty": 0,
     "pending": 0,
-    "withFields": 101,
-    "successRate": 0.9352
+    "withFields": 102,
+    "successRate": 0.9358
   },
   "competitions": [
     {
@@ -2718,7 +2718,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:09.397906+00:00",
+          "fetchedAt": "2026-12-22T06:51:01.629263+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13747,7 +13747,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:04.163717+00:00",
+          "fetchedAt": "2026-12-22T06:50:57.921031+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13789,7 +13789,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:06.104075+00:00",
+          "fetchedAt": "2026-12-22T06:50:59.628737+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13803,7 +13803,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:06.414279+00:00",
+          "fetchedAt": "2026-12-22T06:51:00.488832+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13817,7 +13817,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:06.479917+00:00",
+          "fetchedAt": "2026-12-22T06:51:00.619780+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13831,7 +13831,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:07.856796+00:00",
+          "fetchedAt": "2026-12-22T06:51:00.711987+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -18270,22 +18270,127 @@
     },
     {
       "name": "Robomasters全国大学生机器人大赛",
-      "primary": "resource_pending",
+      "primary": "resource_failed",
       "reasons": [
-        "resource_pending"
+        "resource_failed"
       ],
       "hasRelatedNotice": true,
       "hasCurrentNotice": true,
-      "noticeCount": 30,
-      "currentNoticeCount": 5,
+      "noticeCount": 31,
+      "currentNoticeCount": 6,
       "noticeCounts": {
-        "confirmed": 28,
+        "confirmed": 29,
         "body_pending": 2
       },
       "currentNoticeCounts": {
-        "confirmed": 5
+        "confirmed": 6
       },
       "notices": [
+        {
+          "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+          "title": "RoboMaster 2027 机甲大师高校系列赛裁判系统借用申请流程",
+          "date": "2026-12-17",
+          "state": "confirmed",
+          "fetchStatus": "success",
+          "error": "",
+          "fetchedAt": "2026-12-22T06:50:56.801658+00:00",
+          "hasFields": true,
+          "resourceHints": [
+            {
+              "kind": "attachment",
+              "url": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E8%AE%BE%E5%A4%87%E5%80%9F%E7%94%A8%E6%89%BF%E8%AF%BA%E5%87%BD%EF%BC%8820261204%EF%BC%89%20(1).docx",
+              "name": "点击下载",
+              "state": "parsed",
+              "resourceStatus": "success",
+              "error": "",
+              "fieldKeys": [
+                "deadline",
+                "audiences",
+                "registrationMethods",
+                "registrationLinks",
+                "requiredMaterials",
+                "contacts",
+                "groups"
+              ],
+              "evidence": {
+                "value": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E8%AE%BE%E5%A4%87%E5%80%9F%E7%94%A8%E6%89%BF%E8%AF%BA%E5%87%BD%EF%BC%8820261204%EF%BC%89%20(1).docx",
+                "raw": "点击下载",
+                "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+                "location": {
+                  "type": "link",
+                  "url": "https://terra-1-g.djicdn.com/b2a076471c6c4b72b574a977334d3e05/RoboMaster%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E8%AE%BE%E5%A4%87%E5%80%9F%E7%94%A8%E6%89%BF%E8%AF%BA%E5%87%BD%EF%BC%8820261204%EF%BC%89%20(1).docx"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            },
+            {
+              "kind": "image",
+              "url": "https://confluence.djicorp.com/download/attachments/913680566/image2026-12-10_16-11-4.png?version=1&modificationDate=1796890265000&api=v2",
+              "name": "图片原件",
+              "state": "resource_failed",
+              "resourceStatus": "failed",
+              "error": "URLError:<urlopen error [Errno -2] Name or service not known>",
+              "fieldKeys": [
+                "deadline",
+                "audiences",
+                "registrationMethods",
+                "registrationLinks",
+                "requiredMaterials",
+                "contacts",
+                "groups"
+              ],
+              "evidence": {
+                "value": "https://confluence.djicorp.com/download/attachments/913680566/image2026-12-10_16-11-4.png?version=1&modificationDate=1796890265000&api=v2",
+                "raw": "2、裁判系统模块借用&归还逻辑由于 RoboMaster 高校系列赛包含多项赛事，各赛事涉及的兵种及对应借用的裁判系统有重复，裁判系统借用及归还逻辑如下图。",
+                "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+                "location": {
+                  "type": "image",
+                  "url": "https://confluence.djicorp.com/download/attachments/913680566/image2026-12-10_16-11-4.png?version=1&modificationDate=1796890265000&api=v2"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            },
+            {
+              "kind": "image",
+              "url": "https://rm-static.djicdn.com/documents/176713/1db9634f944cf1797496803636162934.png",
+              "name": "图片原件",
+              "state": "resource_pending",
+              "resourceStatus": "pending",
+              "error": "",
+              "fieldKeys": [
+                "deadline",
+                "audiences",
+                "registrationMethods",
+                "registrationLinks",
+                "requiredMaterials",
+                "contacts",
+                "groups"
+              ],
+              "evidence": {
+                "value": "https://rm-static.djicdn.com/documents/176713/1db9634f944cf1797496803636162934.png",
+                "raw": "2、裁判系统模块借用&归还逻辑由于 RoboMaster 高校系列赛包含多项赛事，各赛事涉及的兵种及对应借用的裁判系统有重复，裁判系统借用及归还逻辑如下图。",
+                "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
+                "location": {
+                  "type": "image",
+                  "url": "https://rm-static.djicdn.com/documents/176713/1db9634f944cf1797496803636162934.png"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            }
+          ],
+          "identityConflicts": [],
+          "editionId": "f34e2bfba342c41b",
+          "identityState": "confirmed"
+        },
         {
           "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1960",
           "title": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单",
@@ -19887,16 +19992,16 @@
           "label": "2027 年",
           "current": true,
           "fieldStates": {
-            "deadline": "resource_pending",
+            "deadline": "resource_failed",
             "audiences": "confirmed",
             "registrationMethods": "confirmed",
             "registrationLinks": "confirmed",
-            "requiredMaterials": "resource_pending",
+            "requiredMaterials": "resource_failed",
             "contacts": "confirmed",
-            "groups": "resource_pending"
+            "groups": "resource_failed"
           },
           "reasons": [
-            "resource_pending"
+            "resource_failed"
           ]
         },
         {
@@ -20492,7 +20597,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:15.029422+00:00",
+          "fetchedAt": "2026-12-22T06:51:06.706229+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -20563,14 +20668,156 @@
       ],
       "hasRelatedNotice": true,
       "hasCurrentNotice": false,
-      "noticeCount": 20,
+      "noticeCount": 22,
       "currentNoticeCount": 0,
       "noticeCounts": {
-        "confirmed": 19,
+        "confirmed": 21,
         "fetch_failed": 1
       },
       "currentNoticeCounts": {},
       "notices": [
+        {
+          "url": "http://pec.xjtu.edu.cn/info/1191/5651.htm",
+          "title": "关于第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛推荐报名结果的通知",
+          "date": "2026-12-21",
+          "state": "confirmed",
+          "fetchStatus": "success",
+          "error": "",
+          "fetchedAt": "2026-12-22T06:50:53.918380+00:00",
+          "hasFields": true,
+          "resourceHints": [
+            {
+              "kind": "image",
+              "url": "http://pec.xjtu.edu.cn/__local/6/68/CD/5C7B29102491DB37EADE9753EAF_3DEC2BAE_19DEC.png",
+              "name": "图片原件",
+              "state": "resource_pending",
+              "resourceStatus": "pending",
+              "error": "",
+              "fieldKeys": [
+                "deadline",
+                "audiences",
+                "registrationMethods",
+                "registrationLinks",
+                "requiredMaterials",
+                "contacts",
+                "groups"
+              ],
+              "evidence": {
+                "value": "http://pec.xjtu.edu.cn/__local/6/68/CD/5C7B29102491DB37EADE9753EAF_3DEC2BAE_19DEC.png",
+                "raw": "附件：推荐参赛队伍名单（23组、不分先后）",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5651.htm",
+                "location": {
+                  "type": "image",
+                  "url": "http://pec.xjtu.edu.cn/__local/6/68/CD/5C7B29102491DB37EADE9753EAF_3DEC2BAE_19DEC.png"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            },
+            {
+              "kind": "reference",
+              "url": "http://pec.xjtu.edu.cn/info/1191/5651.htm",
+              "name": "原网页中的附件／二维码提示",
+              "state": "resource_pending",
+              "resourceStatus": "reference",
+              "error": "referenced_asset_not_collected",
+              "fieldKeys": [
+                "registrationMethods",
+                "registrationLinks"
+              ],
+              "evidence": {
+                "value": "经研究，决定全额推荐各参赛队（共23组，名单见附件）正式报名参赛。",
+                "raw": "经研究，决定全额推荐各参赛队（共23组，名单见附件）正式报名参赛。",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5651.htm",
+                "location": {
+                  "type": "body",
+                  "start": 119,
+                  "end": 152
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            }
+          ],
+          "identityConflicts": [],
+          "editionId": "7da5aa56276e10cf",
+          "identityState": "needs_review"
+        },
+        {
+          "url": "https://jwc.xjtu.edu.cn/info/1172/10732.htm",
+          "title": "关于第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛推荐报名结果的通知",
+          "date": "2026-12-21",
+          "state": "confirmed",
+          "fetchStatus": "success",
+          "error": "",
+          "fetchedAt": "2026-12-22T06:50:53.919213+00:00",
+          "hasFields": true,
+          "resourceHints": [
+            {
+              "kind": "image",
+              "url": "https://jwc.xjtu.edu.cn/__local/6/68/CD/5C7B29102491DB37EADE9753EAF_3DEC2BAE_19DEC.png",
+              "name": "图片原件",
+              "state": "resource_pending",
+              "resourceStatus": "pending",
+              "error": "",
+              "fieldKeys": [
+                "deadline",
+                "audiences",
+                "registrationMethods",
+                "registrationLinks",
+                "requiredMaterials",
+                "contacts",
+                "groups"
+              ],
+              "evidence": {
+                "value": "https://jwc.xjtu.edu.cn/__local/6/68/CD/5C7B29102491DB37EADE9753EAF_3DEC2BAE_19DEC.png",
+                "raw": "附件：推荐参赛队伍名单（23组、不分先后）",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10732.htm",
+                "location": {
+                  "type": "image",
+                  "url": "https://jwc.xjtu.edu.cn/__local/6/68/CD/5C7B29102491DB37EADE9753EAF_3DEC2BAE_19DEC.png"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            },
+            {
+              "kind": "reference",
+              "url": "https://jwc.xjtu.edu.cn/info/1172/10732.htm",
+              "name": "原网页中的附件／二维码提示",
+              "state": "resource_pending",
+              "resourceStatus": "reference",
+              "error": "referenced_asset_not_collected",
+              "fieldKeys": [
+                "registrationMethods",
+                "registrationLinks"
+              ],
+              "evidence": {
+                "value": "经研究，决定全额推荐各参赛队（共23组，名单见附件）正式报名参赛。",
+                "raw": "经研究，决定全额推荐各参赛队（共23组，名单见附件）正式报名参赛。",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10732.htm",
+                "location": {
+                  "type": "body",
+                  "start": 119,
+                  "end": 152
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            }
+          ],
+          "identityConflicts": [],
+          "editionId": "7da5aa56276e10cf",
+          "identityState": "needs_review"
+        },
         {
           "url": "http://pec.xjtu.edu.cn/info/1191/5638.htm",
           "title": "关于举办第十二届全国大学生机械创新设计大赛 2027年数字孪生设计挑战赛校赛的通知",
@@ -20906,7 +21153,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:07.857216+00:00",
+          "fetchedAt": "2026-12-22T06:51:01.370848+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -33675,7 +33922,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:10.977517+00:00",
+          "fetchedAt": "2026-12-22T06:51:02.120300+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -33689,7 +33936,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:11.060692+00:00",
+          "fetchedAt": "2026-12-22T06:51:02.980173+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34011,7 +34258,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:11.900326+00:00",
+          "fetchedAt": "2026-12-22T06:51:03.294210+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34025,7 +34272,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:12.695264+00:00",
+          "fetchedAt": "2026-12-22T06:51:04.131151+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34396,7 +34643,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:13.052735+00:00",
+          "fetchedAt": "2026-12-22T06:51:05.013028+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -35018,7 +35265,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:13.908578+00:00",
+          "fetchedAt": "2026-12-22T06:51:05.261134+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -45057,7 +45304,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:04.164731+00:00",
+          "fetchedAt": "2026-12-22T06:50:59.392639+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -45071,7 +45318,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-17T06:00:05.757690+00:00",
+          "fetchedAt": "2026-12-22T06:50:59.417099+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -45341,9 +45588,9 @@
   "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 22,
+    "total": 35,
     "byStatus": {
-      "success": 3,
+      "success": 16,
       "empty": 1,
       "failed": 18,
       "pending": 0
