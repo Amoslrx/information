@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1366,
+  "count": 1369,
   "with_deadline": 182,
   "items": [
     {
@@ -85040,6 +85040,234 @@
       "snippet": "全校本科生，各学院（部、中心），有关教学单位： 我校本科生的所有课程均实行网上选课。现将有关选课事项通知如下： 一、选课对象 全校本科生（含2025级少年班学生，含休学和保留学籍后应于2026—2027学年第二学期返校上课学生）。 二、选课前准备工作 1.查询个人基本信息和课程信息 学生登录教务处“综合教学服务平台”（https://jwxt.xjtu.edu.cn）检查本人所在专业及班级信息是否正确，并查看2026—2027学年第二学期指导性教学计划规定的所有课程信息及选课学分。如有问题，请及时与学院教学秘书联系。 2.选课方式 （1）网页版（优先推荐）：请使用电脑登录教务处“选课端”（https://xkfw.xjtu.edu.cn）网址进行选课。 （2）手机版：请使用手机下载“移动交通大学”APP，使用学生账号登录并进行选课。 三、选课轮次与时间安排 1.第一轮预选（12月28日10:00-12月29日17：00） 本轮志愿选课。学生填报选课志愿，课程开设的教学班数量不等，每门课程最多可选5个不同的教学班，学生依次选择志愿等级。"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10735.htm",
+      "title": "关于组织2026-2027学年第二学期选课指导的通知",
+      "noticeDate": "2026-12-22",
+      "contentHash": "dd6c72146e3004d8ee4d0703bb30d1486655823f43fe87c27bc5f07587076a91",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-28",
+          "raw": "2026年12月28日上午10点将开展本科生2026-2027学年第二学期选课工作（关于2026—2027学年第二学期本科生选课的通知-西安交通大学教务处），所有课程均为网上选课。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10735.htm",
+          "location": {
+            "type": "body",
+            "start": 24,
+            "end": 114
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": "10:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月28日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-22",
+          "raw": "2026年12月22日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10735.htm",
+          "location": {
+            "type": "body",
+            "start": 548,
+            "end": 559
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月22日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 559,
+      "snippet": "各学院（部、中心）、及各位本科生导师、班主任： 2026年12月28日上午10点将开展本科生2026-2027学年第二学期选课工作（关于2026—2027学年第二学期本科生选课的通知-西安交通大学教务处），所有课程均为网上选课。请各学院提前组织开展选课指导工作，具体要求如下： 1.将2026-2027学年第二学期指导性教学计划以及其他选课指导材料，向学生发放，在网站上公开发布。 2.请建立本科生导师、班主任、教学秘书协同工作机制，提醒学生务必在规定的时间内登录“教务处主页-学生服务-选课端”点选指导性教学计划规定的所有课程，无特殊情况不随意选择高年级实验课程。选课结束后，教务处将不再接受补退选申请，未退课却不参加考试的课程，成绩以0分记；未选的课程，成绩不予录入。 3.请教学秘书做好通知传达和统筹，班主任做好选课指导，建议建立咨询群，有条件的学院召开选课咨询会，畅通师生沟通渠道。 4.请本科生导师及时查看学生选课情况，做好课表核查，重点对未选指导性教学计划内课程和选择方案外、跨年级课程进行跟踪了解。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+      "title": "2026-2027学年第一学期电气学院部分课程答疑安排",
+      "noticeDate": "2026-12-23",
+      "contentHash": "a2ea319cda848c1e58d379a1bf61e74d48f034a7399d45185ca5eee77481c4bf",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-25",
+          "raw": "12月25日（本周五）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+          "location": {
+            "type": "body",
+            "start": 79,
+            "end": 90
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月25日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-26",
+          "raw": "12月26日（本周六）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+          "location": {
+            "type": "body",
+            "start": 114,
+            "end": 125
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月26日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-16",
+          "raw": "1月16日上午 09:00-11:30",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+          "location": {
+            "type": "body",
+            "start": 165,
+            "end": 184
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "09:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月16日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-16",
+          "raw": "1月16日下午 15:00-17:30",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+          "location": {
+            "type": "body",
+            "start": 185,
+            "end": 204
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "15:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月16日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-16",
+          "raw": "1月16日晚上 19:00-21:30",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+          "location": {
+            "type": "body",
+            "start": 205,
+            "end": 224
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "19:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月16日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-17",
+          "raw": "1月17日上午 09:00-11:30",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+          "location": {
+            "type": "body",
+            "start": 225,
+            "end": 244
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "09:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月17日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-23",
+          "raw": "2026年12月23日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+          "location": {
+            "type": "body",
+            "start": 277,
+            "end": 288
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月23日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 288,
+      "snippet": "部分各位同学： 为更好帮助同学们解决在课程学习中遇到的问题和困难，电气学院部分课程安排了集中辅导答疑，具体情况如下： 课程名称 时间 地点 电工电子技术-2 12月25日（本周五） 9:00-12:00,14:00-18:00 12月26日（本周六） 9:00-12:00,14:00-18:00 东一楼西110创新实验室 电路 1月16日上午 09:00-11:30 1月16日下午 15:00-17:30 1月16日晚上 19:00-21:30 1月17日上午 09:00-11:30 东一楼 西239 请同学们积极参与，预祝取得好成绩。 电气学院 2026年12月23日"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1093/9594.htm",
       "title": "2025-2026学年第一学期“形势与政策”线上课开课通知",
       "noticeDate": "2025-12-31",
@@ -151052,6 +151280,13 @@
     },
     {
       "url": "https://www.robocon.org.cn/sys-nd/141.html",
+      "deadline": null,
+      "score": 0,
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "schemaVersion": 2
+    },
+    {
+      "url": "https://www.robocon.org.cn/sys-nd/142.html",
       "deadline": null,
       "score": 0,
       "error": "ValueError:body_not_found: no configured article selector matched",

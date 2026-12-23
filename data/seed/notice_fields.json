@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1366,
+  "count": 1369,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -473,6 +473,316 @@
         "schemaVersion": 2,
         "contentHash": "",
         "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.robocon.org.cn/sys-nd/141.html",
+      "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+      "date": "2026-12-16",
+      "contentHash": "",
+      "status": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "",
+        "sourceUrl": "https://www.robocon.org.cn/sys-nd/141.html",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10735.htm",
+      "title": "关于组织2026-2027学年第二学期选课指导的通知",
+      "date": "2026-12-22",
+      "contentHash": "dd6c72146e3004d8ee4d0703bb30d1486655823f43fe87c27bc5f07587076a91",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "dd6c72146e3004d8ee4d0703bb30d1486655823f43fe87c27bc5f07587076a91",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10735.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-28",
+            "raw": "2026年12月28日上午10点将开展本科生2026-2027学年第二学期选课工作（关于2026—2027学年第二学期本科生选课的通知-西安交通大学教务处），所有课程均为网上选课。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10735.htm",
+            "location": {
+              "type": "body",
+              "start": 24,
+              "end": 114
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": "10:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月28日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-22",
+            "raw": "2026年12月22日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10735.htm",
+            "location": {
+              "type": "body",
+              "start": 548,
+              "end": 559
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月22日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+      "title": "2026-2027学年第一学期电气学院部分课程答疑安排",
+      "date": "2026-12-23",
+      "contentHash": "a2ea319cda848c1e58d379a1bf61e74d48f034a7399d45185ca5eee77481c4bf",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "a2ea319cda848c1e58d379a1bf61e74d48f034a7399d45185ca5eee77481c4bf",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-25",
+            "raw": "12月25日（本周五）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+            "location": {
+              "type": "body",
+              "start": 79,
+              "end": 90
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月25日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-26",
+            "raw": "12月26日（本周六）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+            "location": {
+              "type": "body",
+              "start": 114,
+              "end": 125
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月26日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-16",
+            "raw": "1月16日上午 09:00-11:30",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+            "location": {
+              "type": "body",
+              "start": 165,
+              "end": 184
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": "09:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月16日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-16",
+            "raw": "1月16日下午 15:00-17:30",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+            "location": {
+              "type": "body",
+              "start": 185,
+              "end": 204
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": "15:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月16日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-16",
+            "raw": "1月16日晚上 19:00-21:30",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+            "location": {
+              "type": "body",
+              "start": 205,
+              "end": 224
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": "19:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月16日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-17",
+            "raw": "1月17日上午 09:00-11:30",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+            "location": {
+              "type": "body",
+              "start": 225,
+              "end": 244
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": "09:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月17日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-23",
+            "raw": "2026年12月23日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+            "location": {
+              "type": "body",
+              "start": 277,
+              "end": 288
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月23日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.robocon.org.cn/sys-nd/142.html",
+      "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
+      "date": "2026-12-23",
+      "contentHash": "",
+      "status": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "",
+        "sourceUrl": "https://www.robocon.org.cn/sys-nd/142.html",
         "competitionNames": [],
         "editions": [],
         "audiences": [],
@@ -1168,33 +1478,6 @@
             "superseded": false
           }
         ],
-        "contacts": [],
-        "groups": [],
-        "model": {
-          "status": "disabled",
-          "error": ""
-        }
-      }
-    },
-    {
-      "url": "https://www.robocon.org.cn/sys-nd/141.html",
-      "title": "关于举办第二十六届全国大学生机器人大赛的通知",
-      "date": "2026-12-16",
-      "contentHash": "",
-      "status": "failed",
-      "error": "ValueError:body_not_found: no configured article selector matched",
-      "fields": {
-        "schemaVersion": 2,
-        "contentHash": "",
-        "sourceUrl": "https://www.robocon.org.cn/sys-nd/141.html",
-        "competitionNames": [],
-        "editions": [],
-        "audiences": [],
-        "tracks": [],
-        "registrationMethods": [],
-        "registrationLinks": [],
-        "requiredMaterials": [],
-        "timeline": [],
         "contacts": [],
         "groups": [],
         "model": {

@@ -9,88 +9,23 @@
   "retries": 1,
   "targets": [
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1095/10734.htm",
-    "title": "关于本科生补办学生证的通知",
+    "url": "https://www.robocon.org.cn/sys-nd/142.html",
+    "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
     "priority": null
    },
    {
-    "url": "http://pec.xjtu.edu.cn/info/1191/5651.htm",
-    "title": "关于第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛推荐报名结果的通知",
+    "url": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+    "title": "2026-2027学年第一学期电气学院部分课程答疑安排",
     "priority": null
    },
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1172/10732.htm",
-    "title": "关于第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛推荐报名结果的通知",
-    "priority": null
-   },
-   {
-    "url": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
-    "title": "关于2026—2027学年第二学期本科生选课的通知",
-    "priority": null
-   },
-   {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4825",
-    "title": "西安交通大学2026年“攀登计划” AI校园创新黑客松举行 ——从AI使用者到AI创造者",
-    "priority": null
-   },
-   {
-    "url": "https://epe.xjtu.edu.cn/info/1483/6070.htm",
-    "title": "K. C. Wong Postdoctoral Research Fellowship",
-    "priority": null
-   },
-   {
-    "url": "https://epe.xjtu.edu.cn/info/1483/6071.htm",
-    "title": "2026年秋季学期能动学院海外访学奖助金公示",
-    "priority": null
-   },
-   {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4823",
-    "title": "首雁振翅护平安 青春担当筑安全 | “首雁计划” 11月工作纪实",
-    "priority": null
-   },
-   {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4824",
-    "title": "悦生活 | 邀您12月21日共赴《飞天》音乐会",
-    "priority": null
-   },
-   {
-    "url": "https://pec.xjtu.edu.cn/info/1188/5641.htm",
-    "title": "关于公布2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收结果的通知",
-    "priority": null
-   },
-   {
-    "url": "https://jwc.xjtu.edu.cn/info/1099/10724.htm",
-    "title": "[竞赛大创]关于公布2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目...",
-    "priority": null
-   },
-   {
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",
-    "title": "RoboMaster 2027 机甲大师高校系列赛裁判系统借用申请流程",
+    "url": "https://jwc.xjtu.edu.cn/info/1093/10735.htm",
+    "title": "关于组织2026-2027学年第二学期选课指导的通知",
     "priority": null
    },
    {
     "url": "https://www.robocon.org.cn/sys-nd/141.html",
     "title": "关于举办第二十六届全国大学生机器人大赛的通知",
-    "priority": null
-   },
-   {
-    "url": "https://jwc.xjtu.edu.cn/info/1093/10722.htm",
-    "title": "关于2027年元旦放假及教学工作安排的通知",
-    "priority": null
-   },
-   {
-    "url": "https://jwc.xjtu.edu.cn/info/1093/10723.htm",
-    "title": "关于2026年全国研究生入学考试期间调停课的通知",
-    "priority": null
-   },
-   {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4822",
-    "title": "2027新港新年音乐会 | 祥音启岁，乐赴新港",
-    "priority": null
-   },
-   {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
-    "title": "冬衣募捐 ·情暖会宁——会宁暖冬衣物募捐联合倡议",
     "priority": null
    },
    {
@@ -185,19 +120,19 @@
    }
   ],
   "byStatus": {
-   "success": 16,
+   "success": 2,
    "empty": 1,
-   "failed": 18,
+   "failed": 19,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1347,
+  "success": 1349,
   "empty": 1,
-  "failed": 18
+  "failed": 19
  },
- "count": 1366,
- "withBody": 1347,
+ "count": 1369,
+ "withBody": 1349,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -205,7 +140,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-22T06:51:06.706229+00:00",
+   "fetchedAt": "2026-12-23T06:09:18.060013+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -226,11 +161,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:35.787560+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -255,9 +185,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:06.706229+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:18.060013+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -265,7 +200,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-22T06:51:06.104865+00:00",
+   "fetchedAt": "2026-12-23T06:09:17.309444+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -286,11 +221,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-13T13:35:34.481728+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -315,9 +245,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-22T06:51:06.104865+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-23T06:09:17.309444+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -325,7 +260,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-22T06:51:05.261134+00:00",
+   "fetchedAt": "2026-12-23T06:09:17.272537+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -346,11 +281,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:34.454964+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -375,9 +305,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:05.261134+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:17.272537+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -385,7 +320,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-22T06:51:05.013028+00:00",
+   "fetchedAt": "2026-12-23T06:09:16.107724+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -406,11 +341,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:33.856193+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -435,9 +365,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:05.013028+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:16.107724+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -445,7 +380,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-22T06:51:04.131151+00:00",
+   "fetchedAt": "2026-12-23T06:09:15.332622+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -466,11 +401,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:32.430269+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -495,9 +425,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:04.131151+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:15.332622+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -505,7 +440,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-22T06:51:03.294210+00:00",
+   "fetchedAt": "2026-12-23T06:09:14.592082+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -526,11 +461,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:32.124237+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -555,9 +485,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:03.294210+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:14.592082+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -565,7 +500,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-22T06:51:02.980173+00:00",
+   "fetchedAt": "2026-12-23T06:09:13.915427+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -586,11 +521,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:31.559747+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -615,9 +545,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:02.980173+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:13.915427+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -625,7 +560,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-22T06:51:02.120300+00:00",
+   "fetchedAt": "2026-12-23T06:09:13.374607+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -646,11 +581,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:30.179160+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -675,9 +605,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:02.120300+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:13.374607+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -685,7 +620,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-22T06:51:01.629263+00:00",
+   "fetchedAt": "2026-12-23T06:09:13.233487+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -706,11 +641,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:29.958968+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -735,9 +665,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:01.629263+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:13.233487+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -745,7 +680,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-22T06:51:01.582176+00:00",
+   "fetchedAt": "2026-12-23T06:09:12.521829+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -766,11 +701,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-13T13:35:29.726552+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -795,9 +725,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-22T06:51:01.582176+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-23T06:09:12.521829+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -805,7 +740,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-22T06:51:01.370848+00:00",
+   "fetchedAt": "2026-12-23T06:09:11.780221+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -826,11 +761,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:29.116873+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -855,9 +785,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:01.370848+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:11.780221+00:00"
     }
    ],
-   "totalAttempts": 44
+   "totalAttempts": 45
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -865,7 +800,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-22T06:51:00.711987+00:00",
+   "fetchedAt": "2026-12-23T06:09:11.653666+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -886,11 +821,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:28.872418+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -915,9 +845,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:00.711987+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:11.653666+00:00"
     }
    ],
-   "totalAttempts": 44
+   "totalAttempts": 45
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -925,7 +860,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-22T06:51:00.624266+00:00",
+   "fetchedAt": "2026-12-23T06:09:11.648589+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -946,11 +881,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-13T13:35:28.517146+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -975,9 +905,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-22T06:51:00.624266+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-23T06:09:11.648589+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -985,7 +920,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-22T06:51:00.619780+00:00",
+   "fetchedAt": "2026-12-23T06:09:11.359576+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1006,11 +941,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:28.514906+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1035,9 +965,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:00.619780+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:11.359576+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -1045,7 +980,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-22T06:51:00.488832+00:00",
+   "fetchedAt": "2026-12-23T06:09:10.263649+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1066,11 +1001,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:26.790944+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1095,9 +1025,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:51:00.488832+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:10.263649+00:00"
     }
    ],
-   "totalAttempts": 43
+   "totalAttempts": 44
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1105,7 +1040,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-22T06:50:59.628737+00:00",
+   "fetchedAt": "2026-12-23T06:09:10.262867+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1126,11 +1061,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:26.790106+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1155,9 +1085,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:50:59.628737+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:10.262867+00:00"
     }
    ],
-   "totalAttempts": 44
+   "totalAttempts": 45
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1165,7 +1100,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-22T06:50:59.417099+00:00",
+   "fetchedAt": "2026-12-23T06:09:10.005492+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1186,11 +1121,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:26.789473+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1215,9 +1145,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:50:59.417099+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:10.005492+00:00"
     }
    ],
-   "totalAttempts": 16
+   "totalAttempts": 17
   },
   {
    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
@@ -1225,7 +1160,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-09",
    "source": "ces",
-   "fetchedAt": "2026-12-22T06:50:59.392639+00:00",
+   "fetchedAt": "2026-12-23T06:09:09.987043+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1246,11 +1181,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-13T13:35:26.788342+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1275,9 +1205,319 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-22T06:50:59.392639+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:09.987043+00:00"
     }
    ],
-   "totalAttempts": 10
+   "totalAttempts": 11
+  },
+  {
+   "url": "https://www.robocon.org.cn/sys-nd/141.html",
+   "title": "关于举办第二十六届全国大学生机器人大赛的通知",
+   "site": "ROBOCON官网",
+   "date": "2026-12-16",
+   "source": "robocon",
+   "fetchedAt": "2026-12-23T06:09:08.619028+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-16T11:49:54.851631+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-17T06:00:04.163717+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-22T06:50:57.921031+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:08.619028+00:00"
+    }
+   ],
+   "totalAttempts": 4
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1093/10735.htm",
+   "title": "关于组织2026-2027学年第二学期选课指导的通知",
+   "site": "教务处",
+   "date": "2026-12-22",
+   "source": "jwc_kcap",
+   "fetchedAt": "2026-12-23T06:09:08.618249+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "dd6c72146e3004d8ee4d0703bb30d1486655823f43fe87c27bc5f07587076a91",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）、及各位本科生导师、班主任：\n2026年12月28日上午10点将开展本科生2026-2027学年第二学期选课工作（关于2026—2027学年第二学期本科生选课的通知-西安交通大学教务处），所有课程均为网上选课。请各学院提前组织开展选课指导工作，具体要求如下：\n1.将2026-2027学年第二学期指导性教学计划以及其他选课指导材料，向学生发放，在网站上公开发布。\n2.请建立本科生导师、班主任、教学秘书协同工作机制，提醒学生务必在规定的时间内登录“教务处主页-学生服务-选课端”点选指导性教学计划规定的所有课程，无特殊情况不随意选择高年级实验课程。选课结束后，教务处将不再接受补退选申请，未退课却不参加考试的课程，成绩以0分记；未选的课程，成绩不予录入。\n3.请教学秘书做好通知传达和统筹，班主任做好选课指导，建议建立咨询群，有条件的学院召开选课咨询会，畅通师生沟通渠道。\n4.请本科生导师及时查看学生选课情况，做好课表核查，重点对未选指导性教学计划内课程和选择方案外、跨年级课程进行跟踪了解。对于学生培养方案设置、课程修读要求、选课注意事项等做好解读，切实发挥本科生导师育人作用，落实本科生导师工作职责。\n学院在选课指导过程中如有遇到问题，请及时与教务处反馈、沟通。\n教务处\n2026年12月22日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n    \r\n    \r\n   <div class=\"Section0\" style=\"vsb_temp: 15.6000pt;\"> \r\n    <p class=\"p\" style=\"background: rgb(247, 247, 247); margin: 0pt; padding: 0pt; text-align: left; line-height: 28pt; text-indent: 0pt; mso-pagination: widow-orphan;\"><span style=\"background: rgb(247, 247, 247); color: rgb(51, 51, 51); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">各学院（部、中心）、及各位</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(51, 51, 51); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">本科生导师、班主任：</span></span></p> \r\n    <p class=\"p\" style=\"background: rgb(247, 247, 247); margin: 0pt; padding: 0pt; text-align: justify; line-height: 28pt; text-indent: 32pt; -ms-text-justify: inter-ideograph; mso-pagination: widow-orphan;\"><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">202</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">6</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">年</span><span style=\"font-family: 仿宋_GB2312;\">12月</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">28</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">日</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">上</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">午</span><span style=\"font-family: 仿宋_GB2312;\">1</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">0</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">点将开展本科生</span><span style=\"font-family: 仿宋_GB2312;\">202</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">6</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">-202</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">7</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">学年第二学期选课工作（</span></span><a href=\"https://jwc.xjtu.edu.cn/info/1093/10731.htm\"><span style=\"text-decoration: underline;\"><span class=\"16\" style=\"color: rgb(0, 0, 255); font-family: 宋体; font-size: 12pt; text-decoration: underline; mso-spacerun: &quot;yes&quot;; text-underline: single;\"><span style=\"font-family: 宋体;\">关于</span>2026—2027学年第二学期本科生选课的通知-西安交通大学教务处</span></span></a><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">），所有课程均为网上选课。请各学院提前组织开展选课指导工作，具体要求如下：</span></span></p> \r\n    <p class=\"p\" style=\"background: rgb(247, 247, 247); margin: 0pt; padding: 0pt; text-align: justify; line-height: 28pt; text-indent: 32pt; -ms-text-justify: inter-ideograph; mso-pagination: widow-orphan;\"><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">1.将202</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">6</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">-202</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">7</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">学年第二学期</span></span><strong><span class=\"15\" style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; font-weight: bold; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">指导性教学计划</span></span></strong><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">以及其他选课指导材料，向学生发放，在网站上公开发布。</span></span></p> \r\n    <p class=\"p\" style=\"background: rgb(247, 247, 247); margin: 0pt; padding: 0pt; text-align: justify; line-height: 28pt; text-indent: 32pt; -ms-text-justify: inter-ideograph; mso-pagination: widow-orphan;\"><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; font-weight: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">2.请建立本科生导师、班主任、教学秘书协同工作机制，提</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">醒学生务必在规定的时间内登录</span><span style=\"font-family: 仿宋_GB2312;\">“教务处主页-学生服务-选课端”点选</span></span><strong><span class=\"15\" style=\"background: rgb(247, 247, 247); color: rgb(192, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; font-weight: bold; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">指导性教学计划</span></span></strong><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">规定的</span></span><strong><span class=\"15\" style=\"background: rgb(247, 247, 247); color: rgb(192, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; font-weight: bold; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">所有</span></span></strong><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">课程，</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(192, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">无特殊情况不随意选择高年级实验课程</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">。</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; font-weight: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">选课结束后，教务处将不再接受补退选申请，未退课却不参加</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">考试的课程，成绩以</span><span style=\"font-family: 仿宋_GB2312;\">0分记；未选的课程，成绩不予录入。</span></span></p> \r\n    <p class=\"p\" style=\"background: rgb(247, 247, 247); margin: 0pt; padding: 0pt; text-align: justify; line-height: 28pt; text-indent: 32pt; -ms-text-justify: inter-ideograph; mso-pagination: widow-orphan;\"><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">3.请教学秘书做好通知传达和统筹，班主任做好选课指导，建议建立咨询群，有条件的学院召开选课咨询会，畅通师生沟通渠道。</span></span></p> \r\n    <p class=\"p\" style=\"background: rgb(247, 247, 247); margin: 0pt; padding: 0pt; text-align: justify; line-height: 28pt; text-indent: 32pt; -ms-text-justify: inter-ideograph; mso-pagination: widow-orphan;\"><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">4.请本科生导师及时查看学生选课情况，做好课表核查，</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(192, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">重点对未选指导性教学计划内课程和选择方案外、跨年级课程进行跟踪了解</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">。对于学生培养方案设置、课程修读要求、选课注意事项等做好解读，切实发挥本科生导师育人作用，落实本科生导师工作职责。</span></span></p> \r\n    <p class=\"p\" style=\"background: rgb(247, 247, 247); margin: 0pt; padding: 0pt; text-align: justify; line-height: 28pt; text-indent: 32pt; -ms-text-justify: inter-ideograph; mso-pagination: widow-orphan;\"><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">学院在选课指导过程中如有遇到问题，请及时与教务处反馈、沟通。</span></span></p> \r\n    <p class=\"p\" style=\"background: rgb(247, 247, 247); margin: 0pt; padding: 0pt; text-align: right; line-height: 28pt; text-indent: 32pt; -ms-word-break: break-all; mso-pagination: widow-orphan;\"><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">教务处</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\">   </span></p> \r\n    <p class=\"p\" style=\"background: rgb(247, 247, 247); margin: 0pt; padding: 0pt; text-align: right; line-height: 28pt; text-indent: 32pt; mso-pagination: widow-orphan;\"><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">202</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">6</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">年</span><span style=\"font-family: 仿宋_GB2312;\">12月</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">22</span></span><span style=\"background: rgb(247, 247, 247); color: rgb(0, 0, 0); text-transform: none; letter-spacing: 0pt; font-family: 仿宋_GB2312; font-size: 16pt; font-style: normal; mso-spacerun: &quot;yes&quot;; mso-hansi-font-family: Calibri; mso-font-kerning: 0.0000pt; mso-shading: rgb(247, 247, 247);\"><span style=\"font-family: 仿宋_GB2312;\">日</span></span></p> \r\n    <p class=\"MsoNormal\"><span style=\"font-family: Calibri; font-size: 10.5pt; mso-spacerun: &quot;yes&quot;; mso-font-kerning: 1.0000pt; mso-fareast-font-family: 宋体; mso-bidi-font-family: &quot;Times New Roman&quot;;\"> </span></p> \r\n   </div> \r\n    \r\n  </div>",
+   "bodyLen": 559,
+   "excerpt": "各学院（部、中心）、及各位本科生导师、班主任： 2026年12月28日上午10点将开展本科生2026-2027学年第二学期选课工作（关于2026—2027学年第二学期本科生选课的通知-西安交通大学教务处），所有课程均为网上选课。请各学院提前组织开展选课指导工作，具体要求如下： 1.将2026-2027学年第二学期指导性教学计划以及其他选课指导材料，向学生发放，在网站上公开发布。 2.请建立本科生导师、班主任、教学秘书协同工作机制，提醒学生务必在规定的时间内登录“教务处主页-学生服务-选课端”点选指导性教学计划规定的所有课程，无特殊情况不随意选择高年级实验课程。选课结束后，教务处将不再接受补退选申请，未退课却不参加考试的课程，成绩以0分记；未选的课程，成绩不予录入。 3.请教学秘书做好通知传达和统筹，班主任做好选课指导，建议建立咨询群，有条件的学院召开选课咨询会，畅通师生沟通渠道。 4.请本科生导师及时查看学生选课情况，做好课表核查，重点对未选指导性教学计划内课程和选择方案外、跨年级课程进行跟踪了解。",
+   "paragraphs": [
+    "各学院（部、中心）、及各位本科生导师、班主任：",
+    "2026年12月28日上午10点将开展本科生2026-2027学年第二学期选课工作（关于2026—2027学年第二学期本科生选课的通知-西安交通大学教务处），所有课程均为网上选课。请各学院提前组织开展选课指导工作，具体要求如下：",
+    "1.将2026-2027学年第二学期指导性教学计划以及其他选课指导材料，向学生发放，在网站上公开发布。",
+    "2.请建立本科生导师、班主任、教学秘书协同工作机制，提醒学生务必在规定的时间内登录“教务处主页-学生服务-选课端”点选指导性教学计划规定的所有课程，无特殊情况不随意选择高年级实验课程。选课结束后，教务处将不再接受补退选申请，未退课却不参加考试的课程，成绩以0分记；未选的课程，成绩不予录入。",
+    "3.请教学秘书做好通知传达和统筹，班主任做好选课指导，建议建立咨询群，有条件的学院召开选课咨询会，畅通师生沟通渠道。",
+    "4.请本科生导师及时查看学生选课情况，做好课表核查，重点对未选指导性教学计划内课程和选择方案外、跨年级课程进行跟踪了解。对于学生培养方案设置、课程修读要求、选课注意事项等做好解读，切实发挥本科生导师育人作用，落实本科生导师工作职责。",
+    "学院在选课指导过程中如有遇到问题，请及时与教务处反馈、沟通。",
+    "教务处",
+    "2026年12月22日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
+     "text": "关于2026—2027学年第二学期本科生选课的通知-西安交通大学教务处",
+     "kind": "link"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-23T06:09:08.618249+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1093/10737.htm",
+   "title": "2026-2027学年第一学期电气学院部分课程答疑安排",
+   "site": "教务处",
+   "date": "2026-12-23",
+   "source": "jwc_kcap",
+   "fetchedAt": "2026-12-23T06:09:08.617636+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "a2ea319cda848c1e58d379a1bf61e74d48f034a7399d45185ca5eee77481c4bf",
+   "contentParserVersion": 2,
+   "body": "部分各位同学：\n为更好帮助同学们解决在课程学习中遇到的问题和困难，电气学院部分课程安排了集中辅导答疑，具体情况如下：\n课程名称\n时间\n地点\n电工电子技术-2\n12月25日（本周五）\n9:00-12:00,14:00-18:00\n12月26日（本周六）\n9:00-12:00,14:00-18:00\n东一楼西110创新实验室\n电路\n1月16日上午 09:00-11:30\n1月16日下午 15:00-17:30\n1月16日晚上 19:00-21:30\n1月17日上午 09:00-11:30\n东一楼 西239\n请同学们积极参与，预祝取得好成绩。\n电气学院\n2026年12月23日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"margin: 0px; padding: 0px; text-align: left; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 0px; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">部分各位同学：</span></p> \r\n   <p style=\"margin: 0px; padding: 0px; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">为更好帮助同学们解决在课程学习中遇到的问题和困难，电气学院部分课程安排了集中辅导答疑，具体情况如下：</span></p> \r\n   <p><span style=\"font-size: 16px;\"> </span><span style=\"font-size: 16px;\"> </span><span style=\"font-size: 16px;\"> </span><span style=\"font-size: 16px;\"> </span><span style=\"font-size: 16px;\">  </span><span style=\"font-size: 16px;\">  </span><span style=\"font-size: 16px;\">  </span><span style=\"font-size: 16px;\"> </span><span style=\"font-size: 16px;\"> </span><span style=\"font-size: 16px;\">  </span><span style=\"font-size: 16px;\">  </span><span style=\"font-size: 16px;\">  </span><span style=\"font-size: 16px;\"> </span><span style=\"font-size: 16px;\"> </span><span style=\"font-size: 16px;\">  </span><span style=\"font-size: 16px;\">  </span><span style=\"font-size: 16px;\">  </span><span style=\"font-size: 16px;\"> </span><span style=\"font-size: 16px;\"></span></p> \r\n   <table height=\"238\" align=\"center\" cellspacing=\"0\" cellpadding=\"0\"> \r\n    <colgroup> \r\n     <col width=\"221\" style=\"width: 166.35pt;\"> \r\n    </colgroup> \r\n    <colgroup> \r\n     <col width=\"483\" style=\"width: 362.75pt;\"> \r\n    </colgroup> \r\n    <colgroup> \r\n     <col width=\"321\" style=\"width: 241.1pt;\"> \r\n    </colgroup> \r\n    <tbody> \r\n     <tr height=\"42\" class=\"firstRow\" style=\"height: 32pt;\"> \r\n      <td width=\"166\" height=\"32\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-size: 18px;\"><strong><span style=\"font-family: 黑体;\">课程名称</span></strong></span></td> \r\n      <td width=\"362\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-size: 18px;\"><strong><span style=\"font-family: 黑体;\">时间</span></strong></span></td> \r\n      <td width=\"257\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-size: 18px;\"><strong><span style=\"font-family: 黑体;\">地点</span></strong></span></td> \r\n     </tr> \r\n     <tr height=\"88\" style=\"height: 66pt;\"> \r\n      <td height=\"66\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-family: 仿宋; font-size: 18px;\">电工电子技术-2</span></td> \r\n      <td width=\"362\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; -ms-word-break: break-all; background-color: transparent;\"><p><span style=\"font-family: 仿宋; font-size: 18px;\">12月25日（本周五）</span></p><p><span style=\"font-family: 仿宋; font-size: 18px;\">9:00-12:00,14:00-18:00<br>12月26日（本周六）</span></p><p><span style=\"font-family: 仿宋; font-size: 18px;\">9:00-12:00,14:00-18:00</span></p></td> \r\n      <td width=\"257\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-family: 仿宋; font-size: 18px;\">东一楼西110创新实验室</span></td> \r\n     </tr> \r\n     <tr height=\"108\" style=\"height: 81pt;\"> \r\n      <td height=\"81\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-family: 仿宋; font-size: 18px;\">电路</span></td> \r\n      <td width=\"362\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-family: 仿宋; font-size: 18px;\">1月16日上午 09:00-11:30 <br>1月16日下午 15:00-17:30 <br>1月16日晚上 19:00-21:30 <br>1月17日上午 09:00-11:30</span></td> \r\n      <td width=\"257\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-family: 仿宋; font-size: 18px;\">东一楼 西239</span></td> \r\n     </tr> \r\n    </tbody> \r\n   </table> \r\n   <p><span style=\"font-size: 16px;\"></span></p> \r\n   <p style=\"text-indent: 2em;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\"><br></span></p> \r\n   <p style=\"text-indent: 2em;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">请同学们积极参与，预祝取得好成绩。</span></p> \r\n   <p style=\"margin: 0px; padding: 0px; text-align: right; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">电气学院 </span></p> \r\n   <p style=\"margin: 0px; padding: 0px; text-align: right; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">2026年12月23日</span></p> \r\n   <p> </p> \r\n  </div>",
+   "bodyLen": 288,
+   "excerpt": "部分各位同学： 为更好帮助同学们解决在课程学习中遇到的问题和困难，电气学院部分课程安排了集中辅导答疑，具体情况如下： 课程名称 时间 地点 电工电子技术-2 12月25日（本周五） 9:00-12:00,14:00-18:00 12月26日（本周六） 9:00-12:00,14:00-18:00 东一楼西110创新实验室 电路 1月16日上午 09:00-11:30 1月16日下午 15:00-17:30 1月16日晚上 19:00-21:30 1月17日上午 09:00-11:30 东一楼 西239 请同学们积极参与，预祝取得好成绩。 电气学院 2026年12月23日",
+   "paragraphs": [
+    "部分各位同学：",
+    "为更好帮助同学们解决在课程学习中遇到的问题和困难，电气学院部分课程安排了集中辅导答疑，具体情况如下：",
+    "请同学们积极参与，预祝取得好成绩。",
+    "电气学院",
+    "2026年12月23日"
+   ],
+   "tables": [
+    {
+     "rows": [
+      [
+       {
+        "text": "课程名称",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "时间",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "地点",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "电工电子技术-2",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "12月25日（本周五）\n9:00-12:00,14:00-18:00\n12月26日（本周六）\n9:00-12:00,14:00-18:00",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "东一楼西110创新实验室",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "电路",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "1月16日上午 09:00-11:30 \n1月16日下午 15:00-17:30 \n1月16日晚上 19:00-21:30 \n1月17日上午 09:00-11:30",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "东一楼 西239",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ]
+     ],
+     "html": "<table height=\"238\" align=\"center\" cellspacing=\"0\" cellpadding=\"0\"> \r\n    <colgroup> \r\n     <col width=\"221\" style=\"width: 166.35pt;\"> \r\n    </colgroup> \r\n    <colgroup> \r\n     <col width=\"483\" style=\"width: 362.75pt;\"> \r\n    </colgroup> \r\n    <colgroup> \r\n     <col width=\"321\" style=\"width: 241.1pt;\"> \r\n    </colgroup> \r\n    <tbody> \r\n     <tr height=\"42\" class=\"firstRow\" style=\"height: 32pt;\"> \r\n      <td width=\"166\" height=\"32\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-size: 18px;\"><strong><span style=\"font-family: 黑体;\">课程名称</span></strong></span></td> \r\n      <td width=\"362\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-size: 18px;\"><strong><span style=\"font-family: 黑体;\">时间</span></strong></span></td> \r\n      <td width=\"257\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-size: 18px;\"><strong><span style=\"font-family: 黑体;\">地点</span></strong></span></td> \r\n     </tr> \r\n     <tr height=\"88\" style=\"height: 66pt;\"> \r\n      <td height=\"66\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-family: 仿宋; font-size: 18px;\">电工电子技术-2</span></td> \r\n      <td width=\"362\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; -ms-word-break: break-all; background-color: transparent;\"><p><span style=\"font-family: 仿宋; font-size: 18px;\">12月25日（本周五）</span></p><p><span style=\"font-family: 仿宋; font-size: 18px;\">9:00-12:00,14:00-18:00<br>12月26日（本周六）</span></p><p><span style=\"font-family: 仿宋; font-size: 18px;\">9:00-12:00,14:00-18:00</span></p></td> \r\n      <td width=\"257\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-family: 仿宋; font-size: 18px;\">东一楼西110创新实验室</span></td> \r\n     </tr> \r\n     <tr height=\"108\" style=\"height: 81pt;\"> \r\n      <td height=\"81\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-family: 仿宋; font-size: 18px;\">电路</span></td> \r\n      <td width=\"362\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-family: 仿宋; font-size: 18px;\">1月16日上午 09:00-11:30 <br>1月16日下午 15:00-17:30 <br>1月16日晚上 19:00-21:30 <br>1月17日上午 09:00-11:30</span></td> \r\n      <td width=\"257\" align=\"center\" valign=\"middle\" x:str=\"\" style=\"border: 0.5pt solid rgb(0, 0, 0); border-image: none; background-color: transparent;\"><span style=\"font-family: 仿宋; font-size: 18px;\">东一楼 西239</span></td> \r\n     </tr> \r\n    </tbody> \r\n   </table>"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "table",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-23T06:09:08.617636+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://www.robocon.org.cn/sys-nd/142.html",
+   "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
+   "site": "ROBOCON官网",
+   "date": "2026-12-23",
+   "source": "robocon",
+   "fetchedAt": "2026-12-23T06:09:08.616564+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:08.616564+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4821",
@@ -1934,51 +2174,6 @@
     }
    ],
    "totalAttempts": 1
-  },
-  {
-   "url": "https://www.robocon.org.cn/sys-nd/141.html",
-   "title": "关于举办第二十六届全国大学生机器人大赛的通知",
-   "site": "ROBOCON官网",
-   "date": "2026-12-16",
-   "source": "robocon",
-   "fetchedAt": "2026-12-22T06:50:57.921031+00:00",
-   "status": "failed",
-   "error": "ValueError:body_not_found: no configured article selector matched",
-   "contentHash": "",
-   "contentParserVersion": 2,
-   "body": "",
-   "bodyHtml": "",
-   "bodyLen": 0,
-   "excerpt": "",
-   "paragraphs": [],
-   "tables": [],
-   "blocks": [],
-   "images": [],
-   "attachments": [],
-   "links": [],
-   "contact": "",
-   "phone": "",
-   "email": "",
-   "qq": "",
-   "attempts": 1,
-   "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:54.851631+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-17T06:00:04.163717+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:50:57.921031+00:00"
-    }
-   ],
-   "totalAttempts": 3
   },
   {
    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1956",

@@ -75158,7 +75158,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-22T06:51:19.494419+00:00",
+      "fetchedAt": "2026-12-23T06:09:23.925578+00:00",
       "downloadStatus": "success",
       "status": "empty",
       "error": "",
@@ -75210,7 +75210,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-22T06:51:22.416535+00:00",
+      "fetchedAt": "2026-12-23T06:09:26.830023+00:00",
       "downloadStatus": "success",
       "status": "empty",
       "error": "",
@@ -75262,7 +75262,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-22T06:51:25.006848+00:00",
+      "fetchedAt": "2026-12-23T06:09:31.712299+00:00",
       "downloadStatus": "success",
       "status": "empty",
       "error": "",
@@ -75314,7 +75314,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-22T06:51:28.761569+00:00",
+      "fetchedAt": "2026-12-23T06:09:34.798295+00:00",
       "downloadStatus": "success",
       "status": "success",
       "error": "",
@@ -75490,7 +75490,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-22T06:51:32.212781+00:00",
+      "fetchedAt": "2026-12-23T06:09:38.244680+00:00",
       "downloadStatus": "success",
       "status": "success",
       "error": "",
@@ -76497,7 +76497,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-22T06:51:39.442279+00:00",
+      "fetchedAt": "2026-12-23T06:09:45.666107+00:00",
       "downloadStatus": "success",
       "status": "empty",
       "error": "",
@@ -76549,7 +76549,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-22T06:51:42.067164+00:00",
+      "fetchedAt": "2026-12-23T06:09:48.181972+00:00",
       "downloadStatus": "success",
       "status": "empty",
       "error": "",
@@ -76601,7 +76601,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-22T06:51:44.841719+00:00",
+      "fetchedAt": "2026-12-23T06:09:50.903660+00:00",
       "downloadStatus": "success",
       "status": "empty",
       "error": "",
@@ -76653,7 +76653,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-22T06:51:47.544660+00:00",
+      "fetchedAt": "2026-12-23T06:09:54.059735+00:00",
       "downloadStatus": "success",
       "status": "success",
       "error": "",
@@ -76695,7 +76695,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-22T06:51:48.744176+00:00",
+      "fetchedAt": "2026-12-23T06:09:54.997870+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "URLError:<urlopen error [Errno -2] Name or service not known>",
