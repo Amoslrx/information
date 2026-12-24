@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1369,
+  "count": 1376,
   "with_deadline": 182,
   "items": [
     {
@@ -65756,6 +65756,84 @@
       "snippet": "根据《西安交通大学研究生海外访学奖助金管理暂行办法》（西交研〔2018〕255号）文件要求，现对能动学院2026年秋季学期研究生海外访学奖助金评定人选予以公示，如有异议，请于2026年12月24日前向学院反映。 联系地址：北二楼1303 联系电话：82668710 类别 学号 姓名 访学项目 奖助金等级 博士 4123103219 丁雯 CSC联合培养项目 一等奖 博士 4123303024 马宁 CSC联合培养项目 二等奖 博士 4123103058 刘泽锋 CSC联合培养项目 二等奖 博士 4123303038 张嘉睿 CSC联合培养项目 二等奖 博士 4123103072 王子彦 CSC联合培养项目 二等奖 博士 4123103115 陆定晟 CSC联合培养项目 二等奖 博士 4121103220 韩睿钰 CSC联合培养项目 二等奖 博士 4126103035 昝虹羽 其他 二等奖 博士 4125103051 林辉 其他 二等奖 博士 4123103122 张智鹏 CSC联合培养项目 二等奖 博士 4123303044 张伊欣 CSC联合培…"
     },
     {
+      "url": "https://epe.xjtu.edu.cn/info/1483/6086.htm",
+      "title": "2027年能源与动力工程学院博士申请考核制材料评议结果公示",
+      "noticeDate": "2026-12-24",
+      "contentHash": "379fa616b592924a5e321422526770db0d9c646230f2d6af593cc32136a3f522",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-24",
+          "raw": "学院划定材料评议分数线为60分（含60分），现将学院2027年博士普通招考材料评议通过的考生名单公示如下，见附件，公示期2026年12月24日-2027年1月7日。",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6086.htm",
+          "location": {
+            "type": "body",
+            "start": 82,
+            "end": 164
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "date_range"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月24日",
+          "endDate": "2027-01-07",
+          "superseded": false
+        },
+        {
+          "value": "2027-01-07",
+          "raw": "学院划定材料评议分数线为60分（含60分），现将学院2027年博士普通招考材料评议通过的考生名单公示如下，见附件，公示期2026年12月24日-2027年1月7日。",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6086.htm",
+          "location": {
+            "type": "body",
+            "start": 82,
+            "end": 164
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "range_endpoint"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月7日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-24",
+          "raw": "2026年12月24日",
+          "sourceUrl": "https://epe.xjtu.edu.cn/info/1483/6086.htm",
+          "location": {
+            "type": "body",
+            "start": 288,
+            "end": 299
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月24日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 299,
+      "snippet": "根据西安交通大学能源与动力工程学院2027年博士研究生招生“申请-考核”制实施细则，学院组织专家对考生材料进行了评议，现考生可通过博士招生报名系统查看材料评议成绩。学院划定材料评议分数线为60分（含60分），现将学院2027年博士普通招考材料评议通过的考生名单公示如下，见附件，公示期2026年12月24日-2027年1月7日。 通过材料评议的考生将进入下一步的综合面试环节，面试相关信息请留意系所安排或咨询报考导师。 学院联系人：高老师 联系电话：（029）82668701 学院投诉监督邮箱：zhangxf2016@xjtu.edu.cn 西安交通大学能源与动力工程学院 2026年12月24日"
+    },
+    {
       "url": "https://epe.xjtu.edu.cn/info/1518/2933.htm",
       "title": "第十届全国大学生节能减排大赛校内赛评审通知",
       "noticeDate": "2017-05-09",
@@ -72050,6 +72128,66 @@
       ],
       "bodyLen": 1514,
       "snippet": "以城市为场景，以问题为导向，以创意为起点。 诚邀西安交通大学各研究生团队积极参赛，在智慧城市建设的广阔舞台中碰撞智慧、展示成果、拓展视野。 一、大赛简介 中国研究生智慧城市技术与创意设计大赛是“中国研究生创新实践系列大赛”主题赛事之一（A类），大赛以“创意启迪智慧、创新驱动发展”为理念，围绕智慧城市主题，激发研究生创新意识，提高研究生创新和实践能力，为国家、社会和企业培养创新型人才。 大赛作为西安交通大学研究生创新实践体系中的重要赛事，长期受到学校高度关注与支持。学校将为参赛团队配备经验丰富的指导教师，并提供专项奖励与资助保障。自2014年大赛开赛以来，西安交通大学已连续参加十一届赛事，累计获奖84项，其中一等奖13项，充分展现了交大学子在智慧城市与工程创新领域的扎实基础和卓越创造力。 二、赛事亮点 1.聚焦前沿方向 围绕智慧城市、智慧社会、数字治理、智能交通、智慧能源、智慧医疗等领域开展创新设计。 2.面向真实场景 鼓励从城市发展需求出发，提出可落地、可推广、可转化的技术方案与创意作品。"
+    },
+    {
+      "url": "https://gs.xjtu.edu.cn/info/1179/11872.htm",
+      "title": "关于第二十二届中国研究生电子设计竞赛 “飞腾”企业命题发布的通知",
+      "noticeDate": "2026-12-23",
+      "contentHash": "351798713ae96090744c81e66ec942e01b27efce63fe6c17de1575e6b49d053c",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": null,
+          "raw": "飞腾信息技术有限公司（以下简称“飞腾公司”）是中国电子信息产业集团（CEC）旗下企业、CPU研发设计的国家队、国内领先的自主核心芯片提供商，致力于通算处理器、智算处理器等高端芯片的研发设计和产业化推广，已在政务、金融、电信、电力、能源、交通、医疗和教育等多个关系国计民生的领域实现了规模应用，截至2026年8月底，飞腾芯片累计销量已突破1500万片 ，市场份额稳步递增，总体处于领先位置。",
+          "sourceUrl": "https://gs.xjtu.edu.cn/info/1179/11872.htm",
+          "location": {
+            "type": "body",
+            "start": 7,
+            "end": 201
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "month_precision"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年8月",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-06-02",
+          "raw": "https://cpipc.acge.org.cn/cw/contestNews/detail/6/2c908015a273a20001a29b5eaa392879?page=1",
+          "sourceUrl": "https://gs.xjtu.edu.cn/info/1179/11872.htm",
+          "location": {
+            "type": "body",
+            "start": 1468,
+            "end": 1557
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "6/2",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1557,
+      "snippet": "一、公司简介 飞腾信息技术有限公司（以下简称“飞腾公司”）是中国电子信息产业集团（CEC）旗下企业、CPU研发设计的国家队、国内领先的自主核心芯片提供商，致力于通算处理器、智算处理器等高端芯片的研发设计和产业化推广，已在政务、金融、电信、电力、能源、交通、医疗和教育等多个关系国计民生的领域实现了规模应用，截至2026年8月底，飞腾芯片累计销量已突破1500万片 ，市场份额稳步递增，总体处于领先位置。 二、奖项设置 2027年飞腾企业专项奖类别、名额及奖金设置如下： （一）飞腾企业大奖：1支队伍，奖金20,000元／队 （二）飞腾企业专项奖一等奖：2支队伍，奖金10,000元／队 （三）飞腾企业专项奖二等奖：4支队伍，奖金5,000元／队 （四）飞腾企业专项奖三等奖：10支队伍，奖金2,000元／队 三、赛题介绍 （一）赛题总述 赛题题目：基于飞腾平台的智能电子系统设计 赛题描述：在AI时代与国产化替代浪潮下，本赛题要求参赛队须基于搭载飞腾CPU的硬件平台构建完整的智能电子系统。"
     },
     {
       "url": "https://gs.xjtu.edu.cn/info/1179/5664.htm",
@@ -85266,6 +85404,176 @@
       ],
       "bodyLen": 288,
       "snippet": "部分各位同学： 为更好帮助同学们解决在课程学习中遇到的问题和困难，电气学院部分课程安排了集中辅导答疑，具体情况如下： 课程名称 时间 地点 电工电子技术-2 12月25日（本周五） 9:00-12:00,14:00-18:00 12月26日（本周六） 9:00-12:00,14:00-18:00 东一楼西110创新实验室 电路 1月16日上午 09:00-11:30 1月16日下午 15:00-17:30 1月16日晚上 19:00-21:30 1月17日上午 09:00-11:30 东一楼 西239 请同学们积极参与，预祝取得好成绩。 电气学院 2026年12月23日"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10741.htm",
+      "title": "关于公布2026-2027学年第一学期工科数学分析、高等数学、数学物理方程串讲安排的通知",
+      "noticeDate": "2026-12-24",
+      "contentHash": "be05186264262ca1fc0632df3ce1f7b312150dcfddae91821694046f70eccac9",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-31",
+          "raw": "12月31日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10741.htm",
+          "location": {
+            "type": "body",
+            "start": 110,
+            "end": 116
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月31日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-30",
+          "raw": "12月30日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10741.htm",
+          "location": {
+            "type": "body",
+            "start": 160,
+            "end": 166
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月30日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-31",
+          "raw": "12月31日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10741.htm",
+          "location": {
+            "type": "body",
+            "start": 202,
+            "end": 208
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月31日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-27",
+          "raw": "12月27日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10741.htm",
+          "location": {
+            "type": "body",
+            "start": 244,
+            "end": 250
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月27日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-04",
+          "raw": "1月4日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10741.htm",
+          "location": {
+            "type": "body",
+            "start": 306,
+            "end": 310
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月4日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-07",
+          "raw": "1月7日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10741.htm",
+          "location": {
+            "type": "body",
+            "start": 361,
+            "end": 365
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月7日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-24",
+          "raw": "2026年12月24日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10741.htm",
+          "location": {
+            "type": "body",
+            "start": 440,
+            "end": 451
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月24日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 451,
+      "snippet": "各位相关同学： 为帮助大家解决在课程学习中遇到的问题，数学学院开设工科数学分析、高等数学I、II、III、V、数学物理方程串讲班（线上开通了直录播），详细安排见下表： 日期 上课时间 科目 串讲辅导内容 授课教师 地点 12月31日 19:00-22:30 数学物理方程 第1，2，3，5，6章 王宇莹 主楼A-104 12月30日 19:00-22:00 高等数学V 第1-5章 马军 主楼D-105 12月31日 19:00-22:00 高等数学V 第6-9章 马军 主楼D-105 12月27日 19:00-22:00 高数I,II,III,工科数学分析 极限、连续、微分学及其应用 王宁 中2-1200 1月4日 19:00-22:00 高数I,II,III,工科数学分析 —元函数积分学 刘康民 主楼D-104 1月7日 19:00-22:00 高数I,II,III,工科数学分析 常微分方程 王勇茂 主楼D-105 望同学们积极参加，预祝取得好成绩！ 数学与统计学院 2026年12月24日"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1093/9594.htm",
@@ -119807,6 +120115,84 @@
       "snippet": "各学院（部、中心）： 根据学校教学工作安排，本学期课堂教学活动已陆续进入尾声，即将进入期末考试阶段。为贯彻落实立德树人根本任务，严肃考试纪律，提升命题质量与阅卷规范化水平，维护学生基本权益，确保考试公平公正，现就加强期末考试命题、监考、阅卷及试卷检查的有关事项通知如下： 1.严格落实命题要求。各单位应依据课程教学大纲组织命题，明确命题基本准则，确保试题覆盖课程教学大纲要求的主要知识点，难度和区分度设置适宜，并规定试题类型与比例，制定清晰、可操作的评分细则和标准答案。采用电子化阅卷系统的课程，需严格按照电子化阅卷要求完成命题及答题卡制作。 2.加强监考培训。各单位应严格执行监考培训要求，考前对全体监考教师（含主、副监考）开展集中培训，确保所有监考人员熟悉考场规则、突发事件处置及违纪作弊认定处理流程，严格遵守考场纪律。监考期间，监考人员必须准时到岗，不得擅离职守或从事与监考无关的活动。 3.加强阅卷培训。各单位应严格落实阅卷培训要求，组织全体阅卷人员学习并熟悉阅卷规范和评分标准后，方可启动阅卷工作。"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1178/10738.htm",
+      "title": "关于提交2026年工程教育认证持续改进情况报告以及年度报备材料的通知",
+      "noticeDate": "2026-12-23",
+      "contentHash": "b3b6209de3890ab94e1b6c65df75e5dbf39575bc8eecfbf456a472912426d51b",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-01-22",
+          "raw": "2026年持续改进情况报告、年度报备材料的提交截止时间均为2027年1月22日。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10738.htm",
+          "location": {
+            "type": "body",
+            "start": 207,
+            "end": 247
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月22日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-22",
+          "raw": "1.请各认证专业按时提交资料，建议以文件夹形式把材料上传至网盘，然后将永久分享的链接地址提交至认证系统，同时将资料链接发送至教务处联系人邮箱：anneliu@xjtu.edu.cn，平台（https://eqem.eqea.edu.cn/engineeringLogin）操作方式参照附件3（该文件是12月22日系统内下载的版本以供参考，如有变化，以系统内最新版本为准）。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10738.htm",
+          "location": {
+            "type": "body",
+            "start": 320,
+            "end": 506
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月22日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-23",
+          "raw": "2026年12月23日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1178/10738.htm",
+          "location": {
+            "type": "body",
+            "start": 1542,
+            "end": 1553
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月23日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1553,
+      "snippet": "各有关学院： 根据中国工程教育专业认证协会《关于提交2026年工程教育认证持续改进情况报告以及年度报备材料的通知》（附件1），请相关学院按时提交持续改进情况报告及年度报备材料。 一、专业范围 需提交持续改进年度报备材料的专业（通过认证且在有效期内的所有专业）：机械工程、计算机科学与技术、材料科学与工程、车辆工程、自动化、电子科学与技术、微电子科学与工程、信息工程、能源与动力工程、核工程与核技术。 二、时间要求 2026年持续改进情况报告、年度报备材料的提交截止时间均为2027年1月22日。报告模板及报备材料要求参照《工程教育认证状态保持与持续改进工作指南（2025版）》（附件2）。建议尽量避开截止时间，“错峰”提交。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1179/10504.htm",
       "title": "关于征集推荐2026年度“人工智能+”虚拟仿真实验教学项目的通知",
       "noticeDate": "2026-10-09",
@@ -120496,6 +120882,114 @@
       ],
       "bodyLen": 3061,
       "snippet": "各学院、部（中心）及有关单位： 为深入贯彻党的二十届历次全会精神，落实《教育强国建设规划纲要（2024—2035年）》《国务院关于深入实施“人工智能＋”行动的意见》和《“人工智能＋教育”行动计划》部署，推进人工智能赋能高校创新创业教育改革，全国大学生创新创业实践联盟实盟拟于2026年12月下旬召开学术年会（2026），现征集优秀论文、大学生创新创业实践优秀案例、指导教师优秀事迹以及“人工智能+”优秀项目等，相关事宜通知如下： 一、优秀论文 本届征文关注的不是“是否使用了人工智能”，而是当创业的基本单元由团队转向个体，双创教育应当教什么、如何组织、如何评价。鼓励基于实证与改革实践，提出可验证、可迁移的理论判断与解决方案。 1.论文类别 论文主要分为新工科类、新医科类、新农科类、新文科类、“人工智能+”、其他等共六个类别。 2.论文内容 论文选题包括但不限于创新创业实践教育理论研究、创新创业实践教育改革发展研究等。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1179/10739.htm",
+      "title": "关于做好2026-2027学年第二学期本科生开放实验项目申报工作的通知",
+      "noticeDate": "2026-12-23",
+      "contentHash": "1ede465ba260d486ef447492a610faccd78bf4aede4b1c5ea4d59aae0f07f330",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-01-08",
+          "raw": "各学院（单位）务必于2027年1月8日前将本单位新开设的开放实验项目申报表（附件1）和汇总表（附件2）的电子版和签字盖章后的扫描版报送实践教学中心。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1179/10739.htm",
+          "location": {
+            "type": "body",
+            "start": 419,
+            "end": 493
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-23",
+          "raw": "2026年12月23日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1179/10739.htm",
+          "location": {
+            "type": "body",
+            "start": 678,
+            "end": 689
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月23日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 689,
+      "snippet": "各学院、教学实验中心（室）、重点实验室及有关单位： 根据《西安交通大学本科教学实验中心（室）开放办法》以及《关于国家级、省部级重点实验室对本科生开放的通知》（西交教〔2014〕18号）的有关规定，2026-2027学年第二学期本科生开放实验项目申报工作即将开始，现将有关事项通知如下： 一、申报程序 1、各实验室新开设的开放实验项目须填写“西安交通大学教学实验中心（室）、重点实验室开放实验项目申报表”报所在学院，所在学院组织专家对申报的开放实验项目进行评审，并将通过评审的开放实验项目报实践教学中心审批。国家级、省部级重点实验室向本科生开放的实验项目也纳入学校现有的开放实验项目管理范畴。 2、向实践教学中心审核备案且已开设过的开放实验项目，如无变化只须填写“西安交通大学2026-2027学年第二学期开放实验项目汇总表”。 二、申报注意事项 每个开放实验项目的计划学时数不得超过32学时，可接纳学生人数不得超过30人。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1179/10740.htm",
+      "title": "关于统计2026-2027学年第一学期开放实验项目的通知",
+      "noticeDate": "2026-12-23",
+      "contentHash": "baa64befa350c72822efd0e1edc1c7df5c7a0f00bc60eaa7de3ff81bd56e80f9",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-01-08",
+          "raw": "2、各学院（单位）务必于2027年1月8日前将本单位所承担的开放实验项目统计表的电子版和签字盖章后的扫描版报送实践教学中心。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1179/10740.htm",
+          "location": {
+            "type": "body",
+            "start": 147,
+            "end": 209
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-23",
+          "raw": "2026年12月23日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1179/10740.htm",
+          "location": {
+            "type": "body",
+            "start": 326,
+            "end": 337
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月23日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 337,
+      "snippet": "各学院、教学实验中心（室）、重点实验室及有关单位： 2026-2027学年第一学期即将结束，现将统计开放实验项目的工作安排通知如下： 1、各学院（单位）应按照《西安交通大学本科教学实验中心（室）开放办法》(西交教〔2007〕14号)文件中第二十一条的要求对本学期所承担的开放实验项目进行统计。 2、各学院（单位）务必于2027年1月8日前将本单位所承担的开放实验项目统计表的电子版和签字盖章后的扫描版报送实践教学中心。 联系人：张炜丽 联系电话：82667907 E-mail：zhangweili@xjtu.edu.cn 地址：实践教学中心（工程坊）A区513办公室 附件：西安交通大学2026-2027学年第一学期开放实验项目统计表 实践教学中心 2026年12月23日"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1180/10646.htm",
@@ -161329,6 +161823,40 @@
       ],
       "bodyLen": 8167,
       "snippet": "RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评通过名单 2026-12-15 RoboMaster 2027 机甲大师高校联盟赛裁判系统基础测评须知：https://bbs.robomaster.com/wiki/20204847/2290105?source=7 序号 学校名称 队伍名称 赛项 3V3对抗赛 步兵对抗赛 1 安徽大学 Supremacy √ √ 2 安徽开放大学 徽云御算 √ 3 安徽理工大学 鸿烈 √ √ 4 安徽信息工程学院 Artisans √ 5 澳门理工大学 九霄 √ √ 6 北部湾大学 飞虎 √ √ 7 北方工业大学 DreamTeam √ 8 北华航天工业学院 问天 √ 9 北京工业大学 PIP √ 10 北京航空航天大学 Transistor √ √ 11 北京化工大学 百花 √ √ 12 北京交通大学 BNGU √ √ 13 北京科技大学 Reborn √ 14 北京科技职业大学 Jaeger机甲猎人 √ 15 北京理工大学 追梦 √ 16 北京理工大学（珠海） 毅恒 √ 17 北京林业大学…"
+    },
+    {
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1961",
+      "title": "RoboMaster 2027 机甲大师超级对抗赛规则测评通过名单",
+      "noticeDate": "2026-12-23",
+      "contentHash": "39765e1ead22ebfb98245fdf5fee98ada98fd644852411630611ce693f3083aa",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-23",
+          "raw": "2026-12-23",
+          "sourceUrl": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1961",
+          "location": {
+            "type": "body",
+            "start": 34,
+            "end": 44
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026-12-23",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 2783,
+      "snippet": "RoboMaster 2027 机甲大师超级对抗赛规则测评通过名单 2026-12-23 RoboMaster 2027机甲大师超级对抗赛规则测评须知：https://bbs.robomaster.com/wiki/20204847/1970973?source=7 序号 学校名称 队伍名称 1 安徽信息工程学院 Artisans 2 澳门理工大学 九霄 3 北方工业大学 DreamTeam 4 北京工业大学 PIP 5 北京航空航天大学 Transistor 6 北京化工大学 百花 7 北京交通大学 BNGU 8 北京科技大学 Reborn 9 北京理工大学 追梦 10 北京理工大学（珠海） 毅恒 11 北京信息科技大学 星辰 12 常州大学 Climber 13 成都大学 Ultra 14 成都信息工程大学 风信子 15 大连理工大学 凌BUG 16 电子科技大学成都学院 微城市 17 电子科技大学中山学院 RoboBraver 18 东北大学 TDT 19 东北大学秦皇岛分校 征龙凌沧 20 东北林业大学 Ares 21 东莞理工学院 AC…"
     },
     {
       "url": "https://xjefy.cn/defsyy/info/5881/260321.htm",

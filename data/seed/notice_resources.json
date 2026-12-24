@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 218,
+  "count": 226,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -75158,7 +75158,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-23T06:09:23.925578+00:00",
+      "fetchedAt": "2026-12-24T06:16:34.242547+00:00",
       "downloadStatus": "success",
       "status": "empty",
       "error": "",
@@ -75210,7 +75210,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-23T06:09:26.830023+00:00",
+      "fetchedAt": "2026-12-24T06:16:38.000196+00:00",
       "downloadStatus": "success",
       "status": "empty",
       "error": "",
@@ -76699,6 +76699,166 @@
       "downloadStatus": "failed",
       "status": "failed",
       "error": "URLError:<urlopen error [Errno -2] Name or service not known>",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "64eb68801daf1f4d778ece749390e2ce370dfb522e062991012ce5e657cdf761",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18747785",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1179/10739.htm",
+      "kind": "attachment",
+      "name": "附件1：西安交通大学教学实验中心（室）、重点实验室开放实验项目申报表.doc",
+      "context": "",
+      "noticeBodyHash": "c0b2b35ed9a0bdc2637c7b0f4a6bef7de70272589cf0ccdf93943154aec3fcfc",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-24T06:16:20.735749+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "efeaf5b9250753ee43794165422616f3772daf9a46e42f5260f9f6e70688d783",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18747786",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1179/10739.htm",
+      "kind": "attachment",
+      "name": "附件2：西安交通大学2026-2027学年第二学期开放实验项目汇总表.xls",
+      "context": "",
+      "noticeBodyHash": "c0b2b35ed9a0bdc2637c7b0f4a6bef7de70272589cf0ccdf93943154aec3fcfc",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-24T06:16:22.142193+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "3658a1781a3b7fddf2705a98e440a80333647ed8574b3fa51a8d791251a72c54",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18747767",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1178/10738.htm",
+      "kind": "attachment",
+      "name": "附件1.《关于提交2026年工程教育认证持续改进情况报告以及年度报备材料的通知》.docx",
+      "context": "",
+      "noticeBodyHash": "4bbd64f70928ab498305cd896f7117eee4b49a0b2286b1a445ebfba3fd2adfb4",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-24T06:16:23.521221+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "ce01f8359be12495d98772c08b8a0f493d15ffe9e213d3ea5368b8547e27cd50",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18747769",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1178/10738.htm",
+      "kind": "attachment",
+      "name": "附件2. 工程教育认证状态保持与持续改进工作指南（2025版）.docx",
+      "context": "",
+      "noticeBodyHash": "4bbd64f70928ab498305cd896f7117eee4b49a0b2286b1a445ebfba3fd2adfb4",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-24T06:16:24.899806+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "bf8997a418307a409b101a90ea6c67a99bd44a8541625b7f35b4c56ff9c001a9",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18747768",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1178/10738.htm",
+      "kind": "attachment",
+      "name": "附件3.工程教育认证持续改进情况报告和年度报备材料提交操作说明.pdf",
+      "context": "",
+      "noticeBodyHash": "4bbd64f70928ab498305cd896f7117eee4b49a0b2286b1a445ebfba3fd2adfb4",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-24T06:16:26.784890+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "fb176f674a595e0429c5b322fd326ff352869015669f72a3a1b006be93f31f9d",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18747771",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1178/10738.htm",
+      "kind": "attachment",
+      "name": "附件4.工程教育认证状态保持与持续改进工作相关问题解答（Q&A）.docx",
+      "context": "",
+      "noticeBodyHash": "4bbd64f70928ab498305cd896f7117eee4b49a0b2286b1a445ebfba3fd2adfb4",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-24T06:16:29.026997+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "feb8fb6f87d985a1d51a690ed173f586d84140a0f92498cef7f47557f25fb640",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18747788",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1179/10740.htm",
+      "kind": "attachment",
+      "name": "附件：西安交通大学2026-2027学年第一学期实验中心(室)开放实验项目统计表.xls",
+      "context": "",
+      "noticeBodyHash": "345809e7d81825cbd94abb750a9fcf1b93fdc5cafaa77b1207f621de5d0bbc38",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-24T06:16:31.253143+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "527876c41bf7eeae510096a25e780085cd128c597d8429e61b84a00f1e81a5d4",
+      "url": "https://epe.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2067624004&wbfileid=18748293",
+      "noticeUrl": "https://epe.xjtu.edu.cn/info/1483/6086.htm",
+      "kind": "attachment",
+      "name": "材料评议合格名单.pdf",
+      "context": "",
+      "noticeBodyHash": "4256dee39df3ae184154fed22804890007886531a5bee9a741b2924596b3ec4e",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-24T06:16:32.632807+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
       "chunks": [],
       "images": []
     }
