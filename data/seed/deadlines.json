@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1376,
+  "count": 1377,
   "with_deadline": 182,
   "items": [
     {
@@ -151475,6 +151475,13 @@
     },
     {
       "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+      "deadline": null,
+      "score": 0,
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "schemaVersion": 2
+    },
+    {
+      "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
       "deadline": null,
       "score": 0,
       "error": "ValueError:body_not_found: no configured article selector matched",

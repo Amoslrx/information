@@ -1,18 +1,18 @@
 // 由 scripts/build_site_data.py 自动生成, 请勿手工编辑
-// 生成时间: 2026-12-24 14:18
+// 生成时间: 2026-12-25 14:14
 window.SITE_DATA = {
- "generatedAt": "2026-12-24 14:18",
+ "generatedAt": "2026-12-25 14:14",
  "stats": {
   "competitions": 94,
-  "notices": 2513,
-  "noticesMatched": 553,
-  "noticesCompetition": 913,
+  "notices": 2514,
+  "noticesMatched": 554,
+  "noticesCompetition": 914,
   "noticesCampus": 150,
   "noticesWithDeadline": 182,
   "competitionsOpen": 0,
   "competitionsSelecting": 0,
   "competitionsRecruiting": 0,
-  "today": "2026-12-24",
+  "today": "2026-12-25",
   "noticeFrom": "2003-12-19",
   "noticeTo": "2026-12-24",
   "eeDist": {
@@ -32,7 +32,7 @@ window.SITE_DATA = {
   "noticeCat": {
    "教学信息": 311,
    "其他": 916,
-   "学科竞赛": 832,
+   "学科竞赛": 833,
    "社会实践": 213,
    "等级考试": 67,
    "思政学习": 109,
@@ -41,7 +41,7 @@ window.SITE_DATA = {
   "noticeGroup": {
    "教学信息": 311,
    "其他": 916,
-   "学科竞赛": 899,
+   "学科竞赛": 900,
    "社会实践": 213,
    "思政学习": 109,
    "文体竞赛": 65
@@ -54,11 +54,11 @@ window.SITE_DATA = {
    "能动学院": 74,
    "ROBOCON官网": 16,
    "研究生院": 77,
+   "中国电工技术学会": 5,
    "RoboMaster官网": 33,
    "实践教学中心": 408,
    "校团委": 1062,
    "电气学院": 237,
-   "中国电工技术学会": 4,
    "西交新闻网": 3,
    "电工数学建模赛事官网": 20,
    "中国机器人大赛组委会": 10,
@@ -117,13 +117,13 @@ window.SITE_DATA = {
     "conflict": 1
    },
    "relatedCoverage": {
-    "total": 553,
+    "total": 554,
     "success": 531,
-    "failed": 17,
+    "failed": 18,
     "empty": 0,
     "pending": 5,
     "withFields": 531,
-    "successRate": 0.9602
+    "successRate": 0.9585
    },
    "currentCoverage": {
     "total": 111,
@@ -137,11 +137,11 @@ window.SITE_DATA = {
    "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 27,
+    "total": 21,
     "byStatus": {
-     "success": 7,
+     "success": 0,
      "empty": 1,
-     "failed": 19,
+     "failed": 20,
      "pending": 0
     }
    }
@@ -7760,7 +7760,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:07.614939+00:00",
+        "fetchedAt": "2026-12-25T06:12:10.767273+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -13255,7 +13255,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:07.614939+00:00",
+      "fetchedAt": "2026-12-25T06:12:10.767273+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -63539,7 +63539,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:01.921178+00:00",
+        "fetchedAt": "2026-12-25T06:12:07.372505+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63553,7 +63553,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:04.618734+00:00",
+        "fetchedAt": "2026-12-25T06:12:07.374684+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63567,7 +63567,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:05.556961+00:00",
+        "fetchedAt": "2026-12-25T06:12:08.753774+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63581,7 +63581,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:05.669140+00:00",
+        "fetchedAt": "2026-12-25T06:12:08.912561+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63595,7 +63595,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:06.146484+00:00",
+        "fetchedAt": "2026-12-25T06:12:08.914527+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63609,7 +63609,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:06.584549+00:00",
+        "fetchedAt": "2026-12-25T06:12:09.822308+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -65010,7 +65010,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:01.921178+00:00",
+      "fetchedAt": "2026-12-25T06:12:07.372505+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65024,7 +65024,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:04.618734+00:00",
+      "fetchedAt": "2026-12-25T06:12:07.374684+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65066,7 +65066,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:05.556961+00:00",
+      "fetchedAt": "2026-12-25T06:12:08.753774+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65080,7 +65080,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:05.669140+00:00",
+      "fetchedAt": "2026-12-25T06:12:08.912561+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65094,7 +65094,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:06.146484+00:00",
+      "fetchedAt": "2026-12-25T06:12:08.914527+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65108,7 +65108,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:06.584549+00:00",
+      "fetchedAt": "2026-12-25T06:12:09.822308+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -66017,7 +66017,7 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-24T06:16:01.921178+00:00",
+    "fetchedAt": "2026-12-25T06:12:07.372505+00:00",
     "association": {
      "year": null,
      "yearEnd": null,
@@ -92664,7 +92664,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:13.602712+00:00",
+        "fetchedAt": "2026-12-25T06:12:16.015292+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -93483,7 +93483,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:13.602712+00:00",
+      "fetchedAt": "2026-12-25T06:12:16.015292+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -98214,7 +98214,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:06.733082+00:00",
+        "fetchedAt": "2026-12-25T06:12:09.825648+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -99687,7 +99687,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:06.733082+00:00",
+      "fetchedAt": "2026-12-25T06:12:09.825648+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -167594,7 +167594,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:08.804969+00:00",
+        "fetchedAt": "2026-12-25T06:12:12.105115+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168759,7 +168759,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:11.611761+00:00",
+        "fetchedAt": "2026-12-25T06:12:14.042876+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -169128,7 +169128,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:11.626255+00:00",
+        "fetchedAt": "2026-12-25T06:12:14.972738+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -175468,7 +175468,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:08.102922+00:00",
+        "fetchedAt": "2026-12-25T06:12:12.063904+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -182289,7 +182289,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:09.271797+00:00",
+        "fetchedAt": "2026-12-25T06:12:13.300177+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -184754,7 +184754,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:09.822346+00:00",
+        "fetchedAt": "2026-12-25T06:12:14.017979+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -187209,7 +187209,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:08.102922+00:00",
+      "fetchedAt": "2026-12-25T06:12:12.063904+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187223,7 +187223,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:08.804969+00:00",
+      "fetchedAt": "2026-12-25T06:12:12.105115+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187545,7 +187545,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:09.271797+00:00",
+      "fetchedAt": "2026-12-25T06:12:13.300177+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187559,7 +187559,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:09.822346+00:00",
+      "fetchedAt": "2026-12-25T06:12:14.017979+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187930,7 +187930,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:11.611761+00:00",
+      "fetchedAt": "2026-12-25T06:12:14.042876+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -188552,7 +188552,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:11.626255+00:00",
+      "fetchedAt": "2026-12-25T06:12:14.972738+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240180,7 +240180,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:04.774614+00:00",
+        "fetchedAt": "2026-12-25T06:12:07.376457+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240551,6 +240551,12 @@ window.SITE_DATA = {
      },
      "notices": [
       {
+       "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+       "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+       "date": "2026-12-23",
+       "hasBody": false
+      },
+      {
        "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
        "title": "关于举办第六届高校电气电子工程创新大赛的通知",
        "date": "2026-12-01",
@@ -240572,9 +240578,23 @@ window.SITE_DATA = {
        "groups": "fetch_failed"
       },
       "noticeCounts": {
-       "fetch_failed": 1
+       "fetch_failed": 2
       },
       "notices": [
+       {
+        "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+        "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+        "date": "2026-12-23",
+        "state": "fetch_failed",
+        "fetchStatus": "failed",
+        "error": "ValueError:body_not_found: no configured article selector matched",
+        "fetchedAt": "2026-12-25T06:12:07.373868+00:00",
+        "hasFields": false,
+        "resourceHints": [],
+        "identityConflicts": [],
+        "editionId": "9ab390d65ca73938",
+        "identityState": "needs_review"
+       },
        {
         "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
         "title": "关于举办第六届高校电气电子工程创新大赛的通知",
@@ -240582,7 +240602,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-24T06:16:04.818900+00:00",
+        "fetchedAt": "2026-12-25T06:12:08.719042+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240611,10 +240631,10 @@ window.SITE_DATA = {
     ],
     "hasRelatedNotice": true,
     "hasCurrentNotice": true,
-    "noticeCount": 3,
+    "noticeCount": 4,
     "currentNoticeCount": 1,
     "noticeCounts": {
-     "fetch_failed": 2,
+     "fetch_failed": 3,
      "confirmed": 1
     },
     "currentNoticeCounts": {
@@ -240622,13 +240642,27 @@ window.SITE_DATA = {
     },
     "notices": [
      {
+      "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+      "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+      "date": "2026-12-23",
+      "state": "fetch_failed",
+      "fetchStatus": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fetchedAt": "2026-12-25T06:12:07.373868+00:00",
+      "hasFields": false,
+      "resourceHints": [],
+      "identityConflicts": [],
+      "editionId": "9ab390d65ca73938",
+      "identityState": "needs_review"
+     },
+     {
       "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
       "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
       "date": "2026-12-09",
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:04.774614+00:00",
+      "fetchedAt": "2026-12-25T06:12:07.376457+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240642,7 +240676,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-24T06:16:04.818900+00:00",
+      "fetchedAt": "2026-12-25T06:12:08.719042+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240855,11 +240889,11 @@ window.SITE_DATA = {
      }
     ]
    },
-   "noticeCount": 3,
+   "noticeCount": 4,
    "latestNotice": {
-    "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
-    "date": "2026-12-09",
-    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+    "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+    "date": "2026-12-23",
+    "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
     "competition": "高校电气电子工程创新大赛",
     "moeNo": null,
     "site": "中国电工技术学会",
@@ -240874,41 +240908,26 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-24T06:16:04.774614+00:00",
+    "fetchedAt": "2026-12-25T06:12:07.373868+00:00",
     "association": {
-     "year": 2028,
-     "yearEnd": 2028,
-     "edition": 7,
-     "editionLabel": "第七届",
+     "year": null,
+     "yearEnd": null,
+     "edition": 6,
+     "editionLabel": "第六届",
      "ambiguous": false,
-     "phase": "national",
-     "stage": "决赛",
-     "noticeType": "announcement",
-     "evidence": [
-      {
-       "value": "2028",
-       "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
-       "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
-       "location": {
-        "type": "title",
-        "start": 0,
-        "end": 36
-       },
-       "method": "rule",
-       "verification": "source_matched",
-       "flags": [],
-       "trackId": null
-      }
-     ],
+     "phase": null,
+     "stage": null,
+     "noticeType": "registration",
+     "evidence": [],
      "editionEvidence": [
       {
-       "value": "第七届",
-       "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
-       "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+       "value": "第六届",
+       "raw": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+       "sourceUrl": "https://www.ces.org.cn/html/report/26122548-1.htm",
        "location": {
         "type": "title",
         "start": 0,
-        "end": 36
+        "end": 44
        },
        "method": "rule",
        "verification": "source_matched",
@@ -240916,28 +240935,15 @@ window.SITE_DATA = {
        "trackId": null
       }
      ],
-     "phaseEvidence": {
-      "value": "全国总决赛",
-      "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
-      "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
-      "location": {
-       "type": "title",
-       "start": 0,
-       "end": 36
-      },
-      "method": "rule",
-      "verification": "source_matched",
-      "flags": [],
-      "trackId": null
-     },
+     "phaseEvidence": null,
      "typeEvidence": {
-      "value": "announcement",
-      "raw": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
-      "sourceUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+      "value": "registration",
+      "raw": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+      "sourceUrl": "https://www.ces.org.cn/html/report/26122548-1.htm",
       "location": {
        "type": "title",
        "start": 0,
-       "end": 36
+       "end": 44
       },
       "method": "rule",
       "verification": "source_matched",
@@ -240947,15 +240953,15 @@ window.SITE_DATA = {
      "identityConflicts": [],
      "identityMethod": "title",
      "competitionMethod": "catalogue_match",
-     "editionId": "9a8bfa5ab7985abf",
+     "editionId": "9ab390d65ca73938",
      "resultTrack": null,
-     "editionLabelResolved": "2028 年 · 第7届"
+     "editionLabelResolved": "第6届"
     },
-    "displayGroupUrl": "https://www.ces.org.cn/html/report/26121315-1.htm",
+    "displayGroupUrl": "https://www.ces.org.cn/html/report/26122548-1.htm",
     "repostSources": [
      {
-      "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
-      "date": "2026-12-09",
+      "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+      "date": "2026-12-23",
       "sourceLabel": "中国电工技术学会 · 通知公告"
      }
     ],
@@ -240970,7 +240976,7 @@ window.SITE_DATA = {
    "isRecruiting": false,
    "cadence": {
     "months": {
-     "12": 3
+     "12": 4
     },
     "stableMonths": [
      12
@@ -241528,7 +241534,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:01.921178+00:00",
+   "fetchedAt": "2026-12-25T06:12:07.372505+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -242967,6 +242973,83 @@ window.SITE_DATA = {
      "url": "https://jwc.xjtu.edu.cn/info/1179/10739.htm",
      "date": "2026-12-23",
      "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+   "date": "2026-12-23",
+   "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+   "competition": "高校电气电子工程创新大赛",
+   "moeNo": null,
+   "site": "中国电工技术学会",
+   "sourceLabel": "中国电工技术学会 · 通知公告",
+   "dateUnavailableReason": "",
+   "isCompetition": true,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "学科竞赛",
+   "group": "学科竞赛",
+   "fetchStatus": "failed",
+   "fetchError": "ValueError:body_not_found: no configured article selector matched",
+   "fetchedAt": "2026-12-25T06:12:07.373868+00:00",
+   "association": {
+    "year": null,
+    "yearEnd": null,
+    "edition": 6,
+    "editionLabel": "第六届",
+    "ambiguous": false,
+    "phase": null,
+    "stage": null,
+    "noticeType": "registration",
+    "evidence": [],
+    "editionEvidence": [
+     {
+      "value": "第六届",
+      "raw": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+      "sourceUrl": "https://www.ces.org.cn/html/report/26122548-1.htm",
+      "location": {
+       "type": "title",
+       "start": 0,
+       "end": 44
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    ],
+    "phaseEvidence": null,
+    "typeEvidence": {
+     "value": "registration",
+     "raw": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+     "sourceUrl": "https://www.ces.org.cn/html/report/26122548-1.htm",
+     "location": {
+      "type": "title",
+      "start": 0,
+      "end": 44
+     },
+     "method": "rule",
+     "verification": "source_matched",
+     "flags": [],
+     "trackId": null
+    },
+    "identityConflicts": [],
+    "identityMethod": "title",
+    "competitionMethod": "catalogue_match",
+    "editionId": "9ab390d65ca73938",
+    "resultTrack": null,
+    "editionLabelResolved": "第6届"
+   },
+   "displayGroupUrl": "https://www.ces.org.cn/html/report/26122548-1.htm",
+   "repostSources": [
+    {
+     "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+     "date": "2026-12-23",
+     "sourceLabel": "中国电工技术学会 · 通知公告"
     }
    ],
    "revisionLinks": []
@@ -247266,7 +247349,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:04.618734+00:00",
+   "fetchedAt": "2026-12-25T06:12:07.374684+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -255088,7 +255171,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:04.774614+00:00",
+   "fetchedAt": "2026-12-25T06:12:07.376457+00:00",
    "association": {
     "year": 2028,
     "yearEnd": 2028,
@@ -264207,7 +264290,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:04.818900+00:00",
+   "fetchedAt": "2026-12-25T06:12:08.719042+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -290534,7 +290617,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:05.556961+00:00",
+   "fetchedAt": "2026-12-25T06:12:08.753774+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -292804,7 +292887,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:05.669140+00:00",
+   "fetchedAt": "2026-12-25T06:12:08.912561+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -295658,7 +295741,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:06.146484+00:00",
+   "fetchedAt": "2026-12-25T06:12:08.914527+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -311672,7 +311755,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-24T06:16:06.356469+00:00",
+   "fetchedAt": "2026-12-25T06:12:09.816767+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -316553,7 +316636,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:06.584549+00:00",
+   "fetchedAt": "2026-12-25T06:12:09.822308+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -472578,7 +472661,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:06.733082+00:00",
+   "fetchedAt": "2026-12-25T06:12:09.825648+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -566187,7 +566270,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-24T06:16:07.153954+00:00",
+   "fetchedAt": "2026-12-25T06:12:10.527043+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -595283,7 +595366,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:07.614939+00:00",
+   "fetchedAt": "2026-12-25T06:12:10.767273+00:00",
    "association": {
     "year": 2025,
     "yearEnd": 2025,
@@ -695122,7 +695205,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:08.102922+00:00",
+   "fetchedAt": "2026-12-25T06:12:12.063904+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -704142,7 +704225,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:08.804969+00:00",
+   "fetchedAt": "2026-12-25T06:12:12.105115+00:00",
    "association": {
     "year": 2021,
     "yearEnd": 2021,
@@ -730494,7 +730577,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:09.271797+00:00",
+   "fetchedAt": "2026-12-25T06:12:13.300177+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -735711,7 +735794,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:09.822346+00:00",
+   "fetchedAt": "2026-12-25T06:12:14.017979+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -738784,7 +738867,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:11.611761+00:00",
+   "fetchedAt": "2026-12-25T06:12:14.042876+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -753262,7 +753345,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:11.626255+00:00",
+   "fetchedAt": "2026-12-25T06:12:14.972738+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -837660,7 +837743,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "empty",
    "fetchError": "empty_content",
-   "fetchedAt": "2026-12-24T06:16:11.633843+00:00",
+   "fetchedAt": "2026-12-25T06:12:16.009317+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -838801,7 +838884,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-24T06:16:13.602712+00:00",
+   "fetchedAt": "2026-12-25T06:12:16.015292+00:00",
    "association": {
     "year": 2026,
     "yearEnd": 2026,
@@ -838873,7 +838956,7 @@ window.SITE_DATA = {
   "9": 222,
   "10": 226,
   "11": 217,
-  "12": 231
+  "12": 232
  },
  "cadenceCount": 51,
  "quickLinks": [

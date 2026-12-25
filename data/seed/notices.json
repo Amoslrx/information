@@ -180,19 +180,19 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2513,
-  "matched_count": 553,
-  "competition_related_count": 913,
+  "count": 2514,
+  "matched_count": 554,
+  "competition_related_count": 914,
   "by_site": {
     "教务处": 565,
     "能动学院": 74,
     "ROBOCON官网": 16,
     "研究生院": 77,
+    "中国电工技术学会": 5,
     "RoboMaster官网": 33,
     "实践教学中心": 408,
     "校团委": 1062,
     "电气学院": 237,
-    "中国电工技术学会": 4,
     "西交新闻网": 3,
     "电工数学建模赛事官网": 20,
     "中国机器人大赛组委会": 10,
@@ -203,9 +203,9 @@
   "by_site_competition": {
     "ROBOCON官网": 11,
     "研究生院": 68,
+    "中国电工技术学会": 4,
     "实践教学中心": 336,
     "教务处": 188,
-    "中国电工技术学会": 3,
     "校团委": 210,
     "RoboMaster官网": 12,
     "电气学院": 22,
@@ -297,6 +297,18 @@
       "moe_no": "",
       "matched_keyword": "",
       "is_competition": false
+    },
+    {
+      "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+      "date": "2026-12-23",
+      "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+      "site": "中国电工技术学会",
+      "source": "ces",
+      "sourceLabel": "中国电工技术学会 · 通知公告",
+      "competition": "高校电气电子工程创新大赛",
+      "moe_no": "",
+      "matched_keyword": "高校电气电子工程创新大赛",
+      "is_competition": true
     },
     {
       "title": "RoboMaster 2027 机甲大师超级对抗赛规则测评通过名单",

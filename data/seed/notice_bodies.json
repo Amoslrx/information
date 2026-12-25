@@ -9,43 +9,13 @@
   "retries": 1,
   "targets": [
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1093/10741.htm",
-    "title": "关于公布2026-2027学年第一学期工科数学分析、高等数学、数学物理方程串讲安排的通知",
-    "priority": null
-   },
-   {
-    "url": "https://epe.xjtu.edu.cn/info/1483/6086.htm",
-    "title": "2027年能源与动力工程学院博士申请考核制材料评议结果公示",
-    "priority": null
-   },
-   {
     "url": "https://www.robocon.org.cn/sys-nd/142.html",
     "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
     "priority": null
    },
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1179/10740.htm",
-    "title": "关于统计2026-2027学年第一学期开放实验项目的通知",
-    "priority": null
-   },
-   {
-    "url": "https://gs.xjtu.edu.cn/info/1179/11872.htm",
-    "title": "关于第二十二届中国研究生电子设计竞赛 “飞腾”企业命题发布的通知",
-    "priority": null
-   },
-   {
-    "url": "https://jwc.xjtu.edu.cn/info/1178/10738.htm",
-    "title": "关于提交2026年工程教育认证持续改进情况报告以及年度报备材料的通知",
-    "priority": null
-   },
-   {
-    "url": "https://jwc.xjtu.edu.cn/info/1179/10739.htm",
-    "title": "关于做好2026-2027学年第二学期本科生开放实验项目申报工作的通知",
-    "priority": null
-   },
-   {
-    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1961",
-    "title": "RoboMaster 2027 机甲大师超级对抗赛规则测评通过名单",
+    "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+    "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
     "priority": null
    },
    {
@@ -145,18 +115,18 @@
    }
   ],
   "byStatus": {
-   "success": 7,
+   "success": 0,
    "empty": 1,
-   "failed": 19,
+   "failed": 20,
    "pending": 0
   }
  },
  "byStatus": {
   "success": 1356,
   "empty": 1,
-  "failed": 19
+  "failed": 20
  },
- "count": 1376,
+ "count": 1377,
  "withBody": 1356,
  "items": [
   {
@@ -165,7 +135,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-24T06:16:13.602712+00:00",
+   "fetchedAt": "2026-12-25T06:12:16.015292+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -186,11 +156,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:39:02.079141+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -215,9 +180,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:13.602712+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:16.015292+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -225,7 +195,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-24T06:16:11.633843+00:00",
+   "fetchedAt": "2026-12-25T06:12:16.009317+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -246,11 +216,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-15T19:39:01.687133+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -275,9 +240,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-24T06:16:11.633843+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-25T06:12:16.009317+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -285,7 +255,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-24T06:16:11.626255+00:00",
+   "fetchedAt": "2026-12-25T06:12:14.972738+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -306,11 +276,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:39:01.367815+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -335,9 +300,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:11.626255+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:14.972738+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -345,7 +315,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-24T06:16:11.611761+00:00",
+   "fetchedAt": "2026-12-25T06:12:14.042876+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -366,11 +336,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:39:00.032068+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -395,9 +360,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:11.611761+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:14.042876+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -405,7 +375,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-24T06:16:09.822346+00:00",
+   "fetchedAt": "2026-12-25T06:12:14.017979+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -426,11 +396,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:59.882041+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -455,9 +420,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:09.822346+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:14.017979+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -465,7 +435,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-24T06:16:09.271797+00:00",
+   "fetchedAt": "2026-12-25T06:12:13.300177+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -486,11 +456,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:59.032660+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -515,9 +480,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:09.271797+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:13.300177+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -525,7 +495,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-24T06:16:08.804969+00:00",
+   "fetchedAt": "2026-12-25T06:12:12.105115+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -546,11 +516,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:57.992693+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -575,9 +540,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:08.804969+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:12.105115+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -585,7 +555,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-24T06:16:08.102922+00:00",
+   "fetchedAt": "2026-12-25T06:12:12.063904+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -606,11 +576,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:57.777206+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -635,9 +600,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:08.102922+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:12.063904+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -645,7 +615,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-24T06:16:07.614939+00:00",
+   "fetchedAt": "2026-12-25T06:12:10.767273+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -666,11 +636,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:57.570434+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -695,9 +660,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:07.614939+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:10.767273+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -705,7 +675,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-24T06:16:07.153954+00:00",
+   "fetchedAt": "2026-12-25T06:12:10.527043+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -726,11 +696,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-15T19:38:56.291280+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -755,9 +720,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-24T06:16:07.153954+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-25T06:12:10.527043+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -765,7 +735,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-24T06:16:06.733082+00:00",
+   "fetchedAt": "2026-12-25T06:12:09.825648+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -786,11 +756,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:56.290607+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -815,9 +780,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:06.733082+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:09.825648+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -825,7 +795,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-24T06:16:06.584549+00:00",
+   "fetchedAt": "2026-12-25T06:12:09.822308+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -846,11 +816,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:56.290065+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -875,9 +840,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:06.584549+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:09.822308+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -885,7 +855,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-24T06:16:06.356469+00:00",
+   "fetchedAt": "2026-12-25T06:12:09.816767+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -906,11 +876,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-15T19:38:56.158016+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -935,9 +900,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-24T06:16:06.356469+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-25T06:12:09.816767+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -945,7 +915,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-24T06:16:06.146484+00:00",
+   "fetchedAt": "2026-12-25T06:12:08.914527+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -966,11 +936,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:54.856380+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -995,9 +960,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:06.146484+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:08.914527+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -1005,7 +975,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-24T06:16:05.669140+00:00",
+   "fetchedAt": "2026-12-25T06:12:08.912561+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1026,11 +996,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:54.783308+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1055,9 +1020,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:05.669140+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:08.912561+00:00"
     }
    ],
-   "totalAttempts": 45
+   "totalAttempts": 46
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1065,7 +1035,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-24T06:16:05.556961+00:00",
+   "fetchedAt": "2026-12-25T06:12:08.753774+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1086,11 +1056,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:54.600740+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1115,9 +1080,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:05.556961+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:08.753774+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1125,7 +1095,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-24T06:16:04.818900+00:00",
+   "fetchedAt": "2026-12-25T06:12:08.719042+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1146,11 +1116,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:54.151053+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1175,9 +1140,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:04.818900+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:08.719042+00:00"
     }
    ],
-   "totalAttempts": 18
+   "totalAttempts": 19
   },
   {
    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
@@ -1185,7 +1155,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-09",
    "source": "ces",
-   "fetchedAt": "2026-12-24T06:16:04.774614+00:00",
+   "fetchedAt": "2026-12-25T06:12:07.376457+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1206,11 +1176,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-15T19:38:53.262781+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1235,9 +1200,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:04.774614+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:07.376457+00:00"
     }
    ],
-   "totalAttempts": 12
+   "totalAttempts": 13
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/141.html",
@@ -1245,7 +1215,7 @@
    "site": "ROBOCON官网",
    "date": "2026-12-16",
    "source": "robocon",
-   "fetchedAt": "2026-12-24T06:16:04.618734+00:00",
+   "fetchedAt": "2026-12-25T06:12:07.374684+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1290,9 +1260,94 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-24T06:16:04.618734+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:07.374684+00:00"
     }
    ],
-   "totalAttempts": 5
+   "totalAttempts": 6
+  },
+  {
+   "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+   "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+   "site": "中国电工技术学会",
+   "date": "2026-12-23",
+   "source": "ces",
+   "fetchedAt": "2026-12-25T06:12:07.373868+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:07.373868+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://www.robocon.org.cn/sys-nd/142.html",
+   "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
+   "site": "ROBOCON官网",
+   "date": "2026-12-23",
+   "source": "robocon",
+   "fetchedAt": "2026-12-25T06:12:07.372505+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-23T06:09:08.616564+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-24T06:16:01.921178+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:07.372505+00:00"
+    }
+   ],
+   "totalAttempts": 3
   },
   {
    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1961",
@@ -5200,46 +5255,6 @@
     }
    ],
    "totalAttempts": 1
-  },
-  {
-   "url": "https://www.robocon.org.cn/sys-nd/142.html",
-   "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
-   "site": "ROBOCON官网",
-   "date": "2026-12-23",
-   "source": "robocon",
-   "fetchedAt": "2026-12-24T06:16:01.921178+00:00",
-   "status": "failed",
-   "error": "ValueError:body_not_found: no configured article selector matched",
-   "contentHash": "",
-   "contentParserVersion": 2,
-   "body": "",
-   "bodyHtml": "",
-   "bodyLen": 0,
-   "excerpt": "",
-   "paragraphs": [],
-   "tables": [],
-   "blocks": [],
-   "images": [],
-   "attachments": [],
-   "links": [],
-   "contact": "",
-   "phone": "",
-   "email": "",
-   "qq": "",
-   "attempts": 1,
-   "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:08.616564+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:01.921178+00:00"
-    }
-   ],
-   "totalAttempts": 2
   },
   {
    "url": "https://epe.xjtu.edu.cn/info/1483/6086.htm",

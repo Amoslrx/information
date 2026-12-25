@@ -75158,7 +75158,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-24T06:16:34.242547+00:00",
+      "fetchedAt": "2026-12-25T06:12:37.360852+00:00",
       "downloadStatus": "success",
       "status": "empty",
       "error": "",
@@ -75210,7 +75210,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-24T06:16:38.000196+00:00",
+      "fetchedAt": "2026-12-25T06:12:40.048965+00:00",
       "downloadStatus": "success",
       "status": "empty",
       "error": "",
@@ -76715,7 +76715,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-24T06:16:20.735749+00:00",
+      "fetchedAt": "2026-12-25T06:12:23.428464+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76735,7 +76735,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-24T06:16:22.142193+00:00",
+      "fetchedAt": "2026-12-25T06:12:24.840984+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76755,7 +76755,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-24T06:16:23.521221+00:00",
+      "fetchedAt": "2026-12-25T06:12:26.272954+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76775,7 +76775,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-24T06:16:24.899806+00:00",
+      "fetchedAt": "2026-12-25T06:12:27.689015+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76795,7 +76795,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-24T06:16:26.784890+00:00",
+      "fetchedAt": "2026-12-25T06:12:28.801241+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76815,7 +76815,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-24T06:16:29.026997+00:00",
+      "fetchedAt": "2026-12-25T06:12:29.923828+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76835,7 +76835,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-24T06:16:31.253143+00:00",
+      "fetchedAt": "2026-12-25T06:12:31.061167+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76855,7 +76855,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-24T06:16:32.632807+00:00",
+      "fetchedAt": "2026-12-25T06:12:32.186586+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
