@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1377,
+  "count": 1379,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -563,6 +563,266 @@
         "requiredMaterials": [],
         "timeline": [],
         "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "title": "关于开展第二批基于思源学堂的AI课程培育项目立项工作的通知",
+      "date": "2026-12-25",
+      "contentHash": "171204c0c66faa1aed412467ebe0c9b0603b3da4121ee192cf0a73d19a8e1c0a",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "171204c0c66faa1aed412467ebe0c9b0603b3da4121ee192cf0a73d19a8e1c0a",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": null,
+            "raw": "申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+            "location": {
+              "type": "body",
+              "start": 161,
+              "end": 238
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "invalid_date"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2.0",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-05",
+            "raw": "课程团队填写《基于思源学堂的AI课程培育项目申报书》（附件1），经学院审核盖章后于1月5日前通过教学项目管理系统（http://jxxmgl.xjtu.edu.cn/）提交。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+            "location": {
+              "type": "body",
+              "start": 1082,
+              "end": 1169
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "submission",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月5日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-25",
+            "raw": "2026年12月25日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+            "location": {
+              "type": "body",
+              "start": 1240,
+              "end": 1251
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月25日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "李柯廷",
+              "raw": "联系人：李柯廷",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+              "location": {
+                "type": "body",
+                "start": 1170,
+                "end": 1177
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82668178",
+                "raw": "联系电话：82668178",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1178,
+                  "end": 1191
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+      "title": "关于首批项目制教学改革专题研究项目立项结果的公示",
+      "date": "2026-12-25",
+      "contentHash": "be564669fcaac9b668eddf543325fa9d3209c42ce2fbe5f81e5bb967ca168ccf",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "be564669fcaac9b668eddf543325fa9d3209c42ce2fbe5f81e5bb967ca168ccf",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-25",
+            "raw": "公示期：2026年12月25日至12月28日。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+            "location": {
+              "type": "body",
+              "start": 109,
+              "end": 132
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "date_range"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月25日",
+            "endDate": "2026-12-28",
+            "superseded": false
+          },
+          {
+            "value": "2026-12-28",
+            "raw": "公示期：2026年12月25日至12月28日。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+            "location": {
+              "type": "body",
+              "start": 109,
+              "end": 132
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "range_endpoint"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月28日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-25",
+            "raw": "2026年12月25日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+            "location": {
+              "type": "body",
+              "start": 254,
+              "end": 265
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月25日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "吴愿晶",
+              "raw": "联系人：吴愿晶",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+              "location": {
+                "type": "body",
+                "start": 189,
+                "end": 196
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [
+              {
+                "value": "yuanjing96@xjtu.edu.cn",
+                "raw": "邮箱：yuanjing96@xjtu.edu.cn",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+                "location": {
+                  "type": "body",
+                  "start": 197,
+                  "end": 222
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
         "groups": [],
         "model": {
           "status": "disabled",

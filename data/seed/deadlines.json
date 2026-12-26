@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1377,
+  "count": 1379,
   "with_deadline": 182,
   "items": [
     {
@@ -97247,6 +97247,85 @@
       "snippet": "各学院（部、中心）及有关单位： 根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》，经教师申报、学院推荐、网络评审，共评出参加现场答辩的项目共计73项。学校将于近期（预计下周）组织现场答辩，请参加答辩的项目负责人提前做好准备。具体安排如下： 1.每个项目答辩时间为7分钟，其中自述5分钟，专家提问2分钟，请各项目负责人准备PPT答辩材料。 2.答辩人主要围绕申报项目的课程（群）项目制教学改革进行答辩，重点陈述：（1）申报项目的研究目标与解决的主要问题、依托改革课程的基本情况和拟试点学期；（2）项目研究内容（即项目制教学内容，主要包括重构教学内容、组织模式和考核评价方法，课程大纲调整情况和课内项目或课程群综合项目清单，教学团队建设等）；（3）创新点、实施计划与预期成果等。 3.具体答辩分组、时间地点另行通知。 联系人：郑娟、吴愿晶 联系电话：82668306 附件：首批项目制教学改革专题研究项目答辩名单 教务处 2026年12月8日"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+      "title": "关于首批项目制教学改革专题研究项目立项结果的公示",
+      "noticeDate": "2026-12-25",
+      "contentHash": "be564669fcaac9b668eddf543325fa9d3209c42ce2fbe5f81e5bb967ca168ccf",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-25",
+          "raw": "公示期：2026年12月25日至12月28日。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+          "location": {
+            "type": "body",
+            "start": 109,
+            "end": 132
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "date_range"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月25日",
+          "endDate": "2026-12-28",
+          "superseded": false
+        },
+        {
+          "value": "2026-12-28",
+          "raw": "公示期：2026年12月25日至12月28日。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+          "location": {
+            "type": "body",
+            "start": 109,
+            "end": 132
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "range_endpoint"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月28日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-25",
+          "raw": "2026年12月25日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+          "location": {
+            "type": "body",
+            "start": 254,
+            "end": 265
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月25日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 265,
+      "snippet": "各学院（部、中心）及有关单位： 根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》要求，经教师申报、学院推荐、网络评审和答辩评审，共评出项目制教学改革专题研究项目50项（见附件）。根据工作程序，现进行公示。 公示期：2026年12月25日至12月28日。 公示期间如有异议，请以书面形式写清相关内容，并署姓名、工作单位和联系电话后提交至教务处（主楼E座1304室）。 联系人：吴愿晶 邮箱：yuanjing96@xjtu.edu.cn 附件：首批项目制教学改革专题研究项目立项结果公示名单 教务处 2026年12月25日"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1171/10141.htm",
       "title": "关于2026年春季体质健康标准测试的通知",
       "noticeDate": "2026-05-12",
@@ -119552,6 +119631,87 @@
       ],
       "bodyLen": 1541,
       "snippet": "各学院（部、中心）及有关教学单位： 为持续推动数智赋能与教育教学深度融合，充分利用在线课程资源进行线上线下相结合的混合式教学模式改革，培养学生自主学习能力，促进教学质量提升，根据《西安交通大学在线课程建设应用与管理办法》（西交教〔2022〕42号，以下简称《办法》），现就2026—2027学年第二学期混合式教学计划申请有关事项通知如下： 一、申请要求 1.申请人需为2026—2027学年第二学期本科教学任务课程的主讲教师。 2.不同课程代码、不同授课教师的课程在线上不能合班进行教学，须按课序号分别申请。 3.所申请课程需具备线上教学资源（包含自建的在线开放课程、可申请引用其他高校国家级线上一流课程）， 并基于线上教学资源所在平台与线下实体课堂面向我校在校学生开展线上线下相结合的混合式教学应用。 4.主讲教师开展混合式教学的学时及考核要求以申报系统填写说明为准。"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "title": "关于开展第二批基于思源学堂的AI课程培育项目立项工作的通知",
+      "noticeDate": "2026-12-25",
+      "contentHash": "171204c0c66faa1aed412467ebe0c9b0603b3da4121ee192cf0a73d19a8e1c0a",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": null,
+          "raw": "申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+          "location": {
+            "type": "body",
+            "start": 161,
+            "end": 238
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "invalid_date"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2.0",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-05",
+          "raw": "课程团队填写《基于思源学堂的AI课程培育项目申报书》（附件1），经学院审核盖章后于1月5日前通过教学项目管理系统（http://jxxmgl.xjtu.edu.cn/）提交。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+          "location": {
+            "type": "body",
+            "start": 1082,
+            "end": 1169
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月5日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-25",
+          "raw": "2026年12月25日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+          "location": {
+            "type": "body",
+            "start": 1240,
+            "end": 1251
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月25日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1251,
+      "snippet": "各学院（部、中心）及有关单位： 为持续推动人工智能技术与教育教学深度融合，积极探索AI赋能课堂教学的创新模式，深化“以学生为中心”的课堂革命，培育并推广兼具前瞻性、创新性与实用性的智慧课程，为提升人才培养质量注入核心动能，学校决定启动第二批基于思源学堂的AI课程培育项目立项申报工作。现将具体事项通知如下： 一、申报条件 申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。申报课程须具备良好的建设基础，拥有丰富的数智化教学资源。本次申报各学院不限名额，鼓励“智课”课程、一流课程、在线开放课程及其他教学改革成效显著的课程踊跃申报。 二、建设要求 1.项目建设期为一学期（2026-2027学年第二学期），建设平台为思源学堂且开课运行，具有真实可查的教学运行数据。 2.项目结合课堂教学“师生机”三元模式改革需求，覆盖课前、课中、课后完整教学环节，补充完善思源学堂课程资源（包括简介、大纲、视频、课件、案例、习题、知识图谱、问题图谱、其他素材等）。"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1176/10236.htm",

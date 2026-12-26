@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 226,
+  "count": 229,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -76715,7 +76715,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-25T06:12:23.428464+00:00",
+      "fetchedAt": "2026-12-26T06:02:13.268432+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76735,7 +76735,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-25T06:12:24.840984+00:00",
+      "fetchedAt": "2026-12-26T06:02:14.521899+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76755,7 +76755,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-25T06:12:26.272954+00:00",
+      "fetchedAt": "2026-12-26T06:02:15.930246+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76775,7 +76775,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-25T06:12:27.689015+00:00",
+      "fetchedAt": "2026-12-26T06:02:17.183482+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76795,7 +76795,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-25T06:12:28.801241+00:00",
+      "fetchedAt": "2026-12-26T06:02:18.537789+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76815,7 +76815,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-25T06:12:29.923828+00:00",
+      "fetchedAt": "2026-12-26T06:02:19.535153+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76835,7 +76835,7 @@
         "ocrBackend": "auto",
         "maxPages": 5
       },
-      "fetchedAt": "2026-12-25T06:12:31.061167+00:00",
+      "fetchedAt": "2026-12-26T06:02:20.655251+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
@@ -76856,6 +76856,66 @@
         "maxPages": 5
       },
       "fetchedAt": "2026-12-25T06:12:32.186586+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "369928ed66835f411a507dd6fbdbf6724cc9c0aeb20e3403c6efafbc6e8f8be0",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748477",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "kind": "attachment",
+      "name": "附件1 基于思源学堂的AI课程培育项目申报书.docx",
+      "context": "",
+      "noticeBodyHash": "5a658d407e913e47c1710e5babb8684bc15b593c679fe7904c8e24137d1d3c3f",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-26T06:02:09.403650+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "27c2387d0de1e10c178cf2b155b6a8a55ed531c7c4001ed086cee1ccd470486e",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748478",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "kind": "attachment",
+      "name": "附件2《AI课程培育项目》培训安排(拟）.pdf",
+      "context": "",
+      "noticeBodyHash": "5a658d407e913e47c1710e5babb8684bc15b593c679fe7904c8e24137d1d3c3f",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-26T06:02:10.695134+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "08d643b530dce4fce17df20d56b3565b42699bba3b589f434eedbde6d8d8bea5",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748488",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+      "kind": "attachment",
+      "name": "首批项目制教学改革专题研究项目立项结果公示名单.pdf",
+      "context": "",
+      "noticeBodyHash": "c067e08f4a2e3f223140d63b1ec5fe0997e0e3d6c9aac78ba5e61d3adfcbc794",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-26T06:02:12.051991+00:00",
       "downloadStatus": "failed",
       "status": "failed",
       "error": "ValueError:captcha_required: open original link and import the downloaded file",

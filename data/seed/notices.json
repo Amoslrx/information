@@ -180,11 +180,11 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2514,
+  "count": 2516,
   "matched_count": 554,
   "competition_related_count": 914,
   "by_site": {
-    "教务处": 565,
+    "教务处": 567,
     "能动学院": 74,
     "ROBOCON官网": 16,
     "研究生院": 77,
@@ -217,6 +217,28 @@
     "西交ACM校队（VJudge）": 1
   },
   "items": [
+    {
+      "date": "2026-12-25",
+      "title": "关于首批项目制教学改革专题研究项目立项结果的公示",
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "关于开展第二批基于思源学堂的AI课程培育项目立项工作的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
     {
       "date": "2026-12-24",
       "title": "关于公布2026-2027学年第一学期工科数学分析、高等数学、数学物理方程串讲安排的通知",

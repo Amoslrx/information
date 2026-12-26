@@ -1,10 +1,10 @@
 // 由 scripts/build_site_data.py 自动生成, 请勿手工编辑
-// 生成时间: 2026-12-25 14:14
+// 生成时间: 2026-12-26 14:04
 window.SITE_DATA = {
- "generatedAt": "2026-12-25 14:14",
+ "generatedAt": "2026-12-26 14:04",
  "stats": {
   "competitions": 94,
-  "notices": 2514,
+  "notices": 2516,
   "noticesMatched": 554,
   "noticesCompetition": 914,
   "noticesCampus": 150,
@@ -12,9 +12,9 @@ window.SITE_DATA = {
   "competitionsOpen": 0,
   "competitionsSelecting": 0,
   "competitionsRecruiting": 0,
-  "today": "2026-12-25",
+  "today": "2026-12-26",
   "noticeFrom": "2003-12-19",
-  "noticeTo": "2026-12-24",
+  "noticeTo": "2026-12-25",
   "eeDist": {
    "5": 10,
    "4": 10,
@@ -30,7 +30,7 @@ window.SITE_DATA = {
    "C类": 8
   },
   "noticeCat": {
-   "教学信息": 311,
+   "教学信息": 313,
    "其他": 916,
    "学科竞赛": 833,
    "社会实践": 213,
@@ -39,7 +39,7 @@ window.SITE_DATA = {
    "文体竞赛": 65
   },
   "noticeGroup": {
-   "教学信息": 311,
+   "教学信息": 313,
    "其他": 916,
    "学科竞赛": 900,
    "社会实践": 213,
@@ -50,7 +50,7 @@ window.SITE_DATA = {
   "xjtuKnown": 27,
   "crawledPages": 106,
   "bySite": {
-   "教务处": 565,
+   "教务处": 567,
    "能动学院": 74,
    "ROBOCON官网": 16,
    "研究生院": 77,
@@ -137,9 +137,9 @@ window.SITE_DATA = {
    "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 21,
+    "total": 23,
     "byStatus": {
-     "success": 0,
+     "success": 2,
      "empty": 1,
      "failed": 20,
      "pending": 0
@@ -7760,7 +7760,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:10.767273+00:00",
+        "fetchedAt": "2026-12-26T06:02:00.290541+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -13255,7 +13255,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:10.767273+00:00",
+      "fetchedAt": "2026-12-26T06:02:00.290541+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -63539,7 +63539,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:07.372505+00:00",
+        "fetchedAt": "2026-12-26T06:01:57.005936+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63553,7 +63553,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:07.374684+00:00",
+        "fetchedAt": "2026-12-26T06:01:57.948346+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63567,7 +63567,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:08.753774+00:00",
+        "fetchedAt": "2026-12-26T06:01:58.359460+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63581,7 +63581,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:08.912561+00:00",
+        "fetchedAt": "2026-12-26T06:01:58.901827+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63595,7 +63595,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:08.914527+00:00",
+        "fetchedAt": "2026-12-26T06:01:58.985227+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -63609,7 +63609,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:09.822308+00:00",
+        "fetchedAt": "2026-12-26T06:01:59.313271+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -65010,7 +65010,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:07.372505+00:00",
+      "fetchedAt": "2026-12-26T06:01:57.005936+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65024,7 +65024,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:07.374684+00:00",
+      "fetchedAt": "2026-12-26T06:01:57.948346+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65066,7 +65066,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:08.753774+00:00",
+      "fetchedAt": "2026-12-26T06:01:58.359460+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65080,7 +65080,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:08.912561+00:00",
+      "fetchedAt": "2026-12-26T06:01:58.901827+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65094,7 +65094,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:08.914527+00:00",
+      "fetchedAt": "2026-12-26T06:01:58.985227+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -65108,7 +65108,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:09.822308+00:00",
+      "fetchedAt": "2026-12-26T06:01:59.313271+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -66017,7 +66017,7 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-25T06:12:07.372505+00:00",
+    "fetchedAt": "2026-12-26T06:01:57.005936+00:00",
     "association": {
      "year": null,
      "yearEnd": null,
@@ -92664,7 +92664,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:16.015292+00:00",
+        "fetchedAt": "2026-12-26T06:02:05.884786+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -93483,7 +93483,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:16.015292+00:00",
+      "fetchedAt": "2026-12-26T06:02:05.884786+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -98214,7 +98214,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:09.825648+00:00",
+        "fetchedAt": "2026-12-26T06:02:00.272275+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -99687,7 +99687,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:09.825648+00:00",
+      "fetchedAt": "2026-12-26T06:02:00.272275+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -167594,7 +167594,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:12.105115+00:00",
+        "fetchedAt": "2026-12-26T06:02:01.764471+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -168759,7 +168759,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:14.042876+00:00",
+        "fetchedAt": "2026-12-26T06:02:03.763292+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -169128,7 +169128,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:14.972738+00:00",
+        "fetchedAt": "2026-12-26T06:02:04.077240+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -175468,7 +175468,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:12.063904+00:00",
+        "fetchedAt": "2026-12-26T06:02:00.600993+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -182289,7 +182289,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:13.300177+00:00",
+        "fetchedAt": "2026-12-26T06:02:02.122245+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -184754,7 +184754,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:14.017979+00:00",
+        "fetchedAt": "2026-12-26T06:02:02.459583+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -187209,7 +187209,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:12.063904+00:00",
+      "fetchedAt": "2026-12-26T06:02:00.600993+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187223,7 +187223,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:12.105115+00:00",
+      "fetchedAt": "2026-12-26T06:02:01.764471+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187545,7 +187545,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:13.300177+00:00",
+      "fetchedAt": "2026-12-26T06:02:02.122245+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187559,7 +187559,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:14.017979+00:00",
+      "fetchedAt": "2026-12-26T06:02:02.459583+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -187930,7 +187930,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:14.042876+00:00",
+      "fetchedAt": "2026-12-26T06:02:03.763292+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -188552,7 +188552,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:14.972738+00:00",
+      "fetchedAt": "2026-12-26T06:02:04.077240+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240180,7 +240180,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:07.376457+00:00",
+        "fetchedAt": "2026-12-26T06:01:57.963446+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240588,7 +240588,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:07.373868+00:00",
+        "fetchedAt": "2026-12-26T06:01:57.006507+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240602,7 +240602,7 @@ window.SITE_DATA = {
         "state": "fetch_failed",
         "fetchStatus": "failed",
         "error": "ValueError:body_not_found: no configured article selector matched",
-        "fetchedAt": "2026-12-25T06:12:08.719042+00:00",
+        "fetchedAt": "2026-12-26T06:01:58.070548+00:00",
         "hasFields": false,
         "resourceHints": [],
         "identityConflicts": [],
@@ -240648,7 +240648,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:07.373868+00:00",
+      "fetchedAt": "2026-12-26T06:01:57.006507+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240662,7 +240662,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:07.376457+00:00",
+      "fetchedAt": "2026-12-26T06:01:57.963446+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240676,7 +240676,7 @@ window.SITE_DATA = {
       "state": "fetch_failed",
       "fetchStatus": "failed",
       "error": "ValueError:body_not_found: no configured article selector matched",
-      "fetchedAt": "2026-12-25T06:12:08.719042+00:00",
+      "fetchedAt": "2026-12-26T06:01:58.070548+00:00",
       "hasFields": false,
       "resourceHints": [],
       "identityConflicts": [],
@@ -240908,7 +240908,7 @@ window.SITE_DATA = {
     "group": "学科竞赛",
     "fetchStatus": "failed",
     "fetchError": "ValueError:body_not_found: no configured article selector matched",
-    "fetchedAt": "2026-12-25T06:12:07.373868+00:00",
+    "fetchedAt": "2026-12-26T06:01:57.006507+00:00",
     "association": {
      "year": null,
      "yearEnd": null,
@@ -240991,6 +240991,558 @@ window.SITE_DATA = {
   }
  ],
  "notices": [
+  {
+   "title": "关于首批项目制教学改革专题研究项目立项结果的公示",
+   "date": "2026-12-25",
+   "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "教务处",
+   "sourceLabel": "教务处",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "教学信息",
+   "group": "教学信息",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-26T06:01:57.004542+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748488",
+     "name": "首批项目制教学改革专题研究项目立项结果公示名单.pdf",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748488",
+      "raw": "首批项目制教学改革专题研究项目立项结果公示名单.pdf",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748488"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "reference",
+     "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+     "name": "原网页中的附件／二维码提示",
+     "state": "resource_pending",
+     "resourceStatus": "reference",
+     "error": "",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》要求，经教师申报、学院推荐、网络评审和答辩评审，共评出项目制教学改革专题研究项目50项（见附件）。",
+      "raw": "根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》要求，经教师申报、学院推荐、网络评审和答辩评审，共评出项目制教学改革专题研究项目50项（见附件）。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+      "location": {
+       "type": "body",
+       "start": 16,
+       "end": 95
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "各学院（部、中心）及有关单位：\n根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》要求，经教师申报、学院推荐、网络评审和答辩评审，共评出项目制教学改革专题研究项目50项（见附件）。根据工作程序，现进行公示。\n公示期：2026年12月25日至12月28日。\n公示期间如有异议，请以书面形式写清相关内容，并署姓名、工作单位和联系电话后提交至教务处（主楼E座1304室）。\n联系人：吴愿晶\n邮箱：yuanjing96@xjtu.edu.cn\n附件：首批项目制教学改革专题研究项目立项结果公示名单\n教务处\n2026年12月25日",
+   "excerptEvidence": {
+    "value": "各学院（部、中心）及有关单位：\n根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》要求，经教师申报、学院推荐、网络评审和答辩评审，共评出项目制教学改革专题研究项目50项（见附件）。根据工作程序，现进行公示。\n公示期：2026年12月25日至12月28日。\n公示期间如有异议，请以书面形式写清相关内容，并署姓名、工作单位和联系电话后提交至教务处（主楼E座1304室）。\n联系人：吴愿晶\n邮箱：yuanjing96@xjtu.edu.cn\n附件：首批项目制教学改革专题研究项目立项结果公示名单\n教务处\n2026年12月25日",
+    "raw": "各学院（部、中心）及有关单位：\n根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》要求，经教师申报、学院推荐、网络评审和答辩评审，共评出项目制教学改革专题研究项目50项（见附件）。根据工作程序，现进行公示。\n公示期：2026年12月25日至12月28日。\n公示期间如有异议，请以书面形式写清相关内容，并署姓名、工作单位和联系电话后提交至教务处（主楼E座1304室）。\n联系人：吴愿晶\n邮箱：yuanjing96@xjtu.edu.cn\n附件：首批项目制教学改革专题研究项目立项结果公示名单\n教务处\n2026年12月25日",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 265
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748488",
+     "text": "首批项目制教学改革专题研究项目立项结果公示名单.pdf",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748488",
+      "raw": "首批项目制教学改革专题研究项目立项结果公示名单.pdf",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748488"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "be564669fcaac9b668eddf543325fa9d3209c42ce2fbe5f81e5bb967ca168ccf",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": "2026-12-25",
+      "raw": "公示期：2026年12月25日至12月28日。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+      "location": {
+       "type": "body",
+       "start": 109,
+       "end": 132
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "date_range"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月25日",
+      "endDate": "2026-12-28",
+      "superseded": false
+     },
+     {
+      "value": "2026-12-28",
+      "raw": "公示期：2026年12月25日至12月28日。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+      "location": {
+       "type": "body",
+       "start": 109,
+       "end": 132
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "range_endpoint"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "12月28日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-25",
+      "raw": "2026年12月25日",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+      "location": {
+       "type": "body",
+       "start": 254,
+       "end": 265
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月25日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [
+     {
+      "name": {
+       "value": "吴愿晶",
+       "raw": "联系人：吴愿晶",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+       "location": {
+        "type": "body",
+        "start": 189,
+        "end": 196
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [],
+      "emails": [
+       {
+        "value": "yuanjing96@xjtu.edu.cn",
+        "raw": "邮箱：yuanjing96@xjtu.edu.cn",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+        "location": {
+         "type": "body",
+         "start": 197,
+         "end": 222
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "qq": [],
+      "trackId": null
+     }
+    ],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "08d643b530dce4fce17df20d56b3565b42699bba3b589f434eedbde6d8d8bea5",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748488",
+     "kind": "attachment",
+     "name": "首批项目制教学改革专题研究项目立项结果公示名单.pdf",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+   "repostSources": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+     "date": "2026-12-25",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
+  {
+   "title": "关于开展第二批基于思源学堂的AI课程培育项目立项工作的通知",
+   "date": "2026-12-25",
+   "url": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+   "competition": "",
+   "moeNo": null,
+   "site": "教务处",
+   "sourceLabel": "教务处",
+   "dateUnavailableReason": "",
+   "isCompetition": false,
+   "isCampus": false,
+   "deadline": "",
+   "deadlineScore": 0,
+   "deadlineEvent": null,
+   "cat": "教学信息",
+   "group": "教学信息",
+   "fetchStatus": "success",
+   "fetchError": "",
+   "fetchedAt": "2026-12-26T06:01:57.005510+00:00",
+   "identitySources": [],
+   "noticeReferences": [],
+   "resourceHints": [
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748477",
+     "name": "附件1 基于思源学堂的AI课程培育项目申报书.docx",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline",
+      "audiences",
+      "registrationMethods",
+      "registrationLinks",
+      "requiredMaterials",
+      "contacts",
+      "groups"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748477",
+      "raw": "附件1 基于思源学堂的AI课程培育项目申报书.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748477"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "kind": "attachment",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748478",
+     "name": "附件2《AI课程培育项目》培训安排(拟）.pdf",
+     "state": "resource_failed",
+     "resourceStatus": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "fieldKeys": [
+      "deadline"
+     ],
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748478",
+      "raw": "附件2《AI课程培育项目》培训安排(拟）.pdf",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748478"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "excerpt": "各学院（部、中心）及有关单位：\n为持续推动人工智能技术与教育教学深度融合，积极探索AI赋能课堂教学的创新模式，深化“以学生为中心”的课堂革命，培育并推广兼具前瞻性、创新性与实用性的智慧课程，为提升人才培养质量注入核心动能，学校决定启动第二批基于思源学堂的AI课程培育项目立项申报工作。现将具体事项通知如下：\n一、申报条件\n申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。申报课程须具备良好的建设基础，拥有丰富的数智化教学资源。本次申报各学院不限名额，鼓励“智课”课程、一流课程、在线开放课程及其他教学改革成效显著的课程踊跃申报。\n二、建设要求\n1.项目建设期为一学期（2026-2027学年第二学期），建设平台为思源学堂且开课运行，具有真实可查的教学运行数据。\n2.项目结合课堂教学“师生机”三元模式改革需求，覆盖课前、课中、课后完整教学环节，补充完善思源学堂课程资源（包括简介、大纲、视频、课件、案例、习题、知识图谱、问题图谱、其他素材等）。通过整合各…",
+   "excerptEvidence": {
+    "value": "各学院（部、中心）及有关单位：\n为持续推动人工智能技术与教育教学深度融合，积极探索AI赋能课堂教学的创新模式，深化“以学生为中心”的课堂革命，培育并推广兼具前瞻性、创新性与实用性的智慧课程，为提升人才培养质量注入核心动能，学校决定启动第二批基于思源学堂的AI课程培育项目立项申报工作。现将具体事项通知如下：\n一、申报条件\n申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。申报课程须具备良好的建设基础，拥有丰富的数智化教学资源。本次申报各学院不限名额，鼓励“智课”课程、一流课程、在线开放课程及其他教学改革成效显著的课程踊跃申报。\n二、建设要求\n1.项目建设期为一学期（2026-2027学年第二学期），建设平台为思源学堂且开课运行，具有真实可查的教学运行数据。\n2.项目结合课堂教学“师生机”三元模式改革需求，覆盖课前、课中、课后完整教学环节，补充完善思源学堂课程资源（包括简介、大纲、视频、课件、案例、习题、知识图谱、问题图谱、其他素材等）。通过整合各",
+    "raw": "各学院（部、中心）及有关单位：\n为持续推动人工智能技术与教育教学深度融合，积极探索AI赋能课堂教学的创新模式，深化“以学生为中心”的课堂革命，培育并推广兼具前瞻性、创新性与实用性的智慧课程，为提升人才培养质量注入核心动能，学校决定启动第二批基于思源学堂的AI课程培育项目立项申报工作。现将具体事项通知如下：\n一、申报条件\n申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。申报课程须具备良好的建设基础，拥有丰富的数智化教学资源。本次申报各学院不限名额，鼓励“智课”课程、一流课程、在线开放课程及其他教学改革成效显著的课程踊跃申报。\n二、建设要求\n1.项目建设期为一学期（2026-2027学年第二学期），建设平台为思源学堂且开课运行，具有真实可查的教学运行数据。\n2.项目结合课堂教学“师生机”三元模式改革需求，覆盖课前、课中、课后完整教学环节，补充完善思源学堂课程资源（包括简介、大纲、视频、课件、案例、习题、知识图谱、问题图谱、其他素材等）。通过整合各",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+    "location": {
+     "type": "body",
+     "start": 0,
+     "end": 480
+    },
+    "method": "rule",
+    "verification": "source_matched",
+    "flags": [],
+    "trackId": null
+   },
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748477",
+     "text": "附件1 基于思源学堂的AI课程培育项目申报书.docx",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748477",
+      "raw": "附件1 基于思源学堂的AI课程培育项目申报书.docx",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748477"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748478",
+     "text": "附件2《AI课程培育项目》培训安排(拟）.pdf",
+     "kind": "file",
+     "evidence": {
+      "value": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748478",
+      "raw": "附件2《AI课程培育项目》培训安排(拟）.pdf",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "location": {
+       "type": "link",
+       "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748478"
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null
+     }
+    }
+   ],
+   "fields": {
+    "schemaVersion": 2,
+    "contentHash": "171204c0c66faa1aed412467ebe0c9b0603b3da4121ee192cf0a73d19a8e1c0a",
+    "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+    "competitionNames": [],
+    "editions": [],
+    "audiences": [],
+    "tracks": [],
+    "registrationMethods": [],
+    "registrationLinks": [],
+    "requiredMaterials": [],
+    "timeline": [
+     {
+      "value": null,
+      "raw": "申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "location": {
+       "type": "body",
+       "start": 161,
+       "end": 238
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "invalid_date"
+      ],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2.0",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-01-05",
+      "raw": "课程团队填写《基于思源学堂的AI课程培育项目申报书》（附件1），经学院审核盖章后于1月5日前通过教学项目管理系统（http://jxxmgl.xjtu.edu.cn/）提交。",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "location": {
+       "type": "body",
+       "start": 1082,
+       "end": 1169
+      },
+      "method": "rule",
+      "verification": "needs_review",
+      "flags": [
+       "missing_year",
+       "before_publication",
+       "possible_cross_year"
+      ],
+      "trackId": null,
+      "kind": "submission",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "1月5日",
+      "endDate": null,
+      "superseded": false
+     },
+     {
+      "value": "2026-12-25",
+      "raw": "2026年12月25日",
+      "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+      "location": {
+       "type": "body",
+       "start": 1240,
+       "end": 1251
+      },
+      "method": "rule",
+      "verification": "source_matched",
+      "flags": [],
+      "trackId": null,
+      "kind": "other",
+      "time": null,
+      "timezone": "Asia/Shanghai",
+      "dateRaw": "2026年12月25日",
+      "endDate": null,
+      "superseded": false
+     }
+    ],
+    "contacts": [
+     {
+      "name": {
+       "value": "李柯廷",
+       "raw": "联系人：李柯廷",
+       "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+       "location": {
+        "type": "body",
+        "start": 1170,
+        "end": 1177
+       },
+       "method": "rule",
+       "verification": "source_matched",
+       "flags": [],
+       "trackId": null
+      },
+      "phones": [
+       {
+        "value": "82668178",
+        "raw": "联系电话：82668178",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+        "location": {
+         "type": "body",
+         "start": 1178,
+         "end": 1191
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null
+       }
+      ],
+      "emails": [],
+      "qq": [],
+      "trackId": null
+     }
+    ],
+    "groups": [],
+    "model": {
+     "status": "disabled",
+     "error": ""
+    }
+   },
+   "resources": [
+    {
+     "id": "369928ed66835f411a507dd6fbdbf6724cc9c0aeb20e3403c6efafbc6e8f8be0",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748477",
+     "kind": "attachment",
+     "name": "附件1 基于思源学堂的AI课程培育项目申报书.docx",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    },
+    {
+     "id": "27c2387d0de1e10c178cf2b155b6a8a55ed531c7c4001ed086cee1ccd470486e",
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748478",
+     "kind": "attachment",
+     "name": "附件2《AI课程培育项目》培训安排(拟）.pdf",
+     "status": "failed",
+     "error": "ValueError:captcha_required: open original link and import the downloaded file",
+     "images": []
+    }
+   ],
+   "association": {
+    "competitionMethod": "unmatched",
+    "editionId": null
+   },
+   "displayGroupUrl": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+   "repostSources": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+     "date": "2026-12-25",
+     "sourceLabel": "教务处"
+    }
+   ],
+   "revisionLinks": []
+  },
   {
    "title": "关于公布2026-2027学年第一学期工科数学分析、高等数学、数学物理方程串讲安排的通知",
    "date": "2026-12-24",
@@ -241534,7 +242086,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:07.372505+00:00",
+   "fetchedAt": "2026-12-26T06:01:57.005936+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -242995,7 +243547,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:07.373868+00:00",
+   "fetchedAt": "2026-12-26T06:01:57.006507+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -247349,7 +247901,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:07.374684+00:00",
+   "fetchedAt": "2026-12-26T06:01:57.948346+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -255171,7 +255723,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:07.376457+00:00",
+   "fetchedAt": "2026-12-26T06:01:57.963446+00:00",
    "association": {
     "year": 2028,
     "yearEnd": 2028,
@@ -264290,7 +264842,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:08.719042+00:00",
+   "fetchedAt": "2026-12-26T06:01:58.070548+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -290617,7 +291169,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:08.753774+00:00",
+   "fetchedAt": "2026-12-26T06:01:58.359460+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -292887,7 +293439,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:08.912561+00:00",
+   "fetchedAt": "2026-12-26T06:01:58.901827+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -295741,7 +296293,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:08.914527+00:00",
+   "fetchedAt": "2026-12-26T06:01:58.985227+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -311755,7 +312307,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-25T06:12:09.816767+00:00",
+   "fetchedAt": "2026-12-26T06:01:59.269442+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -316636,7 +317188,7 @@ window.SITE_DATA = {
    "group": "其他",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:09.822308+00:00",
+   "fetchedAt": "2026-12-26T06:01:59.313271+00:00",
    "association": {
     "year": 2027,
     "yearEnd": 2027,
@@ -472661,7 +473213,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:09.825648+00:00",
+   "fetchedAt": "2026-12-26T06:02:00.272275+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -566270,7 +566822,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "HTTP 404",
-   "fetchedAt": "2026-12-25T06:12:10.527043+00:00",
+   "fetchedAt": "2026-12-26T06:02:00.272871+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -595366,7 +595918,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:10.767273+00:00",
+   "fetchedAt": "2026-12-26T06:02:00.290541+00:00",
    "association": {
     "year": 2025,
     "yearEnd": 2025,
@@ -695205,7 +695757,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:12.063904+00:00",
+   "fetchedAt": "2026-12-26T06:02:00.600993+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -704225,7 +704777,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:12.105115+00:00",
+   "fetchedAt": "2026-12-26T06:02:01.764471+00:00",
    "association": {
     "year": 2021,
     "yearEnd": 2021,
@@ -730577,7 +731129,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:13.300177+00:00",
+   "fetchedAt": "2026-12-26T06:02:02.122245+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -735794,7 +736346,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:14.017979+00:00",
+   "fetchedAt": "2026-12-26T06:02:02.459583+00:00",
    "association": {
     "year": null,
     "yearEnd": null,
@@ -738867,7 +739419,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:14.042876+00:00",
+   "fetchedAt": "2026-12-26T06:02:03.763292+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -753345,7 +753897,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:14.972738+00:00",
+   "fetchedAt": "2026-12-26T06:02:04.077240+00:00",
    "association": {
     "year": 2019,
     "yearEnd": 2019,
@@ -837743,7 +838295,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "empty",
    "fetchError": "empty_content",
-   "fetchedAt": "2026-12-25T06:12:16.009317+00:00",
+   "fetchedAt": "2026-12-26T06:02:04.479617+00:00",
    "association": {
     "competitionMethod": "unmatched",
     "editionId": null
@@ -838884,7 +839436,7 @@ window.SITE_DATA = {
    "group": "学科竞赛",
    "fetchStatus": "failed",
    "fetchError": "ValueError:body_not_found: no configured article selector matched",
-   "fetchedAt": "2026-12-25T06:12:16.015292+00:00",
+   "fetchedAt": "2026-12-26T06:02:05.884786+00:00",
    "association": {
     "year": 2026,
     "yearEnd": 2026,
@@ -838956,7 +839508,7 @@ window.SITE_DATA = {
   "9": 222,
   "10": 226,
   "11": 217,
-  "12": 232
+  "12": 234
  },
  "cadenceCount": 51,
  "quickLinks": [

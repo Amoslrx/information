@@ -9,6 +9,16 @@
   "retries": 1,
   "targets": [
    {
+    "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+    "title": "关于首批项目制教学改革专题研究项目立项结果的公示",
+    "priority": null
+   },
+   {
+    "url": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+    "title": "关于开展第二批基于思源学堂的AI课程培育项目立项工作的通知",
+    "priority": null
+   },
+   {
     "url": "https://www.robocon.org.cn/sys-nd/142.html",
     "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
     "priority": null
@@ -115,19 +125,19 @@
    }
   ],
   "byStatus": {
-   "success": 0,
+   "success": 2,
    "empty": 1,
    "failed": 20,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1356,
+  "success": 1358,
   "empty": 1,
   "failed": 20
  },
- "count": 1377,
- "withBody": 1356,
+ "count": 1379,
+ "withBody": 1358,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -135,7 +145,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-25T06:12:16.015292+00:00",
+   "fetchedAt": "2026-12-26T06:02:05.884786+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -156,11 +166,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:50:02.666144+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -185,9 +190,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:16.015292+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:02:05.884786+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -195,7 +205,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-25T06:12:16.009317+00:00",
+   "fetchedAt": "2026-12-26T06:02:04.479617+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -216,11 +226,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-16T11:50:01.982795+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -245,9 +250,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-25T06:12:16.009317+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-26T06:02:04.479617+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -255,7 +265,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-25T06:12:14.972738+00:00",
+   "fetchedAt": "2026-12-26T06:02:04.077240+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -276,11 +286,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:50:01.657795+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -305,9 +310,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:14.972738+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:02:04.077240+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -315,7 +325,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-25T06:12:14.042876+00:00",
+   "fetchedAt": "2026-12-26T06:02:03.763292+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -336,11 +346,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:50:00.875199+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -365,9 +370,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:14.042876+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:02:03.763292+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -375,7 +385,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-25T06:12:14.017979+00:00",
+   "fetchedAt": "2026-12-26T06:02:02.459583+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -396,11 +406,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:50:00.246205+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -425,9 +430,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:14.017979+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:02:02.459583+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -435,7 +445,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-25T06:12:13.300177+00:00",
+   "fetchedAt": "2026-12-26T06:02:02.122245+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -456,11 +466,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:59.630812+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -485,9 +490,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:13.300177+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:02:02.122245+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -495,7 +505,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-25T06:12:12.105115+00:00",
+   "fetchedAt": "2026-12-26T06:02:01.764471+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -516,11 +526,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:59.124513+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -545,9 +550,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:12.105115+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:02:01.764471+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -555,7 +565,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-25T06:12:12.063904+00:00",
+   "fetchedAt": "2026-12-26T06:02:00.600993+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -576,11 +586,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:58.519934+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -605,9 +610,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:12.063904+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:02:00.600993+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -615,7 +625,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-25T06:12:10.767273+00:00",
+   "fetchedAt": "2026-12-26T06:02:00.290541+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -636,11 +646,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:58.350202+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -665,9 +670,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:10.767273+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:02:00.290541+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -675,7 +685,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-25T06:12:10.527043+00:00",
+   "fetchedAt": "2026-12-26T06:02:00.272871+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -696,11 +706,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-16T11:49:58.201394+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -725,9 +730,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-25T06:12:10.527043+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-26T06:02:00.272871+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -735,7 +745,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-25T06:12:09.825648+00:00",
+   "fetchedAt": "2026-12-26T06:02:00.272275+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -756,11 +766,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:57.344465+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -785,9 +790,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:09.825648+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:02:00.272275+00:00"
     }
    ],
-   "totalAttempts": 47
+   "totalAttempts": 48
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -795,7 +805,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-25T06:12:09.822308+00:00",
+   "fetchedAt": "2026-12-26T06:01:59.313271+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -816,11 +826,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:57.329300+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -845,9 +850,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:09.822308+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:59.313271+00:00"
     }
    ],
-   "totalAttempts": 47
+   "totalAttempts": 48
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -855,7 +865,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-25T06:12:09.816767+00:00",
+   "fetchedAt": "2026-12-26T06:01:59.269442+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -876,11 +886,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-16T11:49:57.201406+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -905,9 +910,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-25T06:12:09.816767+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-26T06:01:59.269442+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -915,7 +925,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-25T06:12:08.914527+00:00",
+   "fetchedAt": "2026-12-26T06:01:58.985227+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -936,11 +946,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:57.072480+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -965,9 +970,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:08.914527+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:58.985227+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -975,7 +985,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-25T06:12:08.912561+00:00",
+   "fetchedAt": "2026-12-26T06:01:58.901827+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -996,11 +1006,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:56.194564+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1025,9 +1030,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:08.912561+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:58.901827+00:00"
     }
    ],
-   "totalAttempts": 46
+   "totalAttempts": 47
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1035,7 +1045,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-25T06:12:08.753774+00:00",
+   "fetchedAt": "2026-12-26T06:01:58.359460+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1056,11 +1066,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:56.005292+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1085,9 +1090,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:08.753774+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:58.359460+00:00"
     }
    ],
-   "totalAttempts": 47
+   "totalAttempts": 48
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1095,7 +1105,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-25T06:12:08.719042+00:00",
+   "fetchedAt": "2026-12-26T06:01:58.070548+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1116,11 +1126,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:55.722343+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1145,9 +1150,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:08.719042+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:58.070548+00:00"
     }
    ],
-   "totalAttempts": 19
+   "totalAttempts": 20
   },
   {
    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
@@ -1155,7 +1165,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-09",
    "source": "ces",
-   "fetchedAt": "2026-12-25T06:12:07.376457+00:00",
+   "fetchedAt": "2026-12-26T06:01:57.963446+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1176,11 +1186,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:54.854289+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1205,9 +1210,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:07.376457+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:57.963446+00:00"
     }
    ],
-   "totalAttempts": 13
+   "totalAttempts": 14
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/141.html",
@@ -1215,7 +1225,7 @@
    "site": "ROBOCON官网",
    "date": "2026-12-16",
    "source": "robocon",
-   "fetchedAt": "2026-12-25T06:12:07.374684+00:00",
+   "fetchedAt": "2026-12-26T06:01:57.948346+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1236,11 +1246,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-16T11:49:54.851631+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1265,9 +1270,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:07.374684+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:57.948346+00:00"
     }
    ],
-   "totalAttempts": 6
+   "totalAttempts": 7
   },
   {
    "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
@@ -1275,7 +1285,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-23",
    "source": "ces",
-   "fetchedAt": "2026-12-25T06:12:07.373868+00:00",
+   "fetchedAt": "2026-12-26T06:01:57.006507+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1300,9 +1310,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:07.373868+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:57.006507+00:00"
     }
    ],
-   "totalAttempts": 1
+   "totalAttempts": 2
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/142.html",
@@ -1310,7 +1325,7 @@
    "site": "ROBOCON官网",
    "date": "2026-12-23",
    "source": "robocon",
-   "fetchedAt": "2026-12-25T06:12:07.372505+00:00",
+   "fetchedAt": "2026-12-26T06:01:57.005936+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1345,9 +1360,307 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-25T06:12:07.372505+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:57.005936+00:00"
     }
    ],
-   "totalAttempts": 3
+   "totalAttempts": 4
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",
+   "title": "关于开展第二批基于思源学堂的AI课程培育项目立项工作的通知",
+   "site": "教务处",
+   "date": "2026-12-25",
+   "source": "jwc",
+   "fetchedAt": "2026-12-26T06:01:57.005510+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "5a658d407e913e47c1710e5babb8684bc15b593c679fe7904c8e24137d1d3c3f",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n为持续推动人工智能技术与教育教学深度融合，积极探索AI赋能课堂教学的创新模式，深化“以学生为中心”的课堂革命，培育并推广兼具前瞻性、创新性与实用性的智慧课程，为提升人才培养质量注入核心动能，学校决定启动第二批基于思源学堂的AI课程培育项目立项申报工作。现将具体事项通知如下：\n一、申报条件\n申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。申报课程须具备良好的建设基础，拥有丰富的数智化教学资源。本次申报各学院不限名额，鼓励“智课”课程、一流课程、在线开放课程及其他教学改革成效显著的课程踊跃申报。\n二、建设要求\n1.项目建设期为一学期（2026-2027学年第二学期），建设平台为思源学堂且开课运行，具有真实可查的教学运行数据。\n2.项目结合课堂教学“师生机”三元模式改革需求，覆盖课前、课中、课后完整教学环节，补充完善思源学堂课程资源（包括简介、大纲、视频、课件、案例、习题、知识图谱、问题图谱、其他素材等）。通过整合各类教学资源形成结构化知识体系。\n3.至少搭建一个可运行的课程智能体（交晓智等三方平台），有真实师生交互数据（如一学期内交互次数、覆盖学生比例等）；深化课程评价改革，确保AI技术融入教学，发挥实效，充分服务课程教学。\n4.在项目中期检查后自行组织学生开展课程教学评价，收集学生反馈情况，形成改进闭环，项目建设结束时依据学生反馈完成至少一次迭代更新。\n5.项目结题时要求形成1—2个AI赋能教学应用案例，包含前后对比数据（如作业反馈周期缩短天数、学生满意度变化）。\n6.项目团队成员需至少包括一名具备基本智能体开发能力的老师或学生，且团队成员均具备AI工具使用能力。\n三、过程管理与激励支持\n1.项目培训\n项目立项后，学校将组织立项课程参与系统培训和课程建设研讨（附件2），支持课程开展教学设计、智能体建设、课内应用及持续完善。\n2.中期检查\n学校将适时组织中期检查，重点核查课程资源完善进度、智能体建设及AI应用落地情况、平台运行数据与教学实施效果。\n3.经费资助\n学校为立项课程提供2000元/门的建设经费（用于购买支持智能体建设的WorkBuddy会员、豆包工作会员等），建设期满后，学校将统一组织结题验收，对建设效果好的课程持续开展经费资助，支持课程进行迭代升级和持续建设。\n4.宣传推广\n对优质培育课程予以宣传展示，对验收优秀的课程优先推荐参加校、省及以上智慧课程、典型案例等评选。\n四、材料报送\n课程团队填写《基于思源学堂的AI课程培育项目申报书》（附件1），经学院审核盖章后于1月5日前通过教学项目管理系统（http://jxxmgl.xjtu.edu.cn/）提交。\n联系人：李柯廷\n联系电话：82668178\n附件：1.基于思源学堂的AI课程培育项目申报书\n2.《AI课程培育项目》培训安排（拟）\n教务处\n2026年12月25日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align:justify;margin-left:0;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">各学院（部、中心）及有关单位：</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">为持续推动</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">人工智能技术与</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">教育教学深度融合，</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">积极探索</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">AI赋能课堂教学的创新模式，深化“以学生为中心”的课堂革命，培育并推广兼具前瞻性、创新性与实用性的智慧课程，为提升人才培养质量注入核心动能，学校</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">决定</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">启动</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">第二批</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">基于思源学堂的</span><span style=\"font-family:仿宋_GB2312\">AI课程培育项目</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">立项申报</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">工作。</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">现将</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">具体事项通知如下：</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:黑体;font-size:21px\">一、申报条件</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">申报</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">课程</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">应</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">于</span><span style=\"font-family:仿宋_GB2312\">‌2026-2027学年</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">第二</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">学期</span><span style=\"font-family:仿宋_GB2312\">‌开课</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">，</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">并已在思源学堂</span><span style=\"font-family:仿宋_GB2312\">2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">轮授课</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">申报课程</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">须具备良好</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">的建设基础，拥有丰富的</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">数智化</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">教学资源。</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">本次申报各学院不限名额，鼓励</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">“智课”课程、一流课程</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">、在线开放课程及其他</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">教学改革成效显著的课程踊跃申报。</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:黑体;font-size:21px\">二、建设要求</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">1.项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">建设</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">期为一学期（</span><span style=\"font-family:仿宋_GB2312\">2026-2027学年第二学期），建设平台为思源学堂且开课运行，具有真实可查的教学运行数据。</span></span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">2.项目结合课堂教学“师生机”三元模式改革需求，覆盖课前、课中、课后完整教学环节，补充完善思源学堂课程资源（包括简介、大纲、视频、课件、案例、习题、知识图</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">谱、问题图谱、其他素材等）。通过整合各类教学资源形成结构化知识体系。</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">3.至少搭建一个可运行的课程智能体（交晓智等三方平台），有真实师生交互数据（如一学期内交互次数、覆盖学生比例等）；深化课程评价改革，确保AI技术融入教学，发挥实效，充分服务课程教学。</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">4.在项目中期检查后自行组织学生开展课程教学评价，收集学生反馈情况，形成改进闭环，项目建设结束时依据学生反馈完成至少一次迭代更新。</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">5.项目结题时要求形成1—2个AI赋能教学应用案例，包含前后对比数据（如作业反馈周期缩短天数、学生满意度变化）。</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">6.项目团队成员需至少包括一名</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">具备基本智能体开发能力的老师或学生，且团队成员均具备</span><span style=\"font-family:仿宋_GB2312\">AI工具使用</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">能力。</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:黑体;font-size:21px\">三、过程管理与激励支持</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family:楷体_gb2312;font-size:21px\">1.项目培训</span></strong></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">项目立项后，学校将组织立项课程参与系统培训和课程建设研讨（附件</span><span style=\"font-family:仿宋_GB2312\">2），支持课程开展教学设计、智能体建设、课内应用及持续完善。</span></span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family:楷体_gb2312;font-size:21px\">2.中期检查</span></strong></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">学校将适时组织中期检查，重点核查课程资源完善进度、智能体建设及</span><span style=\"font-family:仿宋_GB2312\">AI应用落地情况、平台运行数据与教学实施效果。</span></span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family:楷体_gb2312;font-size:21px\">3.经费资助</span></strong></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">学校为立项课程提供</span><span style=\"font-family:仿宋_GB2312\">2000元/门的建设经费（用于购买支持智能体建设的WorkBuddy会员、豆包工作会员等），建设期满后，学校将统一组织结题验收，对建设效果好的课程持续开展经费资助，支持课程进行迭代升级和持续建设。</span></span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family:楷体_gb2312;font-size:21px\">4.宣传推广</span></strong></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">对优质培育课程予以宣传展示，对验收优秀的课程优</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">先推荐参加校、省及以上智慧课程、典型案例等评选。</span></p> \r\n   <p style=\"text-align:justify;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:黑体;font-size:21px\">四、材料报送</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">课程团队填写《基于思源学堂的</span><span style=\"font-family:仿宋_GB2312\">AI课程培育项目申报书》（附件1），经学院审核盖章后于1月5日前通过教学项目管理系统（http://jxxmgl.xjtu.edu.cn/）提交。</span></span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">联系</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">人</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">：</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">李柯廷</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">联系电话：</span><span style=\"font-family:仿宋_GB2312\">82668178</span></span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><br></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">附件：</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">1.</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">基于思源学堂的</span><span style=\"font-family:仿宋_GB2312\">AI课程培育项目申报书</span></span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">      <span style=\"font-family:仿宋_GB2312\">2.《</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">AI课程培育项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">》培训安排（拟）</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><br></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><br></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">　　　　　　　　　　　　　　　　　教务处</span></p> \r\n   <p style=\"text-align:justify;margin-left:0;text-indent:43px;text-autospace:ideograph-numeric;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">　　　　　　　　　　　　　　　<span style=\"font-family:仿宋_GB2312\">202</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">6</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">年</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">12</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">25</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 1251,
+   "excerpt": "各学院（部、中心）及有关单位： 为持续推动人工智能技术与教育教学深度融合，积极探索AI赋能课堂教学的创新模式，深化“以学生为中心”的课堂革命，培育并推广兼具前瞻性、创新性与实用性的智慧课程，为提升人才培养质量注入核心动能，学校决定启动第二批基于思源学堂的AI课程培育项目立项申报工作。现将具体事项通知如下： 一、申报条件 申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。申报课程须具备良好的建设基础，拥有丰富的数智化教学资源。本次申报各学院不限名额，鼓励“智课”课程、一流课程、在线开放课程及其他教学改革成效显著的课程踊跃申报。 二、建设要求 1.项目建设期为一学期（2026-2027学年第二学期），建设平台为思源学堂且开课运行，具有真实可查的教学运行数据。 2.项目结合课堂教学“师生机”三元模式改革需求，覆盖课前、课中、课后完整教学环节，补充完善思源学堂课程资源（包括简介、大纲、视频、课件、案例、习题、知识图谱、问题图谱、其他素材等）。",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "为持续推动人工智能技术与教育教学深度融合，积极探索AI赋能课堂教学的创新模式，深化“以学生为中心”的课堂革命，培育并推广兼具前瞻性、创新性与实用性的智慧课程，为提升人才培养质量注入核心动能，学校决定启动第二批基于思源学堂的AI课程培育项目立项申报工作。现将具体事项通知如下：",
+    "一、申报条件",
+    "申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。申报课程须具备良好的建设基础，拥有丰富的数智化教学资源。本次申报各学院不限名额，鼓励“智课”课程、一流课程、在线开放课程及其他教学改革成效显著的课程踊跃申报。",
+    "二、建设要求",
+    "1.项目建设期为一学期（2026-2027学年第二学期），建设平台为思源学堂且开课运行，具有真实可查的教学运行数据。",
+    "2.项目结合课堂教学“师生机”三元模式改革需求，覆盖课前、课中、课后完整教学环节，补充完善思源学堂课程资源（包括简介、大纲、视频、课件、案例、习题、知识图谱、问题图谱、其他素材等）。通过整合各类教学资源形成结构化知识体系。",
+    "3.至少搭建一个可运行的课程智能体（交晓智等三方平台），有真实师生交互数据（如一学期内交互次数、覆盖学生比例等）；深化课程评价改革，确保AI技术融入教学，发挥实效，充分服务课程教学。",
+    "4.在项目中期检查后自行组织学生开展课程教学评价，收集学生反馈情况，形成改进闭环，项目建设结束时依据学生反馈完成至少一次迭代更新。",
+    "5.项目结题时要求形成1—2个AI赋能教学应用案例，包含前后对比数据（如作业反馈周期缩短天数、学生满意度变化）。",
+    "6.项目团队成员需至少包括一名具备基本智能体开发能力的老师或学生，且团队成员均具备AI工具使用能力。",
+    "三、过程管理与激励支持",
+    "1.项目培训",
+    "项目立项后，学校将组织立项课程参与系统培训和课程建设研讨（附件2），支持课程开展教学设计、智能体建设、课内应用及持续完善。",
+    "2.中期检查",
+    "学校将适时组织中期检查，重点核查课程资源完善进度、智能体建设及AI应用落地情况、平台运行数据与教学实施效果。",
+    "3.经费资助",
+    "学校为立项课程提供2000元/门的建设经费（用于购买支持智能体建设的WorkBuddy会员、豆包工作会员等），建设期满后，学校将统一组织结题验收，对建设效果好的课程持续开展经费资助，支持课程进行迭代升级和持续建设。",
+    "4.宣传推广",
+    "对优质培育课程予以宣传展示，对验收优秀的课程优先推荐参加校、省及以上智慧课程、典型案例等评选。",
+    "四、材料报送",
+    "课程团队填写《基于思源学堂的AI课程培育项目申报书》（附件1），经学院审核盖章后于1月5日前通过教学项目管理系统（http://jxxmgl.xjtu.edu.cn/）提交。",
+    "联系人：李柯廷",
+    "联系电话：82668178",
+    "附件：1.基于思源学堂的AI课程培育项目申报书",
+    "2.《AI课程培育项目》培训安排（拟）",
+    "教务处",
+    "2026年12月25日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748477",
+     "text": "附件1 基于思源学堂的AI课程培育项目申报书.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748478",
+     "text": "附件2《AI课程培育项目》培训安排(拟）.pdf",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748477",
+     "text": "附件1 基于思源学堂的AI课程培育项目申报书.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748478",
+     "text": "附件2《AI课程培育项目》培训安排(拟）.pdf",
+     "kind": "file"
+    }
+   ],
+   "contact": "李柯廷",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-26T06:01:57.005510+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+   "title": "关于首批项目制教学改革专题研究项目立项结果的公示",
+   "site": "教务处",
+   "date": "2026-12-25",
+   "source": "jwc",
+   "fetchedAt": "2026-12-26T06:01:57.004542+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "c067e08f4a2e3f223140d63b1ec5fe0997e0e3d6c9aac78ba5e61d3adfcbc794",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》要求，经教师申报、学院推荐、网络评审和答辩评审，共评出项目制教学改革专题研究项目50项（见附件）。根据工作程序，现进行公示。\n公示期：2026年12月25日至12月28日。\n公示期间如有异议，请以书面形式写清相关内容，并署姓名、工作单位和联系电话后提交至教务处（主楼E座1304室）。\n联系人：吴愿晶\n邮箱：yuanjing96@xjtu.edu.cn\n附件：首批项目制教学改革专题研究项目立项结果公示名单\n教务处\n2026年12月25日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">各学院（部、中心）及有关单位：</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">要求，</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">经教师申报、学院推荐、网络评审和</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">答辩</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">评审，共评出项目制教学改革专题研究项目</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">50</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">项（见附件）。根据工作程序，现进行公示。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">公示期：</span><span style=\"font-family:仿宋_GB2312\">2026年</span></span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">12</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">月</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">25</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">日至</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">12</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">月</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">28</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">日。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">公示期间如有异议，请以书面形式写清相关内容，并署姓名、工作单位和联系电话后提交至教务处（主楼</span><span style=\"font-family:仿宋_GB2312\">E座1304室）。</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">联系人：吴愿晶</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">邮箱：</span><span style=\"font-family:仿宋_gb2312;color:rgb(0,0,0);font-size:21px\">yuanjing96@xjtu.edu.cn</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312; font-size: 21px;\"><br></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312; font-size: 21px;\">附件：</span><span style=\"font-family: 仿宋_gb2312; font-size: 21px;\">首批项目制教学改革专题研究项目</span><span style=\"font-family: 仿宋_gb2312; font-size: 21px;\">立项结果</span><span style=\"font-family: 仿宋_gb2312; font-size: 21px;\">公示名单</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><br></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><br></p> \r\n   <p style=\"text-align:center;text-indent:378px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">教务处</span></p> \r\n   <p style=\"text-align:center;text-indent:378px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">202</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">6</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">年</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">12</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">25</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 265,
+   "excerpt": "各学院（部、中心）及有关单位： 根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》要求，经教师申报、学院推荐、网络评审和答辩评审，共评出项目制教学改革专题研究项目50项（见附件）。根据工作程序，现进行公示。 公示期：2026年12月25日至12月28日。 公示期间如有异议，请以书面形式写清相关内容，并署姓名、工作单位和联系电话后提交至教务处（主楼E座1304室）。 联系人：吴愿晶 邮箱：yuanjing96@xjtu.edu.cn 附件：首批项目制教学改革专题研究项目立项结果公示名单 教务处 2026年12月25日",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》要求，经教师申报、学院推荐、网络评审和答辩评审，共评出项目制教学改革专题研究项目50项（见附件）。根据工作程序，现进行公示。",
+    "公示期：2026年12月25日至12月28日。",
+    "公示期间如有异议，请以书面形式写清相关内容，并署姓名、工作单位和联系电话后提交至教务处（主楼E座1304室）。",
+    "联系人：吴愿晶",
+    "邮箱：yuanjing96@xjtu.edu.cn",
+    "附件：首批项目制教学改革专题研究项目立项结果公示名单",
+    "教务处",
+    "2026年12月25日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748488",
+     "text": "首批项目制教学改革专题研究项目立项结果公示名单.pdf",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748488",
+     "text": "首批项目制教学改革专题研究项目立项结果公示名单.pdf",
+     "kind": "file"
+    }
+   ],
+   "contact": "吴愿晶",
+   "phone": "",
+   "email": "yuanjing96@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-26T06:01:57.004542+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1961",
