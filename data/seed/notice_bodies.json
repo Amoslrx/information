@@ -9,6 +9,36 @@
   "retries": 1,
   "targets": [
    {
+    "url": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+    "title": "2027年电气工程学院博士普通招考材料评议发布通知（含强军计划考生）",
+    "priority": null
+   },
+   {
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+    "title": "弦起长安 | 西安交通大学2027新年音乐会（兴庆）抢先了解，邀您共赴岁末之约",
+    "priority": null
+   },
+   {
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+    "title": "杏林清音 | 西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约",
+    "priority": null
+   },
+   {
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+    "title": "通知 | 关于征集2027年寒假社会实践合作重点项目的通知",
+    "priority": null
+   },
+   {
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4828",
+    "title": "青春守安全 网格护科研 | 实验室安全网格员安全培训（第五期·4号巨构）顺利举行",
+    "priority": null
+   },
+   {
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+    "title": "致知讲堂 | AI赋能科研实训课——从文献洞察到可复现研究",
+    "priority": null
+   },
+   {
     "url": "https://www.robocon.org.cn/sys-nd/142.html",
     "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
     "priority": null
@@ -16,6 +46,11 @@
    {
     "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
     "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+    "priority": null
+   },
+   {
+    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+    "title": "致敬每一分善意，“冬衣募捐，情暖会宁” 活动侧记",
     "priority": null
    },
    {
@@ -115,19 +150,19 @@
    }
   ],
   "byStatus": {
-   "success": 0,
+   "success": 7,
    "empty": 1,
    "failed": 20,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1358,
+  "success": 1365,
   "empty": 1,
   "failed": 20
  },
- "count": 1379,
- "withBody": 1358,
+ "count": 1386,
+ "withBody": 1365,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -135,7 +170,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-27T05:54:09.320795+00:00",
+   "fetchedAt": "2026-12-28T06:47:21.908461+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -156,11 +191,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:06.706229+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -185,9 +215,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:09.320795+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:21.908461+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -195,7 +230,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-27T05:54:08.858067+00:00",
+   "fetchedAt": "2026-12-28T06:47:20.897920+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -216,11 +251,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-22T06:51:06.104865+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -245,9 +275,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-27T05:54:08.858067+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-28T06:47:20.897920+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -255,7 +290,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-27T05:54:07.926816+00:00",
+   "fetchedAt": "2026-12-28T06:47:20.571896+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -276,11 +311,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:05.261134+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -305,9 +335,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:07.926816+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:20.571896+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -315,7 +350,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-27T05:54:07.653365+00:00",
+   "fetchedAt": "2026-12-28T06:47:19.947348+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -336,11 +371,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:05.013028+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -365,9 +395,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:07.653365+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:19.947348+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -375,7 +410,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-27T05:54:07.181080+00:00",
+   "fetchedAt": "2026-12-28T06:47:18.921764+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -396,11 +431,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:04.131151+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -425,9 +455,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:07.181080+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:18.921764+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -435,7 +470,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-27T05:54:06.213469+00:00",
+   "fetchedAt": "2026-12-28T06:47:18.594942+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -456,11 +491,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:03.294210+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -485,9 +515,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:06.213469+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:18.594942+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -495,7 +530,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-27T05:54:05.992596+00:00",
+   "fetchedAt": "2026-12-28T06:47:17.965495+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -516,11 +551,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:02.980173+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -545,9 +575,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:05.992596+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:17.965495+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -555,7 +590,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-27T05:54:05.472075+00:00",
+   "fetchedAt": "2026-12-28T06:47:17.000459+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -576,11 +611,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:02.120300+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -605,9 +635,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:05.472075+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:17.000459+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -615,7 +650,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-27T05:54:05.075770+00:00",
+   "fetchedAt": "2026-12-28T06:47:16.834127+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -636,11 +671,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:01.629263+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -665,9 +695,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:05.075770+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:16.834127+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -675,7 +710,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-27T05:54:04.796581+00:00",
+   "fetchedAt": "2026-12-28T06:47:16.529421+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -696,11 +731,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-22T06:51:01.582176+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -725,9 +755,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-27T05:54:04.796581+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-28T06:47:16.529421+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -735,7 +770,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-27T05:54:04.310115+00:00",
+   "fetchedAt": "2026-12-28T06:47:16.199350+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -756,11 +791,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:01.370848+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -785,9 +815,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:04.310115+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:16.199350+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -795,7 +830,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-27T05:54:04.309089+00:00",
+   "fetchedAt": "2026-12-28T06:47:15.971534+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -816,11 +851,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:00.711987+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -845,9 +875,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:04.309089+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:15.971534+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -855,7 +890,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-27T05:54:03.958302+00:00",
+   "fetchedAt": "2026-12-28T06:47:15.682756+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -876,11 +911,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-22T06:51:00.624266+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -905,9 +935,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-27T05:54:03.958302+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-28T06:47:15.682756+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -915,7 +950,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-27T05:54:03.157742+00:00",
+   "fetchedAt": "2026-12-28T06:47:15.519431+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -936,11 +971,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:00.619780+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -965,9 +995,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:03.157742+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:15.519431+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -975,7 +1010,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-27T05:54:03.148233+00:00",
+   "fetchedAt": "2026-12-28T06:47:14.595258+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -996,11 +1031,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:51:00.488832+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1025,9 +1055,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:03.148233+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:14.595258+00:00"
     }
    ],
-   "totalAttempts": 48
+   "totalAttempts": 49
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1035,7 +1070,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-27T05:54:02.786966+00:00",
+   "fetchedAt": "2026-12-28T06:47:14.495772+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1056,11 +1091,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:50:59.628737+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1085,9 +1115,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:02.786966+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:14.495772+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1095,7 +1130,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-27T05:54:02.768771+00:00",
+   "fetchedAt": "2026-12-28T06:47:14.052499+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1116,11 +1151,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:50:59.417099+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1145,9 +1175,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:02.768771+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:14.052499+00:00"
     }
    ],
-   "totalAttempts": 21
+   "totalAttempts": 22
   },
   {
    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
@@ -1155,7 +1190,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-09",
    "source": "ces",
-   "fetchedAt": "2026-12-27T05:54:01.512531+00:00",
+   "fetchedAt": "2026-12-28T06:47:14.050582+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1176,11 +1211,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:50:59.392639+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1205,9 +1235,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:01.512531+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:14.050582+00:00"
     }
    ],
-   "totalAttempts": 15
+   "totalAttempts": 16
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/141.html",
@@ -1215,7 +1250,7 @@
    "site": "ROBOCON官网",
    "date": "2026-12-16",
    "source": "robocon",
-   "fetchedAt": "2026-12-27T05:54:01.511918+00:00",
+   "fetchedAt": "2026-12-28T06:47:13.476731+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1236,11 +1271,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-22T06:50:57.921031+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1265,9 +1295,132 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:01.511918+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:13.476731+00:00"
     }
    ],
-   "totalAttempts": 8
+   "totalAttempts": 9
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+   "title": "致敬每一分善意，“冬衣募捐，情暖会宁” 活动侧记",
+   "site": "校团委",
+   "date": "2026-12-21",
+   "source": "西安交通大学团委",
+   "fetchedAt": "2026-12-28T06:47:13.454150+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "7453fc66a73997948af0c8293b92e3a139e7ec667bd8956bd890e8f044615d35",
+   "contentParserVersion": 2,
+   "body": "致敬每一分善意\n“冬衣募捐，情暖会宁”\n活动侧记\n2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。地震造成重大人员伤亡，部分房屋倒塌开裂，道路、供电、通信设施受损，灾情牵动着全国人民的心，同样引起学校师生广泛关注。\n在校团委和校工会指导下，西安交通大学团委学生社团指导中心第一时间联合红十字协会、唐仲英爱心社、英仔爱心社、学生文博社、学生扬帆社、环境协会、招生公益社、萤烛爱心社等学生爱心社团发起“冬衣募捐，情暖会宁”暖冬衣物募捐倡议，并于15日-18日在兴庆校区青年之家、雁塔校区505体育馆、创新港校区青年之家同步设置捐赠点，安排志愿者轮班值守，开展物资分类、登记、打包等流程培训，保障募捐行动有序开展。\n截至目前，随着最后一批衣物完成分拣、打包和发运，“冬衣募捐，情暖会宁”募捐活动圆满结束。据不完全统计，本次募捐活动共参与师生达345人，累计参与志愿者110余人次，共募集衣物2703件，完成物资打包约140箱。\n本次募捐物资涵盖棉衣、羽绒服、毛衣、外套、围巾等冬季御寒用品。经学校与当地红十字会和受灾村镇的地方干部的积极联系协商，募捐物资定向捐赠至甘肃省白银市八里湾乡苟家川村，可以基本满足对接地区困难群众的冬季保暖需求，为受灾家庭和群众送去冬日温暖。\n致谢\n每一件物资的背后，都是一份牵挂；每一次服务的背后，都有一群人的接力。在此，谨向所有参与“冬衣募捐，情暖会宁”活动的捐赠师生以及全体志愿者致以诚挚感谢和敬意。感谢你们用行动汇聚暖意，让千里之外的会宁感受到来自交大校园的关爱。（由于部分捐赠者未留下姓名，以下名单仅收录留下姓名的个人）",
+   "bodyHtml": "<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 28px;\"><strong>致敬每一分善意</strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 28px;\"><strong>“冬衣募捐，情暖会宁”</strong></span></p>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">活动侧记</span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section><span style=\"font-size: 24px;\">  2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。地震造成重大人员伤亡，部分房屋倒塌开裂，道路、供电、通信设施受损，灾情牵动着全国人民的心，同样引起学校师生广泛关注。</span></section>\n</section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/daae554c-997c-4ea5-affb-335183d0eb8d.png\" width=\"719\" height=\"539\"></span></p>\n<p><br><span style=\"font-size: 24px;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/d4779aa5-9595-436e-b711-356f1393d02e.png\"></span></p>\n<p> </p>\n<p><span style=\"font-size: 24px;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/18cc9676-2c87-428d-a541-f6ca03ea3736.png\"></span></p>\n<p> </p>\n<p><span style=\"font-size: 24px;\">  在校团委和校工会指导下，西安交通大学团委学生社团指导中心第一时间联合红十字协会、<span class=\"\">唐仲英爱心社</span>、英仔爱心社、学生文博社、学生扬帆社、环境协会、招生公益社、萤烛爱心社等学生爱心社团发起“冬衣募捐，情暖会宁”暖冬衣物募捐倡议，并于15日-18日在兴庆校区青年之家、雁塔校区505体育馆、创新港校区青年之家同步设置捐赠点，安排志愿者轮班值守，开展物资分类、登记、打包等流程培训，保障募捐行动有序开展。</span></p>\n<p> </p>\n<p><span style=\"font-size: 24px;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/e6c422c7-91d2-4c3b-b335-aafe1787676a.png\"></span></p>\n<p> </p>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  截至目前，随着最后一批衣物完成分拣、打包和发运，“冬衣募捐，情暖会宁”募捐活动圆满结束。据不完全统计，本次募捐活动共参与师生达345人，累计参与志愿者110余人次，共募集衣物2703件，完成物资打包约140箱。</span></p>\n</section>\n<section>\n<section></section>\n<section><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/e1a4b7f1-14ff-4c87-b38c-53799a2099b2.png\"></section>\n<section></section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  本次募捐物资涵盖棉衣、羽绒服、毛衣、外套、围巾等冬季御寒用品。经学校与当地红十字会和受灾村镇的地方干部的积极联系协商，募捐物资定向捐赠至甘肃省白银市八里湾乡苟家川村，可以基本满足对接地区困难群众的冬季保暖需求，为受灾家庭和群众送去冬日温暖。</span></p>\n</section>\n<section>\n<section></section>\n<section></section>\n<section></section>\n<section></section>\n<section><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/05beec35-fc37-4d92-a789-e211b54f43e1.png\"></section>\n<section></section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"color: rgb(192, 206, 121); font-size: 32px;\"><strong>致谢</strong></span></p>\n</section>\n</section>\n<section>\n<section>\n<p> </p>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\">  每一件物资的背后，都是一份牵挂；每一次服务的背后，都有一群人的接力。在此，谨向所有参与“冬衣募捐，情暖会宁”活动的捐赠师生以及全体志愿者致以诚挚感谢和敬意。感谢你们用行动汇聚暖意，让千里之外的会宁感受到来自交大校园的关爱。（由于部分捐赠者未留下姓名，以下名单仅收录留下姓名的个人）</span></p>\n</section>\n<section>\n<section></section>\n<section></section>\n<section></section>\n<section></section>\n<section></section>\n<section></section>\n<section></section>\n<section></section>\n<section><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/3c3a3ab5-3091-47f3-9c84-9d011e86bf4b.png\"></section>\n<section></section>\n<section></section>\n<section></section>\n<section></section>\n</section>\n<section>\n<section></section>\n</section>\n</section>\n</section>",
+   "bodyLen": 695,
+   "excerpt": "致敬每一分善意 “冬衣募捐，情暖会宁” 活动侧记 2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。地震造成重大人员伤亡，部分房屋倒塌开裂，道路、供电、通信设施受损，灾情牵动着全国人民的心，同样引起学校师生广泛关注。 在校团委和校工会指导下，西安交通大学团委学生社团指导中心第一时间联合红十字协会、唐仲英爱心社、英仔爱心社、学生文博社、学生扬帆社、环境协会、招生公益社、萤烛爱心社等学生爱心社团发起“冬衣募捐，情暖会宁”暖冬衣物募捐倡议，并于15日-18日在兴庆校区青年之家、雁塔校区505体育馆、创新港校区青年之家同步设置捐赠点，安排志愿者轮班值守，开展物资分类、登记、打包等流程培训，保障募捐行动有序开展。 截至目前，随着最后一批衣物完成分拣、打包和发运，“冬衣募捐，情暖会宁”募捐活动圆满结束。据不完全统计，本次募捐活动共参与师生达345人，累计参与志愿者110余人次，共募集衣物2703件，完成物资打包约140箱。 本次募捐物资涵盖棉衣、羽绒服、毛衣、外套、围巾等冬季御寒用品。",
+   "paragraphs": [
+    "致敬每一分善意",
+    "“冬衣募捐，情暖会宁”",
+    "活动侧记",
+    "2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。地震造成重大人员伤亡，部分房屋倒塌开裂，道路、供电、通信设施受损，灾情牵动着全国人民的心，同样引起学校师生广泛关注。",
+    "在校团委和校工会指导下，西安交通大学团委学生社团指导中心第一时间联合红十字协会、唐仲英爱心社、英仔爱心社、学生文博社、学生扬帆社、环境协会、招生公益社、萤烛爱心社等学生爱心社团发起“冬衣募捐，情暖会宁”暖冬衣物募捐倡议，并于15日-18日在兴庆校区青年之家、雁塔校区505体育馆、创新港校区青年之家同步设置捐赠点，安排志愿者轮班值守，开展物资分类、登记、打包等流程培训，保障募捐行动有序开展。",
+    "截至目前，随着最后一批衣物完成分拣、打包和发运，“冬衣募捐，情暖会宁”募捐活动圆满结束。据不完全统计，本次募捐活动共参与师生达345人，累计参与志愿者110余人次，共募集衣物2703件，完成物资打包约140箱。",
+    "本次募捐物资涵盖棉衣、羽绒服、毛衣、外套、围巾等冬季御寒用品。经学校与当地红十字会和受灾村镇的地方干部的积极联系协商，募捐物资定向捐赠至甘肃省白银市八里湾乡苟家川村，可以基本满足对接地区困难群众的冬季保暖需求，为受灾家庭和群众送去冬日温暖。",
+    "致谢",
+    "每一件物资的背后，都是一份牵挂；每一次服务的背后，都有一群人的接力。在此，谨向所有参与“冬衣募捐，情暖会宁”活动的捐赠师生以及全体志愿者致以诚挚感谢和敬意。感谢你们用行动汇聚暖意，让千里之外的会宁感受到来自交大校园的关爱。（由于部分捐赠者未留下姓名，以下名单仅收录留下姓名的个人）"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    }
+   ],
+   "images": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/daae554c-997c-4ea5-affb-335183d0eb8d.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/d4779aa5-9595-436e-b711-356f1393d02e.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/18cc9676-2c87-428d-a541-f6ca03ea3736.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/e6c422c7-91d2-4c3b-b335-aafe1787676a.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/e1a4b7f1-14ff-4c87-b38c-53799a2099b2.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/05beec35-fc37-4d92-a789-e211b54f43e1.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/3c3a3ab5-3091-47f3-9c84-9d011e86bf4b.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-28T06:47:13.454150+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
@@ -1275,7 +1428,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-23",
    "source": "ces",
-   "fetchedAt": "2026-12-27T05:54:01.511229+00:00",
+   "fetchedAt": "2026-12-28T06:47:12.580082+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1310,9 +1463,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:01.511229+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:12.580082+00:00"
     }
    ],
-   "totalAttempts": 3
+   "totalAttempts": 4
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/142.html",
@@ -1320,7 +1478,7 @@
    "site": "ROBOCON官网",
    "date": "2026-12-23",
    "source": "robocon",
-   "fetchedAt": "2026-12-27T05:54:01.510159+00:00",
+   "fetchedAt": "2026-12-28T06:47:12.318795+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1365,9 +1523,1366 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-27T05:54:01.510159+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:12.318795+00:00"
     }
    ],
-   "totalAttempts": 5
+   "totalAttempts": 6
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+   "title": "致知讲堂 | AI赋能科研实训课——从文献洞察到可复现研究",
+   "site": "校团委",
+   "date": "2026-12-23",
+   "source": "西安交通大学研究生会",
+   "fetchedAt": "2026-12-28T06:47:12.312133+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "907728c0f95e87e6b2ad090de3061d2cd1f166e4b0d16ab4078fcacb403a1f77",
+   "contentParserVersion": 2,
+   "body": "“致知讲堂”是图书馆联合研究生院面向全校读者开设的信息素养教育系列讲座，旨在提高读者的信息素质，助力学术研究。2026年秋季学期致知讲堂“新手上路”“学科初探”“资源获取”“写作指导”“软件工具”“数据库通关”“AI素养”七个主题版块。\nAI赋能科研实训课由研究生会科技学术部主办。\nAI赋能科研实训课\n从文献洞察到可复现研究\nPART.1\n这篇论文我读懂了\n可我的研究能从哪里开始？\n文献管理器又添了一篇满屏高亮的论文：研究方法标蓝，关键结论标黄。轮到自己写选题批注，笔却悬着落不下去。\n不妨翻回“研究局限”的章节：\n1.换组数据，结论还成立吗？\n2.多次实验，哪些条件要一致？\n3.还可以补充哪些新证据？\n12月25日，科大讯飞产教融合研究院副院长江金凤老师，围绕一篇文献展开：借助AI提出问题、设计方案，再结合现有材料做初步验证。\n通过这次学习，让我们把“读过的文献”变成“可做的选题”！\nPART.2\n嘉宾简介\n科大讯飞产教融合研究院副院长\n江金凤\n中国科学技术大学计算数学博士，香港城市大学访问学者。在机器学习和大模型相关领域拥有丰富的研发与应用经验。\n发表论文多篇，获授权发明专利10余项，其中1项获安徽省专利银奖。参与完成十余项科研项目，涵盖国家科技支撑计划项目、安徽省国合项目、罗格斯大学国际合作项目、仿真系统建设集成项目及省部级科技计划重大专项等。\nPART.3\n时间地点及活动安排\n活动时间：\n2026年12月25日（周五）\n14:00–17:00\n活动地点：\n涵英楼5-1E105\n活动对象：\n西安交通大学全体师生\n活动形式：\n讲授、实操与研讨相结合\n活动形式：\n围绕一个研究问题，学习从文献阅读、方案设计、可行性检查到科研表达与伦理核查的全过程。\n活动内容\n模块一\nAI辅助文献阅读与研究问题发现\n模块二\nAI辅助研究方案与可行性检查\n模块三\nAI辅助科研表达与Skill应用\n模块四\n学术伦理与AI使用边界\n总结与答疑\n现场互评与课后延伸\nPART.4\n课前准备及报名\n课前准备\n1.安装工具\n推荐携带电脑现场跟练，活动前完成 workbuddy、DSH、zcode等harness工具的安装。\n2.预读材料\n课前预读2–3篇研究论文，现场精读1篇，选取1个探究问题。\n3.分组实操\n每组2–3人，组内轮换角色，没有编程基础也能参加学习。\n报名方式\n扫描下方二维码加入观众群。",
+   "bodyHtml": "<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/282a2c32-0224-44c3-82b4-745e9aef1512.png\"></p>\n<p><strong>  <span style=\"font-size: 24px;\">“致知讲堂”</span></strong><span style=\"font-size: 24px;\">是图书馆联合研究生院面向全校读者开设的信息素养教育系列讲座，旨在提高读者的信息素质，助力学术研究。2026年秋季学期致知讲堂“新手上路”“学科初探”“资源获取”“写作指导”“软件工具”“数据库通关”“AI素养”七个主题版块。</span></p>\n<p><span style=\"font-size: 24px;\">  AI赋能科研实训课由研究生会科技学术部主办。</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 32px;\"><strong>AI赋能科研实训课</strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 32px;\"><strong>从文献洞察到可复现研究</strong></span></p>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>PART.1</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>这篇论文我读懂了</strong></span></p>\n<p><span style=\"font-size: 24px;\"><strong>可我的研究能从哪里开始？</strong></span></p>\n<section>\n<p>  <span style=\"font-size: 24px;\">文献管理器又添了一篇满屏高亮的论文：研究方法标蓝，关键结论标黄。轮到自己写选题批注，笔却悬着落不下去。</span></p>\n<p><span style=\"font-size: 24px;\">  不妨翻回“研究局限”的章节：</span></p>\n<p><span style=\"font-size: 24px;\">  1.换组数据，结论还成立吗？</span></p>\n<p><span style=\"font-size: 24px;\">  2.多次实验，哪些条件要一致？</span></p>\n<p><span style=\"font-size: 24px;\">  3.还可以补充哪些新证据？</span></p>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  12月25日，科大讯飞产教融合研究院副院长江金凤老师，围绕一篇文献展开：借助AI提出问题、设计方案，再结合现有材料做初步验证。</span></p>\n<p><span style=\"font-size: 24px;\"><strong>  通过这次学习，让我们把“读过的文献”变成“可做的选题”！</strong></span></p>\n<section>\n<section>\n<section>\n<section>\n<p> </p>\n<p><span style=\"font-size: 24px;\"><strong>PART.2</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>嘉宾简介</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/b0ff0464-2766-4c04-8c89-84e25e46a70d.png\" width=\"333\" height=\"439\"></p>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>科大讯飞产教融合研究院副院长 </strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>江金凤</strong></span></p>\n</section>\n<section>\n<section></section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  中国科学技术大学计算数学博士，香港城市大学访问学者。在机器学习和大模型相关领域拥有丰富的研发与应用经验。</span></p>\n<p><span style=\"font-size: 24px;\">  发表论文多篇，获授权发明专利10余项，其中1项获安徽省专利银奖。参与完成十余项科研项目，涵盖国家科技支撑计划项目、安徽省国合项目、罗格斯大学国际合作项目、仿真系统建设集成项目及省部级科技计划重大专项等。</span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<p> </p>\n</section>\n</section>\n</section>\n<p> </p>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>PART.3</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>时间地点及活动安排</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<section>\n<section><strong style=\"font-size: 24px;\">活动时间：</strong></section>\n</section>\n</section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  2026年12月25日（周五）</span></p>\n<p><span style=\"font-size: 24px;\">  14:00–17:00</span></p>\n<p><span style=\"font-size: 24px;\"><strong>活动地点：</strong></span></p>\n<p><span style=\"font-size: 24px;\">  涵英楼5-1E105</span></p>\n<p><span style=\"font-size: 24px;\"><strong>活动对象：</strong></span></p>\n<p><span style=\"font-size: 24px;\">  西安交通大学全体师生</span></p>\n<p><span style=\"font-size: 24px;\"><strong>活动形式：</strong></span></p>\n<p><span style=\"font-size: 24px;\">  讲授、实操与研讨相结合</span></p>\n<p><span style=\"font-size: 24px;\"><strong>活动形式：</strong></span></p>\n<p><span style=\"font-size: 24px;\">  围绕一个研究问题，学习从文献阅读、方案设计、可行性检查到科研表达与伦理核查的全过程。</span></p>\n</section>\n<section>\n<section></section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>活动内容</strong></span></p>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>模块一</strong></span></p>\n<p><span style=\"font-size: 24px;\">  AI辅助文献阅读与研究问题发现</span></p>\n<p><span style=\"font-size: 24px;\"><strong>模块二</strong></span></p>\n<p><span style=\"font-size: 24px;\">  AI辅助研究方案与可行性检查</span></p>\n<p><span style=\"font-size: 24px;\"><strong>模块三</strong></span></p>\n<p><span style=\"font-size: 24px;\">  AI辅助科研表达与Skill应用</span></p>\n<p><span style=\"font-size: 24px;\"><strong>模块四</strong></span></p>\n<p><span style=\"font-size: 24px;\">  学术伦理与AI使用边界</span></p>\n<p><span style=\"font-size: 24px;\"><strong>总结与答疑</strong></span></p>\n<p><span style=\"font-size: 24px;\">  现场互评与课后延伸</span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<p> </p>\n<p> </p>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>PART.4</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>课前准备及报名</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>课前准备</strong></span></p>\n<p><span style=\"font-size: 24px;\"><strong>1.安装工具　</strong></span></p>\n<p><span style=\"font-size: 24px;\">  推荐携带电脑现场跟练，活动前完成 <span class=\"\">workbuddy</span>、DSH、zcode等harness工具的安装。</span></p>\n<p><span style=\"font-size: 24px;\"><strong>2.预读材料</strong></span></p>\n<p><span style=\"font-size: 24px;\">  课前预读2–3篇研究论文，现场精读1篇，选取1个探究问题。</span></p>\n<p><span style=\"font-size: 24px;\"><strong>3.分组实操　</strong></span></p>\n<p><span style=\"font-size: 24px;\">  每组2–3人，组内轮换角色，没有编程基础也能参加学习。</span></p>\n<p> </p>\n<p><span style=\"font-size: 24px;\"><strong>报名方式</strong></span></p>\n<p><span style=\"font-size: 24px;\">扫描下方二维码加入观众群。</span></p>\n<p> </p>\n<p><span style=\"font-size: 24px;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/ac9ac60b-a48e-4a00-a4bb-f67d236925ac.png\" width=\"557\" height=\"514\"></span></p>\n<p> </p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>",
+   "bodyLen": 1001,
+   "excerpt": "“致知讲堂”是图书馆联合研究生院面向全校读者开设的信息素养教育系列讲座，旨在提高读者的信息素质，助力学术研究。2026年秋季学期致知讲堂“新手上路”“学科初探”“资源获取”“写作指导”“软件工具”“数据库通关”“AI素养”七个主题版块。 AI赋能科研实训课由研究生会科技学术部主办。 AI赋能科研实训课 从文献洞察到可复现研究 PART.1 这篇论文我读懂了 可我的研究能从哪里开始？ 文献管理器又添了一篇满屏高亮的论文：研究方法标蓝，关键结论标黄。轮到自己写选题批注，笔却悬着落不下去。 不妨翻回“研究局限”的章节： 1.换组数据，结论还成立吗？ 2.多次实验，哪些条件要一致？ 3.还可以补充哪些新证据？ 12月25日，科大讯飞产教融合研究院副院长江金凤老师，围绕一篇文献展开：借助AI提出问题、设计方案，再结合现有材料做初步验证。 通过这次学习，让我们把“读过的文献”变成“可做的选题”！ PART.2 嘉宾简介 科大讯飞产教融合研究院副院长 江金凤 中国科学技术大学计算数学博士，香港城市大学访问学者。",
+   "paragraphs": [
+    "“致知讲堂”是图书馆联合研究生院面向全校读者开设的信息素养教育系列讲座，旨在提高读者的信息素质，助力学术研究。2026年秋季学期致知讲堂“新手上路”“学科初探”“资源获取”“写作指导”“软件工具”“数据库通关”“AI素养”七个主题版块。",
+    "AI赋能科研实训课由研究生会科技学术部主办。",
+    "AI赋能科研实训课",
+    "从文献洞察到可复现研究",
+    "PART.1",
+    "这篇论文我读懂了",
+    "可我的研究能从哪里开始？",
+    "文献管理器又添了一篇满屏高亮的论文：研究方法标蓝，关键结论标黄。轮到自己写选题批注，笔却悬着落不下去。",
+    "不妨翻回“研究局限”的章节：",
+    "1.换组数据，结论还成立吗？",
+    "2.多次实验，哪些条件要一致？",
+    "3.还可以补充哪些新证据？",
+    "12月25日，科大讯飞产教融合研究院副院长江金凤老师，围绕一篇文献展开：借助AI提出问题、设计方案，再结合现有材料做初步验证。",
+    "通过这次学习，让我们把“读过的文献”变成“可做的选题”！",
+    "PART.2",
+    "嘉宾简介",
+    "科大讯飞产教融合研究院副院长",
+    "江金凤",
+    "中国科学技术大学计算数学博士，香港城市大学访问学者。在机器学习和大模型相关领域拥有丰富的研发与应用经验。",
+    "发表论文多篇，获授权发明专利10余项，其中1项获安徽省专利银奖。参与完成十余项科研项目，涵盖国家科技支撑计划项目、安徽省国合项目、罗格斯大学国际合作项目、仿真系统建设集成项目及省部级科技计划重大专项等。",
+    "PART.3",
+    "时间地点及活动安排",
+    "活动时间：",
+    "2026年12月25日（周五）",
+    "14:00–17:00",
+    "活动地点：",
+    "涵英楼5-1E105",
+    "活动对象：",
+    "西安交通大学全体师生",
+    "活动形式：",
+    "讲授、实操与研讨相结合",
+    "活动形式：",
+    "围绕一个研究问题，学习从文献阅读、方案设计、可行性检查到科研表达与伦理核查的全过程。",
+    "活动内容",
+    "模块一",
+    "AI辅助文献阅读与研究问题发现",
+    "模块二",
+    "AI辅助研究方案与可行性检查",
+    "模块三",
+    "AI辅助科研表达与Skill应用",
+    "模块四",
+    "学术伦理与AI使用边界",
+    "总结与答疑",
+    "现场互评与课后延伸",
+    "PART.4",
+    "课前准备及报名",
+    "课前准备",
+    "1.安装工具",
+    "推荐携带电脑现场跟练，活动前完成 workbuddy、DSH、zcode等harness工具的安装。",
+    "2.预读材料",
+    "课前预读2–3篇研究论文，现场精读1篇，选取1个探究问题。",
+    "3.分组实操",
+    "每组2–3人，组内轮换角色，没有编程基础也能参加学习。",
+    "报名方式",
+    "扫描下方二维码加入观众群。"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    },
+    {
+     "type": "paragraph",
+     "index": 35
+    },
+    {
+     "type": "paragraph",
+     "index": 36
+    },
+    {
+     "type": "paragraph",
+     "index": 37
+    },
+    {
+     "type": "paragraph",
+     "index": 38
+    },
+    {
+     "type": "paragraph",
+     "index": 39
+    },
+    {
+     "type": "paragraph",
+     "index": 40
+    },
+    {
+     "type": "paragraph",
+     "index": 41
+    },
+    {
+     "type": "paragraph",
+     "index": 42
+    },
+    {
+     "type": "paragraph",
+     "index": 43
+    },
+    {
+     "type": "paragraph",
+     "index": 44
+    },
+    {
+     "type": "paragraph",
+     "index": 45
+    },
+    {
+     "type": "paragraph",
+     "index": 46
+    },
+    {
+     "type": "paragraph",
+     "index": 47
+    },
+    {
+     "type": "paragraph",
+     "index": 48
+    },
+    {
+     "type": "paragraph",
+     "index": 49
+    },
+    {
+     "type": "paragraph",
+     "index": 50
+    },
+    {
+     "type": "paragraph",
+     "index": 51
+    },
+    {
+     "type": "paragraph",
+     "index": 52
+    },
+    {
+     "type": "paragraph",
+     "index": 53
+    },
+    {
+     "type": "paragraph",
+     "index": 54
+    }
+   ],
+   "images": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/282a2c32-0224-44c3-82b4-745e9aef1512.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/b0ff0464-2766-4c04-8c89-84e25e46a70d.png",
+     "alt": "",
+     "context": "这篇论文我读懂了\n\n可我的研究能从哪里开始？\n\n\n 文献管理器又添了一篇满屏高亮的论文：研究方法标蓝，关键结论标黄。轮到自己写选题批注，笔却悬着落不下去。\n\n 不妨翻回“研究局限”的章节：\n\n 1.换组数据，结论还成立吗？\n\n 2.多次实验，哪些条件要一致？\n\n 3.还可以补充哪些新证据？\n\n\n\n 12月25日，科大讯飞产教融合研究院副院长江金凤老师，围绕一篇文献展开：借助AI提出问题、设计方案，再结合现有材料做初步验证。\n\n 通过这次学习，让我们把“读过的文献”变成“可做的选题”！\n\n\n\n\n\n \n\nPART.2\n\n\n\n\n\n\n\n\n\n嘉宾简介"
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/ac9ac60b-a48e-4a00-a4bb-f67d236925ac.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-28T06:47:12.312133+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4828",
+   "title": "青春守安全 网格护科研 | 实验室安全网格员安全培训（第五期·4号巨构）顺利举行",
+   "site": "校团委",
+   "date": "2026-12-23",
+   "source": "“首雁计划”志愿服务团",
+   "fetchedAt": "2026-12-28T06:47:12.305741+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "4fbf63abf67930477f563c072cc69f67bd393fadca3554d028b2a1f1757fee72",
+   "contentParserVersion": 2,
+   "body": "为进一步贯彻落实《高等学校实验室安全规范》要求，提升实验室安全网格员隐患识别、隐患上报和隐患整改能力，12月4日，西安交通大学实验室安全网格员安全培训（第五期）在5-1E105教室举行。活动由实验室管理处、校团委指导，电信学部、物理学院、“首雁计划”志愿服务团主办，以“实验室风险精准识别与实验室网格员巡查”为主题，面向4号巨构全体同学开展专题培训。\n4号巨构楼宇内电信学部、物理学院实验室危险源种类多、专业性强，学生网格员既要有守护实验室安全的责任感，也要具备识别风险、规范上报的专业能力。本次培训围绕主题讲座、现场演示、“首雁计划”介绍和总结交流等环节展开。\n01\n开场动员：以案为鉴，把风险想在前面\n实验室管理处宋航行老师从近年来高校实验室爆炸、灼伤、闪爆等典型事故案例切入，带领参训人员复盘事故发生的原因和过程，并围绕“事故前—实验中—事故后”三个阶段，讲解实验室规范设置、个人防护、风险识别与应急处置要点。从氢气泄漏后遇明火爆炸，到熔融镁合金喷溅轰燃，再到试剂处置不当引发闪爆，一个个真实案例让“规范操作”的分量变得具体。\n宋老师指出，实验室安全不能停留在“知道”，更要落实到每一次操作的“做到”。事故防范，需要从建好每一块警示标识、规范每一根线路、处理好每一瓶试剂开始。\n02\n主题讲座：对照清单，把隐患查在细处\n围绕《高等学校实验室安全检查项目表（2026）》，宋航行老师从制度规定落实、标识张贴、环境卫生、气瓶管理、化学试剂、危废贮存、消防安全和用电安全等八个方面，结合大量实验室现场照片，逐项讲解检查要点和典型隐患。\n气瓶未固定、闲置气瓶未戴瓶帽，试剂混放、叠放，插线板过载，电箱和消防通道被遮挡，危废与生活垃圾混放……这些容易被忽略的细节，被一一对照到检查清单中。结合电信学部、物理学院实验室风险特点，宋航行老师提醒网格员把检查落到每一张台面、每一个气瓶、每一处线路。\n演示环节，现场开展了实验室常见隐患模拟排查和实验室安全系统使用演示，帮助网格员熟悉“发现—记录—上报—跟进”的工作闭环。\n03\n首雁领航：把青春力量沉到一线\n在讲座最后环节，“首雁计划”志愿服务团成员介绍了志愿服务团的组织定位、发展历程和主要工作等情况。\n从探索实验室安全微网格管理模式，到组建“首雁计划”志愿服务团、成立临时党支部；从检查员、宣传员到组织员，“首雁计划”逐步构建“党建引领、团队统筹、网格落地”的工作体系，推动实验室安全管理向精细化、系统化升级。\n总结\n实验室安全没有旁观者。每一次多看一眼、多问一句、多记一笔，都是在为平安实验增加一道防线。首雁领航、群雁齐飞，愿更多同学在守护实验室安全的实践中练就本领、担当责任。",
+   "bodyHtml": "<section>\n<p><span style=\"font-size: 24px;\">  为进一步贯彻落实《高等学校实验室安全规范》要求，提升实验室安全网格员隐患识别、隐患上报和隐患整改能力，<strong>12月4日，西安交通大学实验室安全网格员安全培训（第五期）在5-1E105教室举行。</strong>活动由实验室管理处、校团委指导，电信学部、物理学院、“<span class=\"\">首雁计划</span>”志愿服务团主办，以“实验室风险精准识别与实验室网格员巡查”为主题，面向4号巨构全体同学开展专题培训。</span></p>\n<p><span style=\"font-size: 24px;\">  4号巨构楼宇内电信学部、物理学院实验室<strong>危险源种类多、专业性强，学生网格员既要有守护实验室安全的责任感，也要具备识别风险、规范上报的专业能力。</strong>本次培训围绕主题讲座、现场演示、“首雁计划”介绍和总结交流等环节展开。</span></p>\n</section>\n<section>\n<section></section>\n</section>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/8a84e7f5-00d8-4ba1-93ae-42f380c7b331.png\" width=\"1024\" height=\"576\"></p>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>01</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>开场动员：以案为鉴，把风险想在前面</strong></span></p>\n</section>\n</section>\n</section>\n<section>\n<section></section>\n<section></section>\n<section><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/324453c6-d379-4ceb-a78b-3da7d6c22443.jpg\" width=\"838\" height=\"628\"></section>\n<section></section>\n<section></section>\n<section></section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>  实验室管理处宋航行老师</strong>从近年来高校实验室爆炸、灼伤、闪爆等典型事故案例切入，带领参训人员复盘事故发生的原因和过程，并围绕“事故前—实验中—事故后”三个阶段，讲解实验室规范设置、个人防护、风险识别与应急处置要点。<strong>从氢气泄漏后遇明火爆炸，到<span class=\"\">熔融镁合金</span>喷溅轰燃，再到试剂处置不当引发闪爆，</strong>一个个真实案例让“规范操作”的分量变得具体。</span></p>\n<p><span style=\"font-size: 24px;\">  宋老师指出，实验室安全不能停留在“知道”，更要落实到每一次操作的“做到”。事故防范，需要从建好每一块警示标识、规范每一根线路、处理好每一瓶试剂开始。</span></p>\n</section>\n<section>\n<p> </p>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>02</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>主题讲座：对照清单，把隐患查在细处</strong></span></p>\n</section>\n</section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  围绕《高等学校实验室安全检查项目表（2026）》，宋航行老师从制度规定落实、标识张贴、环境卫生、气瓶管理、化学试剂、危废贮存、消防安全和用电安全等八个方面，结合大量实验室现场照片，逐项讲解检查要点和典型隐患。</span></p>\n<p><span style=\"font-size: 24px;\"><strong>  气瓶未固定、闲置气瓶未戴瓶帽，试剂混放、叠放，插线板过载，电箱和消防通道被遮挡，危废与生活垃圾混放</strong>……这些容易被忽略的细节，被一一对照到检查清单中。结合电信学部、物理学院实验室风险特点，宋航行老师提醒网格员把检查落到每一张台面、每一个气瓶、每一处线路。</span></p>\n<p><span style=\"font-size: 24px;\">  演示环节，现场开展了实验室常见隐患模拟排查和实验室安全系统使用演示，帮助网格员熟悉“发现—记录—上报—跟进”的工作闭环。</span></p>\n</section>\n<section>\n<p> </p>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>03</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>首雁领航：把青春力量沉到一线</strong></span></p>\n</section>\n</section>\n</section>\n<section>\n<section></section>\n<section></section>\n<section><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/e5517db7-0073-4817-82d5-2daa11cfc7ad.jpg\"></section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  在讲座最后环节，“首雁计划”志愿服务团成员介绍了志愿服务团的组织定位、发展历程和主要工作等情况。</span></p>\n<p><span style=\"font-size: 24px;\">  从探索实验室安全微网格管理模式，到组建“首雁计划”志愿服务团、成立临时党支部；从检查员、宣传员到组织员，“首雁计划”逐步构建“党建引领、团队统筹、网格落地”的工作体系，推动实验室安全管理向精细化、系统化升级。</span></p>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p> </p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n</section>\n<section>\n<section class=\"\" data-lazy-bgimg=\"https://mmbiz.qpic.cn/sz_mmbiz_png/KpQtVoviblicqp2k7OkicSmrmAGhAmIviasgOWVUfEJ3feClkHhSnD3AfVricKWCMlfNF7oExHZjwgEnT6R33x8mlsic1aLCOibMhmqnuAyrMgmq7w/640?from=appmsg\" data-fail=\"0\">\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>总结</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  实验室安全没有旁观者。每一次多看一眼、多问一句、多记一笔，都是在为平安实验增加一道防线。首雁领航、群雁齐飞，愿更多同学在守护实验室安全的实践中练就本领、担当责任。</span></p>\n</section>\n</section>\n</section>",
+   "bodyLen": 1112,
+   "excerpt": "为进一步贯彻落实《高等学校实验室安全规范》要求，提升实验室安全网格员隐患识别、隐患上报和隐患整改能力，12月4日，西安交通大学实验室安全网格员安全培训（第五期）在5-1E105教室举行。活动由实验室管理处、校团委指导，电信学部、物理学院、“首雁计划”志愿服务团主办，以“实验室风险精准识别与实验室网格员巡查”为主题，面向4号巨构全体同学开展专题培训。 4号巨构楼宇内电信学部、物理学院实验室危险源种类多、专业性强，学生网格员既要有守护实验室安全的责任感，也要具备识别风险、规范上报的专业能力。本次培训围绕主题讲座、现场演示、“首雁计划”介绍和总结交流等环节展开。 01 开场动员：以案为鉴，把风险想在前面 实验室管理处宋航行老师从近年来高校实验室爆炸、灼伤、闪爆等典型事故案例切入，带领参训人员复盘事故发生的原因和过程，并围绕“事故前—实验中—事故后”三个阶段，讲解实验室规范设置、个人防护、风险识别与应急处置要点。从氢气泄漏后遇明火爆炸，到熔融镁合金喷溅轰燃，再到试剂处置不当引发闪爆，一个个真实案例让“规范操作”的分量变得具体。",
+   "paragraphs": [
+    "为进一步贯彻落实《高等学校实验室安全规范》要求，提升实验室安全网格员隐患识别、隐患上报和隐患整改能力，12月4日，西安交通大学实验室安全网格员安全培训（第五期）在5-1E105教室举行。活动由实验室管理处、校团委指导，电信学部、物理学院、“首雁计划”志愿服务团主办，以“实验室风险精准识别与实验室网格员巡查”为主题，面向4号巨构全体同学开展专题培训。",
+    "4号巨构楼宇内电信学部、物理学院实验室危险源种类多、专业性强，学生网格员既要有守护实验室安全的责任感，也要具备识别风险、规范上报的专业能力。本次培训围绕主题讲座、现场演示、“首雁计划”介绍和总结交流等环节展开。",
+    "01",
+    "开场动员：以案为鉴，把风险想在前面",
+    "实验室管理处宋航行老师从近年来高校实验室爆炸、灼伤、闪爆等典型事故案例切入，带领参训人员复盘事故发生的原因和过程，并围绕“事故前—实验中—事故后”三个阶段，讲解实验室规范设置、个人防护、风险识别与应急处置要点。从氢气泄漏后遇明火爆炸，到熔融镁合金喷溅轰燃，再到试剂处置不当引发闪爆，一个个真实案例让“规范操作”的分量变得具体。",
+    "宋老师指出，实验室安全不能停留在“知道”，更要落实到每一次操作的“做到”。事故防范，需要从建好每一块警示标识、规范每一根线路、处理好每一瓶试剂开始。",
+    "02",
+    "主题讲座：对照清单，把隐患查在细处",
+    "围绕《高等学校实验室安全检查项目表（2026）》，宋航行老师从制度规定落实、标识张贴、环境卫生、气瓶管理、化学试剂、危废贮存、消防安全和用电安全等八个方面，结合大量实验室现场照片，逐项讲解检查要点和典型隐患。",
+    "气瓶未固定、闲置气瓶未戴瓶帽，试剂混放、叠放，插线板过载，电箱和消防通道被遮挡，危废与生活垃圾混放……这些容易被忽略的细节，被一一对照到检查清单中。结合电信学部、物理学院实验室风险特点，宋航行老师提醒网格员把检查落到每一张台面、每一个气瓶、每一处线路。",
+    "演示环节，现场开展了实验室常见隐患模拟排查和实验室安全系统使用演示，帮助网格员熟悉“发现—记录—上报—跟进”的工作闭环。",
+    "03",
+    "首雁领航：把青春力量沉到一线",
+    "在讲座最后环节，“首雁计划”志愿服务团成员介绍了志愿服务团的组织定位、发展历程和主要工作等情况。",
+    "从探索实验室安全微网格管理模式，到组建“首雁计划”志愿服务团、成立临时党支部；从检查员、宣传员到组织员，“首雁计划”逐步构建“党建引领、团队统筹、网格落地”的工作体系，推动实验室安全管理向精细化、系统化升级。",
+    "总结",
+    "实验室安全没有旁观者。每一次多看一眼、多问一句、多记一笔，都是在为平安实验增加一道防线。首雁领航、群雁齐飞，愿更多同学在守护实验室安全的实践中练就本领、担当责任。"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    }
+   ],
+   "images": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/8a84e7f5-00d8-4ba1-93ae-42f380c7b331.png",
+     "alt": "",
+     "context": "为进一步贯彻落实《高等学校实验室安全规范》要求，提升实验室安全网格员隐患识别、隐患上报和隐患整改能力，12月4日，西安交通大学实验室安全网格员安全培训（第五期）在5-1E105教室举行。活动由实验室管理处、校团委指导，电信学部、物理学院、“首雁计划”志愿服务团主办，以“实验室风险精准识别与实验室网格员巡查”为主题，面向4号巨构全体同学开展专题培训。\n\n 4号巨构楼宇内电信学部、物理学院实验室危险源种类多、专业性强，学生网格员既要有守护实验室安全的责任感，也要具备识别风险、规范上报的专业能力。本次培训围绕主题讲座、现场演示、“首雁计划”介绍和总结交流等环节展开。"
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/324453c6-d379-4ceb-a78b-3da7d6c22443.jpg",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/e5517db7-0073-4817-82d5-2daa11cfc7ad.jpg",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-28T06:47:12.305741+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+   "title": "通知 | 关于征集2027年寒假社会实践合作重点项目的通知",
+   "site": "校团委",
+   "date": "2026-12-24",
+   "source": "社会实践指导中心",
+   "fetchedAt": "2026-12-28T06:47:11.170416+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "c69e8a9b4a20ebb6d460d5a48161e5850ecf0aa48d347e12c8a6ab57621a581e",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）、书院、各有关职能部门、各专家课题组：\n为深入学习贯彻党的二十大和二十届历次全会精神，认真学习贯彻全国高校思想政治工作会议精神，全面落实习近平总书记对高校思想政治工作的重要指示要求，实施新时代立德树人工程，坚持不懈用党的创新理论铸魂育人，传承弘扬西迁精神，拓展实践育人空间和阵地，引导广大青年在社会实践中受教育、长才干、作贡献。现结合我校寒假实践工作开展情况，优化实践育人工作机制，对接育人资源与学生成长需求，增强我校实践育人工作的科学性和专业性，开展2027年寒假社会实践合作重点项目征集工作，有关事项通知如下：\n01\n征集时间\n即日起至2027年1月4日\n02\n项目类别\n1.学校职能部门根据工作需要发起的项目，如校友寻访和校史采风、学校招生宣传、党史学习宣讲、传承弘扬西迁精神、助力推进产学研深度融合、促进学生就业创业等。\n2.专家课题组围绕社会热点与国计民生，围绕中央、地方的重大决策和社会发展的现实需求，发起的适合学生参与的专题调研项目，助力学校科学研究和学科建设，加强科技自主创新和人才自主培养。\n3.各学院（部、中心）、书院可以结合校园文化建设、五育并举、学科专业特色、学生思想政治教育策划设计实践项目。\n03\n工作安排\n各项目请填写《2027年寒假社会实践合作项目信息表》（附件1），于1月4日18:00前提交至邮箱xjtushsj@163.com。团委将安排人员对接，通过工作支撑和政策激励开展实践项目的宣传动员组织，依托社会实践为师生办实事，为学校高质量发展作贡献。专家课题项目开展相关疑问可查看《社会实践合作重点项目—专家课题项目申报指南》（附件2）。\n04\n工作要求\n1.社会实践作为重要的育人载体，项目设计和实施应当具有思想政治教育的形式和内容，优先支撑我校思政课实践教学。\n2.合作重点项目应当在整体紧扣社会实践主题与要求的前提下，具备明确的实施方案并充分体现我校育人特色。\n3.职能部门合作项目应当具有相对确定的项目设计，包括目标任务、活动规模、活动形式和保障措施等；专家课题调研项目立足双院协同育人，贴合学科专业特色。项目设立难度与学生能力相匹配；项目准备阶段开展相应的培训工作；实践成果能够向学生开放，并指导学生参加“腾飞杯”“挑战杯”“国创赛”等各类创新创业竞赛。\n4.项目可采用线上、线下相结合形式开展，并根据项目所需和实际推进情况灵活调整项目方案设计。\n5.实践活动时间在2027年1-3月，可根据工作实际调整。项目开展根据学校教学活动安排调整，切实保障师生安全底线，各项条件完备后方可组织开展活动。\n如有疑问，请联系——\n边老师：029-82668261\n代同学：3156137110@qq.com\n附件1：2027年寒假社会实践合作重点项目信息表\n附件2：社会实践合作重点项目——专家课题项目申报指南",
+   "bodyHtml": "<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\" data-mpa-action-id=\"my1misfe1wtj\" data-pm-slice=\"0 0 []\">各学院（部、中心）、书院、各有关职能部门、各专家课题组：</span></p>\n<p><span style=\"font-size: 24px;\">  为深入学习贯彻党的二十大和二十届历次全会精神，认真学习贯彻全国高校思想政治工作会议精神，全面落实习近平总书记对高校思想政治工作的重要指示要求，实施新时代立德树人工程，坚持不懈用党的创新理论铸魂育人，传承弘扬西迁精神，拓展实践育人空间和阵地，引导广大青年在社会实践中受教育、长才干、作贡献。现结合我校寒假实践工作开展情况，优化实践育人工作机制，对接育人资源与学生成长需求，增强我校实践育人工作的科学性和专业性，开展<strong>2027年寒假社会实践合作重点项目征集工作，</strong>有关事项通知如下：</span></p>\n</section>\n</section>\n</section>\n<p> </p>\n<section>\n<section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>01</strong></span></p>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>征集时间</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>即日起至2027年1月4日</strong></span></p>\n</section>\n</section>\n</section>\n<p> </p>\n<section>\n<section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>02</strong></span></p>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>项目类别</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\">  1.<strong>学校职能部门</strong>根据工作需要发起的项目，如校友寻访和校史采风、学校招生宣传、党史学习宣讲、传承弘扬西迁精神、助力推进产学研深度融合、促进学生就业创业等。</span></p>\n<p><span style=\"font-size: 24px;\">  2.<strong>专家课题组</strong>围绕社会热点与国计民生，围绕中央、地方的重大决策和社会发展的现实需求，发起的适合学生参与的专题调研项目，助力学校科学研究和学科建设，加强科技自主创新和人才自主培养。</span></p>\n<p><span style=\"font-size: 24px;\">  3.<strong>各学院（部、中心）、书院</strong>可以结合校园文化建设、五育并举、学科专业特色、学生思想政治教育策划设计实践项目。</span></p>\n</section>\n</section>\n</section>\n<p> </p>\n<section>\n<section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>03</strong></span></p>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>工作安排</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\">  各项目请填写<strong>《2027年寒假社会实践合作项目信息表》（附件1），于1月4日18:00前</strong>提交至邮箱<strong>xjtushsj@163.com。</strong>团委将安排人员对接，通过工作支撑和政策激励开展实践项目的宣传动员组织，依托社会实践为师生办实事，为学校高质量发展作贡献。专家课题项目开展相关疑问可查看《社会实践合作重点项目—专家课题项目申报指南》（附件2）。</span></p>\n</section>\n</section>\n</section>\n<p> </p>\n<section>\n<section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>04</strong></span></p>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>工作要求</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\">  1.社会实践作为重要的育人载体，项目设计和实施应当具有<strong>思想政治教育</strong>的形式和内容，优先支撑我校思政课实践教学。</span></p>\n<p><span style=\"font-size: 24px;\">  2.合作重点项目应当在整体紧扣社会实践主题与要求的前提下，具备明确的实施方案并充分体现我校育人特色。</span></p>\n<p><span style=\"font-size: 24px;\">  3.职能部门合作项目应当具有相对确定的项目设计，包括目标任务、活动规模、活动形式和保障措施等；专家课题调研项目立足<strong>双院协同育人</strong>，贴合<strong>学科专业特色</strong>。项目设立难度与学生能力相匹配；项目准备阶段开展相应的培训工作；实践成果能够向学生开放，并指导学生参加“腾飞杯”“挑战杯”“国创赛”等各类创新创业竞赛。</span></p>\n<p><span style=\"font-size: 24px;\">  4.项目可采用<strong>线上、线下相结合形式</strong>开展，并根据项目所需和实际推进情况灵活调整项目方案设计。</span></p>\n<p><span style=\"font-size: 24px;\">  5.实践活动时间在<strong>2027年1-3月，</strong>可根据工作实际调整。项目开展<strong>根据学校教学活动安排调整</strong><strong>，</strong>切实保障师生安全底线，各项条件完备后方可组织开展活动。</span></p>\n</section>\n</section>\n</section>\n<p> </p>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\">如有疑问，请联系——</span></p>\n<p><span style=\"font-size: 24px;\">边老师：029-82668261</span></p>\n<p><span style=\"font-size: 24px;\">代同学：3156137110@qq.com</span></p>\n</section>\n</section>\n</section>\n<p> </p>\n<section>\n<p><span style=\"font-size: 24px;\">附件1：2027年寒假社会实践合作重点项目信息表</span></p>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">附件2：社会实践合作重点项目——专家课题项目申报指南</span></p>\n<p><span style=\"font-size: 24px;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/b2e85b92-8bff-43eb-be6c-82a6f6d6721f.png\"></span></p>\n</section>\n<p> </p>\n<section>\n<section></section>\n</section>",
+   "bodyLen": 1181,
+   "excerpt": "各学院（部、中心）、书院、各有关职能部门、各专家课题组： 为深入学习贯彻党的二十大和二十届历次全会精神，认真学习贯彻全国高校思想政治工作会议精神，全面落实习近平总书记对高校思想政治工作的重要指示要求，实施新时代立德树人工程，坚持不懈用党的创新理论铸魂育人，传承弘扬西迁精神，拓展实践育人空间和阵地，引导广大青年在社会实践中受教育、长才干、作贡献。现结合我校寒假实践工作开展情况，优化实践育人工作机制，对接育人资源与学生成长需求，增强我校实践育人工作的科学性和专业性，开展2027年寒假社会实践合作重点项目征集工作，有关事项通知如下： 01 征集时间 即日起至2027年1月4日 02 项目类别 1.学校职能部门根据工作需要发起的项目，如校友寻访和校史采风、学校招生宣传、党史学习宣讲、传承弘扬西迁精神、助力推进产学研深度融合、促进学生就业创业等。 2.专家课题组围绕社会热点与国计民生，围绕中央、地方的重大决策和社会发展的现实需求，发起的适合学生参与的专题调研项目，助力学校科学研究和学科建设，加强科技自主创新和人才自主培养。",
+   "paragraphs": [
+    "各学院（部、中心）、书院、各有关职能部门、各专家课题组：",
+    "为深入学习贯彻党的二十大和二十届历次全会精神，认真学习贯彻全国高校思想政治工作会议精神，全面落实习近平总书记对高校思想政治工作的重要指示要求，实施新时代立德树人工程，坚持不懈用党的创新理论铸魂育人，传承弘扬西迁精神，拓展实践育人空间和阵地，引导广大青年在社会实践中受教育、长才干、作贡献。现结合我校寒假实践工作开展情况，优化实践育人工作机制，对接育人资源与学生成长需求，增强我校实践育人工作的科学性和专业性，开展2027年寒假社会实践合作重点项目征集工作，有关事项通知如下：",
+    "01",
+    "征集时间",
+    "即日起至2027年1月4日",
+    "02",
+    "项目类别",
+    "1.学校职能部门根据工作需要发起的项目，如校友寻访和校史采风、学校招生宣传、党史学习宣讲、传承弘扬西迁精神、助力推进产学研深度融合、促进学生就业创业等。",
+    "2.专家课题组围绕社会热点与国计民生，围绕中央、地方的重大决策和社会发展的现实需求，发起的适合学生参与的专题调研项目，助力学校科学研究和学科建设，加强科技自主创新和人才自主培养。",
+    "3.各学院（部、中心）、书院可以结合校园文化建设、五育并举、学科专业特色、学生思想政治教育策划设计实践项目。",
+    "03",
+    "工作安排",
+    "各项目请填写《2027年寒假社会实践合作项目信息表》（附件1），于1月4日18:00前提交至邮箱xjtushsj@163.com。团委将安排人员对接，通过工作支撑和政策激励开展实践项目的宣传动员组织，依托社会实践为师生办实事，为学校高质量发展作贡献。专家课题项目开展相关疑问可查看《社会实践合作重点项目—专家课题项目申报指南》（附件2）。",
+    "04",
+    "工作要求",
+    "1.社会实践作为重要的育人载体，项目设计和实施应当具有思想政治教育的形式和内容，优先支撑我校思政课实践教学。",
+    "2.合作重点项目应当在整体紧扣社会实践主题与要求的前提下，具备明确的实施方案并充分体现我校育人特色。",
+    "3.职能部门合作项目应当具有相对确定的项目设计，包括目标任务、活动规模、活动形式和保障措施等；专家课题调研项目立足双院协同育人，贴合学科专业特色。项目设立难度与学生能力相匹配；项目准备阶段开展相应的培训工作；实践成果能够向学生开放，并指导学生参加“腾飞杯”“挑战杯”“国创赛”等各类创新创业竞赛。",
+    "4.项目可采用线上、线下相结合形式开展，并根据项目所需和实际推进情况灵活调整项目方案设计。",
+    "5.实践活动时间在2027年1-3月，可根据工作实际调整。项目开展根据学校教学活动安排调整，切实保障师生安全底线，各项条件完备后方可组织开展活动。",
+    "如有疑问，请联系——",
+    "边老师：029-82668261",
+    "代同学：3156137110@qq.com",
+    "附件1：2027年寒假社会实践合作重点项目信息表",
+    "附件2：社会实践合作重点项目——专家课题项目申报指南"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    }
+   ],
+   "images": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/b2e85b92-8bff-43eb-be6c-82a6f6d6721f.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "xjtushsj@163.com",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-28T06:47:11.170416+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+   "title": "杏林清音 | 西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约",
+   "site": "校团委",
+   "date": "2026-12-25",
+   "source": "西安交通大学团委",
+   "fetchedAt": "2026-12-28T06:47:11.169636+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "b25638e15886b08ffd6b18d2bc0967cb6041157af28792a9fe9d29ea71e6b916",
+   "contentParserVersion": 2,
+   "body": "西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约\n✦ 以 乐 为 媒 · 共 迎 新 岁 ✦\n“跨年那天，晚饭后去哪儿？”\n“走，去505听新年音乐会！”\n2026年的最后一个夜晚，\n从一声吉他轻响，到一阵腰鼓齐鸣，\n我们在雁塔，把新年迎进校园。\n演出时间：2026年12月31日（周四）19:00—21:00\n演出地点：雁塔校区505体育馆\n01\n弦歌再起\n久违的雁塔新年音乐会\n平日里，走近505体育馆，隔着门就能听见篮球落地的声响。12月31日的晚上，再听听那一阵咚咚声，说不定，是陕北的腰鼓敲响了。\n这是雁塔校区近年来首次举办新年音乐会。这一年，和你一起上过早八、做过实验的同学，这一次，约在台下见吧。\n02\n齐聚雁塔\n跨年夜谁将登台\n本场音乐会主要由西安交通大学学生艺术团的同学们担纲。你在草坪路演时为谁停过脚步，又在迎新晚会上为谁鼓过掌？来看看这份阵容里，有没有你熟悉的团队。\n蒲公英吉他社 ｜ 六根弦，弹出冬夜的热烈\n蒲公英吉他社演出现场\n木吉他的琴弦轻轻一拨，旋律就贴近了耳边。换上电吉他，一段酣畅淋漓的独奏，又能让台下跟着摇摆起来。\n从尤克里里的俏皮轻快，到摇滚乐的奔放洒脱，蒲公英吉他社的同学们喜欢在不同的音色之间切换。听他们弹琴，最有意思的或许就是猜一猜，下一次扫弦，会把你带到哪里？\nFeeling音乐社 ｜ 一首《台北一夜》，唱给冬夜里的你\nFeeling音乐社演出合影\n成立于2003年的Feeling音乐社，是校团委直管的五星级社团，设有学生原创说唱厂牌Riverflow。从草坪路演到主题音乐节，从歌手大赛到主题专场，交大人的许多次音乐相遇，都有他们的身影。\n这一次，他们将带来《台北一夜》。街巷渐渐入夜，一场短暂的邂逅，一份隔着距离的想念，都有了旋律。\n在雁塔听一首唱着台北的歌，你会想起哪座城、哪个人？\nBTD舞团 ｜ 旋律，也可以用脚步写下\nBTD舞团演出现场\n一个转身，可以随着长音缓缓舒展，也可以干净利落地踩准鼓点。中国舞的含蓄雅致与流行舞的明快活力，都是BTD舞团的拿手好戏。\n从迎新晚会、春季晚会，到金秋拾光节、交大之星，舞团的同学们把每周例训里反复打磨的动作，带上了交大人熟悉的舞台。这一晚，听歌之余，也看看他们如何用舞步接住每一拍。\n特别演出\n12月31日晚，交大学子还将与校外嘉宾共赴雁塔新年之约。\n来自西安和安塞的传统非遗文化表演团队将带来川剧变脸、舞台魔术与气势磅礴的安塞腰鼓。一转身、一扬手，脸谱变幻，奇思迭出，方寸舞台之间，藏着令人目不暇接的惊喜；鼓点铿锵，红绸翻飞陕北黄土地上的豪迈与热情，将在雁塔的冬夜里尽情迸发。\n03\n雁塔迎新年\n四样绝活与六轮好礼\n这一晚，有些精彩，闭上眼睛也听得见。还有些精彩，眨一下眼，就得悄悄问身边的朋友——「刚才那一下，你看清了吗？」\n✦ 川剧变脸 ｜ 一张脸谱，几番神采\n刚想记住眼前这张脸谱的花纹，一扬袖、一回身，眼前已换了一副模样。再仔细瞧瞧，随着脸谱一道变的，还有那眉眼间的喜怒哀乐。\n✦ 舞台魔术 ｜ 和朋友比一比眼力\n你盯着左手，我盯着右手。两个人分好了工，总该能看出点门道吧？等到惊喜揭晓，不妨互相对一对答案，看看谁先忍不住说出那句「再来一次」。\n✦ 安塞腰鼓 ｜ 把陕北的年敲给你听\n鼓槌落下，脚步踏响，红绸跟着翻飞。安塞腰鼓的劲儿，一半在声声紧凑的鼓点里，一半在鼓手们腾跃的身姿里。坐在台下，你的脚尖也许早就跟上了拍子。\n✦ 舞龙舞狮 ｜ 龙腾狮跃，欢喜迎新\n目光追着翻腾的长龙一路走，转眼又被醒狮逗得一笑。记忆里，小时候一听见街上传来锣鼓声，就要跑去人群里瞧热闹。今年，这份热闹到了咱们雁塔。\n六轮抽奖 ｜ 把新年的好运带回家\n这一晚，除了等喜欢的节目登台，还有六次，值得你和朋友一起屏住呼吸。\n✦ 音乐会现场将有6轮抽奖！ ✦\n第一轮，祝你好运。第二轮，替身边的朋友也许个愿。要是到了第五轮还没听到好消息，别急，咱们还有第六轮！\n· ✧ ·\n还记得年初那句\n“等忙完了，一起去听歌”吗\n趁着日历还剩最后一页\n把这句约定\n换成一条有时间、有地点的消息\n「12月31日晚七点，\n雁塔505体育馆见！」\n愿2027年的你，\n有喜欢的歌，有同行的人，\n也有说走就走、一起去听歌的夜晚。\n✦ 2027 ✦",
+   "bodyHtml": "<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约</strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>✦ 以 乐 为 媒 · 共 迎 新 岁 ✦</strong></span></p>\n</section>\n</section>\n<section></section>\n</section>\n<p> </p>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">“跨年那天，晚饭后去哪儿？”</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">“走，<strong>去505听新年音乐会</strong>！”</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">2026年的最后一个夜晚，</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">从一声吉他轻响，到一阵腰鼓齐鸣，</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">我们在雁塔，把新年迎进校园。</span></p>\n</section>\n<p style=\"text-align: center;\"> </p>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>演出时间：</strong>2026年12月31日（周四）19:00—21:00</span></p>\n<p><span style=\"font-size: 24px;\"><strong>演出地点：</strong>雁塔校区505体育馆</span></p>\n</section>\n</section>\n<p> </p>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">01</span></p>\n</section>\n</section>\n</section>\n<section></section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>弦歌再起</strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>久违的雁塔新年音乐会</strong></span></p>\n</section>\n</section>\n</section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\">  平日里，走近505体育馆，隔着门就能听见篮球落地的声响。12月31日的晚上，再听听那一阵咚咚声，说不定，是陕北的腰鼓敲响了。</span></p>\n<p><span style=\"font-size: 24px;\">  这是<strong>雁塔校区近年来首次举办新年音乐会</strong>。这一年，和你一起上过早八、做过实验的同学，这一次，<strong>约在台下见吧</strong>。</span></p>\n</section>\n</section>\n<p> </p>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">02</span></p>\n</section>\n</section>\n</section>\n<section></section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>齐聚雁塔</strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>跨年夜谁将登台</strong></span></p>\n</section>\n</section>\n</section>\n<p><span style=\"font-size: 24px;\">  本场音乐会主要由西安交通大学学生艺术团的同学们担纲。你在草坪路演时为谁停过脚步，又在迎新晚会上为谁鼓过掌？来看看这份阵容里，有没有你熟悉的团队。</span></p>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>蒲公英吉他社 ｜ 六根弦，弹出冬夜的热烈</strong></span></p>\n<p style=\"text-align: center;\"> </p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/3f1c9e88-3499-43ce-a4cd-f00ccb9fcc2c.jpg\"></strong></span></p>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">蒲公英吉他社演出现场 </span></p>\n<p><span style=\"font-size: 24px;\">  木吉他的琴弦轻轻一拨，旋律就贴近了耳边。换上电吉他，一段酣畅淋漓的独奏，又能让台下跟着摇摆起来。</span></p>\n<p><span style=\"font-size: 24px;\">  从尤克里里的俏皮轻快，到摇滚乐的奔放洒脱，<strong>蒲公英吉他社</strong>的同学们喜欢在不同的音色之间切换。听他们弹琴，最有意思的或许就是猜一猜，下一次扫弦，会把你带到哪里？</span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>Feeling音乐社 ｜ 一首《台北一夜》，唱给冬夜里的你</strong></span></p>\n<p style=\"text-align: center;\"> </p>\n<p style=\"text-align: center;\"> </p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/feaf4fc9-2fe5-4826-b7d5-cabb6ba5ac7e.jpg\"></strong></span></p>\n<p style=\"text-align: center;\"> </p>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">Feeling音乐社演出合影</span></p>\n<p><span style=\"font-size: 24px;\">  成立于2003年的Feeling音乐社，是校团委直管的<strong>五星级社团</strong>，设有学生原创说唱厂牌<strong>Riverflow</strong>。从草坪路演到主题音乐节，从歌手大赛到主题专场，交大人的许多次音乐相遇，都有他们的身影。</span></p>\n<p><span style=\"font-size: 24px;\">  这一次，他们将带来<strong><span class=\"\">《台北一夜》</span></strong>。街巷渐渐入夜，一场短暂的邂逅，一份隔着距离的想念，都有了旋律。</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>  在雁塔听一首唱着台北的歌，你会想起哪座城、哪个人？</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>BTD舞团 ｜ 旋律，也可以用脚步写下</strong></span></p>\n<p style=\"text-align: center;\"> </p>\n<p style=\"text-align: center;\"> </p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong><img src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/0a6a055f-0d60-464d-bce9-56bc4351793e.jpg\"></strong></span></p>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">BTD舞团演出现场</span></p>\n<p><span style=\"font-size: 24px;\">  一个转身，可以随着长音缓缓舒展，也可以干净利落地踩准鼓点。<strong>中国舞</strong>的含蓄雅致与<strong>流行舞</strong>的明快活力，都是BTD舞团的拿手好戏。</span></p>\n<p><span style=\"font-size: 24px;\">  从迎新晚会、春季晚会，到金秋拾光节、交大之星，舞团的同学们把每周例训里反复打磨的动作，带上了交大人熟悉的舞台。这一晚，听歌之余，也看看他们如何用舞步接住每一拍。</span></p>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>特别演出</strong></span></p>\n</section>\n<section></section>\n<section></section>\n</section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\">  12月31日晚，交大学子还将与<strong>校外嘉宾</strong>共赴雁塔新年之约。</span></p>\n<p><span style=\"font-size: 24px;\">  来自西安和安塞的传统非遗文化表演团队将带来川剧变脸、舞台魔术与气势磅礴的安塞腰鼓。一转身、一扬手，脸谱变幻，奇思迭出，方寸舞台之间，藏着令人目不暇接的惊喜；鼓点铿锵，红绸翻飞陕北黄土地上的豪迈与热情，将在雁塔的冬夜里尽情迸发。</span></p>\n</section>\n</section>\n</section>\n</section>\n<p> </p>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">03</span></p>\n</section>\n</section>\n</section>\n<section></section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>雁塔迎新年</strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>四样绝活与六轮好礼</strong></span></p>\n</section>\n</section>\n</section>\n<p><span style=\"font-size: 24px;\">  这一晚，有些精彩，闭上眼睛也听得见。还有些精彩，眨一下眼，就得悄悄问身边的朋友——「刚才那一下，你看清了吗？」</span></p>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>✦ 川剧变脸 ｜ 一张脸谱，几番神采</strong></span></p>\n<p><span style=\"font-size: 24px;\">刚想记住眼前这张脸谱的花纹，一扬袖、一回身，眼前已换了一副模样。再仔细瞧瞧，随着脸谱一道变的，还有那眉眼间的喜怒哀乐。</span></p>\n</section>\n</section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>✦ 舞台魔术 ｜ 和朋友比一比眼力</strong></span></p>\n<p><span style=\"font-size: 24px;\">你盯着左手，我盯着右手。两个人分好了工，总该能看出点门道吧？等到惊喜揭晓，不妨互相对一对答案，看看谁先忍不住说出那句「再来一次」。</span></p>\n</section>\n</section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>✦ 安塞腰鼓 ｜ 把陕北的年敲给你听</strong></span></p>\n<p><span style=\"font-size: 24px;\">鼓槌落下，脚步踏响，红绸跟着翻飞。安塞腰鼓的劲儿，一半在声声紧凑的鼓点里，一半在鼓手们腾跃的身姿里。坐在台下，你的脚尖也许早就跟上了拍子。</span></p>\n</section>\n</section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>✦ 舞龙舞狮 ｜ 龙腾狮跃，欢喜迎新</strong></span></p>\n<p><span style=\"font-size: 24px;\">目光追着翻腾的长龙一路走，转眼又被醒狮逗得一笑。记忆里，小时候一听见街上传来锣鼓声，就要跑去人群里瞧热闹。今年，这份热闹到了咱们雁塔。</span></p>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>六轮抽奖 ｜ 把新年的好运带回家</strong></span></p>\n</section>\n<section></section>\n<section></section>\n</section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\">  这一晚，除了等喜欢的节目登台，还有六次，值得你和朋友一起屏住呼吸。</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>✦ 音乐会现场将有6轮抽奖！ ✦</strong></span></p>\n<p><span style=\"font-size: 24px;\">  第一轮，祝你好运。第二轮，替身边的朋友也许个愿。要是到了第五轮还没听到好消息，别急，咱们还有第六轮！</span></p>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section></section>\n<section></section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">· ✧ ·</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">还记得年初那句</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">“等忙完了，一起去听歌”吗</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">趁着日历还剩最后一页</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">把这句约定</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">换成一条有时间、有地点的消息</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>「12月31日晚七点，</strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>雁塔505体育馆</strong><strong>见！」</strong></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">愿2027年的你，</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">有喜欢的歌，有同行的人，</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">也有说走就走、一起去听歌的夜晚。</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">✦ 2027 ✦</span></p>\n</section>\n</section>\n</section>",
+   "bodyLen": 1763,
+   "excerpt": "西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约 ✦ 以 乐 为 媒 · 共 迎 新 岁 ✦ “跨年那天，晚饭后去哪儿？” “走，去505听新年音乐会！” 2026年的最后一个夜晚， 从一声吉他轻响，到一阵腰鼓齐鸣， 我们在雁塔，把新年迎进校园。 演出时间：2026年12月31日（周四）19:00—21:00 演出地点：雁塔校区505体育馆 01 弦歌再起 久违的雁塔新年音乐会 平日里，走近505体育馆，隔着门就能听见篮球落地的声响。12月31日的晚上，再听听那一阵咚咚声，说不定，是陕北的腰鼓敲响了。 这是雁塔校区近年来首次举办新年音乐会。这一年，和你一起上过早八、做过实验的同学，这一次，约在台下见吧。 02 齐聚雁塔 跨年夜谁将登台 本场音乐会主要由西安交通大学学生艺术团的同学们担纲。你在草坪路演时为谁停过脚步，又在迎新晚会上为谁鼓过掌？来看看这份阵容里，有没有你熟悉的团队。 蒲公英吉他社 ｜ 六根弦，弹出冬夜的热烈 蒲公英吉他社演出现场 木吉他的琴弦轻轻一拨，旋律就贴近了耳边。",
+   "paragraphs": [
+    "西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约",
+    "✦ 以 乐 为 媒 · 共 迎 新 岁 ✦",
+    "“跨年那天，晚饭后去哪儿？”",
+    "“走，去505听新年音乐会！”",
+    "2026年的最后一个夜晚，",
+    "从一声吉他轻响，到一阵腰鼓齐鸣，",
+    "我们在雁塔，把新年迎进校园。",
+    "演出时间：2026年12月31日（周四）19:00—21:00",
+    "演出地点：雁塔校区505体育馆",
+    "01",
+    "弦歌再起",
+    "久违的雁塔新年音乐会",
+    "平日里，走近505体育馆，隔着门就能听见篮球落地的声响。12月31日的晚上，再听听那一阵咚咚声，说不定，是陕北的腰鼓敲响了。",
+    "这是雁塔校区近年来首次举办新年音乐会。这一年，和你一起上过早八、做过实验的同学，这一次，约在台下见吧。",
+    "02",
+    "齐聚雁塔",
+    "跨年夜谁将登台",
+    "本场音乐会主要由西安交通大学学生艺术团的同学们担纲。你在草坪路演时为谁停过脚步，又在迎新晚会上为谁鼓过掌？来看看这份阵容里，有没有你熟悉的团队。",
+    "蒲公英吉他社 ｜ 六根弦，弹出冬夜的热烈",
+    "蒲公英吉他社演出现场",
+    "木吉他的琴弦轻轻一拨，旋律就贴近了耳边。换上电吉他，一段酣畅淋漓的独奏，又能让台下跟着摇摆起来。",
+    "从尤克里里的俏皮轻快，到摇滚乐的奔放洒脱，蒲公英吉他社的同学们喜欢在不同的音色之间切换。听他们弹琴，最有意思的或许就是猜一猜，下一次扫弦，会把你带到哪里？",
+    "Feeling音乐社 ｜ 一首《台北一夜》，唱给冬夜里的你",
+    "Feeling音乐社演出合影",
+    "成立于2003年的Feeling音乐社，是校团委直管的五星级社团，设有学生原创说唱厂牌Riverflow。从草坪路演到主题音乐节，从歌手大赛到主题专场，交大人的许多次音乐相遇，都有他们的身影。",
+    "这一次，他们将带来《台北一夜》。街巷渐渐入夜，一场短暂的邂逅，一份隔着距离的想念，都有了旋律。",
+    "在雁塔听一首唱着台北的歌，你会想起哪座城、哪个人？",
+    "BTD舞团 ｜ 旋律，也可以用脚步写下",
+    "BTD舞团演出现场",
+    "一个转身，可以随着长音缓缓舒展，也可以干净利落地踩准鼓点。中国舞的含蓄雅致与流行舞的明快活力，都是BTD舞团的拿手好戏。",
+    "从迎新晚会、春季晚会，到金秋拾光节、交大之星，舞团的同学们把每周例训里反复打磨的动作，带上了交大人熟悉的舞台。这一晚，听歌之余，也看看他们如何用舞步接住每一拍。",
+    "特别演出",
+    "12月31日晚，交大学子还将与校外嘉宾共赴雁塔新年之约。",
+    "来自西安和安塞的传统非遗文化表演团队将带来川剧变脸、舞台魔术与气势磅礴的安塞腰鼓。一转身、一扬手，脸谱变幻，奇思迭出，方寸舞台之间，藏着令人目不暇接的惊喜；鼓点铿锵，红绸翻飞陕北黄土地上的豪迈与热情，将在雁塔的冬夜里尽情迸发。",
+    "03",
+    "雁塔迎新年",
+    "四样绝活与六轮好礼",
+    "这一晚，有些精彩，闭上眼睛也听得见。还有些精彩，眨一下眼，就得悄悄问身边的朋友——「刚才那一下，你看清了吗？」",
+    "✦ 川剧变脸 ｜ 一张脸谱，几番神采",
+    "刚想记住眼前这张脸谱的花纹，一扬袖、一回身，眼前已换了一副模样。再仔细瞧瞧，随着脸谱一道变的，还有那眉眼间的喜怒哀乐。",
+    "✦ 舞台魔术 ｜ 和朋友比一比眼力",
+    "你盯着左手，我盯着右手。两个人分好了工，总该能看出点门道吧？等到惊喜揭晓，不妨互相对一对答案，看看谁先忍不住说出那句「再来一次」。",
+    "✦ 安塞腰鼓 ｜ 把陕北的年敲给你听",
+    "鼓槌落下，脚步踏响，红绸跟着翻飞。安塞腰鼓的劲儿，一半在声声紧凑的鼓点里，一半在鼓手们腾跃的身姿里。坐在台下，你的脚尖也许早就跟上了拍子。",
+    "✦ 舞龙舞狮 ｜ 龙腾狮跃，欢喜迎新",
+    "目光追着翻腾的长龙一路走，转眼又被醒狮逗得一笑。记忆里，小时候一听见街上传来锣鼓声，就要跑去人群里瞧热闹。今年，这份热闹到了咱们雁塔。",
+    "六轮抽奖 ｜ 把新年的好运带回家",
+    "这一晚，除了等喜欢的节目登台，还有六次，值得你和朋友一起屏住呼吸。",
+    "✦ 音乐会现场将有6轮抽奖！ ✦",
+    "第一轮，祝你好运。第二轮，替身边的朋友也许个愿。要是到了第五轮还没听到好消息，别急，咱们还有第六轮！",
+    "· ✧ ·",
+    "还记得年初那句",
+    "“等忙完了，一起去听歌”吗",
+    "趁着日历还剩最后一页",
+    "把这句约定",
+    "换成一条有时间、有地点的消息",
+    "「12月31日晚七点，",
+    "雁塔505体育馆见！」",
+    "愿2027年的你，",
+    "有喜欢的歌，有同行的人，",
+    "也有说走就走、一起去听歌的夜晚。",
+    "✦ 2027 ✦"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    },
+    {
+     "type": "paragraph",
+     "index": 35
+    },
+    {
+     "type": "paragraph",
+     "index": 36
+    },
+    {
+     "type": "paragraph",
+     "index": 37
+    },
+    {
+     "type": "paragraph",
+     "index": 38
+    },
+    {
+     "type": "paragraph",
+     "index": 39
+    },
+    {
+     "type": "paragraph",
+     "index": 40
+    },
+    {
+     "type": "paragraph",
+     "index": 41
+    },
+    {
+     "type": "paragraph",
+     "index": 42
+    },
+    {
+     "type": "paragraph",
+     "index": 43
+    },
+    {
+     "type": "paragraph",
+     "index": 44
+    },
+    {
+     "type": "paragraph",
+     "index": 45
+    },
+    {
+     "type": "paragraph",
+     "index": 46
+    },
+    {
+     "type": "paragraph",
+     "index": 47
+    },
+    {
+     "type": "paragraph",
+     "index": 48
+    },
+    {
+     "type": "paragraph",
+     "index": 49
+    },
+    {
+     "type": "paragraph",
+     "index": 50
+    },
+    {
+     "type": "paragraph",
+     "index": 51
+    },
+    {
+     "type": "paragraph",
+     "index": 52
+    },
+    {
+     "type": "paragraph",
+     "index": 53
+    },
+    {
+     "type": "paragraph",
+     "index": 54
+    },
+    {
+     "type": "paragraph",
+     "index": 55
+    },
+    {
+     "type": "paragraph",
+     "index": 56
+    },
+    {
+     "type": "paragraph",
+     "index": 57
+    },
+    {
+     "type": "paragraph",
+     "index": 58
+    },
+    {
+     "type": "paragraph",
+     "index": 59
+    },
+    {
+     "type": "paragraph",
+     "index": 60
+    },
+    {
+     "type": "paragraph",
+     "index": 61
+    }
+   ],
+   "images": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/3f1c9e88-3499-43ce-a4cd-f00ccb9fcc2c.jpg",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/feaf4fc9-2fe5-4826-b7d5-cabb6ba5ac7e.jpg",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/0a6a055f-0d60-464d-bce9-56bc4351793e.jpg",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-28T06:47:11.169636+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+   "title": "弦起长安 | 西安交通大学2027新年音乐会（兴庆）抢先了解，邀您共赴岁末之约",
+   "site": "校团委",
+   "date": "2026-12-27",
+   "source": "西安交通大学团委",
+   "fetchedAt": "2026-12-28T06:47:11.168950+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "f51eb765d14bc1e46ffaad091f5e9f76ec9ed69797ce5e6967f463f02d39d19b",
+   "contentParserVersion": 2,
+   "body": "岁末钟声将响，\n新岁序曲待启。\n当旧年的最后一缕余韵在旋律中轻轻收拢，\n崭新的时光，便有了明亮的注脚。\n一场融汇中西、风格万千的新年音乐会，\n邀您在乐声里辞别过往，拥抱来日。\n演出时间：2026年12月31日19:00\n演出地点：兴庆校区思源学生活动中心\nPART 01\n重磅阵容，共赴思源之约\n西安交响乐团 ｜ 管弦齐鸣，气象万千\n西安交响乐团（XI'AN SYMPHONY ORCHESTRA，简称XSO）成立于2012年，是西安唯一市级职业交响乐团，也是陕西大剧院与西安音乐厅唯一驻厅交响乐团。乐团遵循国际音乐季制度，曾与玛塔·阿格里奇、何塞·卡雷拉斯、郎朗、谭盾等中外艺术名家深度合作；先后自制《图兰朵》《卡门》等经典歌剧，并与国家大剧院联袂呈现《茶花女》《托斯卡》，是国内少数兼具交响乐与歌剧突出实力的职业乐团之一。\n秉持“作品有生命”的艺术理念，乐团致力于中华经典的当代演绎，推出唐诗交响吟诵音乐会、《道德经》大型交响合唱等原创佳作；更以大雁塔户外公演、“华山之巅云海音乐会”“大国重器·飞向太空火箭发射音乐会”等跨界之作触达海内外上亿人次，全网关注度稳居职业交响乐团前列。\n指挥：丁维铮\n中国青年指挥家。第三届罗马尼亚特尔古穆列什国际指挥大赛冠军，并获特尔古穆列什国立爱乐乐团奖，是该赛事历史上首位包揽全部重要奖项的指挥；2025 年获第七届布加勒斯特国际指挥大赛铜奖。上海音乐学院作曲指挥系在读博士研究生，师从张国勇教授，曾获荷兰\"NMO\"国家管弦乐指挥培养项目全额奖学金，并与中国、美国、德国、荷兰、罗马尼亚等地职业乐团有过多次合作。\n匈牙利指挥家哲尔吉·拉特曾评价：“丁维铮拥有出众的舞台魅力。他发自内心地尊重每一名与他合作的音乐家，并努力启发他们，乐队因此愿意为他倾尽全力。”美国音乐学家、贝多芬研究学者威廉·金德曼称他为“一位富有学养与思想的青年音乐家”。\n男高音：王炼\n列支敦士登 Siaa 基金会签约青年歌唱家，首届上海歌剧院青年歌剧艺术人才培养计划入选者。曾获国际比赛“威尔第之声”中国赛区一等奖第一名，为意大利总决赛直通选手；是米兰威尔第音乐学院建校以来唯一获得学院最终奖奖学金的中国籍学生。曾受邀参演拉脱维亚尤尔马拉琥珀音乐厅“青年歌剧新星”交响音乐会、意大利贝加莫多尼采蒂歌剧院GALA音乐会，与克雷莫纳交响乐团合作演出；多次在米兰Sala Verdi音乐厅参演学院系列音乐会，并在米兰威尔第故居Casa Verdi举办个人独唱音乐会。\n女高音：郭琛\n中国东方演艺集团抒情花腔女高音，国家文旅部“新时代声乐领军人才”，中国音乐家协会会员。曾获第十四届、十六届全国声乐展演（原文华奖）优秀声乐人才奖，第十五届中国音乐金钟奖半决赛入围奖，第 30 届“盖塔诺·齐内蒂”国际歌剧演唱家大赛亚洲赛区第一名；2026 年 4 月入选上海歌剧院中国青年歌剧艺术人才培养计划首届学员。曾在国家大剧院原创民族歌剧《红高粱》中饰演凤仙，在《艺术家的生涯》《茶花女》《费加罗的婚礼》等歌剧中饰演主要角色，并在音乐剧《爱丽丝梦游仙境》中文版、原创音乐剧《大江东去》、实验轻歌剧《阴阳喜帖》中担任角色。多次参演重大国事文艺活动，包括 2024 年中非合作论坛峰会文艺演出、第七届全国少数民族文艺汇演开幕式等。\n学生演员：贺靖雯\n贺靖雯，西安交通大学马克思主义学院 2025 级硕士研究生。在校期间累计斩获十九项校级及以上奖项，曾荣获陕西省大学生艺术展演声乐个人组一等奖，并受邀登上世界知名大学校长论坛暨博览会等重要舞台。\nPART 02\n弦起长安，听见整个新年\n重磅团队就位\n接下来，听见这一夜的万千声色\n中西交织，庄谐并呈\n一场音乐会，可以听见许多种新年\n万千气象 ｜ 风格多样，自成篇章\n上半场｜欢聚新年，乐动中西\n以热烈欢腾的《春节序曲》拉开新年序幕，在施特劳斯家族轻盈灵动的舞曲中感受节日的喜悦。从《我和我的祖国》的深情旋律，到《流浪者之歌》的炫目琴技，再到唢呐《好汉歌》与《江湖意》的豪迈气韵，中西音乐交相辉映，奏响一场充满热情与惊喜的新年盛会。\n下半场｜浪漫华章，欢乐共鸣\n从优雅迷人的圆舞曲，到热情洋溢的歌剧经典，再到《梁山伯与祝英台》的东方浪漫，音乐带领观众穿梭于不同的情感与风格之间。随着《蓝色多瑙河》《雷鸣电闪波尔卡》《康康舞曲》等经典旋律接连响起，节日气氛逐渐升温，最终在《拉德茨基进行曲》的欢快节拍中，将新年的喜悦推向高潮。\nPART 03\n新年的第一声，在兴庆等你\n一年里，我们听了太多声音\n消息提示、会议提醒、地铁报站、成功的欢呼\n新年音乐会定档年末最后一天\n这一晚，请把耳朵交给音乐\n听弓弦与气息如何相遇\n听几百个人的呼吸，如何调成同一个节拍\n新年的第一声，我们想和你一起听见",
+   "bodyHtml": "<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">岁末钟声将响，</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">新岁序曲待启。</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">当旧年的最后一缕余韵在旋律中轻轻收拢，</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">崭新的时光，便有了明亮的注脚。</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">一场融汇中西、风格万千的新年音乐会，</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">邀您在乐声里辞别过往，拥抱来日。</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">演出时间：2026年12月31日19:00</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">演出地点：兴庆校区思源学生活动中心</span></p>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>PART 01</strong></span></p>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section><strong style=\"font-size: 24px;\">重磅阵容，共赴思源之约</strong></section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section><strong style=\"font-size: 24px;\">西安交响乐团 ｜ 管弦齐鸣，气象万千</strong></section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section></section>\n</section>\n<section>\n<p> </p>\n<p><span style=\"font-size: 24px;\"><strong><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/c6003461-822e-408a-b188-d9f13d068b0a.png\"></strong></span></p>\n<p> </p>\n<p><span style=\"font-size: 24px;\"><strong>  西安交响乐团（XI&#x27;AN SYMPHONY ORCHESTRA，</strong>简称XSO）成立于2012年，是西安唯一市级职业交响乐团，也是陕西大剧院与西安音乐厅唯一驻厅交响乐团。乐团遵循国际音乐季制度，曾与玛塔·阿格里奇、何塞·卡雷拉斯、郎朗、谭盾等中外艺术名家深度合作；先后自制《图兰朵》《卡门》等经典歌剧，并与国家大剧院联袂呈现<span class=\"\">《茶花女》</span>《托斯卡》，是国内少数兼具交响乐与歌剧突出实力的职业乐团之一。</span></p>\n<p><span style=\"font-size: 24px;\">  秉持“作品有生命”的艺术理念，乐团致力于中华经典的当代演绎，推出唐诗交响吟诵音乐会、<span class=\"\">《道德经》</span>大型交响合唱等原创佳作；更以大雁塔户外公演、“华山之巅云海音乐会”“大国重器·飞向太空火箭发射音乐会”等跨界之作触达海内外上亿人次，全网关注度稳居职业交响乐团前列。</span></p>\n<p><span style=\"font-size: 24px;\"><strong> 指挥：丁维铮</strong></span></p>\n</section>\n<section>\n<section></section>\n</section>\n<section>\n<p> </p>\n<p><span style=\"font-size: 24px;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/b752166f-a7ea-48c3-a5e6-b7b05a716adc.png\"></span></p>\n<p> </p>\n<p><span style=\"font-size: 24px;\">  中国青年指挥家。第三届罗马尼亚特尔古穆列什国际指挥大赛冠军，并获特尔古穆列什国立爱乐乐团奖，是该赛事历史上首位包揽全部重要奖项的指挥；2025 年获第七届布加勒斯特国际指挥大赛铜奖。上海音乐学院作曲指挥系在读博士研究生，师从张国勇教授，曾获荷兰&quot;NMO&quot;国家管弦乐指挥培养项目全额奖学金，并与中国、美国、德国、荷兰、罗马尼亚等地职业乐团有过多次合作。</span></p>\n<p><span style=\"font-size: 24px;\">  匈牙利指挥家哲尔吉·拉特曾评价：“丁维铮拥有出众的舞台魅力。他发自内心地尊重每一名与他合作的音乐家，并努力启发他们，乐队因此愿意为他倾尽全力。”美国音乐学家、贝多芬研究学者威廉·金德曼称他为“一位富有学养与思想的青年音乐家”。</span></p>\n<p><span style=\"font-size: 24px;\"><strong>  男高音：王炼</strong></span></p>\n</section>\n<section>\n<section></section>\n<section></section>\n<section><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/b1ed53a5-17fa-4a2a-b86f-03965fbe5b22.png\" width=\"325\" height=\"457\"></section>\n<section></section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  列支敦士登 Siaa 基金会签约青年歌唱家，首届上海歌剧院青年歌剧艺术人才培养计划入选者。曾获国际比赛“威尔第之声”中国赛区一等奖第一名，为意大利总决赛直通选手；是米兰威尔第音乐学院建校以来唯一获得学院最终奖奖学金的中国籍学生。曾受邀参演拉脱维亚尤尔马拉琥珀音乐厅“青年歌剧新星”交响音乐会、意大利贝加莫多尼采蒂歌剧院GALA音乐会，与克雷莫纳交响乐团合作演出；多次在米兰Sala Verdi音乐厅参演学院系列音乐会，并在米兰威尔第故居Casa Verdi举办个人独唱音乐会。</span></p>\n<p><span style=\"font-size: 24px;\"><strong>  女高音：郭琛</strong></span></p>\n</section>\n<section>\n<section></section>\n<section><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/22ab8be0-1eb1-4e85-848f-ffa0e9b691f7.png\" width=\"425\" height=\"567\"></section>\n<section></section>\n<section></section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  中国东方演艺集团抒情花腔女高音，国家文旅部“新时代声乐领军人才”，中国音乐家协会会员。曾获第十四届、十六届全国声乐展演（原文华奖）优秀声乐人才奖，第十五届中国音乐金钟奖半决赛入围奖，第 30 届“盖塔诺·齐内蒂”国际歌剧演唱家大赛亚洲赛区第一名；2026 年 4 月入选上海歌剧院中国青年歌剧艺术人才培养计划首届学员。曾在国家大剧院原创民族歌剧《红高粱》中饰演凤仙，在《艺术家的生涯》《茶花女》<span class=\"\">《费加罗的婚礼》</span>等歌剧中饰演主要角色，并在音乐剧《爱丽丝梦游仙境》中文版、原创音乐剧《大江东去》、实验轻歌剧《阴阳喜帖》中担任角色。多次参演重大国事文艺活动，包括 2024 年中非合作论坛峰会文艺演出、第七届全国少数民族文艺汇演开幕式等。</span></p>\n<p><span style=\"font-size: 24px;\"><strong>学生演员：贺靖雯</strong></span></p>\n</section>\n<section>\n<section></section>\n<section></section>\n<section></section>\n<section></section>\n<section><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://tuanwei.xjtu.edu.cn/uploads/20261227/bdac5ee0-d20b-422b-b1ab-68d1bc50c3ea.png\"></section>\n<section></section>\n</section>\n<section>\n<p><span style=\"font-size: 24px;\">  贺靖雯，西安交通大学马克思主义学院 2025 级硕士研究生。在校期间累计斩获十九项校级及以上奖项，曾荣获陕西省大学生艺术展演声乐个人组一等奖，并受邀登上世界知名大学校长论坛暨博览会等重要舞台。</span></p>\n</section>\n</section>\n</section>\n<p> </p>\n<p> </p>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>PART 02</strong></span></p>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section><strong style=\"font-size: 24px;\">弦起长安，听见整个新年</strong></section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p><span style=\"font-size: 24px;\">重磅团队就位</span></p>\n<p><span style=\"font-size: 24px;\">接下来，听见这一夜的万千声色</span></p>\n<p><span style=\"font-size: 24px;\">中西交织，庄谐并呈</span></p>\n<p><span style=\"font-size: 24px;\">一场音乐会，可以听见许多种新年</span></p>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>万千气象 ｜ 风格多样，自成篇章</strong></span></p>\n</section>\n</section>\n</section>\n</section>\n<section><span style=\"font-size: 24px;\">  上半场｜欢聚新年，乐动中西</span></section>\n<section><span style=\"font-size: 24px;\">  以热烈欢腾的《春节序曲》拉开新年序幕，在施特劳斯家族轻盈灵动的舞曲中感受节日的喜悦。从<span class=\"\">《我和我的祖国》</span>的深情旋律，到《流浪者之歌》的炫目琴技，再到唢呐《好汉歌》与《江湖意》的豪迈气韵，中西音乐交相辉映，奏响一场充满热情与惊喜的新年盛会。</span></section>\n<section><span style=\"font-size: 24px;\">  下半场｜浪漫华章，欢乐共鸣</span></section>\n<section><span style=\"font-size: 24px;\">  从优雅迷人的圆舞曲，到热情洋溢的歌剧经典，再到《梁山伯与祝英台》的东方浪漫，音乐带领观众穿梭于不同的情感与风格之间。随着《蓝色多瑙河》《雷鸣电闪波尔卡》《康康舞曲》等经典旋律接连响起，节日气氛逐渐升温，最终在<span class=\"\">《拉德茨基进行曲》</span>的欢快节拍中，将新年的喜悦推向高潮。</span></section>\n</section>\n</section>\n</section>\n</section>\n<p> </p>\n<p> </p>\n<section>\n<p><span style=\"font-size: 24px;\"><strong>PART 03</strong></span></p>\n</section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section><strong style=\"font-size: 24px;\">新年的第一声，在兴庆等你</strong></section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section></section>\n</section>\n</section>\n</section>\n</section>\n</section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">一年里，我们听了太多声音</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">消息提示、会议提醒、地铁报站、成功的欢呼</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">新年音乐会定档年末最后一天</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">这一晚，请把耳朵交给音乐</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">听弓弦与气息如何相遇</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">听几百个人的呼吸，如何调成同一个节拍</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 24px;\">新年的第一声，我们想和你一起听见</span></p>\n</section>\n</section>\n</section>",
+   "bodyLen": 1959,
+   "excerpt": "岁末钟声将响， 新岁序曲待启。 当旧年的最后一缕余韵在旋律中轻轻收拢， 崭新的时光，便有了明亮的注脚。 一场融汇中西、风格万千的新年音乐会， 邀您在乐声里辞别过往，拥抱来日。 演出时间：2026年12月31日19:00 演出地点：兴庆校区思源学生活动中心 PART 01 重磅阵容，共赴思源之约 西安交响乐团 ｜ 管弦齐鸣，气象万千 西安交响乐团（XI'AN SYMPHONY ORCHESTRA，简称XSO）成立于2012年，是西安唯一市级职业交响乐团，也是陕西大剧院与西安音乐厅唯一驻厅交响乐团。乐团遵循国际音乐季制度，曾与玛塔·阿格里奇、何塞·卡雷拉斯、郎朗、谭盾等中外艺术名家深度合作；先后自制《图兰朵》《卡门》等经典歌剧，并与国家大剧院联袂呈现《茶花女》《托斯卡》，是国内少数兼具交响乐与歌剧突出实力的职业乐团之一。",
+   "paragraphs": [
+    "岁末钟声将响，",
+    "新岁序曲待启。",
+    "当旧年的最后一缕余韵在旋律中轻轻收拢，",
+    "崭新的时光，便有了明亮的注脚。",
+    "一场融汇中西、风格万千的新年音乐会，",
+    "邀您在乐声里辞别过往，拥抱来日。",
+    "演出时间：2026年12月31日19:00",
+    "演出地点：兴庆校区思源学生活动中心",
+    "PART 01",
+    "重磅阵容，共赴思源之约",
+    "西安交响乐团 ｜ 管弦齐鸣，气象万千",
+    "西安交响乐团（XI'AN SYMPHONY ORCHESTRA，简称XSO）成立于2012年，是西安唯一市级职业交响乐团，也是陕西大剧院与西安音乐厅唯一驻厅交响乐团。乐团遵循国际音乐季制度，曾与玛塔·阿格里奇、何塞·卡雷拉斯、郎朗、谭盾等中外艺术名家深度合作；先后自制《图兰朵》《卡门》等经典歌剧，并与国家大剧院联袂呈现《茶花女》《托斯卡》，是国内少数兼具交响乐与歌剧突出实力的职业乐团之一。",
+    "秉持“作品有生命”的艺术理念，乐团致力于中华经典的当代演绎，推出唐诗交响吟诵音乐会、《道德经》大型交响合唱等原创佳作；更以大雁塔户外公演、“华山之巅云海音乐会”“大国重器·飞向太空火箭发射音乐会”等跨界之作触达海内外上亿人次，全网关注度稳居职业交响乐团前列。",
+    "指挥：丁维铮",
+    "中国青年指挥家。第三届罗马尼亚特尔古穆列什国际指挥大赛冠军，并获特尔古穆列什国立爱乐乐团奖，是该赛事历史上首位包揽全部重要奖项的指挥；2025 年获第七届布加勒斯特国际指挥大赛铜奖。上海音乐学院作曲指挥系在读博士研究生，师从张国勇教授，曾获荷兰\"NMO\"国家管弦乐指挥培养项目全额奖学金，并与中国、美国、德国、荷兰、罗马尼亚等地职业乐团有过多次合作。",
+    "匈牙利指挥家哲尔吉·拉特曾评价：“丁维铮拥有出众的舞台魅力。他发自内心地尊重每一名与他合作的音乐家，并努力启发他们，乐队因此愿意为他倾尽全力。”美国音乐学家、贝多芬研究学者威廉·金德曼称他为“一位富有学养与思想的青年音乐家”。",
+    "男高音：王炼",
+    "列支敦士登 Siaa 基金会签约青年歌唱家，首届上海歌剧院青年歌剧艺术人才培养计划入选者。曾获国际比赛“威尔第之声”中国赛区一等奖第一名，为意大利总决赛直通选手；是米兰威尔第音乐学院建校以来唯一获得学院最终奖奖学金的中国籍学生。曾受邀参演拉脱维亚尤尔马拉琥珀音乐厅“青年歌剧新星”交响音乐会、意大利贝加莫多尼采蒂歌剧院GALA音乐会，与克雷莫纳交响乐团合作演出；多次在米兰Sala Verdi音乐厅参演学院系列音乐会，并在米兰威尔第故居Casa Verdi举办个人独唱音乐会。",
+    "女高音：郭琛",
+    "中国东方演艺集团抒情花腔女高音，国家文旅部“新时代声乐领军人才”，中国音乐家协会会员。曾获第十四届、十六届全国声乐展演（原文华奖）优秀声乐人才奖，第十五届中国音乐金钟奖半决赛入围奖，第 30 届“盖塔诺·齐内蒂”国际歌剧演唱家大赛亚洲赛区第一名；2026 年 4 月入选上海歌剧院中国青年歌剧艺术人才培养计划首届学员。曾在国家大剧院原创民族歌剧《红高粱》中饰演凤仙，在《艺术家的生涯》《茶花女》《费加罗的婚礼》等歌剧中饰演主要角色，并在音乐剧《爱丽丝梦游仙境》中文版、原创音乐剧《大江东去》、实验轻歌剧《阴阳喜帖》中担任角色。多次参演重大国事文艺活动，包括 2024 年中非合作论坛峰会文艺演出、第七届全国少数民族文艺汇演开幕式等。",
+    "学生演员：贺靖雯",
+    "贺靖雯，西安交通大学马克思主义学院 2025 级硕士研究生。在校期间累计斩获十九项校级及以上奖项，曾荣获陕西省大学生艺术展演声乐个人组一等奖，并受邀登上世界知名大学校长论坛暨博览会等重要舞台。",
+    "PART 02",
+    "弦起长安，听见整个新年",
+    "重磅团队就位",
+    "接下来，听见这一夜的万千声色",
+    "中西交织，庄谐并呈",
+    "一场音乐会，可以听见许多种新年",
+    "万千气象 ｜ 风格多样，自成篇章",
+    "上半场｜欢聚新年，乐动中西",
+    "以热烈欢腾的《春节序曲》拉开新年序幕，在施特劳斯家族轻盈灵动的舞曲中感受节日的喜悦。从",
+    "《我和我的祖国》",
+    "的深情旋律，到《流浪者之歌》的炫目琴技，再到唢呐《好汉歌》与《江湖意》的豪迈气韵，中西音乐交相辉映，奏响一场充满热情与惊喜的新年盛会。",
+    "下半场｜浪漫华章，欢乐共鸣",
+    "从优雅迷人的圆舞曲，到热情洋溢的歌剧经典，再到《梁山伯与祝英台》的东方浪漫，音乐带领观众穿梭于不同的情感与风格之间。随着《蓝色多瑙河》《雷鸣电闪波尔卡》《康康舞曲》等经典旋律接连响起，节日气氛逐渐升温，最终在",
+    "《拉德茨基进行曲》",
+    "的欢快节拍中，将新年的喜悦推向高潮。",
+    "PART 03",
+    "新年的第一声，在兴庆等你",
+    "一年里，我们听了太多声音",
+    "消息提示、会议提醒、地铁报站、成功的欢呼",
+    "新年音乐会定档年末最后一天",
+    "这一晚，请把耳朵交给音乐",
+    "听弓弦与气息如何相遇",
+    "听几百个人的呼吸，如何调成同一个节拍",
+    "新年的第一声，我们想和你一起听见"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    },
+    {
+     "type": "paragraph",
+     "index": 35
+    },
+    {
+     "type": "paragraph",
+     "index": 36
+    },
+    {
+     "type": "paragraph",
+     "index": 37
+    },
+    {
+     "type": "paragraph",
+     "index": 38
+    },
+    {
+     "type": "paragraph",
+     "index": 39
+    },
+    {
+     "type": "paragraph",
+     "index": 40
+    },
+    {
+     "type": "paragraph",
+     "index": 41
+    },
+    {
+     "type": "paragraph",
+     "index": 42
+    },
+    {
+     "type": "paragraph",
+     "index": 43
+    },
+    {
+     "type": "paragraph",
+     "index": 44
+    },
+    {
+     "type": "paragraph",
+     "index": 45
+    }
+   ],
+   "images": [
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/c6003461-822e-408a-b188-d9f13d068b0a.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/b752166f-a7ea-48c3-a5e6-b7b05a716adc.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/b1ed53a5-17fa-4a2a-b86f-03965fbe5b22.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/22ab8be0-1eb1-4e85-848f-ffa0e9b691f7.png",
+     "alt": "",
+     "context": ""
+    },
+    {
+     "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/bdac5ee0-d20b-422b-b1ab-68d1bc50c3ea.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-28T06:47:11.168950+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+   "title": "2027年电气工程学院博士普通招考材料评议发布通知（含强军计划考生）",
+   "site": "电气学院",
+   "date": "2026-12-28",
+   "source": "ee_yjs",
+   "fetchedAt": "2026-12-28T06:47:11.167917+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "eb6ee85eabaa047adef2707d8db41dc28cf765f256ee487ed82d62f1183b25cb",
+   "contentParserVersion": 2,
+   "body": "根据西安交通大学2027年电气工程学院博士研究生“申请-考核”制招生实施细则，学院组织专家对普通招考（含强军计划）考生材料进行了评议。现考生可通过博士招生报名系统查看材料评议成绩。学院划定材料评议分数线为60分（含60分），通过材料评议的考生将进入下一步的综合面试环节，申报材料现场确认工作会与面试安排同时发布，请关注西安交通大学电气学院官网。\n学院联系人：方老师\n联系电话：（029）82664000\n电气学院\n2026年12月28日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p class=\"vsbcontent_start\" style=\"padding: 0px; text-align: left; color: rgb(0, 0, 0); text-transform: none; line-height: 33px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: 14px; font-style: normal; font-weight: 400; margin-top: 0px; margin-right: 0px; margin-bottom: 0.2rem !important; margin-left: 0px; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">根据西安交通大学2027年电气工程学院博士研究生“申请-考核”制招生实施细则，学院组织专家对普通招考（含强军计划）考生材料进行了评议。现考生可通过博士招生报名系统查看材料评议成绩。学院划定材料评议分数线为60分（含60分），通过材料评议的考生将进入下一步的综合面试环节，申报材料现场确认工作会与面试安排同时发布，请关注西安交通大学电气学院官网。</p> \r\n   <p style=\"padding: 0px; text-align: left; color: rgb(0, 0, 0); text-transform: none; line-height: 33px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: 14px; font-style: normal; font-weight: 400; margin-top: 0px; margin-right: 0px; margin-bottom: 0.2rem !important; margin-left: 0px; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">学院联系人：方老师</p> \r\n   <p style=\"padding: 0px; text-align: left; color: rgb(0, 0, 0); text-transform: none; line-height: 33px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: 14px; font-style: normal; font-weight: 400; margin-top: 0px; margin-right: 0px; margin-bottom: 0.2rem !important; margin-left: 0px; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">联系电话：（029）82664000</p> \r\n   <p style=\"padding: 0px; text-align: left; color: rgb(0, 0, 0); text-transform: none; line-height: 33px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: 14px; font-style: normal; font-weight: 400; margin-top: 0px; margin-right: 0px; margin-bottom: 0.2rem !important; margin-left: 0px; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">电气学院</p> \r\n   <p class=\"vsbcontent_end\" style=\"padding: 0px; text-align: left; color: rgb(0, 0, 0); text-transform: none; line-height: 33px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: 14px; font-style: normal; font-weight: 400; margin-top: 0px; margin-right: 0px; margin-bottom: 0.2rem !important; margin-left: 0px; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">2026年12月28日</p> \r\n   <p></p> \r\n  </div>",
+   "bodyLen": 218,
+   "excerpt": "根据西安交通大学2027年电气工程学院博士研究生“申请-考核”制招生实施细则，学院组织专家对普通招考（含强军计划）考生材料进行了评议。现考生可通过博士招生报名系统查看材料评议成绩。学院划定材料评议分数线为60分（含60分），通过材料评议的考生将进入下一步的综合面试环节，申报材料现场确认工作会与面试安排同时发布，请关注西安交通大学电气学院官网。 学院联系人：方老师 联系电话：（029）82664000 电气学院 2026年12月28日",
+   "paragraphs": [
+    "根据西安交通大学2027年电气工程学院博士研究生“申请-考核”制招生实施细则，学院组织专家对普通招考（含强军计划）考生材料进行了评议。现考生可通过博士招生报名系统查看材料评议成绩。学院划定材料评议分数线为60分（含60分），通过材料评议的考生将进入下一步的综合面试环节，申报材料现场确认工作会与面试安排同时发布，请关注西安交通大学电气学院官网。",
+    "学院联系人：方老师",
+    "联系电话：（029）82664000",
+    "电气学院",
+    "2026年12月28日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "方老师",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-28T06:47:11.167917+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1175/10743.htm",

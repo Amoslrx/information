@@ -180,10 +180,12 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2516,
+  "count": 2523,
   "matched_count": 554,
   "competition_related_count": 914,
   "by_site": {
+    "电气学院": 238,
+    "校团委": 1068,
     "教务处": 567,
     "能动学院": 74,
     "ROBOCON官网": 16,
@@ -191,8 +193,6 @@
     "中国电工技术学会": 5,
     "RoboMaster官网": 33,
     "实践教学中心": 408,
-    "校团委": 1062,
-    "电气学院": 237,
     "西交新闻网": 3,
     "电工数学建模赛事官网": 20,
     "中国机器人大赛组委会": 10,
@@ -218,6 +218,39 @@
   },
   "items": [
     {
+      "date": "2026-12-28",
+      "title": "2027年电气工程学院博士普通招考材料评议发布通知（含强军计划考生）",
+      "url": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+      "source": "ee_yjs",
+      "site": "电气学院",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-27",
+      "title": "弦起长安 | 西安交通大学2027新年音乐会（兴庆）抢先了解，邀您共赴岁末之约",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "杏林清音 | 西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
       "date": "2026-12-25",
       "title": "关于首批项目制教学改革专题研究项目立项结果的公示",
       "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
@@ -241,6 +274,17 @@
     },
     {
       "date": "2026-12-24",
+      "title": "通知 | 关于征集2027年寒假社会实践合作重点项目的通知",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+      "source": "tuanwei",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-24",
       "title": "关于公布2026-2027学年第一学期工科数学分析、高等数学、数学物理方程串讲安排的通知",
       "url": "https://jwc.xjtu.edu.cn/info/1093/10741.htm",
       "source": "jwc_kcap",
@@ -257,6 +301,28 @@
       "site": "能动学院",
       "source": "epe_notices",
       "sourceLabel": "能动学院 · 通知公告",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-23",
+      "title": "青春守安全 网格护科研 | 实验室安全网格员安全培训（第五期·4号巨构）顺利举行",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4828",
+      "source": "tuanwei_news",
+      "site": "校团委",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-23",
+      "title": "致知讲堂 | AI赋能科研实训课——从文献洞察到可复现研究",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+      "source": "tuanwei_news",
+      "site": "校团委",
       "competition": "",
       "moe_no": "",
       "matched_keyword": "",
@@ -384,6 +450,17 @@
       "url": "https://jwc.xjtu.edu.cn/info/1093/10731.htm",
       "source": "jwc_kcap",
       "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-21",
+      "title": "致敬每一分善意，“冬衣募捐，情暖会宁” 活动侧记",
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+      "source": "tuanwei_news",
+      "site": "校团委",
       "competition": "",
       "moe_no": "",
       "matched_keyword": "",

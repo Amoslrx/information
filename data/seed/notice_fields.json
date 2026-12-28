@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1379,
+  "count": 1386,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -517,6 +517,80 @@
       }
     },
     {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+      "title": "致敬每一分善意，“冬衣募捐，情暖会宁” 活动侧记",
+      "date": "2026-12-21",
+      "contentHash": "581ebcb23b0d72a2158facd08cfcb0960204f11047ab023f475e96ef3aa60b26",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "581ebcb23b0d72a2158facd08cfcb0960204f11047ab023f475e96ef3aa60b26",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-14",
+            "raw": "2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+            "location": {
+              "type": "body",
+              "start": 25,
+              "end": 69
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "before_publication"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": "05:13",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月14日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-05-08",
+            "raw": "2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+            "location": {
+              "type": "body",
+              "start": 25,
+              "end": 69
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "5.8",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
       "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
       "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
       "date": "2026-12-23",
@@ -563,6 +637,612 @@
         "requiredMaterials": [],
         "timeline": [],
         "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+      "title": "致知讲堂 | AI赋能科研实训课——从文献洞察到可复现研究",
+      "date": "2026-12-23",
+      "contentHash": "3290ee1a06fa28ca091fcfa89129ae2a054e7a59fafad12cec05edc866c60502",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "3290ee1a06fa28ca091fcfa89129ae2a054e7a59fafad12cec05edc866c60502",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [
+          {
+            "value": "报名方式",
+            "raw": "报名方式",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+            "location": {
+              "type": "body",
+              "start": 983,
+              "end": 987
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "registrationLinks": [
+          {
+            "value": "https://weixin.qq.com/g/AwYAADPobd5bmev6FMlaq1iJUbxIL-3MxAhZgelzc-eajTYqn0bDH6YF7ayjNxZw",
+            "raw": "https://weixin.qq.com/g/AwYAADPobd5bmev6FMlaq1iJUbxIL-3MxAhZgelzc-eajTYqn0bDH6YF7ayjNxZw",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/ac9ac60b-a48e-4a00-a4bb-f67d236925ac.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "2abcd9c14038e9d6f5e1146d3c2218b41974635a6bcfc8a20cbd365381dd0907",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 88
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-25",
+            "raw": "12月25日，科大讯飞产教融合研究院副院长江金凤老师，围绕一篇文献展开：借助AI提出问题、设计方案，再结合现有材料做初步验证。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+            "location": {
+              "type": "body",
+              "start": 305,
+              "end": 368
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月25日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-25",
+            "raw": "2026年12月25日（周五）",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+            "location": {
+              "type": "body",
+              "start": 607,
+              "end": 622
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月25日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4828",
+      "title": "青春守安全 网格护科研 | 实验室安全网格员安全培训（第五期·4号巨构）顺利举行",
+      "date": "2026-12-23",
+      "contentHash": "4fbf63abf67930477f563c072cc69f67bd393fadca3554d028b2a1f1757fee72",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "4fbf63abf67930477f563c072cc69f67bd393fadca3554d028b2a1f1757fee72",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4828",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-04",
+            "raw": "为进一步贯彻落实《高等学校实验室安全规范》要求，提升实验室安全网格员隐患识别、隐患上报和隐患整改能力，12月4日，西安交通大学实验室安全网格员安全培训（第五期）在5-1E105教室举行。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4828",
+            "location": {
+              "type": "body",
+              "start": 0,
+              "end": 93
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月4日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+      "title": "通知 | 关于征集2027年寒假社会实践合作重点项目的通知",
+      "date": "2026-12-24",
+      "contentHash": "c69e8a9b4a20ebb6d460d5a48161e5850ecf0aa48d347e12c8a6ab57621a581e",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "c69e8a9b4a20ebb6d460d5a48161e5850ecf0aa48d347e12c8a6ab57621a581e",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2027-01-04",
+            "raw": "即日起至2027年1月4日",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+            "location": {
+              "type": "body",
+              "start": 275,
+              "end": 288
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年1月4日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-04",
+            "raw": "各项目请填写《2027年寒假社会实践合作项目信息表》（附件1），于1月4日18:00前提交至邮箱xjtushsj@163.com。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+            "location": {
+              "type": "body",
+              "start": 527,
+              "end": 592
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "submission",
+            "time": "18:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月4日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": null,
+            "raw": "5.实践活动时间在2027年1-3月，可根据工作实际调整。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+            "location": {
+              "type": "body",
+              "start": 1006,
+              "end": 1035
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "month_precision"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年1-3月",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "边老师",
+              "raw": "边老师：029-82668261",
+              "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+              "location": {
+                "type": "body",
+                "start": 1091,
+                "end": 1107
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "029-82668261",
+                "raw": "边老师：029-82668261",
+                "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+                "location": {
+                  "type": "body",
+                  "start": 1091,
+                  "end": 1107
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+      "title": "杏林清音 | 西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约",
+      "date": "2026-12-25",
+      "contentHash": "b25638e15886b08ffd6b18d2bc0967cb6041157af28792a9fe9d29ea71e6b916",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "b25638e15886b08ffd6b18d2bc0967cb6041157af28792a9fe9d29ea71e6b916",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-31",
+            "raw": "演出时间：2026年12月31日（周四）19:00—21:00",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+            "location": {
+              "type": "body",
+              "start": 132,
+              "end": 163
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": "19:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月31日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-31",
+            "raw": "12月31日的晚上，再听听那一阵咚咚声，说不定，是陕北的腰鼓敲响了。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+            "location": {
+              "type": "body",
+              "start": 227,
+              "end": 261
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月31日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-31",
+            "raw": "12月31日晚，交大学子还将与校外嘉宾共赴雁塔新年之约。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+            "location": {
+              "type": "body",
+              "start": 955,
+              "end": 983
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月31日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-31",
+            "raw": "「12月31日晚七点，",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+            "location": {
+              "type": "body",
+              "start": 1691,
+              "end": 1702
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "12月31日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+      "title": "弦起长安 | 西安交通大学2027新年音乐会（兴庆）抢先了解，邀您共赴岁末之约",
+      "date": "2026-12-27",
+      "contentHash": "f51eb765d14bc1e46ffaad091f5e9f76ec9ed69797ce5e6967f463f02d39d19b",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "f51eb765d14bc1e46ffaad091f5e9f76ec9ed69797ce5e6967f463f02d39d19b",
+        "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+        "competitionNames": [],
+        "editions": [
+          {
+            "value": "第三届",
+            "raw": "第三届罗马尼亚特尔古穆列什国际指挥大赛冠军，并获特尔古穆列什国立爱乐乐团奖，是该赛事历史上首位包揽全部重要奖项的指挥；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+            "location": {
+              "type": "body",
+              "start": 509,
+              "end": 568
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "第七届",
+            "raw": "2025 年获第七届布加勒斯特国际指挥大赛铜奖。",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+            "location": {
+              "type": "body",
+              "start": 568,
+              "end": 592
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "第十四届",
+            "raw": "曾获第十四届、十六届全国声乐展演（原文华奖）优秀声乐人才奖，第十五届中国音乐金钟奖半决赛入围奖，第 30 届“盖塔诺·齐内蒂”国际歌剧演唱家大赛亚洲赛区第一名；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+            "location": {
+              "type": "body",
+              "start": 1087,
+              "end": 1167
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "第十五届",
+            "raw": "曾获第十四届、十六届全国声乐展演（原文华奖）优秀声乐人才奖，第十五届中国音乐金钟奖半决赛入围奖，第 30 届“盖塔诺·齐内蒂”国际歌剧演唱家大赛亚洲赛区第一名；",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+            "location": {
+              "type": "body",
+              "start": 1087,
+              "end": 1167
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-31",
+            "raw": "演出时间：2026年12月31日19:00",
+            "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+            "location": {
+              "type": "body",
+              "start": 88,
+              "end": 109
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": "19:00",
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月31日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+      "title": "2027年电气工程学院博士普通招考材料评议发布通知（含强军计划考生）",
+      "date": "2026-12-28",
+      "contentHash": "eb6ee85eabaa047adef2707d8db41dc28cf765f256ee487ed82d62f1183b25cb",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "eb6ee85eabaa047adef2707d8db41dc28cf765f256ee487ed82d62f1183b25cb",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [
+          {
+            "value": "现考生可通过博士招生报名系统查看材料评议成绩。",
+            "raw": "现考生可通过博士招生报名系统查看材料评议成绩。",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+            "location": {
+              "type": "body",
+              "start": 67,
+              "end": 90
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "registrationLinks": [],
+        "requiredMaterials": [
+          {
+            "value": "学院划定材料评议分数线为60分（含60分），通过材料评议的考生将进入下一步的综合面试环节，申报材料现场确认工作会与面试安排同时发布，请关注西安交通大学电气学院官网。",
+            "raw": "学院划定材料评议分数线为60分（含60分），通过材料评议的考生将进入下一步的综合面试环节，申报材料现场确认工作会与面试安排同时发布，请关注西安交通大学电气学院官网。",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+            "location": {
+              "type": "body",
+              "start": 90,
+              "end": 172
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2026-12-28",
+            "raw": "2026年12月28日",
+            "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+            "location": {
+              "type": "body",
+              "start": 207,
+              "end": 218
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月28日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "方老师",
+              "raw": "学院联系人：方老师",
+              "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+              "location": {
+                "type": "body",
+                "start": 173,
+                "end": 182
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
         "groups": [],
         "model": {
           "status": "disabled",

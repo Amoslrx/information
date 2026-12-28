@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 229,
+  "count": 239,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -76921,6 +76921,3109 @@
       "error": "ValueError:captcha_required: open original link and import the downloaded file",
       "chunks": [],
       "images": []
+    },
+    {
+      "id": "16d0fe3299dff20268fe600bf54deeea66b48e6934b42f1ffc2de832b8ca00a8",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/daae554c-997c-4ea5-affb-335183d0eb8d.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "7453fc66a73997948af0c8293b92e3a139e7ec667bd8956bd890e8f044615d35",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-28T06:47:34.185393+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "UES",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/289e6dee57f43de7d048a5b253b06eac69878c3f23a86d60dec69a7e3341c5ec/image.jpg",
+          "textHash": "51e15ef2a9b275692fca91cbb23c70b86ae341812581bbc335a99dd0f8ba7899",
+          "previewUrl": "media/cd8bf0a8c3f169fffbb5afdc9d764cdee6ac6cd98a136fca09431e9df911fdd1.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/289e6dee57f43de7d048a5b253b06eac69878c3f23a86d60dec69a7e3341c5ec/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "UES",
+                "words": [
+                  {
+                    "text": "UES",
+                    "confidence": 0.63249863,
+                    "bbox": [
+                      0,
+                      0,
+                      570,
+                      158
+                    ]
+                  }
+                ],
+                "confidence": 0.63249863
+              }
+            ],
+            "text": "UES",
+            "normalization": "join_cjk_word_spaces",
+            "width": 687,
+            "height": 515
+          },
+          "qr": [],
+          "previewUrl": "media/cd8bf0a8c3f169fffbb5afdc9d764cdee6ac6cd98a136fca09431e9df911fdd1.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/289e6dee57f43de7d048a5b253b06eac69878c3f23a86d60dec69a7e3341c5ec.img",
+        "sha256": "289e6dee57f43de7d048a5b253b06eac69878c3f23a86d60dec69a7e3341c5ec",
+        "bytes": 541019,
+        "filename": "daae554c-997c-4ea5-affb-335183d0eb8d.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/daae554c-997c-4ea5-affb-335183d0eb8d.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "8add83a61cee30679ca36616ff85729f4b14dcb4cb54c5662cf922eaf9e3f8b1",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/d4779aa5-9595-436e-b711-356f1393d02e.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "7453fc66a73997948af0c8293b92e3a139e7ec667bd8956bd890e8f044615d35",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-28T06:47:37.296365+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/441b5fe4271187f7a384c51a75a30505087d34d2850b823781ba5a6184043221/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 760,
+            "height": 570
+          },
+          "qr": [],
+          "previewUrl": "media/96d78c91c22d0e5d188bbb600e2f9231766e9bd441555ffae8c44b293af5b02b.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/441b5fe4271187f7a384c51a75a30505087d34d2850b823781ba5a6184043221.img",
+        "sha256": "441b5fe4271187f7a384c51a75a30505087d34d2850b823781ba5a6184043221",
+        "bytes": 674228,
+        "filename": "d4779aa5-9595-436e-b711-356f1393d02e.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/d4779aa5-9595-436e-b711-356f1393d02e.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "14e8a4b31c14bf453547fc8b83b318d60929cf8089026d2f4673b2fb841e6294",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/18cc9676-2c87-428d-a541-f6ca03ea3736.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "7453fc66a73997948af0c8293b92e3a139e7ec667bd8956bd890e8f044615d35",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-28T06:47:40.570925+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/239ae86cdb1c7bf559d552c0f6c9e997cda949d1a1450861fd34ac46c1318a4e/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 689,
+            "height": 517
+          },
+          "qr": [],
+          "previewUrl": "media/1838aa7c0ec751bc326f794f931d4188eeddf8596cbfe7303a6eff73a1b95dab.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/239ae86cdb1c7bf559d552c0f6c9e997cda949d1a1450861fd34ac46c1318a4e.img",
+        "sha256": "239ae86cdb1c7bf559d552c0f6c9e997cda949d1a1450861fd34ac46c1318a4e",
+        "bytes": 512108,
+        "filename": "18cc9676-2c87-428d-a541-f6ca03ea3736.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/18cc9676-2c87-428d-a541-f6ca03ea3736.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "68b0a3b23ff20fc599796dc1fc7857d1be7ddeb117f30f03d86801785f089b07",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/e6c422c7-91d2-4c3b-b335-aafe1787676a.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "7453fc66a73997948af0c8293b92e3a139e7ec667bd8956bd890e8f044615d35",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-28T06:47:43.755946+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/5816ee3193bd706eb2e64575a24bf8b1bdffad6fc8c86f00b50549ec2c9e22d0/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 733,
+            "height": 550
+          },
+          "qr": [],
+          "previewUrl": "media/ae72e495edb984b0488422b166ef82fbf8f384e8312e3101a206ee017b0f36af.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/5816ee3193bd706eb2e64575a24bf8b1bdffad6fc8c86f00b50549ec2c9e22d0.img",
+        "sha256": "5816ee3193bd706eb2e64575a24bf8b1bdffad6fc8c86f00b50549ec2c9e22d0",
+        "bytes": 550265,
+        "filename": "e6c422c7-91d2-4c3b-b335-aafe1787676a.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/e6c422c7-91d2-4c3b-b335-aafe1787676a.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "d3c151e240bafc790060dba7a1d73e92d2eb840fc67905ee30ba05caf109a313",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/e1a4b7f1-14ff-4c87-b38c-53799a2099b2.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "7453fc66a73997948af0c8293b92e3a139e7ec667bd8956bd890e8f044615d35",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-28T06:47:46.676509+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/01b0b4abfaa00235d66f3bd13139d7f9acdb56aa67b8ccbb61067f8be1a0dcb1/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 728,
+            "height": 546
+          },
+          "qr": [],
+          "previewUrl": "media/9adf6b994737ef49cbe9f6eca51291556957f7e228115f028e9f9669c612d440.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/01b0b4abfaa00235d66f3bd13139d7f9acdb56aa67b8ccbb61067f8be1a0dcb1.img",
+        "sha256": "01b0b4abfaa00235d66f3bd13139d7f9acdb56aa67b8ccbb61067f8be1a0dcb1",
+        "bytes": 578408,
+        "filename": "e1a4b7f1-14ff-4c87-b38c-53799a2099b2.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/e1a4b7f1-14ff-4c87-b38c-53799a2099b2.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "12b149140198483991b069312bee61dad69b37f00493770e7c398e8b03ef3f8f",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/05beec35-fc37-4d92-a789-e211b54f43e1.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "7453fc66a73997948af0c8293b92e3a139e7ec667bd8956bd890e8f044615d35",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-28T06:47:50.492390+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "ARAMA, RB\n怕震后有余震 ， 所以各地捐\n赠的物资都摆放在村址空了\n处 ， 如遇下雪我们会用油布\n遮盖这些爱心物资的 。",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/767f938483e78204da87dc2970066b74c32c4ab80b55f7eae929f533e987d361/image.jpg",
+          "textHash": "b5beef9389e81c8ce72aa751e650b7347d8c5aa54dee67d0595639ee3810854a",
+          "previewUrl": "media/11fadfcd334bd02e1fea70d3ba966e8793019ba3a421d3eb4982d7556f3b603d.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/767f938483e78204da87dc2970066b74c32c4ab80b55f7eae929f533e987d361/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "ARAMA, RB",
+                "words": [
+                  {
+                    "text": "ARAMA,",
+                    "confidence": 0.24135227,
+                    "bbox": [
+                      53,
+                      600,
+                      596,
+                      55
+                    ]
+                  },
+                  {
+                    "text": "RB",
+                    "confidence": 0.37357731,
+                    "bbox": [
+                      555,
+                      596,
+                      96,
+                      76
+                    ]
+                  }
+                ],
+                "confidence": 0.24135227
+              },
+              {
+                "text": "怕 震 后 有 余震 ， 所 以 各 地 捐",
+                "words": [
+                  {
+                    "text": "怕",
+                    "confidence": 0.92257317,
+                    "bbox": [
+                      52,
+                      827,
+                      47,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "震",
+                    "confidence": 0.7354271699999999,
+                    "bbox": [
+                      123,
+                      827,
+                      71,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "后",
+                    "confidence": 0.9662982200000001,
+                    "bbox": [
+                      193,
+                      822,
+                      43,
+                      75
+                    ]
+                  },
+                  {
+                    "text": "有",
+                    "confidence": 0.96928032,
+                    "bbox": [
+                      235,
+                      826,
+                      26,
+                      50
+                    ]
+                  },
+                  {
+                    "text": "余震",
+                    "confidence": 0.78412689,
+                    "bbox": [
+                      282,
+                      827,
+                      105,
+                      52
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.9074273700000001,
+                    "bbox": [
+                      394,
+                      822,
+                      44,
+                      75
+                    ]
+                  },
+                  {
+                    "text": "所",
+                    "confidence": 0.89260277,
+                    "bbox": [
+                      437,
+                      827,
+                      42,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "以",
+                    "confidence": 0.96475037,
+                    "bbox": [
+                      502,
+                      827,
+                      31,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "各",
+                    "confidence": 0.96735168,
+                    "bbox": [
+                      558,
+                      826,
+                      28,
+                      50
+                    ]
+                  },
+                  {
+                    "text": "地",
+                    "confidence": 0.93025581,
+                    "bbox": [
+                      601,
+                      827,
+                      39,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "捐",
+                    "confidence": 0.8726803599999999,
+                    "bbox": [
+                      657,
+                      827,
+                      34,
+                      49
+                    ]
+                  }
+                ],
+                "confidence": 0.7354271699999999
+              },
+              {
+                "text": "赠 的 物资 都 摆 放 在 村 址 空 了",
+                "words": [
+                  {
+                    "text": "赠",
+                    "confidence": 0.91714516,
+                    "bbox": [
+                      52,
+                      895,
+                      48,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "的",
+                    "confidence": 0.93240234,
+                    "bbox": [
+                      123,
+                      895,
+                      30,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "物资",
+                    "confidence": 0.9683714299999999,
+                    "bbox": [
+                      179,
+                      895,
+                      113,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "都",
+                    "confidence": 0.93196968,
+                    "bbox": [
+                      291,
+                      890,
+                      53,
+                      75
+                    ]
+                  },
+                  {
+                    "text": "摆",
+                    "confidence": 0.82964554,
+                    "bbox": [
+                      343,
+                      895,
+                      26,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "放",
+                    "confidence": 0.93018982,
+                    "bbox": [
+                      390,
+                      895,
+                      34,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "在",
+                    "confidence": 0.9554728699999999,
+                    "bbox": [
+                      446,
+                      894,
+                      30,
+                      50
+                    ]
+                  },
+                  {
+                    "text": "村",
+                    "confidence": 0.9327432299999999,
+                    "bbox": [
+                      502,
+                      895,
+                      29,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "址",
+                    "confidence": 0.92892914,
+                    "bbox": [
+                      558,
+                      895,
+                      62,
+                      47
+                    ]
+                  },
+                  {
+                    "text": "空",
+                    "confidence": 0.92767151,
+                    "bbox": [
+                      619,
+                      890,
+                      39,
+                      75
+                    ]
+                  },
+                  {
+                    "text": "了",
+                    "confidence": 0.0,
+                    "bbox": [
+                      657,
+                      895,
+                      35,
+                      48
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "处 ， 如 遇 下 雪 我 们 会 用 油 布",
+                "words": [
+                  {
+                    "text": "处",
+                    "confidence": 0.93050301,
+                    "bbox": [
+                      53,
+                      963,
+                      65,
+                      53
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.92520737,
+                    "bbox": [
+                      135,
+                      959,
+                      42,
+                      73
+                    ]
+                  },
+                  {
+                    "text": "如",
+                    "confidence": 0.9285010499999999,
+                    "bbox": [
+                      176,
+                      963,
+                      31,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "遇",
+                    "confidence": 0.76590393,
+                    "bbox": [
+                      226,
+                      964,
+                      37,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "下",
+                    "confidence": 0.88522842,
+                    "bbox": [
+                      277,
+                      966,
+                      40,
+                      46
+                    ]
+                  },
+                  {
+                    "text": "雪",
+                    "confidence": 0.64843475,
+                    "bbox": [
+                      327,
+                      965,
+                      42,
+                      47
+                    ]
+                  },
+                  {
+                    "text": "我",
+                    "confidence": 0.8944455000000001,
+                    "bbox": [
+                      395,
+                      963,
+                      30,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "们",
+                    "confidence": 0.93221359,
+                    "bbox": [
+                      450,
+                      963,
+                      60,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "会",
+                    "confidence": 0.96656441,
+                    "bbox": [
+                      509,
+                      959,
+                      51,
+                      73
+                    ]
+                  },
+                  {
+                    "text": "用",
+                    "confidence": 0.93243912,
+                    "bbox": [
+                      560,
+                      965,
+                      23,
+                      46
+                    ]
+                  },
+                  {
+                    "text": "油",
+                    "confidence": 0.92480148,
+                    "bbox": [
+                      605,
+                      963,
+                      33,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "布",
+                    "confidence": 0.9218171700000001,
+                    "bbox": [
+                      660,
+                      963,
+                      33,
+                      49
+                    ]
+                  }
+                ],
+                "confidence": 0.64843475
+              },
+              {
+                "text": "遮盖 这 些 爱心 物资 的 。",
+                "words": [
+                  {
+                    "text": "遮盖",
+                    "confidence": 0.9268866699999999,
+                    "bbox": [
+                      53,
+                      1027,
+                      121,
+                      74
+                    ]
+                  },
+                  {
+                    "text": "这",
+                    "confidence": 0.90806717,
+                    "bbox": [
+                      173,
+                      1032,
+                      35,
+                      48
+                    ]
+                  },
+                  {
+                    "text": "些",
+                    "confidence": 0.9224362899999999,
+                    "bbox": [
+                      229,
+                      1032,
+                      32,
+                      47
+                    ]
+                  },
+                  {
+                    "text": "爱心",
+                    "confidence": 0.96188339,
+                    "bbox": [
+                      289,
+                      1032,
+                      81,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "物资",
+                    "confidence": 0.96887444,
+                    "bbox": [
+                      395,
+                      1031,
+                      80,
+                      50
+                    ]
+                  },
+                  {
+                    "text": "的",
+                    "confidence": 0.9327542099999999,
+                    "bbox": [
+                      502,
+                      1031,
+                      28,
+                      49
+                    ]
+                  },
+                  {
+                    "text": "。",
+                    "confidence": 0.93247925,
+                    "bbox": [
+                      538,
+                      1067,
+                      14,
+                      14
+                    ]
+                  }
+                ],
+                "confidence": 0.90806717
+              }
+            ],
+            "text": "ARAMA, RB\n怕震后有余震 ， 所以各地捐\n赠的物资都摆放在村址空了\n处 ， 如遇下雪我们会用油布\n遮盖这些爱心物资的 。",
+            "normalization": "join_cjk_word_spaces",
+            "width": 739,
+            "height": 1359
+          },
+          "qr": [],
+          "previewUrl": "media/11fadfcd334bd02e1fea70d3ba966e8793019ba3a421d3eb4982d7556f3b603d.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/767f938483e78204da87dc2970066b74c32c4ab80b55f7eae929f533e987d361.img",
+        "sha256": "767f938483e78204da87dc2970066b74c32c4ab80b55f7eae929f533e987d361",
+        "bytes": 466558,
+        "filename": "05beec35-fc37-4d92-a789-e211b54f43e1.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/05beec35-fc37-4d92-a789-e211b54f43e1.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "a49d9b229d43b49d82a8ead2c5608f2e52fddac4904e2a865e44f934ae70b4fe",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/3c3a3ab5-3091-47f3-9c84-9d011e86bf4b.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "7453fc66a73997948af0c8293b92e3a139e7ec667bd8956bd890e8f044615d35",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-28T06:47:53.696335+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "下\n地震无情 ， 人间有爱 。\n一方有难 ， 八方驰援 。\n面对甘肃会字地震灾情 ， 交大全体师生及\n附属单位同志心系灾区 、 和守望相助 ， 主动伸出\nRA, MRR HU.\nBib, AMARAREM ER, WARE\n爱心人士至以最诚华的感谢 ! KELLER\n息 ， 愿灾区早日沽过难关 、 重建英好家园 。\n爱心捐赠公示\n以微光聚暖流\n本次甘肃会宁地震爱心幕捐 ， 各位爱\n心人士主动奉献 、 暧心助力 。\n现将本次幕捐全部爱心捐赠人员和名单\n公示如下 (名单已做隐私处理 ， 按首字母\n排序 ) ， 感思每一份真诚的温暖与守望 。\n山川相依 ， 风雨共担 ， 司谢每一位心\n怀善意的你 !\nAme (Wee) MESH CRIA) 匿名 《老师 )",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/5d1155ed62086280bcd913990d5a59f3e0dc648468e17b09c7226da65f6be9a1/image.jpg",
+          "textHash": "24e7f82c2ac69dcffdda19916e8a9eae46a5fd2924a3bbb5f05375d1e3523702",
+          "previewUrl": "media/e1fea6639171d389389aeddb49937ae0b0f5c04460a3f4162975283c375606b6.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/5d1155ed62086280bcd913990d5a59f3e0dc648468e17b09c7226da65f6be9a1/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "下",
+                "words": [
+                  {
+                    "text": "下",
+                    "confidence": 0.14778891,
+                    "bbox": [
+                      21,
+                      491,
+                      238,
+                      20
+                    ]
+                  }
+                ],
+                "confidence": 0.14778891
+              },
+              {
+                "text": "地 震 无 情 ， 人 间 有 爱 。",
+                "words": [
+                  {
+                    "text": "地",
+                    "confidence": 0.9326467100000001,
+                    "bbox": [
+                      115,
+                      264,
+                      20,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "震",
+                    "confidence": 0.90329559,
+                    "bbox": [
+                      142,
+                      263,
+                      29,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "无",
+                    "confidence": 0.9301319100000001,
+                    "bbox": [
+                      182,
+                      262,
+                      14,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "情",
+                    "confidence": 0.92289879,
+                    "bbox": [
+                      207,
+                      277,
+                      4,
+                      5
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.9278593399999999,
+                    "bbox": [
+                      217,
+                      258,
+                      13,
+                      34
+                    ]
+                  },
+                  {
+                    "text": "人",
+                    "confidence": 0.92642288,
+                    "bbox": [
+                      230,
+                      264,
+                      16,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "间",
+                    "confidence": 0.64306038,
+                    "bbox": [
+                      251,
+                      264,
+                      17,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "有",
+                    "confidence": 0.82207886,
+                    "bbox": [
+                      273,
+                      262,
+                      17,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "爱",
+                    "confidence": 0.90503654,
+                    "bbox": [
+                      298,
+                      263,
+                      15,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "。",
+                    "confidence": 0.9290992699999999,
+                    "bbox": [
+                      317,
+                      276,
+                      6,
+                      5
+                    ]
+                  }
+                ],
+                "confidence": 0.64306038
+              },
+              {
+                "text": "一 方 有 难 ， 八 方 驰援 。",
+                "words": [
+                  {
+                    "text": "一",
+                    "confidence": 0.9178937500000001,
+                    "bbox": [
+                      113,
+                      300,
+                      36,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "方",
+                    "confidence": 0.92208122,
+                    "bbox": [
+                      158,
+                      300,
+                      11,
+                      21
+                    ]
+                  },
+                  {
+                    "text": "有",
+                    "confidence": 0.92882248,
+                    "bbox": [
+                      168,
+                      296,
+                      20,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "难",
+                    "confidence": 0.9219671599999999,
+                    "bbox": [
+                      187,
+                      301,
+                      21,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.9212256600000001,
+                    "bbox": [
+                      211,
+                      296,
+                      21,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "八",
+                    "confidence": 0.43250107,
+                    "bbox": [
+                      231,
+                      300,
+                      27,
+                      20
+                    ]
+                  },
+                  {
+                    "text": "方",
+                    "confidence": 0.93082657,
+                    "bbox": [
+                      268,
+                      302,
+                      12,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "驰援",
+                    "confidence": 0.31619659,
+                    "bbox": [
+                      279,
+                      296,
+                      32,
+                      35
+                    ]
+                  },
+                  {
+                    "text": "。",
+                    "confidence": 0.93009964,
+                    "bbox": [
+                      315,
+                      313,
+                      6,
+                      6
+                    ]
+                  }
+                ],
+                "confidence": 0.31619659
+              },
+              {
+                "text": "面 对 甘 肃 会 字 地 震 灾情 ， 交 大 全 体 师 生 及",
+                "words": [
+                  {
+                    "text": "面",
+                    "confidence": 0.92421814,
+                    "bbox": [
+                      80,
+                      339,
+                      25,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "对",
+                    "confidence": 0.93184464,
+                    "bbox": [
+                      104,
+                      335,
+                      16,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "甘",
+                    "confidence": 0.63004726,
+                    "bbox": [
+                      119,
+                      339,
+                      10,
+                      15
+                    ]
+                  },
+                  {
+                    "text": "肃",
+                    "confidence": 0.92719673,
+                    "bbox": [
+                      137,
+                      339,
+                      24,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "会",
+                    "confidence": 0.94290794,
+                    "bbox": [
+                      160,
+                      335,
+                      14,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "字",
+                    "confidence": 0.40330562999999997,
+                    "bbox": [
+                      173,
+                      339,
+                      8,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "地",
+                    "confidence": 0.7417488899999999,
+                    "bbox": [
+                      186,
+                      340,
+                      14,
+                      14
+                    ]
+                  },
+                  {
+                    "text": "震",
+                    "confidence": 0.77428696,
+                    "bbox": [
+                      205,
+                      339,
+                      11,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "灾情",
+                    "confidence": 0.9311708799999999,
+                    "bbox": [
+                      224,
+                      339,
+                      35,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.89770569,
+                    "bbox": [
+                      259,
+                      335,
+                      16,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "交",
+                    "confidence": 0.91910309,
+                    "bbox": [
+                      274,
+                      339,
+                      12,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "大",
+                    "confidence": 0.93754982,
+                    "bbox": [
+                      291,
+                      339,
+                      12,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "全",
+                    "confidence": 0.92950012,
+                    "bbox": [
+                      308,
+                      339,
+                      13,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "体",
+                    "confidence": 0.91863548,
+                    "bbox": [
+                      327,
+                      339,
+                      12,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "师",
+                    "confidence": 0.69346649,
+                    "bbox": [
+                      347,
+                      339,
+                      9,
+                      15
+                    ]
+                  },
+                  {
+                    "text": "生",
+                    "confidence": 0.93079712,
+                    "bbox": [
+                      364,
+                      339,
+                      10,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "及",
+                    "confidence": 0.64627594,
+                    "bbox": [
+                      377,
+                      339,
+                      14,
+                      16
+                    ]
+                  }
+                ],
+                "confidence": 0.40330562999999997
+              },
+              {
+                "text": "附属 单位 同志 心 系 灾区 、 和 守望相助 ， 主 动 伸 出",
+                "words": [
+                  {
+                    "text": "附属",
+                    "confidence": 0.94966103,
+                    "bbox": [
+                      41,
+                      361,
+                      45,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "单位",
+                    "confidence": 0.96434326,
+                    "bbox": [
+                      93,
+                      357,
+                      26,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "同志",
+                    "confidence": 0.7432695800000001,
+                    "bbox": [
+                      118,
+                      362,
+                      27,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "心",
+                    "confidence": 0.8840134399999999,
+                    "bbox": [
+                      153,
+                      362,
+                      20,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "系",
+                    "confidence": 0.93120148,
+                    "bbox": [
+                      172,
+                      357,
+                      17,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "灾区",
+                    "confidence": 0.9264976500000001,
+                    "bbox": [
+                      188,
+                      362,
+                      34,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.92112076,
+                    "bbox": [
+                      221,
+                      357,
+                      12,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "和",
+                    "confidence": 0.0095871,
+                    "bbox": [
+                      232,
+                      357,
+                      9,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "守望相助",
+                    "confidence": 0.88733246,
+                    "bbox": [
+                      235,
+                      362,
+                      76,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.92983795,
+                    "bbox": [
+                      314,
+                      357,
+                      14,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "主",
+                    "confidence": 0.9318367000000001,
+                    "bbox": [
+                      327,
+                      362,
+                      22,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "动",
+                    "confidence": 0.93083382,
+                    "bbox": [
+                      358,
+                      362,
+                      9,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "伸",
+                    "confidence": 0.92567596,
+                    "bbox": [
+                      366,
+                      357,
+                      16,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "出",
+                    "confidence": 0.96297188,
+                    "bbox": [
+                      381,
+                      362,
+                      9,
+                      16
+                    ]
+                  }
+                ],
+                "confidence": 0.0095871
+              },
+              {
+                "text": "RA, MRR HU.",
+                "words": [
+                  {
+                    "text": "RA,",
+                    "confidence": 0.18757276999999997,
+                    "bbox": [
+                      41,
+                      385,
+                      40,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "MRR",
+                    "confidence": 0.022967050000000003,
+                    "bbox": [
+                      99,
+                      385,
+                      49,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "HU.",
+                    "confidence": 0.022967050000000003,
+                    "bbox": [
+                      165,
+                      385,
+                      37,
+                      16
+                    ]
+                  }
+                ],
+                "confidence": 0.022967050000000003
+              },
+              {
+                "text": "Bib, AMARAREM ER, WARE",
+                "words": [
+                  {
+                    "text": "Bib,",
+                    "confidence": 0.80020958,
+                    "bbox": [
+                      75,
+                      407,
+                      33,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "AMARAREM",
+                    "confidence": 0.03765669,
+                    "bbox": [
+                      129,
+                      407,
+                      164,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "ER,",
+                    "confidence": 0.03765669,
+                    "bbox": [
+                      272,
+                      403,
+                      24,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "WARE",
+                    "confidence": 0.29889441,
+                    "bbox": [
+                      305,
+                      407,
+                      86,
+                      16
+                    ]
+                  }
+                ],
+                "confidence": 0.03765669
+              },
+              {
+                "text": "爱心 人 士 至 以 最 诚 华 的 感谢 ! KELLER",
+                "words": [
+                  {
+                    "text": "爱心",
+                    "confidence": 0.94652008,
+                    "bbox": [
+                      41,
+                      430,
+                      47,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "人",
+                    "confidence": 0.92826782,
+                    "bbox": [
+                      87,
+                      426,
+                      16,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "士",
+                    "confidence": 0.92714226,
+                    "bbox": [
+                      102,
+                      430,
+                      22,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "至",
+                    "confidence": 0.26780033,
+                    "bbox": [
+                      134,
+                      433,
+                      7,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "以",
+                    "confidence": 0.37689681999999997,
+                    "bbox": [
+                      140,
+                      430,
+                      21,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "最",
+                    "confidence": 0.93182472,
+                    "bbox": [
+                      171,
+                      430,
+                      9,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "诚",
+                    "confidence": 0.86037041,
+                    "bbox": [
+                      190,
+                      430,
+                      9,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "华",
+                    "confidence": 0.37114006000000005,
+                    "bbox": [
+                      198,
+                      426,
+                      18,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "的",
+                    "confidence": 0.61591919,
+                    "bbox": [
+                      215,
+                      430,
+                      21,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "感谢",
+                    "confidence": 0.89711067,
+                    "bbox": [
+                      246,
+                      430,
+                      22,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "!",
+                    "confidence": 0.9163903000000001,
+                    "bbox": [
+                      267,
+                      426,
+                      9,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "KELLER",
+                    "confidence": 0.10084,
+                    "bbox": [
+                      283,
+                      430,
+                      108,
+                      16
+                    ]
+                  }
+                ],
+                "confidence": 0.10084
+              },
+              {
+                "text": "息 ， 愿 灾区 早日 沽 过 难关 、 重 建英 好 家 园 。",
+                "words": [
+                  {
+                    "text": "息",
+                    "confidence": 0.90246933,
+                    "bbox": [
+                      41,
+                      453,
+                      15,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.87974693,
+                    "bbox": [
+                      65,
+                      449,
+                      17,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "愿",
+                    "confidence": 0.52248005,
+                    "bbox": [
+                      82,
+                      453,
+                      9,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "灾区",
+                    "confidence": 0.9539389,
+                    "bbox": [
+                      98,
+                      453,
+                      27,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "早日",
+                    "confidence": 0.92476692,
+                    "bbox": [
+                      128,
+                      453,
+                      85,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "沽",
+                    "confidence": 0.240909,
+                    "bbox": [
+                      168,
+                      449,
+                      16,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "过",
+                    "confidence": 0.0,
+                    "bbox": [
+                      183,
+                      449,
+                      21,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "难关",
+                    "confidence": 0.8184299500000001,
+                    "bbox": [
+                      203,
+                      449,
+                      33,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.92520264,
+                    "bbox": [
+                      235,
+                      449,
+                      18,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "重",
+                    "confidence": 0.62369076,
+                    "bbox": [
+                      252,
+                      453,
+                      12,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "建英",
+                    "confidence": 0.46549435,
+                    "bbox": [
+                      266,
+                      453,
+                      92,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "好",
+                    "confidence": 0.90454391,
+                    "bbox": [
+                      307,
+                      449,
+                      15,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "家",
+                    "confidence": 0.91159286,
+                    "bbox": [
+                      322,
+                      449,
+                      19,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "园",
+                    "confidence": 0.0,
+                    "bbox": [
+                      340,
+                      449,
+                      14,
+                      30
+                    ]
+                  },
+                  {
+                    "text": "。",
+                    "confidence": 0.81470406,
+                    "bbox": [
+                      353,
+                      449,
+                      9,
+                      30
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "爱心 捐赠 公示",
+                "words": [
+                  {
+                    "text": "爱心",
+                    "confidence": 0.95661545,
+                    "bbox": [
+                      134,
+                      543,
+                      71,
+                      27
+                    ]
+                  },
+                  {
+                    "text": "捐赠",
+                    "confidence": 0.83454056,
+                    "bbox": [
+                      204,
+                      538,
+                      40,
+                      41
+                    ]
+                  },
+                  {
+                    "text": "公示",
+                    "confidence": 0.9454291499999999,
+                    "bbox": [
+                      258,
+                      544,
+                      44,
+                      25
+                    ]
+                  }
+                ],
+                "confidence": 0.83454056
+              },
+              {
+                "text": "以 微 光 聚 暖 流",
+                "words": [
+                  {
+                    "text": "以",
+                    "confidence": 0.9282339500000001,
+                    "bbox": [
+                      133,
+                      592,
+                      170,
+                      26
+                    ]
+                  },
+                  {
+                    "text": "微",
+                    "confidence": 0.85003738,
+                    "bbox": [
+                      176,
+                      588,
+                      26,
+                      40
+                    ]
+                  },
+                  {
+                    "text": "光",
+                    "confidence": 0.92616371,
+                    "bbox": [
+                      201,
+                      588,
+                      28,
+                      40
+                    ]
+                  },
+                  {
+                    "text": "聚",
+                    "confidence": 0.89873947,
+                    "bbox": [
+                      229,
+                      588,
+                      33,
+                      40
+                    ]
+                  },
+                  {
+                    "text": "暖",
+                    "confidence": 0.29117613,
+                    "bbox": [
+                      261,
+                      588,
+                      26,
+                      40
+                    ]
+                  },
+                  {
+                    "text": "流",
+                    "confidence": 0.9224850499999999,
+                    "bbox": [
+                      286,
+                      588,
+                      21,
+                      40
+                    ]
+                  }
+                ],
+                "confidence": 0.29117613
+              },
+              {
+                "text": "本 次 甘肃 会 宁 地 震 爱心 幕 捐 ， 各 位 爱",
+                "words": [
+                  {
+                    "text": "本",
+                    "confidence": 0.9477706100000001,
+                    "bbox": [
+                      85,
+                      647,
+                      18,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "次",
+                    "confidence": 0.9590934799999999,
+                    "bbox": [
+                      111,
+                      648,
+                      11,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "甘肃",
+                    "confidence": 0.93358727,
+                    "bbox": [
+                      131,
+                      646,
+                      44,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "会",
+                    "confidence": 0.93043945,
+                    "bbox": [
+                      184,
+                      647,
+                      9,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "宁",
+                    "confidence": 0.9083174900000001,
+                    "bbox": [
+                      193,
+                      642,
+                      14,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "地",
+                    "confidence": 0.93256317,
+                    "bbox": [
+                      207,
+                      648,
+                      13,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "震",
+                    "confidence": 0.9055538900000001,
+                    "bbox": [
+                      227,
+                      647,
+                      11,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "爱心",
+                    "confidence": 0.92314178,
+                    "bbox": [
+                      249,
+                      647,
+                      42,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "幕",
+                    "confidence": 0.07725954,
+                    "bbox": [
+                      300,
+                      648,
+                      11,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "捐",
+                    "confidence": 0.8826708999999999,
+                    "bbox": [
+                      321,
+                      660,
+                      4,
+                      4
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.9099277499999999,
+                    "bbox": [
+                      327,
+                      642,
+                      14,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "各",
+                    "confidence": 0.91923096,
+                    "bbox": [
+                      341,
+                      647,
+                      14,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "位",
+                    "confidence": 0.93288559,
+                    "bbox": [
+                      363,
+                      648,
+                      12,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "爱",
+                    "confidence": 0.90171555,
+                    "bbox": [
+                      383,
+                      647,
+                      11,
+                      18
+                    ]
+                  }
+                ],
+                "confidence": 0.07725954
+              },
+              {
+                "text": "心 人 士 主动 奉献 、 暧 心 助力 。",
+                "words": [
+                  {
+                    "text": "心",
+                    "confidence": 0.88450867,
+                    "bbox": [
+                      43,
+                      680,
+                      28,
+                      15
+                    ]
+                  },
+                  {
+                    "text": "人",
+                    "confidence": 0.92847366,
+                    "bbox": [
+                      71,
+                      674,
+                      18,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "士",
+                    "confidence": 0.9015396099999999,
+                    "bbox": [
+                      89,
+                      679,
+                      20,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "主动",
+                    "confidence": 0.9645818300000001,
+                    "bbox": [
+                      118,
+                      674,
+                      27,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "奉献",
+                    "confidence": 0.63527077,
+                    "bbox": [
+                      145,
+                      678,
+                      35,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "、",
+                    "confidence": 0.93117096,
+                    "bbox": [
+                      185,
+                      674,
+                      16,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "暧",
+                    "confidence": 0.5865184800000001,
+                    "bbox": [
+                      201,
+                      679,
+                      16,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "心",
+                    "confidence": 0.92359695,
+                    "bbox": [
+                      221,
+                      679,
+                      20,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "助力",
+                    "confidence": 0.9280497,
+                    "bbox": [
+                      251,
+                      679,
+                      24,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "。",
+                    "confidence": 0.91660995,
+                    "bbox": [
+                      271,
+                      674,
+                      8,
+                      32
+                    ]
+                  }
+                ],
+                "confidence": 0.5865184800000001
+              },
+              {
+                "text": "现 将 本 次 幕 捐 全 部 爱心 捐赠 人 员 和 名单",
+                "words": [
+                  {
+                    "text": "现",
+                    "confidence": 0.92680901,
+                    "bbox": [
+                      85,
+                      711,
+                      18,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "将",
+                    "confidence": 0.9384206399999999,
+                    "bbox": [
+                      113,
+                      710,
+                      9,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "本",
+                    "confidence": 0.96750496,
+                    "bbox": [
+                      131,
+                      710,
+                      11,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "次",
+                    "confidence": 0.9304047400000001,
+                    "bbox": [
+                      151,
+                      710,
+                      22,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "幕",
+                    "confidence": 0.24749613,
+                    "bbox": [
+                      183,
+                      711,
+                      10,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "捐",
+                    "confidence": 0.91048363,
+                    "bbox": [
+                      193,
+                      706,
+                      16,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "全",
+                    "confidence": 0.9647579199999999,
+                    "bbox": [
+                      209,
+                      710,
+                      11,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "部",
+                    "confidence": 0.96731522,
+                    "bbox": [
+                      227,
+                      710,
+                      12,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "爱心",
+                    "confidence": 0.95922913,
+                    "bbox": [
+                      249,
+                      710,
+                      40,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "捐赠",
+                    "confidence": 0.93788223,
+                    "bbox": [
+                      300,
+                      706,
+                      25,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "人",
+                    "confidence": 0.79106888,
+                    "bbox": [
+                      325,
+                      712,
+                      11,
+                      15
+                    ]
+                  },
+                  {
+                    "text": "员",
+                    "confidence": 0.93117447,
+                    "bbox": [
+                      341,
+                      710,
+                      13,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "和",
+                    "confidence": 0.73135948,
+                    "bbox": [
+                      357,
+                      706,
+                      8,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "名单",
+                    "confidence": 0.00437174,
+                    "bbox": [
+                      365,
+                      710,
+                      29,
+                      18
+                    ]
+                  }
+                ],
+                "confidence": 0.00437174
+              },
+              {
+                "text": "公示 如 下 (名 单 已 做 隐私 处 理 ， 按 首 字母",
+                "words": [
+                  {
+                    "text": "公示",
+                    "confidence": 0.95052605,
+                    "bbox": [
+                      43,
+                      742,
+                      36,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "如",
+                    "confidence": 0.96870789,
+                    "bbox": [
+                      87,
+                      742,
+                      12,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "下",
+                    "confidence": 0.79731438,
+                    "bbox": [
+                      109,
+                      742,
+                      9,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "(名",
+                    "confidence": 0.79731438,
+                    "bbox": [
+                      134,
+                      742,
+                      23,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "单",
+                    "confidence": 0.9312866200000001,
+                    "bbox": [
+                      169,
+                      741,
+                      22,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "已",
+                    "confidence": 0.96326294,
+                    "bbox": [
+                      199,
+                      743,
+                      10,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "做",
+                    "confidence": 0.8693155699999999,
+                    "bbox": [
+                      209,
+                      737,
+                      16,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "隐私",
+                    "confidence": 0.96781799,
+                    "bbox": [
+                      220,
+                      742,
+                      84,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "处",
+                    "confidence": 0.9327059900000001,
+                    "bbox": [
+                      269,
+                      737,
+                      20,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "理",
+                    "confidence": 0.90728706,
+                    "bbox": [
+                      289,
+                      737,
+                      18,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.86504135,
+                    "bbox": [
+                      307,
+                      737,
+                      16,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "按",
+                    "confidence": 0.83197159,
+                    "bbox": [
+                      323,
+                      742,
+                      12,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "首",
+                    "confidence": 0.8151882899999999,
+                    "bbox": [
+                      343,
+                      742,
+                      11,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "字母",
+                    "confidence": 0.84068871,
+                    "bbox": [
+                      363,
+                      742,
+                      32,
+                      18
+                    ]
+                  }
+                ],
+                "confidence": 0.79731438
+              },
+              {
+                "text": "排序 ) ， 感 思 每 一 份 真诚 的 温暖 与 守望 。",
+                "words": [
+                  {
+                    "text": "排序",
+                    "confidence": 0.9317481999999999,
+                    "bbox": [
+                      43,
+                      773,
+                      42,
+                      18
+                    ]
+                  },
+                  {
+                    "text": ")",
+                    "confidence": 0.92714966,
+                    "bbox": [
+                      85,
+                      769,
+                      11,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.90710442,
+                    "bbox": [
+                      106,
+                      786,
+                      1,
+                      4
+                    ]
+                  },
+                  {
+                    "text": "感",
+                    "confidence": 0.42836947999999997,
+                    "bbox": [
+                      124,
+                      774,
+                      11,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "思",
+                    "confidence": 0.73068672,
+                    "bbox": [
+                      145,
+                      774,
+                      9,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "每",
+                    "confidence": 0.88586922,
+                    "bbox": [
+                      163,
+                      773,
+                      22,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "一",
+                    "confidence": 0.9316757200000001,
+                    "bbox": [
+                      193,
+                      774,
+                      11,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "份",
+                    "confidence": 0.2959199,
+                    "bbox": [
+                      213,
+                      773,
+                      11,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "真诚",
+                    "confidence": 0.85983826,
+                    "bbox": [
+                      231,
+                      774,
+                      29,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "的",
+                    "confidence": 0.96817436,
+                    "bbox": [
+                      259,
+                      769,
+                      19,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "温暖",
+                    "confidence": 0.8584915200000001,
+                    "bbox": [
+                      277,
+                      773,
+                      40,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "与",
+                    "confidence": 0.96902443,
+                    "bbox": [
+                      316,
+                      769,
+                      18,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "守望",
+                    "confidence": 0.932061,
+                    "bbox": [
+                      333,
+                      773,
+                      36,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "。",
+                    "confidence": 0.89515884,
+                    "bbox": [
+                      368,
+                      769,
+                      7,
+                      31
+                    ]
+                  }
+                ],
+                "confidence": 0.2959199
+              },
+              {
+                "text": "山川 相依 ， 风 雨 共 担 ， 司 谢 每 一 位 心",
+                "words": [
+                  {
+                    "text": "山川",
+                    "confidence": 0.94565292,
+                    "bbox": [
+                      87,
+                      805,
+                      47,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "相依",
+                    "confidence": 0.9121328,
+                    "bbox": [
+                      133,
+                      800,
+                      36,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.9043338,
+                    "bbox": [
+                      170,
+                      800,
+                      16,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "风",
+                    "confidence": 0.56902512,
+                    "bbox": [
+                      185,
+                      805,
+                      16,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "雨",
+                    "confidence": 0.37874985,
+                    "bbox": [
+                      208,
+                      805,
+                      23,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "共",
+                    "confidence": 0.92800072,
+                    "bbox": [
+                      241,
+                      805,
+                      11,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "担",
+                    "confidence": 0.8886854599999999,
+                    "bbox": [
+                      263,
+                      817,
+                      3,
+                      5
+                    ]
+                  },
+                  {
+                    "text": "，",
+                    "confidence": 0.85889336,
+                    "bbox": [
+                      269,
+                      800,
+                      16,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "司",
+                    "confidence": 0.38116947,
+                    "bbox": [
+                      284,
+                      805,
+                      12,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "谢",
+                    "confidence": 0.0,
+                    "bbox": [
+                      305,
+                      805,
+                      12,
+                      17
+                    ]
+                  },
+                  {
+                    "text": "每",
+                    "confidence": 0.9648686999999999,
+                    "bbox": [
+                      327,
+                      804,
+                      22,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "一",
+                    "confidence": 0.96932762,
+                    "bbox": [
+                      348,
+                      800,
+                      18,
+                      31
+                    ]
+                  },
+                  {
+                    "text": "位",
+                    "confidence": 0.0,
+                    "bbox": [
+                      365,
+                      806,
+                      21,
+                      15
+                    ]
+                  },
+                  {
+                    "text": "心",
+                    "confidence": 0.42858257,
+                    "bbox": [
+                      385,
+                      800,
+                      12,
+                      31
+                    ]
+                  }
+                ],
+                "confidence": 0.0
+              },
+              {
+                "text": "怀 善 意 的 你 !",
+                "words": [
+                  {
+                    "text": "怀",
+                    "confidence": 0.8724267600000001,
+                    "bbox": [
+                      42,
+                      836,
+                      101,
+                      18
+                    ]
+                  },
+                  {
+                    "text": "善",
+                    "confidence": 0.27531166,
+                    "bbox": [
+                      70,
+                      832,
+                      20,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "意",
+                    "confidence": 0.92748215,
+                    "bbox": [
+                      90,
+                      832,
+                      18,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "的",
+                    "confidence": 0.96720589,
+                    "bbox": [
+                      108,
+                      832,
+                      18,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "你",
+                    "confidence": 0.93001556,
+                    "bbox": [
+                      126,
+                      832,
+                      12,
+                      32
+                    ]
+                  },
+                  {
+                    "text": "!",
+                    "confidence": 0.92457542,
+                    "bbox": [
+                      138,
+                      832,
+                      8,
+                      32
+                    ]
+                  }
+                ],
+                "confidence": 0.27531166
+              },
+              {
+                "text": "Ame (Wee) MESH CRIA) 匿名 《老师 )",
+                "words": [
+                  {
+                    "text": "Ame",
+                    "confidence": 0.22440739,
+                    "bbox": [
+                      163,
+                      2075,
+                      35,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "(Wee)",
+                    "confidence": 0.14318199,
+                    "bbox": [
+                      205,
+                      2075,
+                      48,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "MESH",
+                    "confidence": 0.49223370000000005,
+                    "bbox": [
+                      247,
+                      2066,
+                      29,
+                      28
+                    ]
+                  },
+                  {
+                    "text": "CRIA)",
+                    "confidence": 0.26647545,
+                    "bbox": [
+                      284,
+                      2075,
+                      24,
+                      9
+                    ]
+                  },
+                  {
+                    "text": "匿名",
+                    "confidence": 0.29576426,
+                    "bbox": [
+                      324,
+                      2074,
+                      20,
+                      11
+                    ]
+                  },
+                  {
+                    "text": "《老师",
+                    "confidence": 0.7899366000000001,
+                    "bbox": [
+                      353,
+                      2074,
+                      29,
+                      11
+                    ]
+                  },
+                  {
+                    "text": ")",
+                    "confidence": 0.60242043,
+                    "bbox": [
+                      379,
+                      2066,
+                      6,
+                      28
+                    ]
+                  }
+                ],
+                "confidence": 0.14318199
+              }
+            ],
+            "text": "下\n地震无情 ， 人间有爱 。\n一方有难 ， 八方驰援 。\n面对甘肃会字地震灾情 ， 交大全体师生及\n附属单位同志心系灾区 、 和守望相助 ， 主动伸出\nRA, MRR HU.\nBib, AMARAREM ER, WARE\n爱心人士至以最诚华的感谢 ! KELLER\n息 ， 愿灾区早日沽过难关 、 重建英好家园 。\n爱心捐赠公示\n以微光聚暖流\n本次甘肃会宁地震爱心幕捐 ， 各位爱\n心人士主动奉献 、 暧心助力 。\n现将本次幕捐全部爱心捐赠人员和名单\n公示如下 (名单已做隐私处理 ， 按首字母\n排序 ) ， 感思每一份真诚的温暖与守望 。\n山川相依 ， 风雨共担 ， 司谢每一位心\n怀善意的你 !\nAme (Wee) MESH CRIA) 匿名 《老师 )",
+            "normalization": "join_cjk_word_spaces",
+            "width": 435,
+            "height": 2130
+          },
+          "qr": [],
+          "previewUrl": "media/e1fea6639171d389389aeddb49937ae0b0f5c04460a3f4162975283c375606b6.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/5d1155ed62086280bcd913990d5a59f3e0dc648468e17b09c7226da65f6be9a1.img",
+        "sha256": "5d1155ed62086280bcd913990d5a59f3e0dc648468e17b09c7226da65f6be9a1",
+        "bytes": 736285,
+        "filename": "3c3a3ab5-3091-47f3-9c84-9d011e86bf4b.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/3c3a3ab5-3091-47f3-9c84-9d011e86bf4b.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "7d003612d22db0cfd5d9f4cb33024911d9049be87f1289e5dd1cba2c4662aabc",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/282a2c32-0224-44c3-82b4-745e9aef1512.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "907728c0f95e87e6b2ad090de3061d2cd1f166e4b0d16ab4078fcacb403a1f77",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-28T06:47:57.626871+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "Vv\n致知讲堂\n4444444",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/86f3745807e0f304aa212f05de0ca340e5817316298659bd81d489455ff7f23b/image.jpg",
+          "textHash": "7ff20fd1914a2ab10380f99128dddae27d43d90865f5a17b4aab136529819551",
+          "previewUrl": "media/c868912045f20e13ea9130f91badb6058e55d2d958763af86bea60494edf8541.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/86f3745807e0f304aa212f05de0ca340e5817316298659bd81d489455ff7f23b/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "Vv",
+                "words": [
+                  {
+                    "text": "Vv",
+                    "confidence": 0.44888363,
+                    "bbox": [
+                      229,
+                      23,
+                      21,
+                      16
+                    ]
+                  }
+                ],
+                "confidence": 0.44888363
+              },
+              {
+                "text": "致知 讲堂",
+                "words": [
+                  {
+                    "text": "致知",
+                    "confidence": 0.86229752,
+                    "bbox": [
+                      164,
+                      120,
+                      99,
+                      61
+                    ]
+                  },
+                  {
+                    "text": "讲堂",
+                    "confidence": 0.96355598,
+                    "bbox": [
+                      262,
+                      134,
+                      59,
+                      38
+                    ]
+                  }
+                ],
+                "confidence": 0.86229752
+              },
+              {
+                "text": "4444444",
+                "words": [
+                  {
+                    "text": "4444444",
+                    "confidence": 0.7498651099999999,
+                    "bbox": [
+                      392,
+                      269,
+                      67,
+                      10
+                    ]
+                  }
+                ],
+                "confidence": 0.7498651099999999
+              }
+            ],
+            "text": "Vv\n致知讲堂\n4444444",
+            "normalization": "join_cjk_word_spaces",
+            "width": 474,
+            "height": 319
+          },
+          "qr": [],
+          "previewUrl": "media/c868912045f20e13ea9130f91badb6058e55d2d958763af86bea60494edf8541.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/86f3745807e0f304aa212f05de0ca340e5817316298659bd81d489455ff7f23b.img",
+        "sha256": "86f3745807e0f304aa212f05de0ca340e5817316298659bd81d489455ff7f23b",
+        "bytes": 66002,
+        "filename": "282a2c32-0224-44c3-82b4-745e9aef1512.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/282a2c32-0224-44c3-82b4-745e9aef1512.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "695528275960496c4d35191f4bdaa135ceb66908833d7221475543c7ee96b9fe",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/b0ff0464-2766-4c04-8c89-84e25e46a70d.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+      "kind": "image",
+      "name": "",
+      "context": "这篇论文我读懂了\n\n可我的研究能从哪里开始？\n\n\n 文献管理器又添了一篇满屏高亮的论文：研究方法标蓝，关键结论标黄。轮到自己写选题批注，笔却悬着落不下去。\n\n 不妨翻回“研究局限”的章节：\n\n 1.换组数据，结论还成立吗？\n\n 2.多次实验，哪些条件要一致？\n\n 3.还可以补充哪些新证据？\n\n\n\n 12月25日，科大讯飞产教融合研究院副院长江金凤老师，围绕一篇文献展开：借助AI提出问题、设计方案，再结合现有材料做初步验证。\n\n 通过这次学习，让我们把“读过的文献”变成“可做的选题”！\n\n\n\n\n\n \n\nPART.2\n\n\n\n\n\n\n\n\n\n嘉宾简介",
+      "noticeBodyHash": "907728c0f95e87e6b2ad090de3061d2cd1f166e4b0d16ab4078fcacb403a1f77",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-28T06:47:59.643701+00:00",
+      "downloadStatus": "success",
+      "status": "empty",
+      "error": "",
+      "chunks": [],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/9120eabfb498e82d1776abb6611462c18fd942c1241c8e0a0a7098874fd1736b/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "not_decoded",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 169,
+            "height": 223
+          },
+          "qr": [],
+          "previewUrl": "media/6f3cd684bb81e60e52705bd1dcc3435a82b6b3c11b01a21b18f1ed2559511b8a.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/9120eabfb498e82d1776abb6611462c18fd942c1241c8e0a0a7098874fd1736b.img",
+        "sha256": "9120eabfb498e82d1776abb6611462c18fd942c1241c8e0a0a7098874fd1736b",
+        "bytes": 55090,
+        "filename": "b0ff0464-2766-4c04-8c89-84e25e46a70d.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/b0ff0464-2766-4c04-8c89-84e25e46a70d.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "2abcd9c14038e9d6f5e1146d3c2218b41974635a6bcfc8a20cbd365381dd0907",
+      "url": "https://tuanwei.xjtu.edu.cn/uploads/20261227/ac9ac60b-a48e-4a00-a4bb-f67d236925ac.png",
+      "noticeUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+      "kind": "image",
+      "name": "",
+      "context": "",
+      "noticeBodyHash": "907728c0f95e87e6b2ad090de3061d2cd1f166e4b0d16ab4078fcacb403a1f77",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-28T06:48:01.574720+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-qr-0",
+          "page": null,
+          "text": "https://weixin.qq.com/g/AwYAADPobd5bmev6FMlaq1iJUbxIL-3MxAhZgelzc-eajTYqn0bDH6YF7ayjNxZw",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/22158cdd47fd2c7290883bb4a3a35e81fa3dff5e9e0b03d16e8b441a2f9283cb/image.jpg",
+          "textHash": "7f289a494a08a674023fa24d0b02a966dc354597d2d1bf927f980ca666b447ef",
+          "previewUrl": "media/d660b95fa31811c2410685cfeff8279088571cecd7390c18210ae2cdb8359c75.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/22158cdd47fd2c7290883bb4a3a35e81fa3dff5e9e0b03d16e8b441a2f9283cb/image.jpg",
+          "ocrStatus": "empty",
+          "ocrError": "",
+          "qrStatus": "success",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [],
+            "text": "",
+            "normalization": "join_cjk_word_spaces",
+            "width": 411,
+            "height": 379
+          },
+          "qr": [
+            {
+              "text": "https://weixin.qq.com/g/AwYAADPobd5bmev6FMlaq1iJUbxIL-3MxAhZgelzc-eajTYqn0bDH6YF7ayjNxZw",
+              "format": "QR Code",
+              "position": "55x29 341x29 342x316 55x315"
+            }
+          ],
+          "previewUrl": "media/d660b95fa31811c2410685cfeff8279088571cecd7390c18210ae2cdb8359c75.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/22158cdd47fd2c7290883bb4a3a35e81fa3dff5e9e0b03d16e8b441a2f9283cb.img",
+        "sha256": "22158cdd47fd2c7290883bb4a3a35e81fa3dff5e9e0b03d16e8b441a2f9283cb",
+        "bytes": 94871,
+        "filename": "ac9ac60b-a48e-4a00-a4bb-f67d236925ac.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://tuanwei.xjtu.edu.cn/uploads/20261227/ac9ac60b-a48e-4a00-a4bb-f67d236925ac.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
     }
   ]
 }

@@ -3,7 +3,7 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1379,
+  "count": 1386,
   "with_deadline": 182,
   "items": [
     {
@@ -59005,6 +59005,40 @@
       ],
       "bodyLen": 1058,
       "snippet": "根据《西安交通大学关于博士研究生中期考核的若干规定》（西交研[2014]25号）等文件要求，我院拟定于2026年底-2027年1月初对博士学位论文中期进展情况进行考核。具体安排如下： 一、考核时间：由教研室统一组织，应于2027年1月8日前完成（具体时间由教研室通知） 二、参加考核对象：2025春博士（直博生在第三年考核）及以往未通过中期的博士生 三、中期考核项目包括：学科基础综合成绩、研究进展和综合能力三个方面。今年起无法在系统中进行文献阅读，请大家参考文献目录(附件10)自行阅读。 四、考核方式：考核采用答辩的方式进行，每个博士生的自我陈述时间为7分钟，考核小组专家提问5分钟。 五、系统提交：博士生须在研究生管理信息系统中填报中期考核基本信息，具体操作流程见附件9。"
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+      "title": "2027年电气工程学院博士普通招考材料评议发布通知（含强军计划考生）",
+      "noticeDate": "2026-12-28",
+      "contentHash": "eb6ee85eabaa047adef2707d8db41dc28cf765f256ee487ed82d62f1183b25cb",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-28",
+          "raw": "2026年12月28日",
+          "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
+          "location": {
+            "type": "body",
+            "start": 207,
+            "end": 218
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月28日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 218,
+      "snippet": "根据西安交通大学2027年电气工程学院博士研究生“申请-考核”制招生实施细则，学院组织专家对普通招考（含强军计划）考生材料进行了评议。现考生可通过博士招生报名系统查看材料评议成绩。学院划定材料评议分数线为60分（含60分），通过材料评议的考生将进入下一步的综合面试环节，申报材料现场确认工作会与面试安排同时发布，请关注西安交通大学电气学院官网。 学院联系人：方老师 联系电话：（029）82664000 电气学院 2026年12月28日"
     },
     {
       "url": "https://ee.xjtu.edu.cn/info/1420/14652.htm",
@@ -151407,6 +151441,374 @@
       ],
       "bodyLen": 1474,
       "snippet": "为推动人工智能通识教育与创新创业教育深度融合，引导青年学子运用人工智能技术解决学习、科研和校园生活中的实际问题，12月13日下午，西安交通大学2026年“攀登计划”AI校园创新黑客松项目展示活动在兴庆校区钱学森图书馆星空报告厅举行。活动由学校团委、学工部、研工部主办，讯飞开放平台、AI大学堂、词元星火提供支持。 本次活动是学校2026年“攀登计划”AI训练营的后续实战开发阶段。今年11月，学校团委、学工部、研工部、科技园与科大讯飞集团AI大学堂联合推出AI训练营，设置行业研究、办公提效、Skill开发、检索增强生成（RAG）四个主题，来自全校不同学科的师生累计参与学习4494人次。 心愿设题，赛题源于校园真实需求 “如何从一学期的课件中梳理出知识脉络？怎样根据个人学习进度安排复习？”训练营面向全校开展“心愿Skill”需求征集，共征集心愿清单211条，记录下同学们希望用人工智能解决的实际问题。 本次黑客松设置智能学习、科研创新、西交生活、开放创新四个赛道，赛题于周五晚发布，各参赛团队经一天限时开发，于周日上午完成作品提交，随后登台亮相。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+      "title": "致敬每一分善意，“冬衣募捐，情暖会宁” 活动侧记",
+      "noticeDate": "2026-12-21",
+      "contentHash": "581ebcb23b0d72a2158facd08cfcb0960204f11047ab023f475e96ef3aa60b26",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-14",
+          "raw": "2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+          "location": {
+            "type": "body",
+            "start": 25,
+            "end": 69
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "before_publication"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": "05:13",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月14日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-05-08",
+          "raw": "2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
+          "location": {
+            "type": "body",
+            "start": 25,
+            "end": 69
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "5.8",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 695,
+      "snippet": "致敬每一分善意 “冬衣募捐，情暖会宁” 活动侧记 2026年12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10公里。地震造成重大人员伤亡，部分房屋倒塌开裂，道路、供电、通信设施受损，灾情牵动着全国人民的心，同样引起学校师生广泛关注。 在校团委和校工会指导下，西安交通大学团委学生社团指导中心第一时间联合红十字协会、唐仲英爱心社、英仔爱心社、学生文博社、学生扬帆社、环境协会、招生公益社、萤烛爱心社等学生爱心社团发起“冬衣募捐，情暖会宁”暖冬衣物募捐倡议，并于15日-18日在兴庆校区青年之家、雁塔校区505体育馆、创新港校区青年之家同步设置捐赠点，安排志愿者轮班值守，开展物资分类、登记、打包等流程培训，保障募捐行动有序开展。 截至目前，随着最后一批衣物完成分拣、打包和发运，“冬衣募捐，情暖会宁”募捐活动圆满结束。据不完全统计，本次募捐活动共参与师生达345人，累计参与志愿者110余人次，共募集衣物2703件，完成物资打包约140箱。 本次募捐物资涵盖棉衣、羽绒服、毛衣、外套、围巾等冬季御寒用品。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+      "title": "致知讲堂 | AI赋能科研实训课——从文献洞察到可复现研究",
+      "noticeDate": "2026-12-23",
+      "contentHash": "3290ee1a06fa28ca091fcfa89129ae2a054e7a59fafad12cec05edc866c60502",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-25",
+          "raw": "12月25日，科大讯飞产教融合研究院副院长江金凤老师，围绕一篇文献展开：借助AI提出问题、设计方案，再结合现有材料做初步验证。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+          "location": {
+            "type": "body",
+            "start": 305,
+            "end": 368
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月25日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-25",
+          "raw": "2026年12月25日（周五）",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
+          "location": {
+            "type": "body",
+            "start": 607,
+            "end": 622
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月25日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1001,
+      "snippet": "“致知讲堂”是图书馆联合研究生院面向全校读者开设的信息素养教育系列讲座，旨在提高读者的信息素质，助力学术研究。2026年秋季学期致知讲堂“新手上路”“学科初探”“资源获取”“写作指导”“软件工具”“数据库通关”“AI素养”七个主题版块。 AI赋能科研实训课由研究生会科技学术部主办。 AI赋能科研实训课 从文献洞察到可复现研究 PART.1 这篇论文我读懂了 可我的研究能从哪里开始？ 文献管理器又添了一篇满屏高亮的论文：研究方法标蓝，关键结论标黄。轮到自己写选题批注，笔却悬着落不下去。 不妨翻回“研究局限”的章节： 1.换组数据，结论还成立吗？ 2.多次实验，哪些条件要一致？ 3.还可以补充哪些新证据？ 12月25日，科大讯飞产教融合研究院副院长江金凤老师，围绕一篇文献展开：借助AI提出问题、设计方案，再结合现有材料做初步验证。 通过这次学习，让我们把“读过的文献”变成“可做的选题”！ PART.2 嘉宾简介 科大讯飞产教融合研究院副院长 江金凤 中国科学技术大学计算数学博士，香港城市大学访问学者。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4828",
+      "title": "青春守安全 网格护科研 | 实验室安全网格员安全培训（第五期·4号巨构）顺利举行",
+      "noticeDate": "2026-12-23",
+      "contentHash": "4fbf63abf67930477f563c072cc69f67bd393fadca3554d028b2a1f1757fee72",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-04",
+          "raw": "为进一步贯彻落实《高等学校实验室安全规范》要求，提升实验室安全网格员隐患识别、隐患上报和隐患整改能力，12月4日，西安交通大学实验室安全网格员安全培训（第五期）在5-1E105教室举行。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4828",
+          "location": {
+            "type": "body",
+            "start": 0,
+            "end": 93
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月4日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1112,
+      "snippet": "为进一步贯彻落实《高等学校实验室安全规范》要求，提升实验室安全网格员隐患识别、隐患上报和隐患整改能力，12月4日，西安交通大学实验室安全网格员安全培训（第五期）在5-1E105教室举行。活动由实验室管理处、校团委指导，电信学部、物理学院、“首雁计划”志愿服务团主办，以“实验室风险精准识别与实验室网格员巡查”为主题，面向4号巨构全体同学开展专题培训。 4号巨构楼宇内电信学部、物理学院实验室危险源种类多、专业性强，学生网格员既要有守护实验室安全的责任感，也要具备识别风险、规范上报的专业能力。本次培训围绕主题讲座、现场演示、“首雁计划”介绍和总结交流等环节展开。 01 开场动员：以案为鉴，把风险想在前面 实验室管理处宋航行老师从近年来高校实验室爆炸、灼伤、闪爆等典型事故案例切入，带领参训人员复盘事故发生的原因和过程，并围绕“事故前—实验中—事故后”三个阶段，讲解实验室规范设置、个人防护、风险识别与应急处置要点。从氢气泄漏后遇明火爆炸，到熔融镁合金喷溅轰燃，再到试剂处置不当引发闪爆，一个个真实案例让“规范操作”的分量变得具体。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+      "title": "通知 | 关于征集2027年寒假社会实践合作重点项目的通知",
+      "noticeDate": "2026-12-24",
+      "contentHash": "c69e8a9b4a20ebb6d460d5a48161e5850ecf0aa48d347e12c8a6ab57621a581e",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-01-04",
+          "raw": "即日起至2027年1月4日",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+          "location": {
+            "type": "body",
+            "start": 275,
+            "end": 288
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月4日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-04",
+          "raw": "各项目请填写《2027年寒假社会实践合作项目信息表》（附件1），于1月4日18:00前提交至邮箱xjtushsj@163.com。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+          "location": {
+            "type": "body",
+            "start": 527,
+            "end": 592
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": "18:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月4日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": null,
+          "raw": "5.实践活动时间在2027年1-3月，可根据工作实际调整。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
+          "location": {
+            "type": "body",
+            "start": 1006,
+            "end": 1035
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "month_precision"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1-3月",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1181,
+      "snippet": "各学院（部、中心）、书院、各有关职能部门、各专家课题组： 为深入学习贯彻党的二十大和二十届历次全会精神，认真学习贯彻全国高校思想政治工作会议精神，全面落实习近平总书记对高校思想政治工作的重要指示要求，实施新时代立德树人工程，坚持不懈用党的创新理论铸魂育人，传承弘扬西迁精神，拓展实践育人空间和阵地，引导广大青年在社会实践中受教育、长才干、作贡献。现结合我校寒假实践工作开展情况，优化实践育人工作机制，对接育人资源与学生成长需求，增强我校实践育人工作的科学性和专业性，开展2027年寒假社会实践合作重点项目征集工作，有关事项通知如下： 01 征集时间 即日起至2027年1月4日 02 项目类别 1.学校职能部门根据工作需要发起的项目，如校友寻访和校史采风、学校招生宣传、党史学习宣讲、传承弘扬西迁精神、助力推进产学研深度融合、促进学生就业创业等。 2.专家课题组围绕社会热点与国计民生，围绕中央、地方的重大决策和社会发展的现实需求，发起的适合学生参与的专题调研项目，助力学校科学研究和学科建设，加强科技自主创新和人才自主培养。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+      "title": "弦起长安 | 西安交通大学2027新年音乐会（兴庆）抢先了解，邀您共赴岁末之约",
+      "noticeDate": "2026-12-27",
+      "contentHash": "f51eb765d14bc1e46ffaad091f5e9f76ec9ed69797ce5e6967f463f02d39d19b",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-31",
+          "raw": "演出时间：2026年12月31日19:00",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
+          "location": {
+            "type": "body",
+            "start": 88,
+            "end": 109
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": "19:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月31日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1959,
+      "snippet": "岁末钟声将响， 新岁序曲待启。 当旧年的最后一缕余韵在旋律中轻轻收拢， 崭新的时光，便有了明亮的注脚。 一场融汇中西、风格万千的新年音乐会， 邀您在乐声里辞别过往，拥抱来日。 演出时间：2026年12月31日19:00 演出地点：兴庆校区思源学生活动中心 PART 01 重磅阵容，共赴思源之约 西安交响乐团 ｜ 管弦齐鸣，气象万千 西安交响乐团（XI'AN SYMPHONY ORCHESTRA，简称XSO）成立于2012年，是西安唯一市级职业交响乐团，也是陕西大剧院与西安音乐厅唯一驻厅交响乐团。乐团遵循国际音乐季制度，曾与玛塔·阿格里奇、何塞·卡雷拉斯、郎朗、谭盾等中外艺术名家深度合作；先后自制《图兰朵》《卡门》等经典歌剧，并与国家大剧院联袂呈现《茶花女》《托斯卡》，是国内少数兼具交响乐与歌剧突出实力的职业乐团之一。"
+    },
+    {
+      "url": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+      "title": "杏林清音 | 西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约",
+      "noticeDate": "2026-12-25",
+      "contentHash": "b25638e15886b08ffd6b18d2bc0967cb6041157af28792a9fe9d29ea71e6b916",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-31",
+          "raw": "演出时间：2026年12月31日（周四）19:00—21:00",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+          "location": {
+            "type": "body",
+            "start": 132,
+            "end": 163
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": "19:00",
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月31日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-31",
+          "raw": "12月31日的晚上，再听听那一阵咚咚声，说不定，是陕北的腰鼓敲响了。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+          "location": {
+            "type": "body",
+            "start": 227,
+            "end": 261
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月31日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-31",
+          "raw": "12月31日晚，交大学子还将与校外嘉宾共赴雁塔新年之约。",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+          "location": {
+            "type": "body",
+            "start": 955,
+            "end": 983
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月31日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-31",
+          "raw": "「12月31日晚七点，",
+          "sourceUrl": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
+          "location": {
+            "type": "body",
+            "start": 1691,
+            "end": 1702
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "12月31日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1763,
+      "snippet": "西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约 ✦ 以 乐 为 媒 · 共 迎 新 岁 ✦ “跨年那天，晚饭后去哪儿？” “走，去505听新年音乐会！” 2026年的最后一个夜晚， 从一声吉他轻响，到一阵腰鼓齐鸣， 我们在雁塔，把新年迎进校园。 演出时间：2026年12月31日（周四）19:00—21:00 演出地点：雁塔校区505体育馆 01 弦歌再起 久违的雁塔新年音乐会 平日里，走近505体育馆，隔着门就能听见篮球落地的声响。12月31日的晚上，再听听那一阵咚咚声，说不定，是陕北的腰鼓敲响了。 这是雁塔校区近年来首次举办新年音乐会。这一年，和你一起上过早八、做过实验的同学，这一次，约在台下见吧。 02 齐聚雁塔 跨年夜谁将登台 本场音乐会主要由西安交通大学学生艺术团的同学们担纲。你在草坪路演时为谁停过脚步，又在迎新晚会上为谁鼓过掌？来看看这份阵容里，有没有你熟悉的团队。 蒲公英吉他社 ｜ 六根弦，弹出冬夜的热烈 蒲公英吉他社演出现场 木吉他的琴弦轻轻一拨，旋律就贴近了耳边。"
     },
     {
       "url": "https://tuanwei.xjtu.edu.cn/passage?id=51",
