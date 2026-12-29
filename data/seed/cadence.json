@@ -20,7 +20,7 @@
     "9": 222,
     "10": 226,
     "11": 217,
-    "12": 241
+    "12": 249
   },
   "items": [
     {
@@ -697,19 +697,21 @@
         2025,
         2026
       ],
-      "noticeCount": 2,
+      "noticeCount": 4,
       "months": {
-        "3": 2
+        "3": 2,
+        "12": 2
       },
       "stableMonths": [
         3
       ],
-      "windowStart": 3,
+      "windowStart": 12,
       "windowEnd": 3,
-      "windowLabel": "三月",
+      "windowLabel": "十二月–三月",
       "coverage": 1.0,
       "confidence": "low",
       "evidence": [
+        "2026-12-28",
         "2026-03-04",
         "2025-03-11"
       ]

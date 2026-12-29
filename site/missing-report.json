@@ -49,22 +49,22 @@
     "conflict": 1
   },
   "relatedCoverage": {
-    "total": 554,
-    "success": 531,
+    "total": 556,
+    "success": 533,
     "failed": 18,
     "empty": 0,
     "pending": 5,
-    "withFields": 531,
-    "successRate": 0.9585
+    "withFields": 533,
+    "successRate": 0.9586
   },
   "currentCoverage": {
-    "total": 111,
-    "success": 103,
+    "total": 112,
+    "success": 104,
     "failed": 8,
     "empty": 0,
     "pending": 0,
-    "withFields": 103,
-    "successRate": 0.9279
+    "withFields": 104,
+    "successRate": 0.9286
   },
   "competitions": [
     {
@@ -2718,7 +2718,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:16.834127+00:00",
+          "fetchedAt": "2026-12-29T07:18:17.821098+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13747,7 +13747,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:12.318795+00:00",
+          "fetchedAt": "2026-12-29T07:18:12.941997+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13761,7 +13761,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:13.476731+00:00",
+          "fetchedAt": "2026-12-29T07:18:13.199911+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13803,7 +13803,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:14.495772+00:00",
+          "fetchedAt": "2026-12-29T07:18:14.566698+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13817,7 +13817,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:14.595258+00:00",
+          "fetchedAt": "2026-12-29T07:18:14.636149+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13831,7 +13831,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:15.519431+00:00",
+          "fetchedAt": "2026-12-29T07:18:14.638001+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -13845,7 +13845,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:15.971534+00:00",
+          "fetchedAt": "2026-12-29T07:18:16.473162+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -14797,15 +14797,97 @@
       ],
       "hasRelatedNotice": true,
       "hasCurrentNotice": true,
-      "noticeCount": 2,
-      "currentNoticeCount": 1,
+      "noticeCount": 4,
+      "currentNoticeCount": 2,
       "noticeCounts": {
-        "confirmed": 2
+        "confirmed": 4
       },
       "currentNoticeCounts": {
-        "confirmed": 1
+        "confirmed": 2
       },
       "notices": [
+        {
+          "url": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+          "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+          "date": "2026-12-28",
+          "state": "confirmed",
+          "fetchStatus": "success",
+          "error": "",
+          "fetchedAt": "2026-12-29T07:18:11.601665+00:00",
+          "hasFields": true,
+          "resourceHints": [
+            {
+              "kind": "image",
+              "url": "http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+              "name": "图片原件",
+              "state": "parsed",
+              "resourceStatus": "success",
+              "error": "",
+              "fieldKeys": [
+                "registrationMethods",
+                "registrationLinks",
+                "groups"
+              ],
+              "evidence": {
+                "value": "http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+                "raw": "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+                "location": {
+                  "type": "image",
+                  "url": "http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            }
+          ],
+          "identityConflicts": [],
+          "editionId": "1a6c890cc62da91c",
+          "identityState": "confirmed"
+        },
+        {
+          "url": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+          "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+          "date": "2026-12-28",
+          "state": "confirmed",
+          "fetchStatus": "success",
+          "error": "",
+          "fetchedAt": "2026-12-29T07:18:11.610737+00:00",
+          "hasFields": true,
+          "resourceHints": [
+            {
+              "kind": "image",
+              "url": "https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+              "name": "图片原件",
+              "state": "parsed",
+              "resourceStatus": "success",
+              "error": "",
+              "fieldKeys": [
+                "registrationMethods",
+                "registrationLinks",
+                "groups"
+              ],
+              "evidence": {
+                "value": "https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+                "raw": "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+                "location": {
+                  "type": "image",
+                  "url": "https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png"
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            }
+          ],
+          "identityConflicts": [],
+          "editionId": "1a6c890cc62da91c",
+          "identityState": "confirmed"
+        },
         {
           "url": "http://pec.xjtu.edu.cn/info/1191/5070.htm",
           "title": "关于2026年第十届全国大学生集成电路创新创业大赛的通知",
@@ -14891,9 +14973,27 @@
       ],
       "editions": [
         {
+          "id": "1a6c890cc62da91c",
+          "label": "2027 年 · 第11届",
+          "current": true,
+          "fieldStates": {
+            "deadline": "confirmed",
+            "audiences": "confirmed",
+            "registrationMethods": "confirmed",
+            "registrationLinks": "needs_review",
+            "requiredMaterials": "not_extracted",
+            "contacts": "confirmed",
+            "groups": "needs_review"
+          },
+          "reasons": [
+            "needs_review",
+            "not_extracted"
+          ]
+        },
+        {
           "id": "942bd597ec59b2dd",
           "label": "2026 年 · 第10届",
-          "current": true,
+          "current": false,
           "fieldStates": {
             "deadline": "confirmed",
             "audiences": "confirmed",
@@ -20625,7 +20725,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:21.908461+00:00",
+          "fetchedAt": "2026-12-29T07:18:21.969792+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -21181,7 +21281,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:16.199350+00:00",
+          "fetchedAt": "2026-12-29T07:18:16.475168+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -33996,7 +34096,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:17.000459+00:00",
+          "fetchedAt": "2026-12-29T07:18:17.852137+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34010,7 +34110,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:17.965495+00:00",
+          "fetchedAt": "2026-12-29T07:18:18.055584+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34332,7 +34432,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:18.594942+00:00",
+          "fetchedAt": "2026-12-29T07:18:19.357847+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34346,7 +34446,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:18.921764+00:00",
+          "fetchedAt": "2026-12-29T07:18:19.873369+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -34717,7 +34817,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:19.947348+00:00",
+          "fetchedAt": "2026-12-29T07:18:19.878501+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -35339,7 +35439,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:20.571896+00:00",
+          "fetchedAt": "2026-12-29T07:18:21.174295+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -45395,7 +45495,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:12.580082+00:00",
+          "fetchedAt": "2026-12-29T07:18:13.194294+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -45409,7 +45509,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:14.050582+00:00",
+          "fetchedAt": "2026-12-29T07:18:13.209420+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -45423,7 +45523,7 @@
           "state": "fetch_failed",
           "fetchStatus": "failed",
           "error": "ValueError:body_not_found: no configured article selector matched",
-          "fetchedAt": "2026-12-28T06:47:14.052499+00:00",
+          "fetchedAt": "2026-12-29T07:18:14.549638+00:00",
           "hasFields": false,
           "resourceHints": [],
           "identityConflicts": [],
@@ -45693,9 +45793,9 @@
   "crawlTargets": {
     "policy": "default",
     "yearHint": 2026,
-    "total": 28,
+    "total": 29,
     "byStatus": {
-      "success": 7,
+      "success": 8,
       "empty": 1,
       "failed": 20,
       "pending": 0

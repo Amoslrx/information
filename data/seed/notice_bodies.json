@@ -9,33 +9,43 @@
   "retries": 1,
   "targets": [
    {
-    "url": "https://ee.xjtu.edu.cn/info/1383/16081.htm",
-    "title": "2027年电气工程学院博士普通招考材料评议发布通知（含强军计划考生）",
+    "url": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+    "title": "关于开展2026—2027年春季学期本科教材选用审查工作的通知",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4830",
-    "title": "弦起长安 | 西安交通大学2027新年音乐会（兴庆）抢先了解，邀您共赴岁末之约",
+    "url": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+    "title": "关于2026-2027学年第一学期机械设计基础课程期末答疑安排的通知",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4831",
-    "title": "杏林清音 | 西安交通大学2027新年音乐会（雁塔）就等您来，邀您共赴岁末之约",
+    "url": "https://jwc.xjtu.edu.cn/info/1093/10751.htm",
+    "title": "关于2026-2027学年第一学期机械制图、工程制图、工程图学、设计特征表达课程答疑的通知",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4829",
-    "title": "通知 | 关于征集2027年寒假社会实践合作重点项目的通知",
+    "url": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+    "title": "关于开展西安交通大学2026年首批基于思源学堂的AI课程培育项目结题验收工作的通知",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4828",
-    "title": "青春守安全 网格护科研 | 实验室安全网格员安全培训（第五期·4号巨构）顺利举行",
+    "url": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+    "title": "关于开展大学生创新创业训练计划——2027年产业命题征集工作的通知",
     "priority": null
    },
    {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4827",
-    "title": "致知讲堂 | AI赋能科研实训课——从文献洞察到可复现研究",
+    "url": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+    "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+    "priority": null
+   },
+   {
+    "url": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+    "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+    "priority": null
+   },
+   {
+    "url": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+    "title": "[竞赛大创]关于开展大学生创新创业训练计划——2027年产业命题征集工作的通知",
     "priority": null
    },
    {
@@ -46,11 +56,6 @@
    {
     "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
     "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
-    "priority": null
-   },
-   {
-    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
-    "title": "致敬每一分善意，“冬衣募捐，情暖会宁” 活动侧记",
     "priority": null
    },
    {
@@ -150,19 +155,19 @@
    }
   ],
   "byStatus": {
-   "success": 7,
+   "success": 8,
    "empty": 1,
    "failed": 20,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1365,
+  "success": 1373,
   "empty": 1,
   "failed": 20
  },
- "count": 1386,
- "withBody": 1365,
+ "count": 1394,
+ "withBody": 1373,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -170,7 +175,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-28T06:47:21.908461+00:00",
+   "fetchedAt": "2026-12-29T07:18:21.969792+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -191,11 +196,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:18.060013+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -220,9 +220,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:21.908461+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:21.969792+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -230,7 +235,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-28T06:47:20.897920+00:00",
+   "fetchedAt": "2026-12-29T07:18:21.950593+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -251,11 +256,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-23T06:09:17.309444+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -280,9 +280,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-28T06:47:20.897920+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-29T07:18:21.950593+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -290,7 +295,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-28T06:47:20.571896+00:00",
+   "fetchedAt": "2026-12-29T07:18:21.174295+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -311,11 +316,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:17.272537+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -340,9 +340,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:20.571896+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:21.174295+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -350,7 +355,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-28T06:47:19.947348+00:00",
+   "fetchedAt": "2026-12-29T07:18:19.878501+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -371,11 +376,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:16.107724+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -400,9 +400,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:19.947348+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:19.878501+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -410,7 +415,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-28T06:47:18.921764+00:00",
+   "fetchedAt": "2026-12-29T07:18:19.873369+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -431,11 +436,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:15.332622+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -460,9 +460,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:18.921764+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:19.873369+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -470,7 +475,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-28T06:47:18.594942+00:00",
+   "fetchedAt": "2026-12-29T07:18:19.357847+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -491,11 +496,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:14.592082+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -520,9 +520,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:18.594942+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:19.357847+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -530,7 +535,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-28T06:47:17.965495+00:00",
+   "fetchedAt": "2026-12-29T07:18:18.055584+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -551,11 +556,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:13.915427+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -580,9 +580,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:17.965495+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:18.055584+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -590,7 +595,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-28T06:47:17.000459+00:00",
+   "fetchedAt": "2026-12-29T07:18:17.852137+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -611,11 +616,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:13.374607+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -640,9 +640,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:17.000459+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:17.852137+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -650,7 +655,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-28T06:47:16.834127+00:00",
+   "fetchedAt": "2026-12-29T07:18:17.821098+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -671,11 +676,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:13.233487+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -700,9 +700,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:16.834127+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:17.821098+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -710,7 +715,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-28T06:47:16.529421+00:00",
+   "fetchedAt": "2026-12-29T07:18:16.477837+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -731,11 +736,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-23T06:09:12.521829+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -760,9 +760,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-28T06:47:16.529421+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-29T07:18:16.477837+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -770,7 +775,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-28T06:47:16.199350+00:00",
+   "fetchedAt": "2026-12-29T07:18:16.475168+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -791,11 +796,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:11.780221+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -820,9 +820,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:16.199350+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:16.475168+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -830,7 +835,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-28T06:47:15.971534+00:00",
+   "fetchedAt": "2026-12-29T07:18:16.473162+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -851,11 +856,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:11.653666+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -880,9 +880,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:15.971534+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:16.473162+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -890,7 +895,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-28T06:47:15.682756+00:00",
+   "fetchedAt": "2026-12-29T07:18:16.179216+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -911,11 +916,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-23T06:09:11.648589+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -940,9 +940,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-28T06:47:15.682756+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-29T07:18:16.179216+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -950,7 +955,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-28T06:47:15.519431+00:00",
+   "fetchedAt": "2026-12-29T07:18:14.638001+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -971,11 +976,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:11.359576+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1000,9 +1000,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:15.519431+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:14.638001+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -1010,7 +1015,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-28T06:47:14.595258+00:00",
+   "fetchedAt": "2026-12-29T07:18:14.636149+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1031,11 +1036,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:10.263649+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1060,9 +1060,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:14.595258+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:14.636149+00:00"
     }
    ],
-   "totalAttempts": 49
+   "totalAttempts": 50
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1070,7 +1075,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-28T06:47:14.495772+00:00",
+   "fetchedAt": "2026-12-29T07:18:14.566698+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1091,11 +1096,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:10.262867+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1120,9 +1120,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:14.495772+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:14.566698+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1130,7 +1135,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-28T06:47:14.052499+00:00",
+   "fetchedAt": "2026-12-29T07:18:14.549638+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1151,11 +1156,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:10.005492+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1180,9 +1180,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:14.052499+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:14.549638+00:00"
     }
    ],
-   "totalAttempts": 22
+   "totalAttempts": 23
   },
   {
    "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
@@ -1190,7 +1195,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-09",
    "source": "ces",
-   "fetchedAt": "2026-12-28T06:47:14.050582+00:00",
+   "fetchedAt": "2026-12-29T07:18:13.209420+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1211,11 +1216,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:09.987043+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1240,9 +1240,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:14.050582+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:13.209420+00:00"
     }
    ],
-   "totalAttempts": 16
+   "totalAttempts": 17
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/141.html",
@@ -1250,7 +1255,7 @@
    "site": "ROBOCON官网",
    "date": "2026-12-16",
    "source": "robocon",
-   "fetchedAt": "2026-12-28T06:47:13.476731+00:00",
+   "fetchedAt": "2026-12-29T07:18:13.199911+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1271,11 +1276,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:08.619028+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1300,9 +1300,1822 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-28T06:47:13.476731+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:13.199911+00:00"
     }
    ],
-   "totalAttempts": 9
+   "totalAttempts": 10
+  },
+  {
+   "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+   "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+   "site": "中国电工技术学会",
+   "date": "2026-12-23",
+   "source": "ces",
+   "fetchedAt": "2026-12-29T07:18:13.194294+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:07.373868+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:57.006507+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-27T05:54:01.511229+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:12.580082+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:13.194294+00:00"
+    }
+   ],
+   "totalAttempts": 5
+  },
+  {
+   "url": "https://www.robocon.org.cn/sys-nd/142.html",
+   "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
+   "site": "ROBOCON官网",
+   "date": "2026-12-23",
+   "source": "robocon",
+   "fetchedAt": "2026-12-29T07:18:12.941997+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-24T06:16:01.921178+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-25T06:12:07.372505+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-26T06:01:57.005936+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-27T05:54:01.510159+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-28T06:47:12.318795+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-29T07:18:12.941997+00:00"
+    }
+   ],
+   "totalAttempts": 7
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+   "title": "[竞赛大创]关于开展大学生创新创业训练计划——2027年产业命题征集工作的通知",
+   "site": "教务处",
+   "date": "2026-12-28",
+   "source": "jwc_jsdc",
+   "fetchedAt": "2026-12-29T07:18:11.622032+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "2fa3d445d05dcdf1b4942541bdd61012ec3aefd92d122c25aebc4546c20d963b",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n为贯彻落实教育部、陕西省教育厅对人才培养工作的相关部署，积极响应学校号召，在实践中深化创新创业育人体系建设，扎实推进校地企一体联动、产学研深度融合，现启动 2027 年大学生创新创业训练计划项目（以下统称 “大创项目”）产业命题征集工作，请各学院按照通知要求，认真组织命题征集工作，有关注意事项通知如下：\n一、 命题简介\n产业命题旨在将学术研究与企业需求紧密地结合起来，培养学生的创新意识，增强学生的实践能力，促使学生提前了解行业信息，浸润式培养学生解决实际问题的能力。\n二、 征集原则\n鼓励各学院依托校企共建的研究院（中心），积极对接行业龙头、专精特新等企业，遵循难度相适宜、执行可操作的原则征集命题，学生以“真题真做”“揭榜挂帅”的形式进行申报。同一命题鼓励多个团队申报，比优考核。\n难度相适宜：\n（1）企业基于发展中的实际问题，搭建“目标明确，路径开放”的命题库。\n（2）学院对题目进行评估优化，遴选出难度适宜本科生一年内完成的命题。\n执行可操作：\n（1）学院匹配老师组织带领有意向有能力的本科生申报，每题应至少有两个及以上团队申报。\n（2）学校将配套政策、资源、经费，鼓励师生选择产业命题。\n三、 征集要求\n1、产业命题应聚焦国家“十五五”规划战略新兴产业方向，倡导新技术、新产品、新业态、新模式。围绕新工科、新医科、新农科、新文科对应的产业和行业领域，基于企业发展真实需求进行申报。\n2、命题须健康合法，弘扬正能量，知识产权清晰，无任何不良信息，无侵权违法等行为。\n3、企业应对合作命题提供经费及软硬件资源支持，学校将按照1:1经费配套支持项目开展，上限不超过立项级别对应的学校资助金额标准。\n4、鼓励企业将合作命题转化为中国国际大学生创新大赛（原“互联网+”大赛）产业赛道命题（可参考2026年中国国际大学生创新大赛产业赛道命题，见附件1）。\n四、 工作流程\n1、通知发布即日起，各学院应根据任务指标（见附件2）征集命题并填写产业命题征集表（见附件3）。\n2、学院组织专家按照审核要点（见附件4）进行命题遴选评估，填写产业命题汇总得分表（见附件5）。\n3、学院于1月14日（周四）前将产业命题征集表及产业命题汇总得分表发送至联系人邮箱。\n3、产业命题经汇总、审核后公布，并面向全校征集团队申报。\n4、产业命题项目的立项、中期考核、结题验收由对接学院组织校内专家与企业专家共同评审。\n五、 激励政策\n1、产业命题项目优先推荐为国家级、省级项目。\n2、建议各学院在核算产业命题项目指导教师工作量时，可参照常规项目的1.5倍予以计算，具体由学院审定。\n3、对命题质量高、协作配合好的合作企业，授予“优秀合作伙伴”称号；对投入深入、指导成效显著的企业导师，颁发“优秀企业导师”证书。\n4、学校将依据各学院大创项目产业命题的立项、执行、完成情况对学院的大创组织管理工作进行考核，评选组织工作先进集体和先进个人，并在人才培养绩效核算时予以政策倾斜。\n六、 联系方式\n联系人：丁老师 联系电话：82663872 办公室：工程坊A区513\n电子邮箱：dingxq@xjtu.edu.cn\n附件1：2026年中国国际大学生创新大赛产业赛道命题赛道入选命题名单\n附件2：各学院大创项目产业命题征集数量指标\n附件3：西安交通大学“大学生创新训练项目”产业命题征集表\n附件4：产业命题赛道命题评审要点\n附件5：西安交通大学“大学生创新训练项目”产业命题汇总得分表\n实践教学中心\n2026年12月28日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">各学院（部、中心）及有关单位：</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">为贯彻落实教育部、陕西省教育厅对人才培养工作的相关部署，积极响应学校号召，在实践中深化创新创业育人体系建设，扎实推进校地企一体联动、产学研深度融合，现启动</span> <span style=\"font-family:仿宋\">2027 年大学生创新创业训练计划项目（以下统称 “大创项目”）产业命题征集工作，请各学院按照通知要求，认真组织命题征集工作，有关注意事项通知如下：</span></span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family: 仿宋;font-size: 19px\">一、 </span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">命题简介</span></p> \r\n   <p style=\"text-indent:37px;line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">产业命题旨在</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">将学术研究与企业需求紧密地结合起来，</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">培养学生的创新意识，</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">增强学生的实践能力</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">，促使学生提前了解行业信息，</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">浸润式培养学生解决实际问题的能力。</span> </span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family: 仿宋;font-size: 19px\">二、 </span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">征集原则</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">鼓励</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">各学院依托校企共建的研究院（中心），</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">积极对接</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">行业龙头、专精特新等</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">企业，</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">遵循</span><strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">难度相适宜、执行可操作</span></strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">的原则</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">征集命题，学生以</span><span style=\"font-family:仿宋\">“真题真做”“揭榜挂帅”的形式进行申报。</span></span><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">同一命题鼓励多个团队申报，比优考核。</span></strong></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">难度</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">相适宜：</span></strong></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">（</span><span style=\"font-family:仿宋\">1）企业基于发展中的实际问题，搭建“目标明确，路径开放”的命题库。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">（</span><span style=\"font-family:仿宋\">2）学院对题目进行评估优化，遴选出难度适宜本科生一年内完成的命题。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">执行</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">可操作：</span></strong></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">（</span><span style=\"font-family:仿宋\">1）学院匹配老师组织带领有意向有能力的本科生申报，每题应至少有两个及以上团队申报。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">（</span><span style=\"font-family:仿宋\">2）学校将配套政策、资源、经费，鼓励师生选择产业命题。</span></span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family: 仿宋;font-size: 19px\">三、 </span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">征集要求</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">1、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">命题应聚焦国家</span><span style=\"font-family:仿宋\">“十</span></span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">五</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">五</span><span style=\"font-family:仿宋\">”规划战略新兴产业方向，倡导新技术、新产品、新业态、新模式。围绕新工科、新医科、新农科、新文科对应的产业和行业领域，基于企业发展真实需求进行申报。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">2、命题须健康合法，弘扬正能量，知识产权清晰，无任何不良信息，无侵权违法等行为。</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">3、企业应对合作命题提供经费及软硬件资源支持，学校将按照</span><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">1:1经费配套</span></strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">支持项目开展，上限不超过立项级别对应的学校资助金额标准。</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">4、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">鼓励企业将合作命题转化为中国国际大学生创新大赛（原</span><span style=\"font-family:仿宋\">“互联网+”大赛）产业赛道命题（可参考2</span></span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">02</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">6</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">年中国国际大学生创新大赛</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">产业赛道命题，见附件</span><span style=\"font-family:仿宋\">1）。</span></span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family: 仿宋;font-size: 19px\">四、 </span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">工作流程</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">1、通知发布即日起，各学院应根据任务指标</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">（见附件</span><span style=\"font-family:仿宋\">2）</span></span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">征集命题并填写</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">命题征集表（见附件</span><span style=\"font-family:仿宋\">3）。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">2、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">学院组织专家按照审核要点（见附件</span><span style=\"font-family:仿宋\">4）进行命题遴选评估，</span></span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">填写</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">产业命题汇总得分表（见附件</span><span style=\"font-family:仿宋\">5）。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">3、学院于</span><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">1</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">月</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">14</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">日（周</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">四</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">）</span></strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">前将</span><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业命题征集表</span></strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">及</span><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业命题汇总得分表</span></strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">发送至联系人邮箱。</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">3、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">命题经汇总、审核后公布，并面向全校征集团队申报。</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">4、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">命题项目的立项、中期考核、结题验收由对接学院组织校内专家与企业专家</span><strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">共同评审</span></strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">。</span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family:仿宋;font-size:19px\">五、 </span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">激励政策</span></p> \r\n   <p style=\"text-indent:32px;line-height:150%\"><span style=\"font-family:仿宋;font-size:19px\">1、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">命题项目优先推荐为国家级、省级项目。</span></p> \r\n   <p style=\"margin-top: 7px;margin-bottom: 7px;margin-left: 0;text-indent: 32px;line-height: 150%\"><span style=\"font-family:仿宋;font-size:19px\">2、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">建议各学院在核算产业命题项目指导教师工作量时，可参照常规项目的</span><span style=\"font-family:仿宋\">1.5倍予以计算，具体由学院审定。</span></span></p> \r\n   <p style=\"text-indent:32px;line-height:150%\"><span style=\"font-family: 仿宋;font-size: 19px\">3、</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">对命题质量高、协作配合好的合作企业，授予</span><span style=\"font-family:仿宋\">“优秀合作伙伴”称号；对投入深入、指导成效显著的企业导师，颁发“优秀企业导师”证书。</span></span></p> \r\n   <p style=\"text-indent:32px;line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">4</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">、学校将依据各学院大创项目</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">命题的立项、执行、完成情况对学院的大创组织管理工作进行考核，</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">评选组织工作先进集体和先进个人，并在</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">人才培养绩效核算时予以政策倾斜</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">。</span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family:仿宋;font-size:19px\">六、 </span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">联系方式</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">联系人：丁老师</span> <span style=\"font-family:仿宋\">联系电话：</span><span style=\"font-family:仿宋\">82663872 办公室：工程坊A区513</span></span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">电子邮箱：</span><span style=\"font-family:仿宋\">dingxq</span></span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">@</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">xjtu</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">.</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">edu.cn</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">附件</span><span style=\"font-family:仿宋\">1：2</span></span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">02</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">6</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">年中国国际大学生创新大赛</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业赛道命题</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">赛道入选命题名单</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">附件</span><span style=\"font-family:仿宋\">2：各学院大创项目产业命题征集数量指标</span></span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">附件</span><span style=\"font-family:仿宋\">3：西安交通大学“大学生创新训练项目”</span></span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">命题征集表</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">附件</span><span style=\"font-family:仿宋\">4：</span></span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">命题赛道命题评审要点</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">附件</span><span style=\"font-family:仿宋\">5：西安交通大学“大学生创新训练项目”</span></span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">命题汇总得分表</span></p> \r\n   <p style=\"text-align:right;text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">实践教学中心</span></p> \r\n   <p style=\"text-align:right;text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">202</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">6</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">年</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">12</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">月</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">28</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 1460,
+   "excerpt": "各学院（部、中心）及有关单位： 为贯彻落实教育部、陕西省教育厅对人才培养工作的相关部署，积极响应学校号召，在实践中深化创新创业育人体系建设，扎实推进校地企一体联动、产学研深度融合，现启动 2027 年大学生创新创业训练计划项目（以下统称 “大创项目”）产业命题征集工作，请各学院按照通知要求，认真组织命题征集工作，有关注意事项通知如下： 一、 命题简介 产业命题旨在将学术研究与企业需求紧密地结合起来，培养学生的创新意识，增强学生的实践能力，促使学生提前了解行业信息，浸润式培养学生解决实际问题的能力。 二、 征集原则 鼓励各学院依托校企共建的研究院（中心），积极对接行业龙头、专精特新等企业，遵循难度相适宜、执行可操作的原则征集命题，学生以“真题真做”“揭榜挂帅”的形式进行申报。同一命题鼓励多个团队申报，比优考核。 难度相适宜： （1）企业基于发展中的实际问题，搭建“目标明确，路径开放”的命题库。 （2）学院对题目进行评估优化，遴选出难度适宜本科生一年内完成的命题。",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "为贯彻落实教育部、陕西省教育厅对人才培养工作的相关部署，积极响应学校号召，在实践中深化创新创业育人体系建设，扎实推进校地企一体联动、产学研深度融合，现启动 2027 年大学生创新创业训练计划项目（以下统称 “大创项目”）产业命题征集工作，请各学院按照通知要求，认真组织命题征集工作，有关注意事项通知如下：",
+    "一、 命题简介",
+    "产业命题旨在将学术研究与企业需求紧密地结合起来，培养学生的创新意识，增强学生的实践能力，促使学生提前了解行业信息，浸润式培养学生解决实际问题的能力。",
+    "二、 征集原则",
+    "鼓励各学院依托校企共建的研究院（中心），积极对接行业龙头、专精特新等企业，遵循难度相适宜、执行可操作的原则征集命题，学生以“真题真做”“揭榜挂帅”的形式进行申报。同一命题鼓励多个团队申报，比优考核。",
+    "难度相适宜：",
+    "（1）企业基于发展中的实际问题，搭建“目标明确，路径开放”的命题库。",
+    "（2）学院对题目进行评估优化，遴选出难度适宜本科生一年内完成的命题。",
+    "执行可操作：",
+    "（1）学院匹配老师组织带领有意向有能力的本科生申报，每题应至少有两个及以上团队申报。",
+    "（2）学校将配套政策、资源、经费，鼓励师生选择产业命题。",
+    "三、 征集要求",
+    "1、产业命题应聚焦国家“十五五”规划战略新兴产业方向，倡导新技术、新产品、新业态、新模式。围绕新工科、新医科、新农科、新文科对应的产业和行业领域，基于企业发展真实需求进行申报。",
+    "2、命题须健康合法，弘扬正能量，知识产权清晰，无任何不良信息，无侵权违法等行为。",
+    "3、企业应对合作命题提供经费及软硬件资源支持，学校将按照1:1经费配套支持项目开展，上限不超过立项级别对应的学校资助金额标准。",
+    "4、鼓励企业将合作命题转化为中国国际大学生创新大赛（原“互联网+”大赛）产业赛道命题（可参考2026年中国国际大学生创新大赛产业赛道命题，见附件1）。",
+    "四、 工作流程",
+    "1、通知发布即日起，各学院应根据任务指标（见附件2）征集命题并填写产业命题征集表（见附件3）。",
+    "2、学院组织专家按照审核要点（见附件4）进行命题遴选评估，填写产业命题汇总得分表（见附件5）。",
+    "3、学院于1月14日（周四）前将产业命题征集表及产业命题汇总得分表发送至联系人邮箱。",
+    "3、产业命题经汇总、审核后公布，并面向全校征集团队申报。",
+    "4、产业命题项目的立项、中期考核、结题验收由对接学院组织校内专家与企业专家共同评审。",
+    "五、 激励政策",
+    "1、产业命题项目优先推荐为国家级、省级项目。",
+    "2、建议各学院在核算产业命题项目指导教师工作量时，可参照常规项目的1.5倍予以计算，具体由学院审定。",
+    "3、对命题质量高、协作配合好的合作企业，授予“优秀合作伙伴”称号；对投入深入、指导成效显著的企业导师，颁发“优秀企业导师”证书。",
+    "4、学校将依据各学院大创项目产业命题的立项、执行、完成情况对学院的大创组织管理工作进行考核，评选组织工作先进集体和先进个人，并在人才培养绩效核算时予以政策倾斜。",
+    "六、 联系方式",
+    "联系人：丁老师 联系电话：82663872 办公室：工程坊A区513",
+    "电子邮箱：dingxq@xjtu.edu.cn",
+    "附件1：2026年中国国际大学生创新大赛产业赛道命题赛道入选命题名单",
+    "附件2：各学院大创项目产业命题征集数量指标",
+    "附件3：西安交通大学“大学生创新训练项目”产业命题征集表",
+    "附件4：产业命题赛道命题评审要点",
+    "附件5：西安交通大学“大学生创新训练项目”产业命题汇总得分表",
+    "实践教学中心",
+    "2026年12月28日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    },
+    {
+     "type": "paragraph",
+     "index": 35
+    },
+    {
+     "type": "paragraph",
+     "index": 36
+    },
+    {
+     "type": "paragraph",
+     "index": 37
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748618",
+     "text": "附件1：中国国际大学生创新大赛（2026）产业赛道企业命题入选名单.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748619",
+     "text": "附件2：各学院大创项目企业命题征集数量指标.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748620",
+     "text": "附件3：西安交通大学“大学生创新训练项目”企业命题征集表.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748621",
+     "text": "附件4：企业命题赛道命题评审要点.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748622",
+     "text": "附件5：西安交通大学“大学生创新训练项目”企业命题汇总得分表.xlsx",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748618",
+     "text": "附件1：中国国际大学生创新大赛（2026）产业赛道企业命题入选名单.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748619",
+     "text": "附件2：各学院大创项目企业命题征集数量指标.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748620",
+     "text": "附件3：西安交通大学“大学生创新训练项目”企业命题征集表.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748621",
+     "text": "附件4：企业命题赛道命题评审要点.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748622",
+     "text": "附件5：西安交通大学“大学生创新训练项目”企业命题汇总得分表.xlsx",
+     "kind": "file"
+    }
+   ],
+   "contact": "邮箱",
+   "phone": "",
+   "email": "dingxq@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-29T07:18:11.622032+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+   "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+   "site": "教务处",
+   "date": "2026-12-28",
+   "source": "jwc_jsap",
+   "fetchedAt": "2026-12-29T07:18:11.610737+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "62e19b7ef4d23feca6c59ea55ce1a50b26a868c3f6d2a1a398fff17d55594e43",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n为加强集成电路产业人才培养，深化集成电路产教融合、校企合作，贯彻落实国家集成电路发展战略部署，为集成电路产业发展提供丰富的人才储备，2027年第十一届全国大学生集成电路创新创业大赛（以下简称“集创赛”）已正式启动。具体通知如下：\n一、大赛宗旨\n大赛以服务集成电路产业发展需求为导向，以提升产业人才培养质量为目标，打造产学研用协同创新平台，将行业发展需求融入教学过程，提升在校大学生的创新实践能力、工程素质和团队协作精神，助力我国集成电路产业健康快速发展。\n二、组织架构\n主办单位：工业和信息化部人才交流中心\n总决赛承办单位：复旦大学、山东大学、济南市委人才工作领导小组办公室\n三、参赛对象\n我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。\n四、赛事安排\n本届大赛共设置初赛、分赛区决赛、全国总决赛三个赛程。若杯赛有特殊要求，以杯赛要求为准。\n我校不设置校内选拔赛，所有报名团队直接参加初赛。\n五、大赛报名\n（一）报名要求\n1、学生自行组队（可跨院组队），每个团队1-3人，每队指导教师1-2位。注意：报名表需学生所在学院盖章后方可上传至集创赛系统提交。\n2、每位同学最多可参加2个团队，各限报1个题目：企业命题30余项，限选1项；芯创成果方向开放命题4项，限选1项。\n3、参赛团队分为A组和B组。\nA组：团队成员均为本科生及以下。\nB组：团队成员中有一名或以上为研究生（硕士/博士）。\n请注意：部分赛题仅限A组或B组团队参赛，本科生身份以报名时状态为准。\n（二）报名时间及方式\n报名时间：即日起至2027年3月5日\n报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。\n注意1：报名时需要填写赛事负责人信息，我校集创赛负责人是微电子学院彭文博老师，需填写信息如下：\n彭文博/13636802887/电信学部微电子学院/院长助理、副教授（如果需要填写邮箱，请填写wpeng33@xjtu.edu.cn）\n注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）\n六、其他事项\n关于集创赛相关事宜可咨询微电子学院办公室，联系人及联系方式如下：\n联系人：彭文博、田惠莉\n联系电话：13636802887、029-82663426\n另：我校微电子学院的本科生或者研究生报名参赛时，报名表的盖章可自行前往微电子学院办公室说明情况盖章。\n学院公章每周一三五在兴庆校区西一楼二层236房间，每周二四在创新港校区四号巨构四层4022房间。寒假假期期间无法盖章，请在本学期寒假前或者下学期开学后前往盖章。\n电信学部微电子学院\n实践教学中心\n2026年12月28日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p class=\"vsbcontent_start\">各学院（部、中心）及有关单位：</p> \r\n   <p>为加强集成电路产业人才培养，深化集成电路产教融合、校企合作，贯彻落实国家集成电路发展战略部署，为集成电路产业发展提供丰富的人才储备，2027年第十一届全国大学生集成电路创新创业大赛（以下简称“集创赛”）已正式启动。具体通知如下：</p> \r\n   <p><strong>一、大赛宗旨</strong></p> \r\n   <p>大赛以服务集成电路产业发展需求为导向，以提升产业人才培养质量为目标，打造产学研用协同创新平台，将行业发展需求融入教学过程，提升在校大学生的创新实践能力、工程素质和团队协作精神，助力我国集成电路产业健康快速发展。</p> \r\n   <p><strong>二、组织架构</strong></p> \r\n   <p>主办单位：工业和信息化部人才交流中心</p> \r\n   <p>总决赛承办单位：复旦大学、山东大学、济南市委人才工作领导小组办公室</p> \r\n   <p><strong>三、参赛对象</strong></p> \r\n   <p>我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。</p> \r\n   <p><strong>四、赛事安排</strong></p> \r\n   <p>本届大赛共设置初赛、分赛区决赛、全国总决赛三个赛程。若杯赛有特殊要求，以杯赛要求为准。</p> \r\n   <p><strong>我校不设置校内选拔赛，所有报名团队直接参加初赛</strong>。</p> \r\n   <p><strong>五、大赛报名</strong></p> \r\n   <p><strong>（一）报名要求</strong></p> \r\n   <p>1、学生自行组队（可跨院组队），每个团队1-3人，每队指导教师1-2位。注意：<strong>报名表需学生所在学院盖章后方可上传至集创赛系统提交</strong>。</p> \r\n   <p>2、每位同学最多可参加2个团队，各限报1个题目：企业命题30余项，限选1项；芯创成果方向开放命题4项，限选1项。</p> \r\n   <p>3、参赛团队分为A组和B组。</p> \r\n   <p>A组：团队成员均为本科生及以下。</p> \r\n   <p>B组：团队成员中有一名或以上为研究生（硕士/博士）。</p> \r\n   <p>请注意：部分赛题仅限A组或B组团队参赛，本科生身份以报名时状态为准。</p> \r\n   <p><strong>（二）报名时间及方式</strong></p> \r\n   <p>报名时间：即日起至2027年3月5日</p> \r\n   <p>报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。</p> \r\n   <p><strong>注意1</strong><strong>：</strong>报名时需要填写赛事负责人信息，我校集创赛负责人是微电子学院彭文博老师，需填写信息如下：</p> \r\n   <p>彭文博/13636802887/电信学部微电子学院/院长助理、副教授（如果需要填写邮箱，请填写wpeng33@xjtu.edu.cn）</p> \r\n   <p><strong>注意2</strong><strong>：</strong>请各位报名参赛的同学扫码或者搜索群号（<strong>QQ</strong><strong>群号：922521872</strong>）加入“27年西安交大集创赛”QQ群（二维码如下图所示）</p> \r\n   <p style=\"text-align: center\"><img src=\"https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png\" width=\"300\" height=\"380\" border=\"0\" vspace=\"0\" hspace=\"0\" title=\"\" alt=\"\" vsbhref=\"vurl\" vurl=\"/_vsl/729508D0B96FC83404493E3C183B9504/E9B63AD9/F788\" vheight=\" 380px\" vwidth=\" 300px\" orisrc=\"https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png\" class=\"img_vsb_content\" style=\"width: 300px; height: 380px;\"></p> \r\n   <p><strong>六、其他事项</strong></p> \r\n   <p>关于集创赛相关事宜可咨询微电子学院办公室，联系人及联系方式如下：</p> \r\n   <p>联系人：彭文博、田惠莉</p> \r\n   <p>联系电话：13636802887、029-82663426</p> \r\n   <p>另：我校微电子学院的本科生或者研究生报名参赛时，报名表的盖章可自行前往微电子学院办公室说明情况盖章。</p> \r\n   <p>学院公章每周一三五在兴庆校区西一楼二层236房间，每周二四在创新港校区四号巨构四层4022房间。寒假假期期间无法盖章，请在本学期寒假前或者下学期开学后前往盖章。</p> \r\n   <p><br></p> \r\n   <p style=\"text-align: right;\">电信学部微电子学院</p> \r\n   <p style=\"text-align: right;\">实践教学中心</p> \r\n   <p class=\"vsbcontent_end\">2026年12月28日</p> \r\n  </div>",
+   "bodyLen": 1208,
+   "excerpt": "各学院（部、中心）及有关单位： 为加强集成电路产业人才培养，深化集成电路产教融合、校企合作，贯彻落实国家集成电路发展战略部署，为集成电路产业发展提供丰富的人才储备，2027年第十一届全国大学生集成电路创新创业大赛（以下简称“集创赛”）已正式启动。具体通知如下： 一、大赛宗旨 大赛以服务集成电路产业发展需求为导向，以提升产业人才培养质量为目标，打造产学研用协同创新平台，将行业发展需求融入教学过程，提升在校大学生的创新实践能力、工程素质和团队协作精神，助力我国集成电路产业健康快速发展。 二、组织架构 主办单位：工业和信息化部人才交流中心 总决赛承办单位：复旦大学、山东大学、济南市委人才工作领导小组办公室 三、参赛对象 我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。 四、赛事安排 本届大赛共设置初赛、分赛区决赛、全国总决赛三个赛程。若杯赛有特殊要求，以杯赛要求为准。 我校不设置校内选拔赛，所有报名团队直接参加初赛。",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "为加强集成电路产业人才培养，深化集成电路产教融合、校企合作，贯彻落实国家集成电路发展战略部署，为集成电路产业发展提供丰富的人才储备，2027年第十一届全国大学生集成电路创新创业大赛（以下简称“集创赛”）已正式启动。具体通知如下：",
+    "一、大赛宗旨",
+    "大赛以服务集成电路产业发展需求为导向，以提升产业人才培养质量为目标，打造产学研用协同创新平台，将行业发展需求融入教学过程，提升在校大学生的创新实践能力、工程素质和团队协作精神，助力我国集成电路产业健康快速发展。",
+    "二、组织架构",
+    "主办单位：工业和信息化部人才交流中心",
+    "总决赛承办单位：复旦大学、山东大学、济南市委人才工作领导小组办公室",
+    "三、参赛对象",
+    "我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。",
+    "四、赛事安排",
+    "本届大赛共设置初赛、分赛区决赛、全国总决赛三个赛程。若杯赛有特殊要求，以杯赛要求为准。",
+    "我校不设置校内选拔赛，所有报名团队直接参加初赛。",
+    "五、大赛报名",
+    "（一）报名要求",
+    "1、学生自行组队（可跨院组队），每个团队1-3人，每队指导教师1-2位。注意：报名表需学生所在学院盖章后方可上传至集创赛系统提交。",
+    "2、每位同学最多可参加2个团队，各限报1个题目：企业命题30余项，限选1项；芯创成果方向开放命题4项，限选1项。",
+    "3、参赛团队分为A组和B组。",
+    "A组：团队成员均为本科生及以下。",
+    "B组：团队成员中有一名或以上为研究生（硕士/博士）。",
+    "请注意：部分赛题仅限A组或B组团队参赛，本科生身份以报名时状态为准。",
+    "（二）报名时间及方式",
+    "报名时间：即日起至2027年3月5日",
+    "报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。",
+    "注意1：报名时需要填写赛事负责人信息，我校集创赛负责人是微电子学院彭文博老师，需填写信息如下：",
+    "彭文博/13636802887/电信学部微电子学院/院长助理、副教授（如果需要填写邮箱，请填写wpeng33@xjtu.edu.cn）",
+    "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）",
+    "六、其他事项",
+    "关于集创赛相关事宜可咨询微电子学院办公室，联系人及联系方式如下：",
+    "联系人：彭文博、田惠莉",
+    "联系电话：13636802887、029-82663426",
+    "另：我校微电子学院的本科生或者研究生报名参赛时，报名表的盖章可自行前往微电子学院办公室说明情况盖章。",
+    "学院公章每周一三五在兴庆校区西一楼二层236房间，每周二四在创新港校区四号巨构四层4022房间。寒假假期期间无法盖章，请在本学期寒假前或者下学期开学后前往盖章。",
+    "电信学部微电子学院",
+    "实践教学中心",
+    "2026年12月28日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    }
+   ],
+   "images": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+     "alt": "",
+     "context": "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）"
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "及联系方式如下",
+   "phone": "13636802887",
+   "email": "wpeng33@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-29T07:18:11.610737+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+   "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+   "site": "实践教学中心",
+   "date": "2026-12-28",
+   "source": "pec",
+   "fetchedAt": "2026-12-29T07:18:11.601665+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "0648c4e677ffc77c74e72b8bbfcf2d4f5544d76a2b5303196ba9256d8fcb091c",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n为加强集成电路产业人才培养，深化集成电路产教融合、校企合作，贯彻落实国家集成电路发展战略部署，为集成电路产业发展提供丰富的人才储备，2027年第十一届全国大学生集成电路创新创业大赛（以下简称“集创赛”）已正式启动。具体通知如下：\n一、大赛宗旨\n大赛以服务集成电路产业发展需求为导向，以提升产业人才培养质量为目标，打造产学研用协同创新平台，将行业发展需求融入教学过程，提升在校大学生的创新实践能力、工程素质和团队协作精神，助力我国集成电路产业健康快速发展。\n二、组织架构\n主办单位：工业和信息化部人才交流中心\n总决赛承办单位：复旦大学、山东大学、济南市委人才工作领导小组办公室\n三、参赛对象\n我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。\n四、赛事安排\n本届大赛共设置初赛、分赛区决赛、全国总决赛三个赛程。若杯赛有特殊要求，以杯赛要求为准。\n我校不设置校内选拔赛，所有报名团队直接参加初赛。\n五、大赛报名\n（一）报名要求\n1、学生自行组队（可跨院组队），每个团队1-3人，每队指导教师1-2位。注意：报名表需学生所在学院盖章后方可上传至集创赛系统提交。\n2、每位同学最多可参加2个团队，各限报1个题目：企业命题30余项，限选1项；芯创成果方向开放命题4项，限选1项。\n3、参赛团队分为A组和B组。\nA组：团队成员均为本科生及以下。\nB组：团队成员中有一名或以上为研究生（硕士/博士）。\n请注意：部分赛题仅限A组或B组团队参赛，本科生身份以报名时状态为准。\n（二）报名时间及方式\n报名时间：即日起至2027年3月5日\n报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。\n注意1：报名时需要填写赛事负责人信息，我校集创赛负责人是微电子学院彭文博老师，需填写信息如下：\n彭文博/13636802887/电信学部微电子学院/院长助理、副教授（如果需要填写邮箱，请填写wpeng33@xjtu.edu.cn）\n注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）\n六、其他事项\n关于集创赛相关事宜可咨询微电子学院办公室，联系人及联系方式如下：\n联系人：彭文博、田惠莉\n联系电话：13636802887、029-82663426\n另：我校微电子学院的本科生或者研究生报名参赛时，报名表的盖章可自行前往微电子学院办公室说明情况盖章。\n学院公章每周一三五在兴庆校区西一楼二层236房间，每周二四在创新港校区四号巨构四层4022房间。寒假假期期间无法盖章，请在本学期寒假前或者下学期开学后前往盖章。\n电信学部微电子学院\n实践教学中心\n2026年12月28日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p class=\"vsbcontent_start\">各学院（部、中心）及有关单位：</p> \r\n   <p>为加强集成电路产业人才培养，深化集成电路产教融合、校企合作，贯彻落实国家集成电路发展战略部署，为集成电路产业发展提供丰富的人才储备，2027年第十一届全国大学生集成电路创新创业大赛（以下简称“集创赛”）已正式启动。具体通知如下：</p> \r\n   <p><strong>一、大赛宗旨</strong></p> \r\n   <p>大赛以服务集成电路产业发展需求为导向，以提升产业人才培养质量为目标，打造产学研用协同创新平台，将行业发展需求融入教学过程，提升在校大学生的创新实践能力、工程素质和团队协作精神，助力我国集成电路产业健康快速发展。</p> \r\n   <p><strong>二、组织架构</strong></p> \r\n   <p>主办单位：工业和信息化部人才交流中心</p> \r\n   <p>总决赛承办单位：复旦大学、山东大学、济南市委人才工作领导小组办公室</p> \r\n   <p><strong>三、参赛对象</strong></p> \r\n   <p>我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。</p> \r\n   <p><strong>四、赛事安排</strong></p> \r\n   <p>本届大赛共设置初赛、分赛区决赛、全国总决赛三个赛程。若杯赛有特殊要求，以杯赛要求为准。</p> \r\n   <p><strong>我校不设置校内选拔赛，所有报名团队直接参加初赛</strong>。</p> \r\n   <p><strong>五、大赛报名</strong></p> \r\n   <p><strong>（一）报名要求</strong></p> \r\n   <p>1、学生自行组队（可跨院组队），每个团队1-3人，每队指导教师1-2位。注意：<strong>报名表需学生所在学院盖章后方可上传至集创赛系统提交</strong>。</p> \r\n   <p>2、每位同学最多可参加2个团队，各限报1个题目：企业命题30余项，限选1项；芯创成果方向开放命题4项，限选1项。</p> \r\n   <p>3、参赛团队分为A组和B组。</p> \r\n   <p>A组：团队成员均为本科生及以下。</p> \r\n   <p>B组：团队成员中有一名或以上为研究生（硕士/博士）。</p> \r\n   <p>请注意：部分赛题仅限A组或B组团队参赛，本科生身份以报名时状态为准。</p> \r\n   <p><strong>（二）报名时间及方式</strong></p> \r\n   <p>报名时间：即日起至2027年3月5日</p> \r\n   <p>报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。</p> \r\n   <p><strong>注意1</strong><strong>：</strong>报名时需要填写赛事负责人信息，我校集创赛负责人是微电子学院彭文博老师，需填写信息如下：</p> \r\n   <p>彭文博/13636802887/电信学部微电子学院/院长助理、副教授（如果需要填写邮箱，请填写wpeng33@xjtu.edu.cn）</p> \r\n   <p><strong>注意2</strong><strong>：</strong>请各位报名参赛的同学扫码或者搜索群号（<strong>QQ</strong><strong>群号：922521872</strong>）加入“27年西安交大集创赛”QQ群（二维码如下图所示）</p> \r\n   <p style=\"text-align: center\"><img src=\"http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png\" width=\"300\" height=\"380\" border=\"0\" vspace=\"0\" hspace=\"0\" title=\"\" alt=\"\" vsbhref=\"vurl\" vurl=\"/_vsl/729508D0B96FC83404493E3C183B9504/E9B63AD9/F788\" vheight=\" 380px\" vwidth=\" 300px\" orisrc=\"http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png\" class=\"img_vsb_content\" style=\"width: 300px; height: 380px;\"></p> \r\n   <p><strong>六、其他事项</strong></p> \r\n   <p>关于集创赛相关事宜可咨询微电子学院办公室，联系人及联系方式如下：</p> \r\n   <p>联系人：彭文博、田惠莉</p> \r\n   <p>联系电话：13636802887、029-82663426</p> \r\n   <p>另：我校微电子学院的本科生或者研究生报名参赛时，报名表的盖章可自行前往微电子学院办公室说明情况盖章。</p> \r\n   <p>学院公章每周一三五在兴庆校区西一楼二层236房间，每周二四在创新港校区四号巨构四层4022房间。寒假假期期间无法盖章，请在本学期寒假前或者下学期开学后前往盖章。</p> \r\n   <p><br></p> \r\n   <p style=\"text-align: right;\">电信学部微电子学院</p> \r\n   <p style=\"text-align: right;\">实践教学中心</p> \r\n   <p class=\"vsbcontent_end\">2026年12月28日</p> \r\n  </div>",
+   "bodyLen": 1208,
+   "excerpt": "各学院（部、中心）及有关单位： 为加强集成电路产业人才培养，深化集成电路产教融合、校企合作，贯彻落实国家集成电路发展战略部署，为集成电路产业发展提供丰富的人才储备，2027年第十一届全国大学生集成电路创新创业大赛（以下简称“集创赛”）已正式启动。具体通知如下： 一、大赛宗旨 大赛以服务集成电路产业发展需求为导向，以提升产业人才培养质量为目标，打造产学研用协同创新平台，将行业发展需求融入教学过程，提升在校大学生的创新实践能力、工程素质和团队协作精神，助力我国集成电路产业健康快速发展。 二、组织架构 主办单位：工业和信息化部人才交流中心 总决赛承办单位：复旦大学、山东大学、济南市委人才工作领导小组办公室 三、参赛对象 我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。 四、赛事安排 本届大赛共设置初赛、分赛区决赛、全国总决赛三个赛程。若杯赛有特殊要求，以杯赛要求为准。 我校不设置校内选拔赛，所有报名团队直接参加初赛。",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "为加强集成电路产业人才培养，深化集成电路产教融合、校企合作，贯彻落实国家集成电路发展战略部署，为集成电路产业发展提供丰富的人才储备，2027年第十一届全国大学生集成电路创新创业大赛（以下简称“集创赛”）已正式启动。具体通知如下：",
+    "一、大赛宗旨",
+    "大赛以服务集成电路产业发展需求为导向，以提升产业人才培养质量为目标，打造产学研用协同创新平台，将行业发展需求融入教学过程，提升在校大学生的创新实践能力、工程素质和团队协作精神，助力我国集成电路产业健康快速发展。",
+    "二、组织架构",
+    "主办单位：工业和信息化部人才交流中心",
+    "总决赛承办单位：复旦大学、山东大学、济南市委人才工作领导小组办公室",
+    "三、参赛对象",
+    "我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。",
+    "四、赛事安排",
+    "本届大赛共设置初赛、分赛区决赛、全国总决赛三个赛程。若杯赛有特殊要求，以杯赛要求为准。",
+    "我校不设置校内选拔赛，所有报名团队直接参加初赛。",
+    "五、大赛报名",
+    "（一）报名要求",
+    "1、学生自行组队（可跨院组队），每个团队1-3人，每队指导教师1-2位。注意：报名表需学生所在学院盖章后方可上传至集创赛系统提交。",
+    "2、每位同学最多可参加2个团队，各限报1个题目：企业命题30余项，限选1项；芯创成果方向开放命题4项，限选1项。",
+    "3、参赛团队分为A组和B组。",
+    "A组：团队成员均为本科生及以下。",
+    "B组：团队成员中有一名或以上为研究生（硕士/博士）。",
+    "请注意：部分赛题仅限A组或B组团队参赛，本科生身份以报名时状态为准。",
+    "（二）报名时间及方式",
+    "报名时间：即日起至2027年3月5日",
+    "报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。",
+    "注意1：报名时需要填写赛事负责人信息，我校集创赛负责人是微电子学院彭文博老师，需填写信息如下：",
+    "彭文博/13636802887/电信学部微电子学院/院长助理、副教授（如果需要填写邮箱，请填写wpeng33@xjtu.edu.cn）",
+    "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）",
+    "六、其他事项",
+    "关于集创赛相关事宜可咨询微电子学院办公室，联系人及联系方式如下：",
+    "联系人：彭文博、田惠莉",
+    "联系电话：13636802887、029-82663426",
+    "另：我校微电子学院的本科生或者研究生报名参赛时，报名表的盖章可自行前往微电子学院办公室说明情况盖章。",
+    "学院公章每周一三五在兴庆校区西一楼二层236房间，每周二四在创新港校区四号巨构四层4022房间。寒假假期期间无法盖章，请在本学期寒假前或者下学期开学后前往盖章。",
+    "电信学部微电子学院",
+    "实践教学中心",
+    "2026年12月28日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    }
+   ],
+   "images": [
+    {
+     "url": "http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+     "alt": "",
+     "context": "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）"
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "及联系方式如下",
+   "phone": "13636802887",
+   "email": "wpeng33@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-29T07:18:11.601665+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+   "title": "关于开展大学生创新创业训练计划——2027年产业命题征集工作的通知",
+   "site": "实践教学中心",
+   "date": "2026-12-28",
+   "source": "pec_projects",
+   "fetchedAt": "2026-12-29T07:18:11.592607+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "515e91475ee11294b34fb4654c6a5b2dc144b0ca4c0edf851947414b1886b8ed",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n为贯彻落实教育部、陕西省教育厅对人才培养工作的相关部署，积极响应学校号召，在实践中深化创新创业育人体系建设，扎实推进校地企一体联动、产学研深度融合，现启动 2027 年大学生创新创业训练计划项目（以下统称 “大创项目”）产业命题征集工作，请各学院按照通知要求，认真组织命题征集工作，有关注意事项通知如下：\n一、 命题简介\n产业命题旨在将学术研究与企业需求紧密地结合起来，培养学生的创新意识，增强学生的实践能力，促使学生提前了解行业信息，浸润式培养学生解决实际问题的能力。\n二、 征集原则\n鼓励各学院依托校企共建的研究院（中心），积极对接行业龙头、专精特新等企业，遵循难度相适宜、执行可操作的原则征集命题，学生以“真题真做”“揭榜挂帅”的形式进行申报。同一命题鼓励多个团队申报，比优考核。\n难度相适宜：\n（1）企业基于发展中的实际问题，搭建“目标明确，路径开放”的命题库。\n（2）学院对题目进行评估优化，遴选出难度适宜本科生一年内完成的命题。\n执行可操作：\n（1）学院匹配老师组织带领有意向有能力的本科生申报，每题应至少有两个及以上团队申报。\n（2）学校将配套政策、资源、经费，鼓励师生选择产业命题。\n三、 征集要求\n1、产业命题应聚焦国家“十五五”规划战略新兴产业方向，倡导新技术、新产品、新业态、新模式。围绕新工科、新医科、新农科、新文科对应的产业和行业领域，基于企业发展真实需求进行申报。\n2、命题须健康合法，弘扬正能量，知识产权清晰，无任何不良信息，无侵权违法等行为。\n3、企业应对合作命题提供经费及软硬件资源支持，学校将按照1:1经费配套支持项目开展，上限不超过立项级别对应的学校资助金额标准。\n4、鼓励企业将合作命题转化为中国国际大学生创新大赛（原“互联网+”大赛）产业赛道命题（可参考2026年中国国际大学生创新大赛产业赛道命题，见附件1）。\n四、 工作流程\n1、通知发布即日起，各学院应根据任务指标（见附件2）征集命题并填写产业命题征集表（见附件3）。\n2、学院组织专家按照审核要点（见附件4）进行命题遴选评估，填写产业命题汇总得分表（见附件5）。\n3、学院于1月14日（周四）前将产业命题征集表及产业命题汇总得分表发送至联系人邮箱。\n3、产业命题经汇总、审核后公布，并面向全校征集团队申报。\n4、产业命题项目的立项、中期考核、结题验收由对接学院组织校内专家与企业专家共同评审。\n五、 激励政策\n1、产业命题项目优先推荐为国家级、省级项目。\n2、建议各学院在核算产业命题项目指导教师工作量时，可参照常规项目的1.5倍予以计算，具体由学院审定。\n3、对命题质量高、协作配合好的合作企业，授予“优秀合作伙伴”称号；对投入深入、指导成效显著的企业导师，颁发“优秀企业导师”证书。\n4、学校将依据各学院大创项目产业命题的立项、执行、完成情况对学院的大创组织管理工作进行考核，评选组织工作先进集体和先进个人，并在人才培养绩效核算时予以政策倾斜。\n六、 联系方式\n联系人：丁老师 联系电话：82663872 办公室：工程坊A区513\n电子邮箱：dingxq@xjtu.edu.cn\n附件1：2026年中国国际大学生创新大赛产业赛道命题赛道入选命题名单\n附件2：各学院大创项目产业命题征集数量指标\n附件3：西安交通大学“大学生创新训练项目”产业命题征集表\n附件4：产业命题赛道命题评审要点\n附件5：西安交通大学“大学生创新训练项目”产业命题汇总得分表\n实践教学中心\n2026年12月28日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">各学院（部、中心）及有关单位：</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">为贯彻落实教育部、陕西省教育厅对人才培养工作的相关部署，积极响应学校号召，在实践中深化创新创业育人体系建设，扎实推进校地企一体联动、产学研深度融合，现启动</span> <span style=\"font-family:仿宋\">2027 年大学生创新创业训练计划项目（以下统称 “大创项目”）产业命题征集工作，请各学院按照通知要求，认真组织命题征集工作，有关注意事项通知如下：</span></span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family: 仿宋;font-size: 19px\">一、 </span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">命题简介</span></p> \r\n   <p style=\"text-indent:37px;line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">产业命题旨在</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">将学术研究与企业需求紧密地结合起来，</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">培养学生的创新意识，</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">增强学生的实践能力</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">，促使学生提前了解行业信息，</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">浸润式培养学生解决实际问题的能力。</span> </span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family: 仿宋;font-size: 19px\">二、 </span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">征集原则</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">鼓励</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">各学院依托校企共建的研究院（中心），</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">积极对接</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">行业龙头、专精特新等</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">企业，</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">遵循</span><strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">难度相适宜、执行可操作</span></strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">的原则</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">征集命题，学生以</span><span style=\"font-family:仿宋\">“真题真做”“揭榜挂帅”的形式进行申报。</span></span><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">同一命题鼓励多个团队申报，比优考核。</span></strong></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">难度</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">相适宜：</span></strong></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">（</span><span style=\"font-family:仿宋\">1）企业基于发展中的实际问题，搭建“目标明确，路径开放”的命题库。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">（</span><span style=\"font-family:仿宋\">2）学院对题目进行评估优化，遴选出难度适宜本科生一年内完成的命题。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">执行</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">可操作：</span></strong></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">（</span><span style=\"font-family:仿宋\">1）学院匹配老师组织带领有意向有能力的本科生申报，每题应至少有两个及以上团队申报。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">（</span><span style=\"font-family:仿宋\">2）学校将配套政策、资源、经费，鼓励师生选择产业命题。</span></span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family: 仿宋;font-size: 19px\">三、 </span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">征集要求</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">1、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">命题应聚焦国家</span><span style=\"font-family:仿宋\">“十</span></span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">五</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">五</span><span style=\"font-family:仿宋\">”规划战略新兴产业方向，倡导新技术、新产品、新业态、新模式。围绕新工科、新医科、新农科、新文科对应的产业和行业领域，基于企业发展真实需求进行申报。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">2、命题须健康合法，弘扬正能量，知识产权清晰，无任何不良信息，无侵权违法等行为。</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">3、企业应对合作命题提供经费及软硬件资源支持，学校将按照</span><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">1:1经费配套</span></strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">支持项目开展，上限不超过立项级别对应的学校资助金额标准。</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">4、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">鼓励企业将合作命题转化为中国国际大学生创新大赛（原</span><span style=\"font-family:仿宋\">“互联网+”大赛）产业赛道命题（可参考2</span></span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">02</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">6</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">年中国国际大学生创新大赛</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">产业赛道命题，见附件</span><span style=\"font-family:仿宋\">1）。</span></span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family: 仿宋;font-size: 19px\">四、 </span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">工作流程</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">1、通知发布即日起，各学院应根据任务指标</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">（见附件</span><span style=\"font-family:仿宋\">2）</span></span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">征集命题并填写</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">命题征集表（见附件</span><span style=\"font-family:仿宋\">3）。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">2、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">学院组织专家按照审核要点（见附件</span><span style=\"font-family:仿宋\">4）进行命题遴选评估，</span></span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">填写</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">产业命题汇总得分表（见附件</span><span style=\"font-family:仿宋\">5）。</span></span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">3、学院于</span><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">1</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">月</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">14</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">日（周</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">四</span></strong><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">）</span></strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">前将</span><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业命题征集表</span></strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">及</span><strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业命题汇总得分表</span></strong><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">发送至联系人邮箱。</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">3、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">命题经汇总、审核后公布，并面向全校征集团队申报。</span></p> \r\n   <p style=\"text-indent: 37px;vertical-align: baseline;line-height: 150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">4、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">命题项目的立项、中期考核、结题验收由对接学院组织校内专家与企业专家</span><strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">共同评审</span></strong><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">。</span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family:仿宋;font-size:19px\">五、 </span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">激励政策</span></p> \r\n   <p style=\"text-indent:32px;line-height:150%\"><span style=\"font-family:仿宋;font-size:19px\">1、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">命题项目优先推荐为国家级、省级项目。</span></p> \r\n   <p style=\"margin-top: 7px;margin-bottom: 7px;margin-left: 0;text-indent: 32px;line-height: 150%\"><span style=\"font-family:仿宋;font-size:19px\">2、</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">建议各学院在核算产业命题项目指导教师工作量时，可参照常规项目的</span><span style=\"font-family:仿宋\">1.5倍予以计算，具体由学院审定。</span></span></p> \r\n   <p style=\"text-indent:32px;line-height:150%\"><span style=\"font-family: 仿宋;font-size: 19px\">3、</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">对命题质量高、协作配合好的合作企业，授予</span><span style=\"font-family:仿宋\">“优秀合作伙伴”称号；对投入深入、指导成效显著的企业导师，颁发“优秀企业导师”证书。</span></span></p> \r\n   <p style=\"text-indent:32px;line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">4</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">、学校将依据各学院大创项目</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">命题的立项、执行、完成情况对学院的大创组织管理工作进行考核，</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">评选组织工作先进集体和先进个人，并在</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">人才培养绩效核算时予以政策倾斜</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">。</span></p> \r\n   <p style=\"margin-left:32px;line-height:150%\"><span style=\"font-family:仿宋;font-size:19px\">六、 </span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">联系方式</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">联系人：丁老师</span> <span style=\"font-family:仿宋\">联系电话：</span><span style=\"font-family:仿宋\">82663872 办公室：工程坊A区513</span></span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\"><span style=\"font-family:仿宋\">电子邮箱：</span><span style=\"font-family:仿宋\">dingxq</span></span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">@</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">xjtu</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">.</span><span style=\"font-family: 仿宋;line-height: 150%;font-size: 19px\">edu.cn</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">附件</span><span style=\"font-family:仿宋\">1：2</span></span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">02</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">6</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">年中国国际大学生创新大赛</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业赛道命题</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">赛道入选命题名单</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">附件</span><span style=\"font-family:仿宋\">2：各学院大创项目产业命题征集数量指标</span></span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">附件</span><span style=\"font-family:仿宋\">3：西安交通大学“大学生创新训练项目”</span></span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">命题征集表</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">附件</span><span style=\"font-family:仿宋\">4：</span></span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">命题赛道命题评审要点</span></p> \r\n   <p style=\"text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\"><span style=\"font-family:仿宋\">附件</span><span style=\"font-family:仿宋\">5：西安交通大学“大学生创新训练项目”</span></span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">产业</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">命题汇总得分表</span></p> \r\n   <p style=\"text-align:right;text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">实践教学中心</span></p> \r\n   <p style=\"text-align:right;text-indent:28px;line-height:150%\"><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">202</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">6</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">年</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">12</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">月</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">28</span><span style=\"font-family:仿宋;line-height:150%;font-size:19px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 1460,
+   "excerpt": "各学院（部、中心）及有关单位： 为贯彻落实教育部、陕西省教育厅对人才培养工作的相关部署，积极响应学校号召，在实践中深化创新创业育人体系建设，扎实推进校地企一体联动、产学研深度融合，现启动 2027 年大学生创新创业训练计划项目（以下统称 “大创项目”）产业命题征集工作，请各学院按照通知要求，认真组织命题征集工作，有关注意事项通知如下： 一、 命题简介 产业命题旨在将学术研究与企业需求紧密地结合起来，培养学生的创新意识，增强学生的实践能力，促使学生提前了解行业信息，浸润式培养学生解决实际问题的能力。 二、 征集原则 鼓励各学院依托校企共建的研究院（中心），积极对接行业龙头、专精特新等企业，遵循难度相适宜、执行可操作的原则征集命题，学生以“真题真做”“揭榜挂帅”的形式进行申报。同一命题鼓励多个团队申报，比优考核。 难度相适宜： （1）企业基于发展中的实际问题，搭建“目标明确，路径开放”的命题库。 （2）学院对题目进行评估优化，遴选出难度适宜本科生一年内完成的命题。",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "为贯彻落实教育部、陕西省教育厅对人才培养工作的相关部署，积极响应学校号召，在实践中深化创新创业育人体系建设，扎实推进校地企一体联动、产学研深度融合，现启动 2027 年大学生创新创业训练计划项目（以下统称 “大创项目”）产业命题征集工作，请各学院按照通知要求，认真组织命题征集工作，有关注意事项通知如下：",
+    "一、 命题简介",
+    "产业命题旨在将学术研究与企业需求紧密地结合起来，培养学生的创新意识，增强学生的实践能力，促使学生提前了解行业信息，浸润式培养学生解决实际问题的能力。",
+    "二、 征集原则",
+    "鼓励各学院依托校企共建的研究院（中心），积极对接行业龙头、专精特新等企业，遵循难度相适宜、执行可操作的原则征集命题，学生以“真题真做”“揭榜挂帅”的形式进行申报。同一命题鼓励多个团队申报，比优考核。",
+    "难度相适宜：",
+    "（1）企业基于发展中的实际问题，搭建“目标明确，路径开放”的命题库。",
+    "（2）学院对题目进行评估优化，遴选出难度适宜本科生一年内完成的命题。",
+    "执行可操作：",
+    "（1）学院匹配老师组织带领有意向有能力的本科生申报，每题应至少有两个及以上团队申报。",
+    "（2）学校将配套政策、资源、经费，鼓励师生选择产业命题。",
+    "三、 征集要求",
+    "1、产业命题应聚焦国家“十五五”规划战略新兴产业方向，倡导新技术、新产品、新业态、新模式。围绕新工科、新医科、新农科、新文科对应的产业和行业领域，基于企业发展真实需求进行申报。",
+    "2、命题须健康合法，弘扬正能量，知识产权清晰，无任何不良信息，无侵权违法等行为。",
+    "3、企业应对合作命题提供经费及软硬件资源支持，学校将按照1:1经费配套支持项目开展，上限不超过立项级别对应的学校资助金额标准。",
+    "4、鼓励企业将合作命题转化为中国国际大学生创新大赛（原“互联网+”大赛）产业赛道命题（可参考2026年中国国际大学生创新大赛产业赛道命题，见附件1）。",
+    "四、 工作流程",
+    "1、通知发布即日起，各学院应根据任务指标（见附件2）征集命题并填写产业命题征集表（见附件3）。",
+    "2、学院组织专家按照审核要点（见附件4）进行命题遴选评估，填写产业命题汇总得分表（见附件5）。",
+    "3、学院于1月14日（周四）前将产业命题征集表及产业命题汇总得分表发送至联系人邮箱。",
+    "3、产业命题经汇总、审核后公布，并面向全校征集团队申报。",
+    "4、产业命题项目的立项、中期考核、结题验收由对接学院组织校内专家与企业专家共同评审。",
+    "五、 激励政策",
+    "1、产业命题项目优先推荐为国家级、省级项目。",
+    "2、建议各学院在核算产业命题项目指导教师工作量时，可参照常规项目的1.5倍予以计算，具体由学院审定。",
+    "3、对命题质量高、协作配合好的合作企业，授予“优秀合作伙伴”称号；对投入深入、指导成效显著的企业导师，颁发“优秀企业导师”证书。",
+    "4、学校将依据各学院大创项目产业命题的立项、执行、完成情况对学院的大创组织管理工作进行考核，评选组织工作先进集体和先进个人，并在人才培养绩效核算时予以政策倾斜。",
+    "六、 联系方式",
+    "联系人：丁老师 联系电话：82663872 办公室：工程坊A区513",
+    "电子邮箱：dingxq@xjtu.edu.cn",
+    "附件1：2026年中国国际大学生创新大赛产业赛道命题赛道入选命题名单",
+    "附件2：各学院大创项目产业命题征集数量指标",
+    "附件3：西安交通大学“大学生创新训练项目”产业命题征集表",
+    "附件4：产业命题赛道命题评审要点",
+    "附件5：西安交通大学“大学生创新训练项目”产业命题汇总得分表",
+    "实践教学中心",
+    "2026年12月28日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    },
+    {
+     "type": "paragraph",
+     "index": 35
+    },
+    {
+     "type": "paragraph",
+     "index": 36
+    },
+    {
+     "type": "paragraph",
+     "index": 37
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748613",
+     "text": "附件1：中国国际大学生创新大赛（2026）产业赛道企业命题入选名单.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748614",
+     "text": "附件2：各学院大创项目企业命题征集数量指标.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748615",
+     "text": "附件3：西安交通大学“大学生创新训练项目”企业命题征集表.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748616",
+     "text": "附件4：企业命题赛道命题评审要点.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748617",
+     "text": "附件5：西安交通大学“大学生创新训练项目”企业命题汇总得分表.xlsx",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748613",
+     "text": "附件1：中国国际大学生创新大赛（2026）产业赛道企业命题入选名单.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748614",
+     "text": "附件2：各学院大创项目企业命题征集数量指标.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748615",
+     "text": "附件3：西安交通大学“大学生创新训练项目”企业命题征集表.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748616",
+     "text": "附件4：企业命题赛道命题评审要点.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748617",
+     "text": "附件5：西安交通大学“大学生创新训练项目”企业命题汇总得分表.xlsx",
+     "kind": "file"
+    }
+   ],
+   "contact": "邮箱",
+   "phone": "",
+   "email": "dingxq@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-29T07:18:11.592607+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+   "title": "关于开展西安交通大学2026年首批基于思源学堂的AI课程培育项目结题验收工作的通知",
+   "site": "教务处",
+   "date": "2026-12-28",
+   "source": "jwc",
+   "fetchedAt": "2026-12-29T07:18:10.049221+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "809809314c259f3aef656a3abac2e7a22a8838d15b8f9835e44594b776ae1c3f",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n根据《关于公布西安交通大学2026年首批基于思源学堂的AI课程培育项目立项结果的通知》(西交教〔2026〕36号）要求，现开展培育项目结题验收工作，具体安排如下：\n一、检查范围\n首批基于思源学堂的AI课程培育项目（附件1）。\n二、验收材料提交\n1.项目结题报告\n各项目需填写《西安交通大学2026年首批基于思源学堂的AI课程培育项目结题报告》（附件2），经所在学院教学院长签字盖章后提交。\n2.智能体展示视频\n要求只展示课程智能体建设及应用成果，不超过2分钟。\n3.项目讲解视频\n展示课程教学评价反馈改进情况，要求提供不超过5页教改成效的ppt讲解录屏，不超过2分钟。\n以上验收材料于1月6日前通过学校本科教学项目管理系统（https://jxxmgl.xjtu.edu.cn/）提交。\n请各项目组高度重视，认真对项目进行总结，做好本次结题工作，验收不合格项目将不得申报后续AI课程培育项目立项。\n联系人：唐卓悦\n联系电话：82668178\n附件：1.2026年首批基于思源学堂的AI课程培育项目立项名单\n2.西安交通大学2026年首批基于思源学堂的AI课程培育项目结题报告\n教务处\n2026年12月28日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p><span style=\"font-family:仿宋_gb2312;font-size:21px\">各学院（部、中心）</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">及有关单位</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">：</span></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">根据《关于公布西安交通大学</span><span style=\"font-family:仿宋_GB2312\">2026年首批基于思源学堂的AI课程培育项目立项结果的通知》(西交教〔2026〕36号）要求，现开展培育项目结题验收工作，</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">具体安排如下：</span></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:黑体;font-size:21px\">一、</span><span style=\"font-family:黑体;font-size:21px\">检查范围</span></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">首批基于思源学堂的</span><span style=\"font-family:仿宋_GB2312\">AI课程培育项目（附件1）。</span></span></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:黑体;font-size:21px\">二、</span><span style=\"font-family:黑体;font-size:21px\">验收材料提交</span></p> \r\n   <p style=\"text-indent: 43px\"><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">1.项目结题报告</span></strong></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">各项目需填写</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">《</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">西安交通大学</span><span style=\"font-family:仿宋_GB2312\">2026年首批基于思源学堂的AI课程培育项目结题</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">报告》</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">（</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">附件</span><span style=\"font-family:仿宋_GB2312\">2</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">），</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">经所在学院教学院长签字盖章</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">后提交。</span></p> \r\n   <p style=\"text-indent: 43px\"><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">2.智能体展示视频</span></strong></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">要求只展示课程智能体建设及应用成果，不超过</span><span style=\"font-family:仿宋_GB2312\">2分钟。</span></span></p> \r\n   <p style=\"text-indent: 43px\"><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">3.项目讲解视频</span></strong></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">展示课程教学评价反馈改进情况，要求提供不超过</span><span style=\"font-family:仿宋_GB2312\">5页教改成效的ppt讲解录屏，不超过2分钟。</span></span></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">以上验收材料</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">于</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">1</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">6</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日前</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">通过</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">学校本科教学项目管理</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">系统（</span><span style=\"font-family:仿宋_GB2312\">https://jxxmgl.xjtu.edu.cn/）提交。</span></span></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">请各项目组高度重视，认真对项目进行总结，做好本次结题工作，验收不合格项目将不得申报后续</span><span style=\"font-family:仿宋_GB2312\">AI课程培育项目立项。</span></span></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">联系人：唐卓悦</span></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">联系电话：</span><span style=\"font-family:仿宋_GB2312\">82668178</span></span></p> \r\n   <p><br></p> \r\n   <p style=\"text-indent: 43px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">附件</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">：</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">1.2026年首批基于思源学堂的AI课程培育项目立项名单</span></p> \r\n   <p style=\"text-indent: 85px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">  2.西安交通大学2026年首批基于思源学堂的AI课程培育项目结题</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">报告</span></p> \r\n   <p><br></p> \r\n   <p style=\"text-align:right;text-autospace:ideograph-numeric;\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">教务处</span></p> \r\n   <p style=\"text-align:right;text-autospace:ideograph-numeric;\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">2026年</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">12</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">月</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">28</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 519,
+   "excerpt": "各学院（部、中心）及有关单位： 根据《关于公布西安交通大学2026年首批基于思源学堂的AI课程培育项目立项结果的通知》(西交教〔2026〕36号）要求，现开展培育项目结题验收工作，具体安排如下： 一、检查范围 首批基于思源学堂的AI课程培育项目（附件1）。 二、验收材料提交 1.项目结题报告 各项目需填写《西安交通大学2026年首批基于思源学堂的AI课程培育项目结题报告》（附件2），经所在学院教学院长签字盖章后提交。 2.智能体展示视频 要求只展示课程智能体建设及应用成果，不超过2分钟。 3.项目讲解视频 展示课程教学评价反馈改进情况，要求提供不超过5页教改成效的ppt讲解录屏，不超过2分钟。 以上验收材料于1月6日前通过学校本科教学项目管理系统（https://jxxmgl.xjtu.edu.cn/）提交。 请各项目组高度重视，认真对项目进行总结，做好本次结题工作，验收不合格项目将不得申报后续AI课程培育项目立项。",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "根据《关于公布西安交通大学2026年首批基于思源学堂的AI课程培育项目立项结果的通知》(西交教〔2026〕36号）要求，现开展培育项目结题验收工作，具体安排如下：",
+    "一、检查范围",
+    "首批基于思源学堂的AI课程培育项目（附件1）。",
+    "二、验收材料提交",
+    "1.项目结题报告",
+    "各项目需填写《西安交通大学2026年首批基于思源学堂的AI课程培育项目结题报告》（附件2），经所在学院教学院长签字盖章后提交。",
+    "2.智能体展示视频",
+    "要求只展示课程智能体建设及应用成果，不超过2分钟。",
+    "3.项目讲解视频",
+    "展示课程教学评价反馈改进情况，要求提供不超过5页教改成效的ppt讲解录屏，不超过2分钟。",
+    "以上验收材料于1月6日前通过学校本科教学项目管理系统（https://jxxmgl.xjtu.edu.cn/）提交。",
+    "请各项目组高度重视，认真对项目进行总结，做好本次结题工作，验收不合格项目将不得申报后续AI课程培育项目立项。",
+    "联系人：唐卓悦",
+    "联系电话：82668178",
+    "附件：1.2026年首批基于思源学堂的AI课程培育项目立项名单",
+    "2.西安交通大学2026年首批基于思源学堂的AI课程培育项目结题报告",
+    "教务处",
+    "2026年12月28日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748640",
+     "text": "附件1：2026年首批基于思源学堂的AI课程培育项目立项名单.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748641",
+     "text": "附件2 西安交通大学2026年首批基于思源学堂的AI课程培育项目结题报告.doc",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748640",
+     "text": "附件1：2026年首批基于思源学堂的AI课程培育项目立项名单.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748641",
+     "text": "附件2 西安交通大学2026年首批基于思源学堂的AI课程培育项目结题报告.doc",
+     "kind": "file"
+    }
+   ],
+   "contact": "唐卓悦",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-29T07:18:10.049221+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1093/10751.htm",
+   "title": "关于2026-2027学年第一学期机械制图、工程制图、工程图学、设计特征表达课程答疑的通知",
+   "site": "教务处",
+   "date": "2026-12-29",
+   "source": "jwc_kcap",
+   "fetchedAt": "2026-12-29T07:18:10.048619+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "c6c1cc37bc992b34abe9e19fee4c8f07ec59f78487d7d7f9bf63f7fa53132dce",
+   "contentParserVersion": 2,
+   "body": "各相关同学：\n为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排相关课程期末集中答疑，相关事宜通知如下：\n请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！\n机械工程学院\n2026年12月29日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"margin: 0px; padding: 0px; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 0px; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">各相关同学：</span></p> \r\n   <p style=\"margin: 0px; padding: 0px; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排相关课程期末集中答疑，相关事宜通知如下：</span></p> \r\n   <p style=\"margin: 0px; padding: 0px; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\"></span></p> \r\n   <p style=\"text-align: center;\"><img width=\"700\" src=\"https://jwc.xjtu.edu.cn/__local/D/39/54/0B0D47E45CA58677703DCC2A931_B3DD40B5_2817D.jpg\" vsbhref=\"vurl\" vurl=\"/_vsl/D39540B0D47E45CA58677703DCC2A931/B3DD40B5/2817D\" vheight=\"\" vwidth=\"700\" orisrc=\"https://jwc.xjtu.edu.cn/__local/D/39/54/0B0D47E45CA58677703DCC2A931_B3DD40B5_2817D.jpg\" class=\"img_vsb_content\"></p> \r\n   <p style=\"margin: 0px; padding: 0px; text-align: left; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！</span></p> \r\n   <p style=\"margin: 0px; padding: 0px; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\"><br style=\"margin: 0px; padding: 0px; box-sizing: border-box;\"></span></p> \r\n   <p style=\"margin: 0px; padding: 0px; text-align: right; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">机械工程学院</span></p> \r\n   <p style=\"margin: 0px; padding: 0px; text-align: right; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">2026年12月29日</span></p> \r\n   <p style=\"margin: 0px; padding: 0px; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\"></span></p> \r\n   <p> </p> \r\n  </div>",
+   "bodyLen": 157,
+   "excerpt": "各相关同学： 为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排相关课程期末集中答疑，相关事宜通知如下： 请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！ 机械工程学院 2026年12月29日",
+   "paragraphs": [
+    "各相关同学：",
+    "为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排相关课程期末集中答疑，相关事宜通知如下：",
+    "请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！",
+    "机械工程学院",
+    "2026年12月29日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    }
+   ],
+   "images": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/__local/D/39/54/0B0D47E45CA58677703DCC2A931_B3DD40B5_2817D.jpg",
+     "alt": "",
+     "context": "为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排相关课程期末集中答疑，相关事宜通知如下："
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-29T07:18:10.048619+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+   "title": "关于2026-2027学年第一学期机械设计基础课程期末答疑安排的通知",
+   "site": "教务处",
+   "date": "2026-12-29",
+   "source": "jwc_kcap",
+   "fetchedAt": "2026-12-29T07:18:10.047720+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "5322e4f574a734f4018e23d84b8bbb42c6a33ade3a1b4344182149883ad395a8",
+   "contentParserVersion": 2,
+   "body": "各相关同学：\n为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排本课程期末集中答疑，相关事宜通知如下：\n答 疑 时 间\n答 疑 教 师\n1月8日（星期五）\n上午 8:30 ~ 11:30\n施 虎、曹宏瑞、杨志勃\n1月8日（星期五）\n下午15:00 ~ 18:00\n武通海、庄 健、崔健磊\n1月9日（星期六）\n上午 8:30 ~ 11:30\n鲁中良、王恪典、陈贵敏\n1月9日（星期六）\n下午15:00 ~ 18:00\n吴九汇、王小鹏、刘 恒\n答疑地点：西2—西121（机械设计基础实验教学中心零件陈列室）\n线上答疑：https://www.icourse163.org/course/XJTU-1001595002，可随时在讨论区发布问题，教师会及时答复！\n请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！\n机械工程学院\n2026年12月29日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"margin: 0px; padding: 0px; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 0px; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">各相关同学：</span></p> \r\n   <p style=\"margin: 0px; padding: 0px; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排本课程期末集中答疑，相关事宜通知如下：</span></p> \r\n   <table width=\"899\" align=\"center\" cellspacing=\"0\"> \r\n    <tbody> \r\n     <tr class=\"firstRow\" style=\"height: 41px;\"> \r\n      <td width=\"543\" valign=\"center\" colspan=\"2\" style=\"padding: 0px 7px; border: 1px solid windowtext; border-image: none; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: 楷体_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 楷体_GB2312;\">答</span> <span style=\"font-family: 楷体_GB2312;\">疑</span> <span style=\"font-family: 楷体_GB2312;\">时</span> <span style=\"font-family: 楷体_GB2312;\">间</span></span></p></td> \r\n      <td width=\"356\" valign=\"center\" style=\"border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: 楷体_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 楷体_GB2312;\">答</span> <span style=\"font-family: 楷体_GB2312;\">疑</span> <span style=\"font-family: 楷体_GB2312;\">教</span> <span style=\"font-family: 楷体_GB2312;\">师</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 23px;\"> \r\n      <td width=\"280\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">1</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">月</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">8</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">日</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">（</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">星期五</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">）</span></span></p></td> \r\n      <td width=\"263\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">上午</span> 8:30 ~ 11:30</span></p></td> \r\n      <td width=\"356\" valign=\"center\" style=\"border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">施</span>  <span style=\"font-family: 仿宋_GB2312;\">虎</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">、</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">曹宏瑞、杨志勃</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 23px;\"> \r\n      <td width=\"280\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">1</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">月</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">8</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">日</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">（</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">星期五</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">）</span></span></p></td> \r\n      <td width=\"263\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">下午</span>15:</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">0</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">0 ~ 18:00</span></p></td> \r\n      <td width=\"356\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">武通海、庄</span>  <span style=\"font-family: 仿宋_GB2312;\">健、崔健磊</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 23px;\"> \r\n      <td width=\"280\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">1</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">月</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">9</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">日</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">（</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">星期六</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">）</span></span></p></td> \r\n      <td width=\"263\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">上午</span> 8:30 ~ 11:30</span></p></td> \r\n      <td width=\"356\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">鲁中良、王恪典、陈贵敏</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 14px;\"> \r\n      <td width=\"280\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">1</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">月</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">9</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">日</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">（</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">星期六</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">）</span></span></p></td> \r\n      <td width=\"263\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">下午</span>15:</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">0</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">0 ~ 18:00</span></p></td> \r\n      <td width=\"356\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">吴九汇</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">、</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">王小鹏、</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">刘</span>  <span style=\"font-family: 仿宋_GB2312;\">恒</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 40px;\"> \r\n      <td width=\"899\" valign=\"center\" colspan=\"3\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: justify; -ms-text-justify: inter-ideograph;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">答疑地点：</span></span><span style=\"font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">西</span><span style=\"font-family: 仿宋_GB2312;\">2—西121（机械设计基础实验教学中心零件陈列室）</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 40px;\"> \r\n      <td width=\"899\" valign=\"center\" colspan=\"3\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: justify; -ms-text-justify: inter-ideograph;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px;\"><span style=\"font-family: 仿宋_GB2312;\">线上答疑：</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px;\"><a href=\"https://www.icourse163.org/course/XJTU-1001595002\"><span style=\"font-family: 仿宋_GB2312;\">https://www.icourse163.org/course/XJTU-1001595002</span></a></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px;\"><span style=\"font-family: 仿宋_GB2312;\">，可随时在讨论区发布问题，教师会及时答复！</span></span></p></td> \r\n     </tr> \r\n    </tbody> \r\n   </table> \r\n   <p> </p> \r\n   <p style=\"margin: 0px; padding: 0px; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！</span></p> \r\n   <p style=\"margin: 0px; padding: 0px; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\"><br style=\"margin: 0px; padding: 0px; box-sizing: border-box;\"></span></p> \r\n   <p style=\"margin: 0px; padding: 0px; text-align: right; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">机械工程学院</span></p> \r\n   <p style=\"margin: 0px; padding: 0px; text-align: right; color: rgb(51, 51, 51); text-transform: none; line-height: 28px; text-indent: 2em; letter-spacing: normal; font-family: 微软雅黑; font-size: medium; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; background-color: rgb(247, 247, 247); font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><span style=\"margin: 0px; padding: 0px; font-family: 仿宋_gb2312, fangsong_gb2312; font-size: 21px; box-sizing: border-box;\">2026年12月29日</span></p> \r\n   <p> </p> \r\n  </div>",
+   "bodyLen": 432,
+   "excerpt": "各相关同学： 为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排本课程期末集中答疑，相关事宜通知如下： 答 疑 时 间 答 疑 教 师 1月8日（星期五） 上午 8:30 ~ 11:30 施 虎、曹宏瑞、杨志勃 1月8日（星期五） 下午15:00 ~ 18:00 武通海、庄 健、崔健磊 1月9日（星期六） 上午 8:30 ~ 11:30 鲁中良、王恪典、陈贵敏 1月9日（星期六） 下午15:00 ~ 18:00 吴九汇、王小鹏、刘 恒 答疑地点：西2—西121（机械设计基础实验教学中心零件陈列室） 线上答疑：https://www.icourse163.org/course/XJTU-1001595002，可随时在讨论区发布问题，教师会及时答复！ 请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！ 机械工程学院 2026年12月29日",
+   "paragraphs": [
+    "各相关同学：",
+    "为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排本课程期末集中答疑，相关事宜通知如下：",
+    "请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！",
+    "机械工程学院",
+    "2026年12月29日"
+   ],
+   "tables": [
+    {
+     "rows": [
+      [
+       {
+        "text": "答 疑 时 间",
+        "rowspan": "1",
+        "colspan": "2",
+        "header": false
+       },
+       {
+        "text": "答 疑 教 师",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "1月8日（星期五）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "上午 8:30 ~ 11:30",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "施 虎、曹宏瑞、杨志勃",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "1月8日（星期五）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "下午15:00 ~ 18:00",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "武通海、庄 健、崔健磊",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "1月9日（星期六）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "上午 8:30 ~ 11:30",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "鲁中良、王恪典、陈贵敏",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "1月9日（星期六）",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "下午15:00 ~ 18:00",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       },
+       {
+        "text": "吴九汇、王小鹏、刘 恒",
+        "rowspan": "1",
+        "colspan": "1",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "答疑地点：西2—西121（机械设计基础实验教学中心零件陈列室）",
+        "rowspan": "1",
+        "colspan": "3",
+        "header": false
+       }
+      ],
+      [
+       {
+        "text": "线上答疑：https://www.icourse163.org/course/XJTU-1001595002，可随时在讨论区发布问题，教师会及时答复！",
+        "rowspan": "1",
+        "colspan": "3",
+        "header": false
+       }
+      ]
+     ],
+     "html": "<table width=\"899\" align=\"center\" cellspacing=\"0\"> \r\n    <tbody> \r\n     <tr class=\"firstRow\" style=\"height: 41px;\"> \r\n      <td width=\"543\" valign=\"center\" colspan=\"2\" style=\"padding: 0px 7px; border: 1px solid windowtext; border-image: none; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: 楷体_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 楷体_GB2312;\">答</span> <span style=\"font-family: 楷体_GB2312;\">疑</span> <span style=\"font-family: 楷体_GB2312;\">时</span> <span style=\"font-family: 楷体_GB2312;\">间</span></span></p></td> \r\n      <td width=\"356\" valign=\"center\" style=\"border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: 楷体_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 楷体_GB2312;\">答</span> <span style=\"font-family: 楷体_GB2312;\">疑</span> <span style=\"font-family: 楷体_GB2312;\">教</span> <span style=\"font-family: 楷体_GB2312;\">师</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 23px;\"> \r\n      <td width=\"280\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">1</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">月</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">8</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">日</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">（</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">星期五</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">）</span></span></p></td> \r\n      <td width=\"263\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">上午</span> 8:30 ~ 11:30</span></p></td> \r\n      <td width=\"356\" valign=\"center\" style=\"border-width: 1px 1px 1px 0px; border-style: solid solid solid none; border-color: windowtext windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">施</span>  <span style=\"font-family: 仿宋_GB2312;\">虎</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">、</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">曹宏瑞、杨志勃</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 23px;\"> \r\n      <td width=\"280\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">1</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">月</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">8</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">日</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">（</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">星期五</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">）</span></span></p></td> \r\n      <td width=\"263\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">下午</span>15:</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">0</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">0 ~ 18:00</span></p></td> \r\n      <td width=\"356\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">武通海、庄</span>  <span style=\"font-family: 仿宋_GB2312;\">健、崔健磊</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 23px;\"> \r\n      <td width=\"280\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">1</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">月</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">9</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">日</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">（</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">星期六</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">）</span></span></p></td> \r\n      <td width=\"263\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">上午</span> 8:30 ~ 11:30</span></p></td> \r\n      <td width=\"356\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">鲁中良、王恪典、陈贵敏</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 14px;\"> \r\n      <td width=\"280\" valign=\"center\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">1</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">月</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">9</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">日</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">（</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">星期六</span></span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">）</span></span></p></td> \r\n      <td width=\"263\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center; -ms-word-break: break-all;\"><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">下午</span>15:</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">0</span><span style=\"color: rgb(0, 0, 0); font-family: times new roman; font-size: 20px; font-weight: bold;\">0 ~ 18:00</span></p></td> \r\n      <td width=\"356\" valign=\"center\" style=\"border-width: 0px 1px 1px 0px; border-style: none solid solid none; border-color: rgb(0, 0, 0) windowtext windowtext rgb(0, 0, 0); padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">吴九汇</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">、</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">王小鹏、</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">刘</span>  <span style=\"font-family: 仿宋_GB2312;\">恒</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 40px;\"> \r\n      <td width=\"899\" valign=\"center\" colspan=\"3\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: justify; -ms-text-justify: inter-ideograph;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">答疑地点：</span></span><span style=\"font-family: 仿宋_gb2312; font-size: 20px; font-weight: bold;\"><span style=\"font-family: 仿宋_GB2312;\">西</span><span style=\"font-family: 仿宋_GB2312;\">2—西121（机械设计基础实验教学中心零件陈列室）</span></span></p></td> \r\n     </tr> \r\n     <tr style=\"height: 40px;\"> \r\n      <td width=\"899\" valign=\"center\" colspan=\"3\" style=\"border-width: 0px 1px 1px; border-style: none solid solid; border-color: rgb(0, 0, 0) windowtext windowtext; padding: 0px 7px; background-color: transparent;\"><p style=\"margin: 2px 2px 2px 0px; text-align: justify; -ms-text-justify: inter-ideograph;\"><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px;\"><span style=\"font-family: 仿宋_GB2312;\">线上答疑：</span></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px;\"><a href=\"https://www.icourse163.org/course/XJTU-1001595002\"><span style=\"font-family: 仿宋_GB2312;\">https://www.icourse163.org/course/XJTU-1001595002</span></a></span><span style=\"color: rgb(0, 0, 0); font-family: 仿宋_gb2312; font-size: 20px;\"><span style=\"font-family: 仿宋_GB2312;\">，可随时在讨论区发布问题，教师会及时答复！</span></span></p></td> \r\n     </tr> \r\n    </tbody> \r\n   </table>"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "table",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    }
+   ],
+   "images": [],
+   "attachments": [],
+   "links": [
+    {
+     "url": "https://www.icourse163.org/course/XJTU-1001595002",
+     "text": "https://www.icourse163.org/course/XJTU-1001595002",
+     "kind": "link"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-29T07:18:10.047720+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+   "title": "关于开展2026—2027年春季学期本科教材选用审查工作的通知",
+   "site": "教务处",
+   "date": "2026-12-29",
+   "source": "jwc",
+   "fetchedAt": "2026-12-29T07:18:10.046530+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "59478e9fdbce6df5913fb50526844ea8e8b544cae6b7e8eab887ea332e01ccfd",
+   "contentParserVersion": 2,
+   "body": "各院（部）、处及有关单位：\n根据《西安交通大学教材建设与选用管理办法》（以下简称《管理办法》）要求，各教学单位每学期须对本单位开设课程选用的教材进行严格审核备案（详见《管理办法》附件）。请各学院依托本科教务管理系统中“教材管理”模块开展2026—2027年春季学期教材选用管理工作，具体要求与安排如下：\n一、工作要求\n1.工作实施要求\n（1）学院分党委对学院教材工作负总责。\n（2）教材选用应在学院教材建设与管理工作小组指导下有组织地进行。\n（3）“凡选必审”，严格执行学校《管理办法》和院级教材管理办法，实行马工程教材目录清单实时更新和必须使用制度。（已出版马工程教材目录见http://www.moe.gov.cn/jyb_xxgk/xxgk/neirong/fenlei/kcjc/kcjc_gl/jcgl_mgcj/）\n2.审查内容要求\n审核选用教材内容的思想性、科学性、系统性、支撑性、前沿性、规范性，重点审查境外和哲学社科类教材，确保教材符合选用要求、不存在意识形态等问题。（《管理办法》第五条）讲义审查是教材审查的薄弱环节，请学院对本院讲义进行认真排查。\n教材选用应尽可能选用近3年出版的新教材或修订版教材，对标教材选用基本要求，确保教材选用质量（《管理办法》第十二条）。对选用超过十年未修订的教材应及时更换，不更换的应由授课教师说明理由，经学院教材建设与管理工作小组研判并写入审核结果报告，院党委书记签字确认后交由教务处备案。\n二、系统填报与审批网址\n本科教务管理系统：https://jwc.xjtu.edu.cn/\n进入“本科教务系统－教材管理”应用模块\n三、选用流程\n1.教师选用\n（1）教师需要在系统中指定课程教材并提交，如需修改可由学院教学秘书退回。\n（2）如未在系统中查找到对应教材，可发起教材新增申请，教务处审核通过后方可指定该教材。\n具体操作可参考《教材选用教师手册》（见附件4）。\n2.学院审核\n（1）教学秘书登录系统，在教材管理模块内，审核教师教材选用情况，并下载《教材选用专家审核意见表》。\n（2）学院教材建设与管理工作小组组织专家审阅备选教材，重点对哲学社会科学教材和境外教材进行政治把关，确保教材不存在意识形态问题，其间判定所选教材不当的，应及时反馈开课教师进行更换。\n若教材已有之前学期专家审核签字记录，则可在《教材选用专家审核意见表》“专家意见”处填写“审核时间（精确到月）和审核专家”，不必重复组织专家审核。\n新修订版本的教材需重新审核。\n（3）教学秘书在系统中上传审核材料扫描件（①教材选用审核结果报告；②教材选用专家审核意见表，模板可在教材管理信息系统中下载）。\n（4）院党委书记在系统中审核确认后提交教务处。\n注：纸质版材料请提交教务处教研科备案。\n具体操作可参考《教材选用教务手册》（见附件5）。\n3.学校公示\n（1）教务处将教材选用结果面向全校公示。\n（2）公示无异议后，教务处将教材选用结果报学校教材建设工作领导小组审批并备案。\n四、时间要求\n请各学院督促教师于2027年1月13日前完成系统“教师选用”工作，并于2027年3月1日前完成“学院审核”流程，并将材料纸质版提交至教务处。\n联系人：薛琦扬 联系电话：029-82665857\n附件：1.《西安交通大学教材建设与选用管理办法》\n2.审核结果的报告（模板，系统可下载）\n3.教材选用专家审核意见表（模板，系统可下载）\n4.教材选用教师手册\n5.教材选用教务手册\n教务处\n2026年12月29日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"margin-top:0;margin-bottom:0;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">各院（部）、处及有关单位：</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">根据《西安交通大学教材建设与选用管理办法》（以下简称《管理办法》）要求，各教学单位每学期须对本单位开设课程选用的教材进行严格审核备案（详见《管理办法》附件）。请各学院依托本科教务管理系统中</span><span style=\"font-family:仿宋_GB2312\">“教材管理”模块开展202</span></span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">6—</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">202</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">7</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">年</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">春</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">季学期教材选用管理工作，具体要求与安排如下：</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 黑体;font-size: 21px\">一、工作要求</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">1</span></strong><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">.</span></strong><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">工作实施要求</span></strong></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family: 仿宋_gb2312;color: rgb(192, 0, 0);font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">（</span><span style=\"font-family:仿宋_GB2312\">1）学院分党委对学院教材工作负总责。</span></span></strong></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">（</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">2</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）教材选用应在学院教材建设与管理工作小组指导下有组织地进行。</span></p> \r\n   <p style=\"margin-top:0;margin-bottom:0;text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">（</span><span style=\"font-family:仿宋_GB2312\">3）“凡选必审”，严格执行学校《管理办法》和院级教材管理办法，实行马工程教材目录清单实时更新和必须使用制度。</span></span><span style=\"font-family: 楷体_gb2312;font-size: 19px\">（</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">已出版马工程教材</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">目录见</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">http://www.moe.gov.cn/jyb_xxgk/xxgk/neirong/fenlei/kcjc/kcjc_gl/jcgl_mgcj/）</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">2</span></strong><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">.</span></strong><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">审查内容要求</span></strong></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">审核选用教材内容的</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">思想性、科学性、系统性、支撑性、前沿性、规范性</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">，重点审查</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">境外和哲学社科类教材</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">，确保教材符合选用要求、不存在意识形态等问题。（《管理办法》第五条）</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">讲义审查</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">是教材审查的薄弱环节，请学院对本院讲义进行认真排查。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教材选用应尽可能选用</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">近</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">3年</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">出版的新教材或修</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">订版教材，对标教材选用基本要求，确保教材选用质量（《管理办法》第十二条）。</span><span style=\"font-family: 仿宋_gb2312;color: rgb(192, 0, 0);font-size: 21px\">对</span><strong><span style=\"font-family: 仿宋_gb2312;color: rgb(192, 0, 0);font-size: 21px\">选用超过十年未修订的教材</span></strong><span style=\"font-family: 仿宋_gb2312;color: rgb(192, 0, 0);font-size: 21px\">应及时更换，不更换的应由授课教师说明理由，经学院教材建设与管理工作小组研判并写入审核结果报告，院党委书记签字确认后交由教务处备案。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 黑体;font-size: 21px\">二、系统填报与审批网址</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">本科教务管理系统：</span><span style=\"font-family:仿宋_GB2312\">https://jwc.xjtu.edu.cn/</span></span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">进入</span><span style=\"font-family:仿宋_GB2312\">“</span></span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">本科教务系统－</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">教材管理</span><span style=\"font-family:仿宋_GB2312\">”</span></span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">应用</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">模块</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 黑体;font-size: 21px\">三、选用流程</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">1.教师选用</span></strong></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">（</span><span style=\"font-family:仿宋_GB2312\">1）</span></span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教师</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">需要在系统中</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">指定课程教材</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">并提交，如需修改可由学院教学秘书退回。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">（</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">2</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）如未在系统中查找到对应教材，可</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">发起教材新增申请</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">，教务处审核通过后方可指定该教材。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">具体操作可参考《教材选用教师手册》（见附件</span><span style=\"font-family:仿宋_GB2312\">4）。</span></span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">2</span></strong><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">.</span></strong><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">学院审核</span></strong></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">（</span><span style=\"font-family:仿宋_GB2312\">1）</span></span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教学秘书</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">登录系统，在教材管理模块内，审核教师教材选用情况，并下载《</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">教材选用专家审核意见表》</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">（</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">2</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">学院</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教材建设与管理工作小组</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">组织专家审阅</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">备选教材，重点对哲学社会科学教材和境外教材进行政治把关，确保教材不存在意识形态问题，其间判定所选教材不当的，应及时反馈开课教师进行更换。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">若教材已有之前学期专家审核签字记录，则可在《教材选用专家审核意见表》</span><span style=\"font-family:仿宋_GB2312\">“专家意见”处填写“审核时间（精确到月）和审核专家”，不必重复组织专家审核。</span></span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">新修订版本的教材需重新审核。</span></strong></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">（</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">3</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教学秘书</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">在系统中上传审核材料扫描件（</span><span style=\"font-family:仿宋_GB2312\">①教材选用审核结果报告；②教材选用专家审核意见表，模板可在教材管理信息系统中下载）。</span></span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">（</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">4</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">院党委书记</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">在系统中审核确认后提交教务处。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">注：</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">纸质版材料请</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">提交</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教务处教研科备案。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">具体操作可参考《教材选用教务手册》（见附件</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">5</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">3</span></strong><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">.</span></strong><strong><span style=\"font-family: 楷体_gb2312;font-size: 21px\">学校公示</span></strong></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">（</span><span style=\"font-family:仿宋_GB2312\">1）教务处将教材选用结果面向全校公示。</span></span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">（</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">2</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）公示无异议后，教务处将教材选用结果报学校教材建设工作领导小组审批并备案。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 黑体;font-size: 21px\">四、时间要求</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">请各学院督促教师于</span><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">2</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">02</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">7</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">年</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">1</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">月</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">13</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">日</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">前</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">完成系统</span><span style=\"font-family:仿宋_GB2312\">“教师选用”工作</span></span><strong><span style=\"font-family:仿宋_gb2312;font-size:21px\">，</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">并于</span><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">2</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">02</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">7</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">年</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">3</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">月</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">1</span></strong><strong><span style=\"font-family:仿宋_gb2312;color:rgb(192,0,0);font-size:21px\">日</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">前完成</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">“</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">学院审核</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">”</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">流程</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">，并将材料纸质版提交至教务处。</span></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><br></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><br></p> \r\n   <p style=\"text-align:justify;margin-top:0;margin-bottom:0;text-indent:43px;text-justify:inter-ideograph;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">联系人：薛琦扬</span> </span> <span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">联系电话：</span><span style=\"font-family:仿宋_GB2312\">0</span></span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">29-82665857</span></p> \r\n   <p style=\"margin-top:0;margin-bottom:0;line-height:37px\"><br></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">附件：</span><span style=\"font-family:仿宋_GB2312\">1</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">.《西安交通大学教材建设与选用管理办法》</span></p> \r\n   <p style=\"text-indent:107px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">2.</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">审核结果的报告（</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">模板</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">，系统可下载）</span></p> \r\n   <p style=\"text-indent:107px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">3.</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">教材选用专家审核意见表（</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">模板</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">，系统可下载）</span></p> \r\n   <p style=\"text-indent:107px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">4.</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教材选用教师手册</span></p> \r\n   <p style=\"text-indent:107px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">5.</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教材选用教务手册</span></p> \r\n   <p style=\"text-align:center;margin-top:0;margin-bottom:0;margin-left:321px;text-indent:43px;line-height:37px\"><br></p> \r\n   <p style=\"text-align:center;margin-top:0;margin-bottom:0;margin-left:321px;text-indent:43px;line-height:37px\"><br></p> \r\n   <p style=\"text-align:center;margin-top:0;margin-bottom:0;margin-left:321px;text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教务处</span></p> \r\n   <p><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">                                                                                               2</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">02</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">6</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">年</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">12</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">月</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">29</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 1455,
+   "excerpt": "各院（部）、处及有关单位： 根据《西安交通大学教材建设与选用管理办法》（以下简称《管理办法》）要求，各教学单位每学期须对本单位开设课程选用的教材进行严格审核备案（详见《管理办法》附件）。请各学院依托本科教务管理系统中“教材管理”模块开展2026—2027年春季学期教材选用管理工作，具体要求与安排如下： 一、工作要求 1.工作实施要求 （1）学院分党委对学院教材工作负总责。 （2）教材选用应在学院教材建设与管理工作小组指导下有组织地进行。 （3）“凡选必审”，严格执行学校《管理办法》和院级教材管理办法，实行马工程教材目录清单实时更新和必须使用制度。（已出版马工程教材目录见http://www.moe.gov.cn/jyb_xxgk/xxgk/neirong/fenlei/kcjc/kcjc_gl/jcgl_mgcj/） 2.审查内容要求 审核选用教材内容的思想性、科学性、系统性、支撑性、前沿性、规范性，重点审查境外和哲学社科类教材，确保教材符合选用要求、不存在意识形态等问题。",
+   "paragraphs": [
+    "各院（部）、处及有关单位：",
+    "根据《西安交通大学教材建设与选用管理办法》（以下简称《管理办法》）要求，各教学单位每学期须对本单位开设课程选用的教材进行严格审核备案（详见《管理办法》附件）。请各学院依托本科教务管理系统中“教材管理”模块开展2026—2027年春季学期教材选用管理工作，具体要求与安排如下：",
+    "一、工作要求",
+    "1.工作实施要求",
+    "（1）学院分党委对学院教材工作负总责。",
+    "（2）教材选用应在学院教材建设与管理工作小组指导下有组织地进行。",
+    "（3）“凡选必审”，严格执行学校《管理办法》和院级教材管理办法，实行马工程教材目录清单实时更新和必须使用制度。（已出版马工程教材目录见http://www.moe.gov.cn/jyb_xxgk/xxgk/neirong/fenlei/kcjc/kcjc_gl/jcgl_mgcj/）",
+    "2.审查内容要求",
+    "审核选用教材内容的思想性、科学性、系统性、支撑性、前沿性、规范性，重点审查境外和哲学社科类教材，确保教材符合选用要求、不存在意识形态等问题。（《管理办法》第五条）讲义审查是教材审查的薄弱环节，请学院对本院讲义进行认真排查。",
+    "教材选用应尽可能选用近3年出版的新教材或修订版教材，对标教材选用基本要求，确保教材选用质量（《管理办法》第十二条）。对选用超过十年未修订的教材应及时更换，不更换的应由授课教师说明理由，经学院教材建设与管理工作小组研判并写入审核结果报告，院党委书记签字确认后交由教务处备案。",
+    "二、系统填报与审批网址",
+    "本科教务管理系统：https://jwc.xjtu.edu.cn/",
+    "进入“本科教务系统－教材管理”应用模块",
+    "三、选用流程",
+    "1.教师选用",
+    "（1）教师需要在系统中指定课程教材并提交，如需修改可由学院教学秘书退回。",
+    "（2）如未在系统中查找到对应教材，可发起教材新增申请，教务处审核通过后方可指定该教材。",
+    "具体操作可参考《教材选用教师手册》（见附件4）。",
+    "2.学院审核",
+    "（1）教学秘书登录系统，在教材管理模块内，审核教师教材选用情况，并下载《教材选用专家审核意见表》。",
+    "（2）学院教材建设与管理工作小组组织专家审阅备选教材，重点对哲学社会科学教材和境外教材进行政治把关，确保教材不存在意识形态问题，其间判定所选教材不当的，应及时反馈开课教师进行更换。",
+    "若教材已有之前学期专家审核签字记录，则可在《教材选用专家审核意见表》“专家意见”处填写“审核时间（精确到月）和审核专家”，不必重复组织专家审核。",
+    "新修订版本的教材需重新审核。",
+    "（3）教学秘书在系统中上传审核材料扫描件（①教材选用审核结果报告；②教材选用专家审核意见表，模板可在教材管理信息系统中下载）。",
+    "（4）院党委书记在系统中审核确认后提交教务处。",
+    "注：纸质版材料请提交教务处教研科备案。",
+    "具体操作可参考《教材选用教务手册》（见附件5）。",
+    "3.学校公示",
+    "（1）教务处将教材选用结果面向全校公示。",
+    "（2）公示无异议后，教务处将教材选用结果报学校教材建设工作领导小组审批并备案。",
+    "四、时间要求",
+    "请各学院督促教师于2027年1月13日前完成系统“教师选用”工作，并于2027年3月1日前完成“学院审核”流程，并将材料纸质版提交至教务处。",
+    "联系人：薛琦扬 联系电话：029-82665857",
+    "附件：1.《西安交通大学教材建设与选用管理办法》",
+    "2.审核结果的报告（模板，系统可下载）",
+    "3.教材选用专家审核意见表（模板，系统可下载）",
+    "4.教材选用教师手册",
+    "5.教材选用教务手册",
+    "教务处",
+    "2026年12月29日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    },
+    {
+     "type": "paragraph",
+     "index": 35
+    },
+    {
+     "type": "paragraph",
+     "index": 36
+    },
+    {
+     "type": "paragraph",
+     "index": 37
+    },
+    {
+     "type": "paragraph",
+     "index": 38
+    },
+    {
+     "type": "paragraph",
+     "index": 39
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748697",
+     "text": "附件3.教材选用专家审核意见表（模板） .xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748696",
+     "text": "附件1.关于印发《西安交通大学教材建设与选用管理办法》的通知 .pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748695",
+     "text": "附件2.审核结果的报告 模板.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748699",
+     "text": "附件4.教材选用教师手册.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748698",
+     "text": "附件5.教材选用教务手册.pdf",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748697",
+     "text": "附件3.教材选用专家审核意见表（模板） .xlsx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748696",
+     "text": "附件1.关于印发《西安交通大学教材建设与选用管理办法》的通知 .pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748695",
+     "text": "附件2.审核结果的报告 模板.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748699",
+     "text": "附件4.教材选用教师手册.pdf",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748698",
+     "text": "附件5.教材选用教务手册.pdf",
+     "kind": "file"
+    }
+   ],
+   "contact": "薛琦扬",
+   "phone": "029-82665857",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-29T07:18:10.046530+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
@@ -1421,116 +3234,6 @@
     }
    ],
    "totalAttempts": 1
-  },
-  {
-   "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
-   "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
-   "site": "中国电工技术学会",
-   "date": "2026-12-23",
-   "source": "ces",
-   "fetchedAt": "2026-12-28T06:47:12.580082+00:00",
-   "status": "failed",
-   "error": "ValueError:body_not_found: no configured article selector matched",
-   "contentHash": "",
-   "contentParserVersion": 2,
-   "body": "",
-   "bodyHtml": "",
-   "bodyLen": 0,
-   "excerpt": "",
-   "paragraphs": [],
-   "tables": [],
-   "blocks": [],
-   "images": [],
-   "attachments": [],
-   "links": [],
-   "contact": "",
-   "phone": "",
-   "email": "",
-   "qq": "",
-   "attempts": 1,
-   "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-25T06:12:07.373868+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-26T06:01:57.006507+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-27T05:54:01.511229+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-28T06:47:12.580082+00:00"
-    }
-   ],
-   "totalAttempts": 4
-  },
-  {
-   "url": "https://www.robocon.org.cn/sys-nd/142.html",
-   "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
-   "site": "ROBOCON官网",
-   "date": "2026-12-23",
-   "source": "robocon",
-   "fetchedAt": "2026-12-28T06:47:12.318795+00:00",
-   "status": "failed",
-   "error": "ValueError:body_not_found: no configured article selector matched",
-   "contentHash": "",
-   "contentParserVersion": 2,
-   "body": "",
-   "bodyHtml": "",
-   "bodyLen": 0,
-   "excerpt": "",
-   "paragraphs": [],
-   "tables": [],
-   "blocks": [],
-   "images": [],
-   "attachments": [],
-   "links": [],
-   "contact": "",
-   "phone": "",
-   "email": "",
-   "qq": "",
-   "attempts": 1,
-   "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-23T06:09:08.616564+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:01.921178+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-25T06:12:07.372505+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-26T06:01:57.005936+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-27T05:54:01.510159+00:00"
-    },
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-28T06:47:12.318795+00:00"
-    }
-   ],
-   "totalAttempts": 6
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=4827",

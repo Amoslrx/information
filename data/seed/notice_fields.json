@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1386,
+  "count": 1394,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -517,6 +517,1385 @@
       }
     },
     {
+      "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
+      "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
+      "date": "2026-12-23",
+      "contentHash": "",
+      "status": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "",
+        "sourceUrl": "https://www.ces.org.cn/html/report/26122548-1.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://www.robocon.org.cn/sys-nd/142.html",
+      "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
+      "date": "2026-12-23",
+      "contentHash": "",
+      "status": "failed",
+      "error": "ValueError:body_not_found: no configured article selector matched",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "",
+        "sourceUrl": "https://www.robocon.org.cn/sys-nd/142.html",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+      "title": "[竞赛大创]关于开展大学生创新创业训练计划——2027年产业命题征集工作的通知",
+      "date": "2026-12-28",
+      "contentHash": "40fa95ab2442cdd2efbb580cd3d0d01566f86b3718e80ee498f976e709552a4f",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "40fa95ab2442cdd2efbb580cd3d0d01566f86b3718e80ee498f976e709552a4f",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-01-14",
+            "raw": "3、学院于1月14日（周四）前将产业命题征集表及产业命题汇总得分表发送至联系人邮箱。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+            "location": {
+              "type": "body",
+              "start": 898,
+              "end": 940
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月14日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-05",
+            "raw": "2、建议各学院在核算产业命题项目指导教师工作量时，可参照常规项目的1.5倍予以计算，具体由学院审定。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+            "location": {
+              "type": "body",
+              "start": 1044,
+              "end": 1094
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1.5",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-28",
+            "raw": "2026年12月28日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+            "location": {
+              "type": "body",
+              "start": 1449,
+              "end": 1460
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月28日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "丁老师",
+              "raw": "联系人：丁老师 联系电话：82663872 办公室：工程坊A区513",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+              "location": {
+                "type": "body",
+                "start": 1249,
+                "end": 1283
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82663872",
+                "raw": "联系人：丁老师 联系电话：82663872 办公室：工程坊A区513",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1249,
+                  "end": 1283
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [
+              {
+                "value": "dingxq@xjtu.edu.cn",
+                "raw": "电子邮箱：dingxq@xjtu.edu.cn",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1284,
+                  "end": 1307
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+      "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+      "date": "2026-12-28",
+      "contentHash": "917129c2019e768d0793d50dbcdb4c1a177067d3bc07ce8c4ab9c6f146736099",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "917129c2019e768d0793d50dbcdb4c1a177067d3bc07ce8c4ab9c6f146736099",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+        "competitionNames": [
+          {
+            "value": "2027年第十一届全国大学生集成电路创新创业大赛",
+            "raw": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 29
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [
+          {
+            "value": "第十一届",
+            "raw": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 29
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [
+          {
+            "value": "我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。",
+            "raw": "我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+            "location": {
+              "type": "body",
+              "start": 311,
+              "end": 361
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "tracks": [],
+        "registrationMethods": [
+          {
+            "value": "注意：报名表需学生所在学院盖章后方可上传至集创赛系统提交。",
+            "raw": "注意：报名表需学生所在学院盖章后方可上传至集创赛系统提交。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+            "location": {
+              "type": "body",
+              "start": 489,
+              "end": 518
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。",
+            "raw": "报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+            "location": {
+              "type": "body",
+              "start": 700,
+              "end": 783
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "registrationLinks": [
+          {
+            "value": "http://univ.ciciec.com/",
+            "raw": "报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+            "location": {
+              "type": "body",
+              "start": 700,
+              "end": 783
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "https://qm.qq.com/q/pHwFoEYSnQ",
+            "raw": "https://qm.qq.com/q/pHwFoEYSnQ",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "2ccf8c2fbc5d85c73257b64b6dd87036eaba40e7dd8afcdf9db46b6faebd2aa0",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 30
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2027-03-05",
+            "raw": "报名时间：即日起至2027年3月5日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+            "location": {
+              "type": "body",
+              "start": 681,
+              "end": 699
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "registration_deadline",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月5日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-28",
+            "raw": "2026年12月28日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+            "location": {
+              "type": "body",
+              "start": 1197,
+              "end": 1208
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月28日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "彭文博",
+              "raw": "联系人：彭文博、田惠莉",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+              "location": {
+                "type": "body",
+                "start": 1006,
+                "end": 1017
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "田惠莉",
+              "raw": "联系人：彭文博、田惠莉",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+              "location": {
+                "type": "body",
+                "start": 1006,
+                "end": 1017
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": null,
+            "phones": [
+              {
+                "value": "13636802887",
+                "raw": "联系电话：13636802887、029-82663426",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1018,
+                  "end": 1047
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              },
+              {
+                "value": "029-82663426",
+                "raw": "联系电话：13636802887、029-82663426",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1018,
+                  "end": 1047
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [
+          {
+            "kind": "qq",
+            "number": {
+              "value": "922521872",
+              "raw": "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+              "location": {
+                "type": "body",
+                "start": 900,
+                "end": 965
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          },
+          {
+            "kind": "qq",
+            "number": null,
+            "trackId": null,
+            "images": [
+              {
+                "value": "https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+                "raw": "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+                "location": {
+                  "type": "image",
+                  "url": "https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png"
+                },
+                "method": "rule",
+                "verification": "needs_review",
+                "flags": [
+                  "image_requires_review"
+                ],
+                "trackId": null
+              }
+            ]
+          }
+        ],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+      "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+      "date": "2026-12-28",
+      "contentHash": "84c19e9f9c2f2b410a1ee0123134e959f610a22026ec6338f99977e87d6b7c50",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "84c19e9f9c2f2b410a1ee0123134e959f610a22026ec6338f99977e87d6b7c50",
+        "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+        "competitionNames": [
+          {
+            "value": "2027年第十一届全国大学生集成电路创新创业大赛",
+            "raw": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 29
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "editions": [
+          {
+            "value": "第十一届",
+            "raw": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+            "location": {
+              "type": "title",
+              "start": 0,
+              "end": 29
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "audiences": [
+          {
+            "value": "我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。",
+            "raw": "我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+            "location": {
+              "type": "body",
+              "start": 311,
+              "end": 361
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "tracks": [],
+        "registrationMethods": [
+          {
+            "value": "注意：报名表需学生所在学院盖章后方可上传至集创赛系统提交。",
+            "raw": "注意：报名表需学生所在学院盖章后方可上传至集创赛系统提交。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+            "location": {
+              "type": "body",
+              "start": 489,
+              "end": 518
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。",
+            "raw": "报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+            "location": {
+              "type": "body",
+              "start": 700,
+              "end": 783
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "registrationLinks": [
+          {
+            "value": "http://univ.ciciec.com/",
+            "raw": "报名方式：请同学们自行联系指导教师组队，在集创赛官网完成报名注册，报名入口请参见集创赛官网（http://univ.ciciec.com/），报名费用在官网同步缴纳。",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+            "location": {
+              "type": "body",
+              "start": 700,
+              "end": 783
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          },
+          {
+            "value": "https://qm.qq.com/q/pHwFoEYSnQ",
+            "raw": "https://qm.qq.com/q/pHwFoEYSnQ",
+            "sourceUrl": "http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "5836143254df2d6cc069dc9836e6acccaf2af7cdb2eafb440ae7d8b932fa6322",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 30
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2027-03-05",
+            "raw": "报名时间：即日起至2027年3月5日",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+            "location": {
+              "type": "body",
+              "start": 681,
+              "end": 699
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "registration_deadline",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月5日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-28",
+            "raw": "2026年12月28日",
+            "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+            "location": {
+              "type": "body",
+              "start": 1197,
+              "end": 1208
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月28日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "彭文博",
+              "raw": "联系人：彭文博、田惠莉",
+              "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+              "location": {
+                "type": "body",
+                "start": 1006,
+                "end": 1017
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": {
+              "value": "田惠莉",
+              "raw": "联系人：彭文博、田惠莉",
+              "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+              "location": {
+                "type": "body",
+                "start": 1006,
+                "end": 1017
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          },
+          {
+            "name": null,
+            "phones": [
+              {
+                "value": "13636802887",
+                "raw": "联系电话：13636802887、029-82663426",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1018,
+                  "end": 1047
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              },
+              {
+                "value": "029-82663426",
+                "raw": "联系电话：13636802887、029-82663426",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1018,
+                  "end": 1047
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [
+          {
+            "kind": "qq",
+            "number": {
+              "value": "922521872",
+              "raw": "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）",
+              "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+              "location": {
+                "type": "body",
+                "start": 900,
+                "end": 965
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "images": [],
+            "trackId": null
+          },
+          {
+            "kind": "qq",
+            "number": null,
+            "trackId": null,
+            "images": [
+              {
+                "value": "http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+                "raw": "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）",
+                "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+                "location": {
+                  "type": "image",
+                  "url": "http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png"
+                },
+                "method": "rule",
+                "verification": "needs_review",
+                "flags": [
+                  "image_requires_review"
+                ],
+                "trackId": null
+              }
+            ]
+          }
+        ],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+      "title": "关于开展大学生创新创业训练计划——2027年产业命题征集工作的通知",
+      "date": "2026-12-28",
+      "contentHash": "b2cdfac30081afce05c2179380e90841dec23ad600cb9b409eef5e346abfc9fe",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "b2cdfac30081afce05c2179380e90841dec23ad600cb9b409eef5e346abfc9fe",
+        "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-01-14",
+            "raw": "3、学院于1月14日（周四）前将产业命题征集表及产业命题汇总得分表发送至联系人邮箱。",
+            "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+            "location": {
+              "type": "body",
+              "start": 898,
+              "end": 940
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月14日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-05",
+            "raw": "2、建议各学院在核算产业命题项目指导教师工作量时，可参照常规项目的1.5倍予以计算，具体由学院审定。",
+            "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+            "location": {
+              "type": "body",
+              "start": 1044,
+              "end": 1094
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1.5",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-28",
+            "raw": "2026年12月28日",
+            "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+            "location": {
+              "type": "body",
+              "start": 1449,
+              "end": 1460
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月28日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "丁老师",
+              "raw": "联系人：丁老师 联系电话：82663872 办公室：工程坊A区513",
+              "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+              "location": {
+                "type": "body",
+                "start": 1249,
+                "end": 1283
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82663872",
+                "raw": "联系人：丁老师 联系电话：82663872 办公室：工程坊A区513",
+                "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1249,
+                  "end": 1283
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [
+              {
+                "value": "dingxq@xjtu.edu.cn",
+                "raw": "电子邮箱：dingxq@xjtu.edu.cn",
+                "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1284,
+                  "end": 1307
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+      "title": "关于开展西安交通大学2026年首批基于思源学堂的AI课程培育项目结题验收工作的通知",
+      "date": "2026-12-28",
+      "contentHash": "809809314c259f3aef656a3abac2e7a22a8838d15b8f9835e44594b776ae1c3f",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "809809314c259f3aef656a3abac2e7a22a8838d15b8f9835e44594b776ae1c3f",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-01-06",
+            "raw": "以上验收材料于1月6日前通过学校本科教学项目管理系统（https://jxxmgl.xjtu.edu.cn/）提交。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+            "location": {
+              "type": "body",
+              "start": 301,
+              "end": 359
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "submission",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月6日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-28",
+            "raw": "2026年12月28日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+            "location": {
+              "type": "body",
+              "start": 508,
+              "end": 519
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月28日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "唐卓悦",
+              "raw": "联系人：唐卓悦",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+              "location": {
+                "type": "body",
+                "start": 415,
+                "end": 422
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "82668178",
+                "raw": "联系电话：82668178",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+                "location": {
+                  "type": "body",
+                  "start": 423,
+                  "end": 436
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10751.htm",
+      "title": "关于2026-2027学年第一学期机械制图、工程制图、工程图学、设计特征表达课程答疑的通知",
+      "date": "2026-12-29",
+      "contentHash": "c6c1cc37bc992b34abe9e19fee4c8f07ec59f78487d7d7f9bf63f7fa53132dce",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "c6c1cc37bc992b34abe9e19fee4c8f07ec59f78487d7d7f9bf63f7fa53132dce",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10751.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-12-29",
+            "raw": "2026年12月29日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10751.htm",
+            "location": {
+              "type": "body",
+              "start": 146,
+              "end": 157
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月29日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+      "title": "关于2026-2027学年第一学期机械设计基础课程期末答疑安排的通知",
+      "date": "2026-12-29",
+      "contentHash": "5322e4f574a734f4018e23d84b8bbb42c6a33ade3a1b4344182149883ad395a8",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "5322e4f574a734f4018e23d84b8bbb42c6a33ade3a1b4344182149883ad395a8",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2026-01-08",
+            "raw": "1月8日（星期五）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+            "location": {
+              "type": "body",
+              "start": 89,
+              "end": 98
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月8日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-08",
+            "raw": "1月8日（星期五）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+            "location": {
+              "type": "body",
+              "start": 127,
+              "end": 136
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月8日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-09",
+            "raw": "1月9日（星期六）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+            "location": {
+              "type": "body",
+              "start": 165,
+              "end": 174
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月9日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-01-09",
+            "raw": "1月9日（星期六）",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+            "location": {
+              "type": "body",
+              "start": 203,
+              "end": 212
+            },
+            "method": "rule",
+            "verification": "needs_review",
+            "flags": [
+              "missing_year",
+              "before_publication",
+              "possible_cross_year"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "1月9日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-29",
+            "raw": "2026年12月29日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+            "location": {
+              "type": "body",
+              "start": 421,
+              "end": 432
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月29日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+      "title": "关于开展2026—2027年春季学期本科教材选用审查工作的通知",
+      "date": "2026-12-29",
+      "contentHash": "59478e9fdbce6df5913fb50526844ea8e8b544cae6b7e8eab887ea332e01ccfd",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "59478e9fdbce6df5913fb50526844ea8e8b544cae6b7e8eab887ea332e01ccfd",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [
+          {
+            "value": "（3）教学秘书在系统中上传审核材料扫描件（①教材选用审核结果报告；",
+            "raw": "（3）教学秘书在系统中上传审核材料扫描件（①教材选用审核结果报告；",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+            "location": {
+              "type": "body",
+              "start": 1044,
+              "end": 1077
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2027-01-13",
+            "raw": "请各学院督促教师于2027年1月13日前完成系统“教师选用”工作，并于2027年3月1日前完成“学院审核”流程，并将材料纸质版提交至教务处。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+            "location": {
+              "type": "body",
+              "start": 1252,
+              "end": 1322
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年1月13日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2027-03-01",
+            "raw": "请各学院督促教师于2027年1月13日前完成系统“教师选用”工作，并于2027年3月1日前完成“学院审核”流程，并将材料纸质版提交至教务处。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+            "location": {
+              "type": "body",
+              "start": 1252,
+              "end": 1322
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月1日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-29",
+            "raw": "2026年12月29日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+            "location": {
+              "type": "body",
+              "start": 1444,
+              "end": 1455
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月29日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [
+          {
+            "name": {
+              "value": "薛琦扬",
+              "raw": "联系人：薛琦扬 联系电话：029-82665857",
+              "sourceUrl": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+              "location": {
+                "type": "body",
+                "start": 1323,
+                "end": 1348
+              },
+              "method": "rule",
+              "verification": "source_matched",
+              "flags": [],
+              "trackId": null
+            },
+            "phones": [
+              {
+                "value": "029-82665857",
+                "raw": "联系人：薛琦扬 联系电话：029-82665857",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+                "location": {
+                  "type": "body",
+                  "start": 1323,
+                  "end": 1348
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "emails": [],
+            "qq": [],
+            "trackId": null
+          }
+        ],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
       "url": "https://tuanwei.xjtu.edu.cn/passage?id=4826",
       "title": "致敬每一分善意，“冬衣募捐，情暖会宁” 活动侧记",
       "date": "2026-12-21",
@@ -582,60 +1961,6 @@
             "superseded": false
           }
         ],
-        "contacts": [],
-        "groups": [],
-        "model": {
-          "status": "disabled",
-          "error": ""
-        }
-      }
-    },
-    {
-      "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
-      "title": "【直播预告】把你的参赛想法变成作品! 第六届高校电气电子工程创新大赛赛前宣讲暨备赛指导会",
-      "date": "2026-12-23",
-      "contentHash": "",
-      "status": "failed",
-      "error": "ValueError:body_not_found: no configured article selector matched",
-      "fields": {
-        "schemaVersion": 2,
-        "contentHash": "",
-        "sourceUrl": "https://www.ces.org.cn/html/report/26122548-1.htm",
-        "competitionNames": [],
-        "editions": [],
-        "audiences": [],
-        "tracks": [],
-        "registrationMethods": [],
-        "registrationLinks": [],
-        "requiredMaterials": [],
-        "timeline": [],
-        "contacts": [],
-        "groups": [],
-        "model": {
-          "status": "disabled",
-          "error": ""
-        }
-      }
-    },
-    {
-      "url": "https://www.robocon.org.cn/sys-nd/142.html",
-      "title": "第二十六届全国大学生机器人大赛女娲补天竞技赛规则V4",
-      "date": "2026-12-23",
-      "contentHash": "",
-      "status": "failed",
-      "error": "ValueError:body_not_found: no configured article selector matched",
-      "fields": {
-        "schemaVersion": 2,
-        "contentHash": "",
-        "sourceUrl": "https://www.robocon.org.cn/sys-nd/142.html",
-        "competitionNames": [],
-        "editions": [],
-        "audiences": [],
-        "tracks": [],
-        "registrationMethods": [],
-        "registrationLinks": [],
-        "requiredMaterials": [],
-        "timeline": [],
         "contacts": [],
         "groups": [],
         "model": {

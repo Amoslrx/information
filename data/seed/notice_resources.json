@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parser_version": 1,
-  "count": 239,
+  "count": 249,
   "items": [
     {
       "id": "f4158715b8020514fc941ac81b2f1e7a5ee10a949bd847360937a64edd7a07cc",
@@ -80024,6 +80024,562 @@
       "pageCount": null,
       "truncated": false,
       "errors": []
+    },
+    {
+      "id": "7f417a82e13d2fb4615c778774220e8ec15a3078e5feb023107517e71e061d53",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748618",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+      "kind": "attachment",
+      "name": "附件1：中国国际大学生创新大赛（2026）产业赛道企业命题入选名单.pdf",
+      "context": "",
+      "noticeBodyHash": "2fa3d445d05dcdf1b4942541bdd61012ec3aefd92d122c25aebc4546c20d963b",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-29T07:18:31.443318+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "011b545181a4ccb965971d4ac850b08a9c7aaf60fad468b40c07991838e740ef",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748619",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+      "kind": "attachment",
+      "name": "附件2：各学院大创项目企业命题征集数量指标.docx",
+      "context": "",
+      "noticeBodyHash": "2fa3d445d05dcdf1b4942541bdd61012ec3aefd92d122c25aebc4546c20d963b",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-29T07:18:32.471639+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "9a00a4f143277665ea408de4f7e0b9d4ceb5bc59a8dab17f420162a76069d970",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748620",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+      "kind": "attachment",
+      "name": "附件3：西安交通大学“大学生创新训练项目”企业命题征集表.docx",
+      "context": "",
+      "noticeBodyHash": "2fa3d445d05dcdf1b4942541bdd61012ec3aefd92d122c25aebc4546c20d963b",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-29T07:18:33.762412+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "84bdcc1fe5a78f7e119215dff4d8a65a7fbb784d4edb3f0c8a26707954635c39",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748621",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+      "kind": "attachment",
+      "name": "附件4：企业命题赛道命题评审要点.docx",
+      "context": "",
+      "noticeBodyHash": "2fa3d445d05dcdf1b4942541bdd61012ec3aefd92d122c25aebc4546c20d963b",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-29T07:18:35.055412+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "f77554de6d8c08495ad5834917bc8c3896244f14ab7e5cdd34ef738a8e7ce451",
+      "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748622",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+      "kind": "attachment",
+      "name": "附件5：西安交通大学“大学生创新训练项目”企业命题汇总得分表.xlsx",
+      "context": "",
+      "noticeBodyHash": "2fa3d445d05dcdf1b4942541bdd61012ec3aefd92d122c25aebc4546c20d963b",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-29T07:18:37.353455+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "2ccf8c2fbc5d85c73257b64b6dd87036eaba40e7dd8afcdf9db46b6faebd2aa0",
+      "url": "https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+      "noticeUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+      "kind": "image",
+      "name": "",
+      "context": "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）",
+      "noticeBodyHash": "62e19b7ef4d23feca6c59ea55ce1a50b26a868c3f6d2a1a398fff17d55594e43",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-29T07:18:38.656207+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "27 年西安交大集创赛\nES: 922521872\n©",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/54f30e5905d686a114eca5d9ff62e4c3e49051fe38dbf8271a26fe6bb104e26e/image.jpg",
+          "textHash": "a4b936f05e89705ecec86fd2d7193d831ee2ffd7cf4f7e66b63da54868a474e2",
+          "previewUrl": "media/0c273931e8ff5b310494fd91f2f7d2b3e035399cef6bb333f17575a26724f699.jpg"
+        },
+        {
+          "id": "image-qr-0",
+          "page": null,
+          "text": "https://qm.qq.com/q/pHwFoEYSnQ",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/54f30e5905d686a114eca5d9ff62e4c3e49051fe38dbf8271a26fe6bb104e26e/image.jpg",
+          "textHash": "bfaf4bf690c2ee54d84ffecb95167226723c3b518ecb99b2ad77205e4064343f",
+          "previewUrl": "media/0c273931e8ff5b310494fd91f2f7d2b3e035399cef6bb333f17575a26724f699.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/54f30e5905d686a114eca5d9ff62e4c3e49051fe38dbf8271a26fe6bb104e26e/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "success",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "27 年 西安 交大 集 创 赛",
+                "words": [
+                  {
+                    "text": "27",
+                    "confidence": 0.92275261,
+                    "bbox": [
+                      112,
+                      39,
+                      23,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "年",
+                    "confidence": 0.9207013700000001,
+                    "bbox": [
+                      143,
+                      38,
+                      25,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "西安",
+                    "confidence": 0.96570946,
+                    "bbox": [
+                      176,
+                      34,
+                      29,
+                      33
+                    ]
+                  },
+                  {
+                    "text": "交大",
+                    "confidence": 0.92716042,
+                    "bbox": [
+                      204,
+                      34,
+                      39,
+                      33
+                    ]
+                  },
+                  {
+                    "text": "集",
+                    "confidence": 0.9298494700000001,
+                    "bbox": [
+                      242,
+                      38,
+                      21,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "创",
+                    "confidence": 0.9308571600000001,
+                    "bbox": [
+                      267,
+                      38,
+                      17,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "赛",
+                    "confidence": 0.9211299900000001,
+                    "bbox": [
+                      283,
+                      34,
+                      13,
+                      33
+                    ]
+                  }
+                ],
+                "confidence": 0.9207013700000001
+              },
+              {
+                "text": "ES: 922521872",
+                "words": [
+                  {
+                    "text": "ES:",
+                    "confidence": 0.25873327,
+                    "bbox": [
+                      112,
+                      67,
+                      27,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "922521872",
+                    "confidence": 0.84525543,
+                    "bbox": [
+                      153,
+                      69,
+                      62,
+                      9
+                    ]
+                  }
+                ],
+                "confidence": 0.25873327
+              },
+              {
+                "text": "©",
+                "words": [
+                  {
+                    "text": "©",
+                    "confidence": 0.94784531,
+                    "bbox": [
+                      36,
+                      136,
+                      68,
+                      87
+                    ]
+                  }
+                ],
+                "confidence": 0.94784531
+              }
+            ],
+            "text": "27 年西安交大集创赛\nES: 922521872\n©",
+            "normalization": "join_cjk_word_spaces",
+            "width": 354,
+            "height": 447
+          },
+          "qr": [
+            {
+              "text": "https://qm.qq.com/q/pHwFoEYSnQ",
+              "format": "QR Code",
+              "position": "36x135 318x135 318x418 36x419"
+            }
+          ],
+          "previewUrl": "media/0c273931e8ff5b310494fd91f2f7d2b3e035399cef6bb333f17575a26724f699.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/54f30e5905d686a114eca5d9ff62e4c3e49051fe38dbf8271a26fe6bb104e26e.img",
+        "sha256": "54f30e5905d686a114eca5d9ff62e4c3e49051fe38dbf8271a26fe6bb104e26e",
+        "bytes": 63368,
+        "filename": "8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "https://jwc.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "5836143254df2d6cc069dc9836e6acccaf2af7cdb2eafb440ae7d8b932fa6322",
+      "url": "http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+      "noticeUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+      "kind": "image",
+      "name": "",
+      "context": "注意2：请各位报名参赛的同学扫码或者搜索群号（QQ群号：922521872）加入“27年西安交大集创赛”QQ群（二维码如下图所示）",
+      "noticeBodyHash": "0648c4e677ffc77c74e72b8bbfcf2d4f5544d76a2b5303196ba9256d8fcb091c",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-29T07:18:41.617288+00:00",
+      "downloadStatus": "success",
+      "status": "success",
+      "error": "",
+      "chunks": [
+        {
+          "id": "image-ocr",
+          "page": null,
+          "text": "27 年西安交大集创赛\nES: 922521872\n©",
+          "method": "ocr",
+          "engine": "tesseract",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/54f30e5905d686a114eca5d9ff62e4c3e49051fe38dbf8271a26fe6bb104e26e/image.jpg",
+          "textHash": "a4b936f05e89705ecec86fd2d7193d831ee2ffd7cf4f7e66b63da54868a474e2",
+          "previewUrl": "media/0c273931e8ff5b310494fd91f2f7d2b3e035399cef6bb333f17575a26724f699.jpg"
+        },
+        {
+          "id": "image-qr-0",
+          "page": null,
+          "text": "https://qm.qq.com/q/pHwFoEYSnQ",
+          "method": "qr",
+          "engine": "zxing-cpp",
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/54f30e5905d686a114eca5d9ff62e4c3e49051fe38dbf8271a26fe6bb104e26e/image.jpg",
+          "textHash": "bfaf4bf690c2ee54d84ffecb95167226723c3b518ecb99b2ad77205e4064343f",
+          "previewUrl": "media/0c273931e8ff5b310494fd91f2f7d2b3e035399cef6bb333f17575a26724f699.jpg"
+        }
+      ],
+      "images": [
+        {
+          "page": null,
+          "previewPath": "/home/runner/work/information/information/.cache/notice-resources/extracted/54f30e5905d686a114eca5d9ff62e4c3e49051fe38dbf8271a26fe6bb104e26e/image.jpg",
+          "ocrStatus": "success",
+          "ocrError": "",
+          "qrStatus": "success",
+          "qrError": "",
+          "ocr": {
+            "engine": "tesseract",
+            "language": "chi_sim+eng",
+            "lines": [
+              {
+                "text": "27 年 西安 交大 集 创 赛",
+                "words": [
+                  {
+                    "text": "27",
+                    "confidence": 0.92275261,
+                    "bbox": [
+                      112,
+                      39,
+                      23,
+                      16
+                    ]
+                  },
+                  {
+                    "text": "年",
+                    "confidence": 0.9207013700000001,
+                    "bbox": [
+                      143,
+                      38,
+                      25,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "西安",
+                    "confidence": 0.96570946,
+                    "bbox": [
+                      176,
+                      34,
+                      29,
+                      33
+                    ]
+                  },
+                  {
+                    "text": "交大",
+                    "confidence": 0.92716042,
+                    "bbox": [
+                      204,
+                      34,
+                      39,
+                      33
+                    ]
+                  },
+                  {
+                    "text": "集",
+                    "confidence": 0.9298494700000001,
+                    "bbox": [
+                      242,
+                      38,
+                      21,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "创",
+                    "confidence": 0.9308571600000001,
+                    "bbox": [
+                      267,
+                      38,
+                      17,
+                      19
+                    ]
+                  },
+                  {
+                    "text": "赛",
+                    "confidence": 0.9211299900000001,
+                    "bbox": [
+                      283,
+                      34,
+                      13,
+                      33
+                    ]
+                  }
+                ],
+                "confidence": 0.9207013700000001
+              },
+              {
+                "text": "ES: 922521872",
+                "words": [
+                  {
+                    "text": "ES:",
+                    "confidence": 0.25873327,
+                    "bbox": [
+                      112,
+                      67,
+                      27,
+                      13
+                    ]
+                  },
+                  {
+                    "text": "922521872",
+                    "confidence": 0.84525543,
+                    "bbox": [
+                      153,
+                      69,
+                      62,
+                      9
+                    ]
+                  }
+                ],
+                "confidence": 0.25873327
+              },
+              {
+                "text": "©",
+                "words": [
+                  {
+                    "text": "©",
+                    "confidence": 0.94784531,
+                    "bbox": [
+                      36,
+                      136,
+                      68,
+                      87
+                    ]
+                  }
+                ],
+                "confidence": 0.94784531
+              }
+            ],
+            "text": "27 年西安交大集创赛\nES: 922521872\n©",
+            "normalization": "join_cjk_word_spaces",
+            "width": 354,
+            "height": 447
+          },
+          "qr": [
+            {
+              "text": "https://qm.qq.com/q/pHwFoEYSnQ",
+              "format": "QR Code",
+              "position": "36x135 318x135 318x418 36x419"
+            }
+          ],
+          "previewUrl": "media/0c273931e8ff5b310494fd91f2f7d2b3e035399cef6bb333f17575a26724f699.jpg"
+        }
+      ],
+      "download": {
+        "path": "/home/runner/work/information/information/.cache/notice-resources/54f30e5905d686a114eca5d9ff62e4c3e49051fe38dbf8271a26fe6bb104e26e.img",
+        "sha256": "54f30e5905d686a114eca5d9ff62e4c3e49051fe38dbf8271a26fe6bb104e26e",
+        "bytes": 63368,
+        "filename": "8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png",
+        "mime": "image/png",
+        "format": "image",
+        "finalUrl": "http://pec.xjtu.edu.cn/__local/7/29/50/8D0B96FC83404493E3C183B9504_E9B63AD9_F788.png"
+      },
+      "pageCount": null,
+      "truncated": false,
+      "errors": []
+    },
+    {
+      "id": "2635d799fd4fb7d4e495ca97f17a781a53486ada9176381126ba1ede0e6efa5a",
+      "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748613",
+      "noticeUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+      "kind": "attachment",
+      "name": "附件1：中国国际大学生创新大赛（2026）产业赛道企业命题入选名单.pdf",
+      "context": "",
+      "noticeBodyHash": "515e91475ee11294b34fb4654c6a5b2dc144b0ca4c0edf851947414b1886b8ed",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-29T07:18:44.011292+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "da3cd98378d727c70e0c3717173f71565d22151a06fcc1ca54cff7289f48a0dd",
+      "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748614",
+      "noticeUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+      "kind": "attachment",
+      "name": "附件2：各学院大创项目企业命题征集数量指标.docx",
+      "context": "",
+      "noticeBodyHash": "515e91475ee11294b34fb4654c6a5b2dc144b0ca4c0edf851947414b1886b8ed",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-29T07:18:45.027400+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
+    },
+    {
+      "id": "7cc17c3c91dfe505c8941ea995383991d683d67657cb23b8fd2993d870887759",
+      "url": "https://pec.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1723267192&wbfileid=18748615",
+      "noticeUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+      "kind": "attachment",
+      "name": "附件3：西安交通大学“大学生创新训练项目”企业命题征集表.docx",
+      "context": "",
+      "noticeBodyHash": "515e91475ee11294b34fb4654c6a5b2dc144b0ca4c0edf851947414b1886b8ed",
+      "parserVersion": 1,
+      "parserConfig": {
+        "ocrBackend": "auto",
+        "maxPages": 5
+      },
+      "fetchedAt": "2026-12-29T07:18:46.323336+00:00",
+      "downloadStatus": "failed",
+      "status": "failed",
+      "error": "ValueError:captcha_required: open original link and import the downloaded file",
+      "chunks": [],
+      "images": []
     }
   ]
 }

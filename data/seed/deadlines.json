@@ -3,8 +3,8 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1386,
-  "with_deadline": 182,
+  "count": 1394,
+  "with_deadline": 184,
   "items": [
     {
       "url": "http://ee.xjtu.edu.cn/info/1124/14193.htm",
@@ -43237,6 +43237,79 @@
       "snippet": "各参赛队： 经现场问辩与设计答辩两个环节的评审，现将第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛（以下简称“挑战赛”）推荐正式报名有关事项通知如下： 一、评审结果 评委会评定，各参赛队均已完成挑战赛第一阶段任务要求，具备参赛资格。经研究，决定全额推荐各参赛队（共23组，名单见附件）正式报名参赛。 二、有关要求 （一）按时完成报名。请按全国组委会要求完成正式报名，确保信息准确。 （二）做好备赛工作。请对照评审意见完善设计方案。 特此通知。 附件：推荐参赛队伍名单（23组、不分先后） 实践教学中心 2026年12月21日"
     },
     {
+      "url": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+      "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+      "noticeDate": "2026-12-28",
+      "contentHash": "84c19e9f9c2f2b410a1ee0123134e959f610a22026ec6338f99977e87d6b7c50",
+      "schemaVersion": 2,
+      "deadline": "2027-03-05",
+      "score": 4,
+      "deadlineEvent": {
+        "value": "2027-03-05",
+        "raw": "报名时间：即日起至2027年3月5日",
+        "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+        "location": {
+          "type": "body",
+          "start": 681,
+          "end": 699
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null,
+        "kind": "registration_deadline",
+        "time": null,
+        "timezone": "Asia/Shanghai",
+        "dateRaw": "2027年3月5日",
+        "endDate": null,
+        "superseded": false
+      },
+      "timeline": [
+        {
+          "value": "2027-03-05",
+          "raw": "报名时间：即日起至2027年3月5日",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+          "location": {
+            "type": "body",
+            "start": 681,
+            "end": 699
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "registration_deadline",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月5日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-28",
+          "raw": "2026年12月28日",
+          "sourceUrl": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
+          "location": {
+            "type": "body",
+            "start": 1197,
+            "end": 1208
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月28日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1208,
+      "snippet": "各学院（部、中心）及有关单位： 为加强集成电路产业人才培养，深化集成电路产教融合、校企合作，贯彻落实国家集成电路发展战略部署，为集成电路产业发展提供丰富的人才储备，2027年第十一届全国大学生集成电路创新创业大赛（以下简称“集创赛”）已正式启动。具体通知如下： 一、大赛宗旨 大赛以服务集成电路产业发展需求为导向，以提升产业人才培养质量为目标，打造产学研用协同创新平台，将行业发展需求融入教学过程，提升在校大学生的创新实践能力、工程素质和团队协作精神，助力我国集成电路产业健康快速发展。 二、组织架构 主办单位：工业和信息化部人才交流中心 总决赛承办单位：复旦大学、山东大学、济南市委人才工作领导小组办公室 三、参赛对象 我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。 四、赛事安排 本届大赛共设置初赛、分赛区决赛、全国总决赛三个赛程。若杯赛有特殊要求，以杯赛要求为准。 我校不设置校内选拔赛，所有报名团队直接参加初赛。"
+    },
+    {
       "url": "https://ee.xjtu.edu.cn/info/1382/13498.htm",
       "title": "第二十届全国大学生智能汽车竞赛报名通知",
       "noticeDate": "2025-03-05",
@@ -85610,6 +85683,170 @@
       "snippet": "各位相关同学： 为帮助大家解决在课程学习中遇到的问题，数学学院开设工科数学分析、高等数学I、II、III、V、数学物理方程串讲班（线上开通了直录播），详细安排见下表： 日期 上课时间 科目 串讲辅导内容 授课教师 地点 12月31日 19:00-22:30 数学物理方程 第1，2，3，5，6章 王宇莹 主楼A-104 12月30日 19:00-22:00 高等数学V 第1-5章 马军 主楼D-105 12月31日 19:00-22:00 高等数学V 第6-9章 马军 主楼D-105 12月27日 19:00-22:00 高数I,II,III,工科数学分析 极限、连续、微分学及其应用 王宁 中2-1200 1月4日 19:00-22:00 高数I,II,III,工科数学分析 —元函数积分学 刘康民 主楼D-104 1月7日 19:00-22:00 高数I,II,III,工科数学分析 常微分方程 王勇茂 主楼D-105 望同学们积极参加，预祝取得好成绩！ 数学与统计学院 2026年12月24日"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+      "title": "关于2026-2027学年第一学期机械设计基础课程期末答疑安排的通知",
+      "noticeDate": "2026-12-29",
+      "contentHash": "5322e4f574a734f4018e23d84b8bbb42c6a33ade3a1b4344182149883ad395a8",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-01-08",
+          "raw": "1月8日（星期五）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+          "location": {
+            "type": "body",
+            "start": 89,
+            "end": 98
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-08",
+          "raw": "1月8日（星期五）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+          "location": {
+            "type": "body",
+            "start": 127,
+            "end": 136
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月8日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-09",
+          "raw": "1月9日（星期六）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+          "location": {
+            "type": "body",
+            "start": 165,
+            "end": 174
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月9日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-09",
+          "raw": "1月9日（星期六）",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+          "location": {
+            "type": "body",
+            "start": 203,
+            "end": 212
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月9日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-29",
+          "raw": "2026年12月29日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
+          "location": {
+            "type": "body",
+            "start": 421,
+            "end": 432
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月29日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 432,
+      "snippet": "各相关同学： 为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排本课程期末集中答疑，相关事宜通知如下： 答 疑 时 间 答 疑 教 师 1月8日（星期五） 上午 8:30 ~ 11:30 施 虎、曹宏瑞、杨志勃 1月8日（星期五） 下午15:00 ~ 18:00 武通海、庄 健、崔健磊 1月9日（星期六） 上午 8:30 ~ 11:30 鲁中良、王恪典、陈贵敏 1月9日（星期六） 下午15:00 ~ 18:00 吴九汇、王小鹏、刘 恒 答疑地点：西2—西121（机械设计基础实验教学中心零件陈列室） 线上答疑：https://www.icourse163.org/course/XJTU-1001595002，可随时在讨论区发布问题，教师会及时答复！ 请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！ 机械工程学院 2026年12月29日"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10751.htm",
+      "title": "关于2026-2027学年第一学期机械制图、工程制图、工程图学、设计特征表达课程答疑的通知",
+      "noticeDate": "2026-12-29",
+      "contentHash": "c6c1cc37bc992b34abe9e19fee4c8f07ec59f78487d7d7f9bf63f7fa53132dce",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-12-29",
+          "raw": "2026年12月29日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10751.htm",
+          "location": {
+            "type": "body",
+            "start": 146,
+            "end": 157
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月29日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 157,
+      "snippet": "各相关同学： 为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排相关课程期末集中答疑，相关事宜通知如下： 请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！ 机械工程学院 2026年12月29日"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1093/9594.htm",
       "title": "2025-2026学年第一学期“形势与政策”线上课开课通知",
       "noticeDate": "2025-12-31",
@@ -93263,6 +93500,88 @@
       "snippet": "各学院（部、中心）及有关单位： 根据《西安交通大学本科生科研训练和实践创新基金管理办法》的规定，学校完成了2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收工作。 经专家评审，动态调整，最终评定出国家级创新训练项目320项（附件1），省级创新训练项目426项（附件2）以及“本科生科研训练和实践创新基金项目”229项（附件3），现将评选结果予以公布。 附件1：2026年西安交通大学国家级“大学生创新训练项目”中期验收结果 附件2：2026年西安交通大学省级“大学生创新训练项目” 中期验收结果 附件3：2026年西安交通大学“本科生科研训练和实践创新基金项目” 中期验收结果 实践教学中心 2026年12月17日"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+      "title": "[竞赛大创]关于开展大学生创新创业训练计划——2027年产业命题征集工作的通知",
+      "noticeDate": "2026-12-28",
+      "contentHash": "40fa95ab2442cdd2efbb580cd3d0d01566f86b3718e80ee498f976e709552a4f",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-01-14",
+          "raw": "3、学院于1月14日（周四）前将产业命题征集表及产业命题汇总得分表发送至联系人邮箱。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+          "location": {
+            "type": "body",
+            "start": 898,
+            "end": 940
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月14日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-05",
+          "raw": "2、建议各学院在核算产业命题项目指导教师工作量时，可参照常规项目的1.5倍予以计算，具体由学院审定。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+          "location": {
+            "type": "body",
+            "start": 1044,
+            "end": 1094
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1.5",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-28",
+          "raw": "2026年12月28日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
+          "location": {
+            "type": "body",
+            "start": 1449,
+            "end": 1460
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月28日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1460,
+      "snippet": "各学院（部、中心）及有关单位： 为贯彻落实教育部、陕西省教育厅对人才培养工作的相关部署，积极响应学校号召，在实践中深化创新创业育人体系建设，扎实推进校地企一体联动、产学研深度融合，现启动 2027 年大学生创新创业训练计划项目（以下统称 “大创项目”）产业命题征集工作，请各学院按照通知要求，认真组织命题征集工作，有关注意事项通知如下： 一、 命题简介 产业命题旨在将学术研究与企业需求紧密地结合起来，培养学生的创新意识，增强学生的实践能力，促使学生提前了解行业信息，浸润式培养学生解决实际问题的能力。 二、 征集原则 鼓励各学院依托校企共建的研究院（中心），积极对接行业龙头、专精特新等企业，遵循难度相适宜、执行可操作的原则征集命题，学生以“真题真做”“揭榜挂帅”的形式进行申报。同一命题鼓励多个团队申报，比优考核。 难度相适宜： （1）企业基于发展中的实际问题，搭建“目标明确，路径开放”的命题库。 （2）学院对题目进行评估优化，遴选出难度适宜本科生一年内完成的命题。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1099/7999.htm",
       "title": "[竞赛大创]关于组织开展2024第17届全国三维数字化创新设计大赛报名工作的通知",
       "noticeDate": "2024-03-19",
@@ -97009,6 +97328,80 @@
       ],
       "bodyLen": 461,
       "snippet": "2025级教材未结算班级负责人： 2025级教材结算工作已于今年7月份进行办理，但还有部分班级没有进行结算，对此教材供应中心于9月21日至9月24日继续在学校北门西导览中心西测教材结算处进行教材结算工作。2025级医学专业的班级于9月22日至23日晚间在雁塔校区生活区宗溓大院8号楼前进行办理。学生个人预交的1100元教材费，以班为单位进行春、秋两季结算，各班需退金额，按实际结算后应退金额统一转至班级教材结算负责人提供的银行账户，请收到退款后，及时给班里同学办理退费。 各班教材结算负责人来办理春、秋两季教材结算时，需提供退款账户、账户名称、开户行名、开户行号（西安银行的账号不需要提供开户行名和开户行号），开户行号需在银行APP上查询，如果没有则需电话咨询开户行获取，请大家仔细核对账户相关信息，确保准确无误。 兴庆校区工作时间：8:30—12:00 13:00—17:30 雁塔校区工作时间：18:30—21:30 咨询电话：82668011（姚老师）、82668318（秦老师） 教材供应中心 2026年9月21日"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+      "title": "关于开展2026—2027年春季学期本科教材选用审查工作的通知",
+      "noticeDate": "2026-12-29",
+      "contentHash": "59478e9fdbce6df5913fb50526844ea8e8b544cae6b7e8eab887ea332e01ccfd",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-01-13",
+          "raw": "请各学院督促教师于2027年1月13日前完成系统“教师选用”工作，并于2027年3月1日前完成“学院审核”流程，并将材料纸质版提交至教务处。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+          "location": {
+            "type": "body",
+            "start": 1252,
+            "end": 1322
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年1月13日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2027-03-01",
+          "raw": "请各学院督促教师于2027年1月13日前完成系统“教师选用”工作，并于2027年3月1日前完成“学院审核”流程，并将材料纸质版提交至教务处。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+          "location": {
+            "type": "body",
+            "start": 1252,
+            "end": 1322
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-29",
+          "raw": "2026年12月29日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
+          "location": {
+            "type": "body",
+            "start": 1444,
+            "end": 1455
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月29日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1455,
+      "snippet": "各院（部）、处及有关单位： 根据《西安交通大学教材建设与选用管理办法》（以下简称《管理办法》）要求，各教学单位每学期须对本单位开设课程选用的教材进行严格审核备案（详见《管理办法》附件）。请各学院依托本科教务管理系统中“教材管理”模块开展2026—2027年春季学期教材选用管理工作，具体要求与安排如下： 一、工作要求 1.工作实施要求 （1）学院分党委对学院教材工作负总责。 （2）教材选用应在学院教材建设与管理工作小组指导下有组织地进行。 （3）“凡选必审”，严格执行学校《管理办法》和院级教材管理办法，实行马工程教材目录清单实时更新和必须使用制度。（已出版马工程教材目录见http://www.moe.gov.cn/jyb_xxgk/xxgk/neirong/fenlei/kcjc/kcjc_gl/jcgl_mgcj/） 2.审查内容要求 审核选用教材内容的思想性、科学性、系统性、支撑性、前沿性、规范性，重点审查境外和哲学社科类教材，确保教材符合选用要求、不存在意识形态等问题。"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1102/4610.htm",
@@ -113114,6 +113507,79 @@
       "snippet": "各参赛队： 经现场问辩与设计答辩两个环节的评审，现将第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛（以下简称“挑战赛”）推荐正式报名有关事项通知如下： 一、评审结果 评委会评定，各参赛队均已完成挑战赛第一阶段任务要求，具备参赛资格。经研究，决定全额推荐各参赛队（共23组，名单见附件）正式报名参赛。 二、有关要求 （一）按时完成报名。请按全国组委会要求完成正式报名，确保信息准确。 （二）做好备赛工作。请对照评审意见完善设计方案。 特此通知。 附件：推荐参赛队伍名单（23组、不分先后） 实践教学中心 2026年12月21日"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+      "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
+      "noticeDate": "2026-12-28",
+      "contentHash": "917129c2019e768d0793d50dbcdb4c1a177067d3bc07ce8c4ab9c6f146736099",
+      "schemaVersion": 2,
+      "deadline": "2027-03-05",
+      "score": 4,
+      "deadlineEvent": {
+        "value": "2027-03-05",
+        "raw": "报名时间：即日起至2027年3月5日",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+        "location": {
+          "type": "body",
+          "start": 681,
+          "end": 699
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null,
+        "kind": "registration_deadline",
+        "time": null,
+        "timezone": "Asia/Shanghai",
+        "dateRaw": "2027年3月5日",
+        "endDate": null,
+        "superseded": false
+      },
+      "timeline": [
+        {
+          "value": "2027-03-05",
+          "raw": "报名时间：即日起至2027年3月5日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+          "location": {
+            "type": "body",
+            "start": 681,
+            "end": 699
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "registration_deadline",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月5日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-28",
+          "raw": "2026年12月28日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
+          "location": {
+            "type": "body",
+            "start": 1197,
+            "end": 1208
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月28日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1208,
+      "snippet": "各学院（部、中心）及有关单位： 为加强集成电路产业人才培养，深化集成电路产教融合、校企合作，贯彻落实国家集成电路发展战略部署，为集成电路产业发展提供丰富的人才储备，2027年第十一届全国大学生集成电路创新创业大赛（以下简称“集创赛”）已正式启动。具体通知如下： 一、大赛宗旨 大赛以服务集成电路产业发展需求为导向，以提升产业人才培养质量为目标，打造产学研用协同创新平台，将行业发展需求融入教学过程，提升在校大学生的创新实践能力、工程素质和团队协作精神，助力我国集成电路产业健康快速发展。 二、组织架构 主办单位：工业和信息化部人才交流中心 总决赛承办单位：复旦大学、山东大学、济南市委人才工作领导小组办公室 三、参赛对象 我校集成电路、微电子以及相关专业（电子、信息、计算机、自动化等）在校的本科生、研究生（硕士/博士）。 四、赛事安排 本届大赛共设置初赛、分赛区决赛、全国总决赛三个赛程。若杯赛有特殊要求，以杯赛要求为准。 我校不设置校内选拔赛，所有报名团队直接参加初赛。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1172/6689.htm",
       "title": "2014年5月全国大学英语四、六级网考报名通知",
       "noticeDate": "2014-04-21",
@@ -119748,6 +120214,64 @@
       "snippet": "各学院（部、中心）及有关单位： 为持续推动人工智能技术与教育教学深度融合，积极探索AI赋能课堂教学的创新模式，深化“以学生为中心”的课堂革命，培育并推广兼具前瞻性、创新性与实用性的智慧课程，为提升人才培养质量注入核心动能，学校决定启动第二批基于思源学堂的AI课程培育项目立项申报工作。现将具体事项通知如下： 一、申报条件 申报课程应于‌2026-2027学年第二学期‌开课，并已在思源学堂2.0平台（网址链接：https://lms.xjtu.edu.cn）完成至少一轮授课。申报课程须具备良好的建设基础，拥有丰富的数智化教学资源。本次申报各学院不限名额，鼓励“智课”课程、一流课程、在线开放课程及其他教学改革成效显著的课程踊跃申报。 二、建设要求 1.项目建设期为一学期（2026-2027学年第二学期），建设平台为思源学堂且开课运行，具有真实可查的教学运行数据。 2.项目结合课堂教学“师生机”三元模式改革需求，覆盖课前、课中、课后完整教学环节，补充完善思源学堂课程资源（包括简介、大纲、视频、课件、案例、习题、知识图谱、问题图谱、其他素材等）。"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+      "title": "关于开展西安交通大学2026年首批基于思源学堂的AI课程培育项目结题验收工作的通知",
+      "noticeDate": "2026-12-28",
+      "contentHash": "809809314c259f3aef656a3abac2e7a22a8838d15b8f9835e44594b776ae1c3f",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-01-06",
+          "raw": "以上验收材料于1月6日前通过学校本科教学项目管理系统（https://jxxmgl.xjtu.edu.cn/）提交。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+          "location": {
+            "type": "body",
+            "start": 301,
+            "end": 359
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "submission",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月6日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-28",
+          "raw": "2026年12月28日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
+          "location": {
+            "type": "body",
+            "start": 508,
+            "end": 519
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月28日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 519,
+      "snippet": "各学院（部、中心）及有关单位： 根据《关于公布西安交通大学2026年首批基于思源学堂的AI课程培育项目立项结果的通知》(西交教〔2026〕36号）要求，现开展培育项目结题验收工作，具体安排如下： 一、检查范围 首批基于思源学堂的AI课程培育项目（附件1）。 二、验收材料提交 1.项目结题报告 各项目需填写《西安交通大学2026年首批基于思源学堂的AI课程培育项目结题报告》（附件2），经所在学院教学院长签字盖章后提交。 2.智能体展示视频 要求只展示课程智能体建设及应用成果，不超过2分钟。 3.项目讲解视频 展示课程教学评价反馈改进情况，要求提供不超过5页教改成效的ppt讲解录屏，不超过2分钟。 以上验收材料于1月6日前通过学校本科教学项目管理系统（https://jxxmgl.xjtu.edu.cn/）提交。 请各项目组高度重视，认真对项目进行总结，做好本次结题工作，验收不合格项目将不得申报后续AI课程培育项目立项。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1176/10236.htm",
       "title": "关于开展2027版本科专业培养方案修订调研工作的通知",
       "noticeDate": "2026-05-26",
@@ -122948,6 +123472,88 @@
       ],
       "bodyLen": 333,
       "snippet": "各学院（部、中心）及有关单位： 根据《西安交通大学本科生科研训练和实践创新基金管理办法》的规定，学校完成了2026年西安交通大学国家级、省级“大学生创新训练项目”和“本科生科研训练和实践创新基金项目”中期验收工作。 经专家评审，动态调整，最终评定出国家级创新训练项目320项（附件1），省级创新训练项目426项（附件2）以及“本科生科研训练和实践创新基金项目”229项（附件3），现将评选结果予以公布。 附件1：2026年西安交通大学国家级“大学生创新训练项目”中期验收结果 附件2：2026年西安交通大学省级“大学生创新训练项目” 中期验收结果 附件3：2026年西安交通大学“本科生科研训练和实践创新基金项目” 中期验收结果 实践教学中心 2026年12月17日"
+    },
+    {
+      "url": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+      "title": "关于开展大学生创新创业训练计划——2027年产业命题征集工作的通知",
+      "noticeDate": "2026-12-28",
+      "contentHash": "b2cdfac30081afce05c2179380e90841dec23ad600cb9b409eef5e346abfc9fe",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2026-01-14",
+          "raw": "3、学院于1月14日（周四）前将产业命题征集表及产业命题汇总得分表发送至联系人邮箱。",
+          "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+          "location": {
+            "type": "body",
+            "start": 898,
+            "end": 940
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1月14日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-01-05",
+          "raw": "2、建议各学院在核算产业命题项目指导教师工作量时，可参照常规项目的1.5倍予以计算，具体由学院审定。",
+          "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+          "location": {
+            "type": "body",
+            "start": 1044,
+            "end": 1094
+          },
+          "method": "rule",
+          "verification": "needs_review",
+          "flags": [
+            "missing_year",
+            "before_publication",
+            "possible_cross_year"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "1.5",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-28",
+          "raw": "2026年12月28日",
+          "sourceUrl": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
+          "location": {
+            "type": "body",
+            "start": 1449,
+            "end": 1460
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月28日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1460,
+      "snippet": "各学院（部、中心）及有关单位： 为贯彻落实教育部、陕西省教育厅对人才培养工作的相关部署，积极响应学校号召，在实践中深化创新创业育人体系建设，扎实推进校地企一体联动、产学研深度融合，现启动 2027 年大学生创新创业训练计划项目（以下统称 “大创项目”）产业命题征集工作，请各学院按照通知要求，认真组织命题征集工作，有关注意事项通知如下： 一、 命题简介 产业命题旨在将学术研究与企业需求紧密地结合起来，培养学生的创新意识，增强学生的实践能力，促使学生提前了解行业信息，浸润式培养学生解决实际问题的能力。 二、 征集原则 鼓励各学院依托校企共建的研究院（中心），积极对接行业龙头、专精特新等企业，遵循难度相适宜、执行可操作的原则征集命题，学生以“真题真做”“揭榜挂帅”的形式进行申报。同一命题鼓励多个团队申报，比优考核。 难度相适宜： （1）企业基于发展中的实际问题，搭建“目标明确，路径开放”的命题库。 （2）学院对题目进行评估优化，遴选出难度适宜本科生一年内完成的命题。"
     },
     {
       "url": "https://rcccaa.drct-caa.org.cn/article_info.php?id=108",
