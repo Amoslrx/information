@@ -180,13 +180,13 @@
     "note": "抓各源前 N 页列表，补充来源必要时读取详情页出版日期；按 URL 合并历史。补充来源实抓状态见 source_status.json。"
   },
   "schema_version": 2,
-  "count": 2531,
+  "count": 2536,
   "matched_count": 556,
-  "competition_related_count": 918,
+  "competition_related_count": 919,
   "by_site": {
-    "教务处": 573,
+    "教务处": 576,
+    "电气学院": 240,
     "实践教学中心": 410,
-    "电气学院": 238,
     "校团委": 1068,
     "能动学院": 74,
     "ROBOCON官网": 16,
@@ -201,8 +201,8 @@
     "西交ACM校队（VJudge）": 1
   },
   "by_site_competition": {
+    "教务处": 191,
     "实践教学中心": 338,
-    "教务处": 190,
     "ROBOCON官网": 11,
     "研究生院": 68,
     "中国电工技术学会": 4,
@@ -217,6 +217,28 @@
     "西交ACM校队（VJudge）": 1
   },
   "items": [
+    {
+      "date": "2026-12-29",
+      "title": "通识课程推介——创意电子设计训练营",
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10753.htm",
+      "source": "jwc_kcap",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": true
+    },
+    {
+      "date": "2026-12-29",
+      "title": "关于开展2026年西安交通大学本科教学改革研究项目立项工作的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
     {
       "date": "2026-12-29",
       "title": "关于开展2026—2027年春季学期本科教材选用审查工作的通知",
@@ -245,6 +267,28 @@
       "url": "https://jwc.xjtu.edu.cn/info/1093/10751.htm",
       "source": "jwc_kcap",
       "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-29",
+      "title": "\"电气之光大讲堂\"第22期：可再生电力驱动的等离子体绿色化工",
+      "url": "https://ee.xjtu.edu.cn/info/1382/16084.htm",
+      "source": "ee_bks",
+      "site": "电气学院",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-29",
+      "title": "\"电气之光大讲堂\"第22期：可再生电力驱动的等离子体绿色化工",
+      "url": "https://ee.xjtu.edu.cn/info/1383/16085.htm",
+      "source": "ee_yjs",
+      "site": "电气学院",
       "competition": "",
       "moe_no": "",
       "matched_keyword": "",
@@ -1130,6 +1174,17 @@
       "date": "2026-12-02",
       "title": "关于评选表彰2026年度西安交通大学本科教学管理先进个人的通知",
       "url": "https://jwc.xjtu.edu.cn/info/1092/10689.htm",
+      "source": "jwc",
+      "site": "教务处",
+      "competition": "",
+      "moe_no": "",
+      "matched_keyword": "",
+      "is_competition": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": "关于开展第二批西安交通大学“人工智能先导计划”未来教学综改项目立项答辩的通知",
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10691.htm",
       "source": "jwc",
       "site": "教务处",
       "competition": "",

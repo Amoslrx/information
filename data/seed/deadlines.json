@@ -3,8 +3,8 @@
   "source": "统一正文证据",
   "method": "typed-registration-events",
   "min_score": 4,
-  "count": 1394,
-  "with_deadline": 184,
+  "count": 1399,
+  "with_deadline": 185,
   "items": [
     {
       "url": "http://ee.xjtu.edu.cn/info/1124/14193.htm",
@@ -47811,6 +47811,45 @@
       "snippet": ""
     },
     {
+      "url": "https://ee.xjtu.edu.cn/info/1382/16084.htm",
+      "title": "\"电气之光大讲堂\"第22期：可再生电力驱动的等离子体绿色化工",
+      "noticeDate": "2026-12-29",
+      "contentHash": "294d40c1dd6dd579a87a65c766c0cf83696e160dfd71d174d7a5aaeca481166c",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-01-04",
+          "raw": "it | 2027/01/04",
+          "sourceUrl": "https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "6697ab5a64b763a17e7088420e5b1fcf388d92b0abf92ca44ece516a22948364",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 1021,
+            "end": 1036
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027/01/04",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 0,
+      "snippet": ""
+    },
+    {
       "url": "https://ee.xjtu.edu.cn/info/1383/13736.htm",
       "title": "",
       "noticeDate": "",
@@ -59112,6 +59151,45 @@
       ],
       "bodyLen": 218,
       "snippet": "根据西安交通大学2027年电气工程学院博士研究生“申请-考核”制招生实施细则，学院组织专家对普通招考（含强军计划）考生材料进行了评议。现考生可通过博士招生报名系统查看材料评议成绩。学院划定材料评议分数线为60分（含60分），通过材料评议的考生将进入下一步的综合面试环节，申报材料现场确认工作会与面试安排同时发布，请关注西安交通大学电气学院官网。 学院联系人：方老师 联系电话：（029）82664000 电气学院 2026年12月28日"
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16085.htm",
+      "title": "\"电气之光大讲堂\"第22期：可再生电力驱动的等离子体绿色化工",
+      "noticeDate": "2026-12-29",
+      "contentHash": "1ba7e8966a44f7be947ba9b09edcaa14a811376aa0cd6b4bbc623858b07981d2",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [
+        {
+          "value": "2027-01-04",
+          "raw": "it | 2027/01/04",
+          "sourceUrl": "https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png",
+          "location": {
+            "type": "resource",
+            "resourceId": "5f115a9e831830dade3e6cfb71809fdc741e6b4be543b8df39c67eaaf7f3f8a1",
+            "chunkId": "image-ocr",
+            "page": null,
+            "start": 1021,
+            "end": 1036
+          },
+          "method": "ocr",
+          "verification": "needs_review",
+          "flags": [
+            "ocr_requires_review"
+          ],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027/01/04",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 0,
+      "snippet": ""
     },
     {
       "url": "https://ee.xjtu.edu.cn/info/1420/14652.htm",
@@ -85847,6 +85925,19 @@
       "snippet": "各相关同学： 为帮助大家梳理课程重难点、解决复习备考过程中遇到的疑问，保障期末复习工作有序开展，现统一安排相关课程期末集中答疑，相关事宜通知如下： 请各位同学提前整理好复习过程中存在疑问的问题，提高答疑效率，充分利用本次答疑机会查漏补缺，做好期末备考。预祝大家考试取得好成绩！ 机械工程学院 2026年12月29日"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10753.htm",
+      "title": "通识课程推介——创意电子设计训练营",
+      "noticeDate": "2026-12-29",
+      "contentHash": "55c1ececbfa6926df8c1bdbfb289da68f1ab0a1ec40f11c4d930d9501294148f",
+      "schemaVersion": 2,
+      "deadline": null,
+      "score": 0,
+      "deadlineEvent": null,
+      "timeline": [],
+      "bodyLen": 887,
+      "snippet": "实践通识类选修课：创意电子设计训练营 课程代码：GNED107804 课程负责人简介： 原晓楠 高级实验师，电气工程学院高级实验师。主要从事智能仪器仪表技术、传感器测量技术方面的研究，承担“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、中国大学生工程实践与创新能力大赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品90余项，指导学生大创项目10项，指导学生竞赛获奖20余项。发表教学论文30余篇，发明专利4项。获得全国实验教学案例设计竞赛一等奖7项，最佳授课奖1项，最佳创意奖1项，西安交通大学教学成果一等奖1项。 陈琪 实验师，电气工程学院实验师。主要从事环境监测技术、传感器测量技术方面的研究，承担“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品60余项，指导学生大创项目6项，指导学生竞赛获奖10余项。"
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1093/9594.htm",
       "title": "2025-2026学年第一学期“形势与政策”线上课开课通知",
       "noticeDate": "2025-12-31",
@@ -97640,6 +97731,13 @@
       "snippet": "各学院（部、中心）及有关单位： 学校将于12月9日（周三）下午开展“2024年西安交通大学本科教学改革研究项目（常规项目）”结题答辩，每组答辩地点详见附件。具体安排如下： 1.每项答辩时间为6分钟，其中自述5分钟，专家提问1分钟。答辩应主要围绕项目的具体内容及主要特色、完成情况及成果（对应项目任务书完成情况）、实践运用情况及效果评价等内容进行陈述。 2.答辩人原则上应为项目负责人，如负责人确有原因无法参加，请指定项目团队成员答辩。 3.专家组根据项目建设及答辩总体情况分别给出优秀、通过和不通过三种结论，不通过的项目将延期重新验收。 请各项目于12月8日下午16:00前将答辩PPT发至各组联络员邮箱（见附件），并按时参加答辩。拔尖人才培养专项、未来技术人才培养专项、中外合作办学专项、继续教育专项和国际教育专项分别由钱学森学院、未来技术学院、西交米兰学院、继续教育学院与国际教育学院另行组织。 常规项目联系人：吴愿晶 电话：82668306 附件：2024年西安交通大学本科教学改革研究项目答辩安排 教务处 2026年12月2日"
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10691.htm",
+      "deadline": null,
+      "score": 0,
+      "error": "HTTP 404",
+      "schemaVersion": 2
+    },
+    {
       "url": "https://jwc.xjtu.edu.cn/info/1103/10699.htm",
       "title": "关于首批项目制教学改革专题研究项目答辩安排的预通知",
       "noticeDate": "2026-12-08",
@@ -97751,6 +97849,79 @@
       ],
       "bodyLen": 265,
       "snippet": "各学院（部、中心）及有关单位： 根据《关于开展首批项目制教学改革专题研究项目立项工作的通知》要求，经教师申报、学院推荐、网络评审和答辩评审，共评出项目制教学改革专题研究项目50项（见附件）。根据工作程序，现进行公示。 公示期：2026年12月25日至12月28日。 公示期间如有异议，请以书面形式写清相关内容，并署姓名、工作单位和联系电话后提交至教务处（主楼E座1304室）。 联系人：吴愿晶 邮箱：yuanjing96@xjtu.edu.cn 附件：首批项目制教学改革专题研究项目立项结果公示名单 教务处 2026年12月25日"
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+      "title": "关于开展2026年西安交通大学本科教学改革研究项目立项工作的通知",
+      "noticeDate": "2026-12-29",
+      "contentHash": "af56e8144f13d704a29c223765dade92554fbbd890119987462d6ac365de0fa7",
+      "schemaVersion": 2,
+      "deadline": "2027-03-01",
+      "score": 4,
+      "deadlineEvent": {
+        "value": "2027-03-01",
+        "raw": "申报截止时间：2027年3月1日，逾期系统自动关闭。",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+        "location": {
+          "type": "body",
+          "start": 1284,
+          "end": 1310
+        },
+        "method": "rule",
+        "verification": "source_matched",
+        "flags": [],
+        "trackId": null,
+        "kind": "registration_deadline",
+        "time": null,
+        "timezone": "Asia/Shanghai",
+        "dateRaw": "2027年3月1日",
+        "endDate": null,
+        "superseded": false
+      },
+      "timeline": [
+        {
+          "value": "2027-03-01",
+          "raw": "申报截止时间：2027年3月1日，逾期系统自动关闭。",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+          "location": {
+            "type": "body",
+            "start": 1284,
+            "end": 1310
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "registration_deadline",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2027年3月1日",
+          "endDate": null,
+          "superseded": false
+        },
+        {
+          "value": "2026-12-29",
+          "raw": "2026年12月29日",
+          "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+          "location": {
+            "type": "body",
+            "start": 1745,
+            "end": 1756
+          },
+          "method": "rule",
+          "verification": "source_matched",
+          "flags": [],
+          "trackId": null,
+          "kind": "other",
+          "time": null,
+          "timezone": "Asia/Shanghai",
+          "dateRaw": "2026年12月29日",
+          "endDate": null,
+          "superseded": false
+        }
+      ],
+      "bodyLen": 1756,
+      "snippet": "各学院（部、中心）及有关单位： 以习近平新时代中国特色社会主义思想为指导，服务学校“双一流”建设和“十五五”规划实施，围绕立德树人根本任务，深化教育教学改革，探索人才培养新模式，进一步提高人才培养质量，提高教师教学水平，培育优秀教学成果，学校决定启动2026年“西安交通大学本科教学改革研究项目”（以下简称“教改项目”）立项工作。现将具体工作安排如下： 一、立项范围 本次教改项目分为常规项目和专项项目。常规项目主要围绕创新人才培养模式改革等，强化内涵建设，发挥改革示范作用。专项项目主要围绕拔尖人才培养、未来技术学院人才培养、中外合作办学、国际教育等进行研究与改革试点。 研究内容参照《2026年西安交通大学本科教学改革研究项目申报指南》（以下简称“指南”，见附件1）。申报项目须明确选择某一方向为主要研究内容进行申报。各单位应结合自身教学实际情况，择优向学校推荐。 常规项目拟立项40项，拔尖人才培养专项、中外合作办学专项、国际教育专项分别拟立项10项，未来技术学院培养专项拟立项5项。项目层次分为重点项目、一般项目。"
     },
     {
       "url": "https://jwc.xjtu.edu.cn/info/1171/10141.htm",

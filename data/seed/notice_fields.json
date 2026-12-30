@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "extractor": "evidence-rules-v1",
-  "count": 1394,
+  "count": 1399,
   "items": [
     {
       "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -463,6 +463,33 @@
       }
     },
     {
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10691.htm",
+      "title": "关于开展第二批西安交通大学“人工智能先导计划”未来教学综改项目立项答辩的通知",
+      "date": "2026-12-02",
+      "contentHash": "",
+      "status": "failed",
+      "error": "HTTP 404",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10691.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
       "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
       "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
       "date": "2026-12-09",
@@ -563,6 +590,343 @@
         "requiredMaterials": [],
         "timeline": [],
         "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1383/16085.htm",
+      "title": "\"电气之光大讲堂\"第22期：可再生电力驱动的等离子体绿色化工",
+      "date": "2026-12-29",
+      "contentHash": "1ba7e8966a44f7be947ba9b09edcaa14a811376aa0cd6b4bbc623858b07981d2",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "1ba7e8966a44f7be947ba9b09edcaa14a811376aa0cd6b4bbc623858b07981d2",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1383/16085.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "http://weixin.qq.com/r/mp/KRKnv6HEgvz9reXc90c7",
+            "raw": "http://weixin.qq.com/r/mp/KRKnv6HEgvz9reXc90c7",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "5f115a9e831830dade3e6cfb71809fdc741e6b4be543b8df39c67eaaf7f3f8a1",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 46
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2027-01-04",
+            "raw": "it | 2027/01/04",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "5f115a9e831830dade3e6cfb71809fdc741e6b4be543b8df39c67eaaf7f3f8a1",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 1021,
+              "end": 1036
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027/01/04",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://ee.xjtu.edu.cn/info/1382/16084.htm",
+      "title": "\"电气之光大讲堂\"第22期：可再生电力驱动的等离子体绿色化工",
+      "date": "2026-12-29",
+      "contentHash": "294d40c1dd6dd579a87a65c766c0cf83696e160dfd71d174d7a5aaeca481166c",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "294d40c1dd6dd579a87a65c766c0cf83696e160dfd71d174d7a5aaeca481166c",
+        "sourceUrl": "https://ee.xjtu.edu.cn/info/1382/16084.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "http://weixin.qq.com/r/mp/KRKnv6HEgvz9reXc90c7",
+            "raw": "http://weixin.qq.com/r/mp/KRKnv6HEgvz9reXc90c7",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "6697ab5a64b763a17e7088420e5b1fcf388d92b0abf92ca44ece516a22948364",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 46
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [
+          {
+            "value": "2027-01-04",
+            "raw": "it | 2027/01/04",
+            "sourceUrl": "https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "6697ab5a64b763a17e7088420e5b1fcf388d92b0abf92ca44ece516a22948364",
+              "chunkId": "image-ocr",
+              "page": null,
+              "start": 1021,
+              "end": 1036
+            },
+            "method": "ocr",
+            "verification": "needs_review",
+            "flags": [
+              "ocr_requires_review"
+            ],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027/01/04",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+      "title": "关于开展2026年西安交通大学本科教学改革研究项目立项工作的通知",
+      "date": "2026-12-29",
+      "contentHash": "af56e8144f13d704a29c223765dade92554fbbd890119987462d6ac365de0fa7",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "af56e8144f13d704a29c223765dade92554fbbd890119987462d6ac365de0fa7",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [],
+        "requiredMaterials": [
+          {
+            "value": "本次申报无需提交纸质版材料。",
+            "raw": "本次申报无需提交纸质版材料。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+            "location": {
+              "type": "body",
+              "start": 1310,
+              "end": 1324
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "timeline": [
+          {
+            "value": "2027-03-01",
+            "raw": "申报截止时间：2027年3月1日，逾期系统自动关闭。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+            "location": {
+              "type": "body",
+              "start": 1284,
+              "end": 1310
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "registration_deadline",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2027年3月1日",
+            "endDate": null,
+            "superseded": false
+          },
+          {
+            "value": "2026-12-29",
+            "raw": "2026年12月29日",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+            "location": {
+              "type": "body",
+              "start": 1745,
+              "end": 1756
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null,
+            "kind": "other",
+            "time": null,
+            "timezone": "Asia/Shanghai",
+            "dateRaw": "2026年12月29日",
+            "endDate": null,
+            "superseded": false
+          }
+        ],
+        "contacts": [],
+        "groups": [],
+        "model": {
+          "status": "disabled",
+          "error": ""
+        }
+      }
+    },
+    {
+      "url": "https://jwc.xjtu.edu.cn/info/1093/10753.htm",
+      "title": "通识课程推介——创意电子设计训练营",
+      "date": "2026-12-29",
+      "contentHash": "55c1ececbfa6926df8c1bdbfb289da68f1ab0a1ec40f11c4d930d9501294148f",
+      "status": "success",
+      "error": "",
+      "fields": {
+        "schemaVersion": 2,
+        "contentHash": "55c1ececbfa6926df8c1bdbfb289da68f1ab0a1ec40f11c4d930d9501294148f",
+        "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10753.htm",
+        "competitionNames": [],
+        "editions": [],
+        "audiences": [
+          {
+            "value": "《创意电子设计训练营》是西安交通大学电气工程学院（电工电子国家级实验教学示范中心）开设的通识实践课程，面向全校各专业本科生，不设先修门槛，零基础即可参加。",
+            "raw": "《创意电子设计训练营》是西安交通大学电气工程学院（电工电子国家级实验教学示范中心）开设的通识实践课程，面向全校各专业本科生，不设先修门槛，零基础即可参加。",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10753.htm",
+            "location": {
+              "type": "body",
+              "start": 534,
+              "end": 611
+            },
+            "method": "rule",
+            "verification": "source_matched",
+            "flags": [],
+            "trackId": null
+          }
+        ],
+        "tracks": [],
+        "registrationMethods": [],
+        "registrationLinks": [
+          {
+            "value": "http://weixin.qq.com/r/akP17eLEkL-vraaO9xZ4",
+            "raw": "http://weixin.qq.com/r/akP17eLEkL-vraaO9xZ4",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/__local/4/B3/FB/D6ACC63D7CD46262A300DDB9FB2_F1A7B84E_515C9.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "c60dc977b0fdf6efb6553823357a1e76f1536295b763417b13a3bfeb31c70bdf",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 43
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          },
+          {
+            "value": "http://weixin.qq.com/r/akP17eLEkL-vraaO9xZ4",
+            "raw": "http://weixin.qq.com/r/akP17eLEkL-vraaO9xZ4",
+            "sourceUrl": "https://jwc.xjtu.edu.cn/__local/1/A8/09/34485C90383B262E7B032BF3E01_E7753620_B5EE.png",
+            "location": {
+              "type": "resource",
+              "resourceId": "8c28a33999945b8b606c66485d5be6d41b99725ea97dd9ead0010462b9a90af9",
+              "chunkId": "image-qr-0",
+              "page": null,
+              "start": 0,
+              "end": 43
+            },
+            "method": "qr",
+            "verification": "needs_review",
+            "flags": [
+              "qr_purpose_unverified",
+              "qr_requires_review"
+            ],
+            "trackId": null
+          }
+        ],
+        "requiredMaterials": [],
+        "timeline": [],
+        "contacts": [
+          {
+            "name": null,
+            "phones": [],
+            "emails": [],
+            "qq": [
+              {
+                "value": "1074887579",
+                "raw": "课程咨询 QQ：1074887579。",
+                "sourceUrl": "https://jwc.xjtu.edu.cn/info/1093/10753.htm",
+                "location": {
+                  "type": "body",
+                  "start": 859,
+                  "end": 878
+                },
+                "method": "rule",
+                "verification": "source_matched",
+                "flags": [],
+                "trackId": null
+              }
+            ],
+            "trackId": null
+          }
+        ],
         "groups": [],
         "model": {
           "status": "disabled",

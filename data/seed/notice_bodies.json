@@ -9,43 +9,23 @@
   "retries": 1,
   "targets": [
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1101/10749.htm",
-    "title": "关于开展2026—2027年春季学期本科教材选用审查工作的通知",
+    "url": "https://jwc.xjtu.edu.cn/info/1093/10753.htm",
+    "title": "通识课程推介——创意电子设计训练营",
     "priority": null
    },
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1093/10750.htm",
-    "title": "关于2026-2027学年第一学期机械设计基础课程期末答疑安排的通知",
+    "url": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+    "title": "关于开展2026年西安交通大学本科教学改革研究项目立项工作的通知",
     "priority": null
    },
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1093/10751.htm",
-    "title": "关于2026-2027学年第一学期机械制图、工程制图、工程图学、设计特征表达课程答疑的通知",
+    "url": "https://ee.xjtu.edu.cn/info/1382/16084.htm",
+    "title": "\"电气之光大讲堂\"第22期：可再生电力驱动的等离子体绿色化工",
     "priority": null
    },
    {
-    "url": "https://jwc.xjtu.edu.cn/info/1175/10747.htm",
-    "title": "关于开展西安交通大学2026年首批基于思源学堂的AI课程培育项目结题验收工作的通知",
-    "priority": null
-   },
-   {
-    "url": "https://pec.xjtu.edu.cn/info/1188/5654.htm",
-    "title": "关于开展大学生创新创业训练计划——2027年产业命题征集工作的通知",
-    "priority": null
-   },
-   {
-    "url": "http://pec.xjtu.edu.cn/info/1191/5655.htm",
-    "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
-    "priority": null
-   },
-   {
-    "url": "https://jwc.xjtu.edu.cn/info/1172/10748.htm",
-    "title": "关于2027年第十一届全国大学生集成电路创新创业大赛的通知",
-    "priority": null
-   },
-   {
-    "url": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
-    "title": "[竞赛大创]关于开展大学生创新创业训练计划——2027年产业命题征集工作的通知",
+    "url": "https://ee.xjtu.edu.cn/info/1383/16085.htm",
+    "title": "\"电气之光大讲堂\"第22期：可再生电力驱动的等离子体绿色化工",
     "priority": null
    },
    {
@@ -66,6 +46,11 @@
    {
     "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
     "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+    "priority": null
+   },
+   {
+    "url": "https://jwc.xjtu.edu.cn/info/1103/10691.htm",
+    "title": "关于开展第二批西安交通大学“人工智能先导计划”未来教学综改项目立项答辩的通知",
     "priority": null
    },
    {
@@ -155,19 +140,19 @@
    }
   ],
   "byStatus": {
-   "success": 8,
+   "success": 4,
    "empty": 1,
-   "failed": 20,
+   "failed": 21,
    "pending": 0
   }
  },
  "byStatus": {
-  "success": 1373,
+  "success": 1377,
   "empty": 1,
-  "failed": 20
+  "failed": 21
  },
- "count": 1394,
- "withBody": 1373,
+ "count": 1399,
+ "withBody": 1377,
  "items": [
   {
    "url": "https://vjudge.net/group/xjtu-selection-2026-2027",
@@ -175,7 +160,7 @@
    "site": "西交ACM校队（VJudge）",
    "date": "",
    "source": "acm_vjudge",
-   "fetchedAt": "2026-12-29T07:18:21.969792+00:00",
+   "fetchedAt": "2026-12-30T06:39:22.724766+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -196,11 +181,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:13.602712+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -225,9 +205,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:21.969792+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:22.724766+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://tuanwei.xjtu.edu.cn/passage?id=1798",
@@ -235,7 +220,7 @@
    "site": "校团委",
    "date": "2010-01-09",
    "source": "西安交通大学团委",
-   "fetchedAt": "2026-12-29T07:18:21.950593+00:00",
+   "fetchedAt": "2026-12-30T06:39:21.730436+00:00",
    "status": "empty",
    "error": "empty_content",
    "contentHash": "f3b8131d8e8f3703cdd6a89d47701e09a142bacd86905e21ecc0485a0d8b9413",
@@ -256,11 +241,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "empty",
-     "error": "empty_content",
-     "fetchedAt": "2026-12-24T06:16:11.633843+00:00"
-    },
     {
      "status": "empty",
      "error": "empty_content",
@@ -285,9 +265,14 @@
      "status": "empty",
      "error": "empty_content",
      "fetchedAt": "2026-12-29T07:18:21.950593+00:00"
+    },
+    {
+     "status": "empty",
+     "error": "empty_content",
+     "fetchedAt": "2026-12-30T06:39:21.730436+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6086.htm",
@@ -295,7 +280,7 @@
    "site": "研究生院",
    "date": "2019-03-26",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-29T07:18:21.174295+00:00",
+   "fetchedAt": "2026-12-30T06:39:20.840860+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -316,11 +301,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:11.626255+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -345,9 +325,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:21.174295+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:20.840860+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6254.htm",
@@ -355,7 +340,7 @@
    "site": "研究生院",
    "date": "2019-05-28",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-29T07:18:19.878501+00:00",
+   "fetchedAt": "2026-12-30T06:39:20.567951+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -376,11 +361,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:11.611761+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -405,9 +385,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:19.878501+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:20.567951+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6325.htm",
@@ -415,7 +400,7 @@
    "site": "研究生院",
    "date": "2019-07-08",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-29T07:18:19.873369+00:00",
+   "fetchedAt": "2026-12-30T06:39:19.681560+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -436,11 +421,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:09.822346+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -465,9 +445,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:19.873369+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:19.681560+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/6655.htm",
@@ -475,7 +460,7 @@
    "site": "研究生院",
    "date": "2020-01-07",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-29T07:18:19.357847+00:00",
+   "fetchedAt": "2026-12-30T06:39:18.957425+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -496,11 +481,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:09.271797+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -525,9 +505,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:19.357847+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:18.957425+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8024.htm",
@@ -535,7 +520,7 @@
    "site": "研究生院",
    "date": "2021-05-12",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-29T07:18:18.055584+00:00",
+   "fetchedAt": "2026-12-30T06:39:18.727192+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -556,11 +541,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:08.804969+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -585,9 +565,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:18.055584+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:18.727192+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://gs.xjtu.edu.cn/info/1179/8522.htm",
@@ -595,7 +580,7 @@
    "site": "研究生院",
    "date": "2021-11-24",
    "source": "gs_competitions",
-   "fetchedAt": "2026-12-29T07:18:17.852137+00:00",
+   "fetchedAt": "2026-12-30T06:39:17.670619+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -616,11 +601,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:08.102922+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -645,9 +625,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:17.852137+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:17.670619+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1191&wbnewsid=4399",
@@ -655,7 +640,7 @@
    "site": "实践教学中心",
    "date": "2025-01-03",
    "source": "pec",
-   "fetchedAt": "2026-12-29T07:18:17.821098+00:00",
+   "fetchedAt": "2026-12-30T06:39:17.350332+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -676,11 +661,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:07.614939+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -705,9 +685,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:17.821098+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:17.350332+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://xmtxy.xjtu.edu.cn/info/1013/10590.htm",
@@ -715,7 +700,7 @@
    "site": "实践教学中心",
    "date": "2025-04-29",
    "source": "pec",
-   "fetchedAt": "2026-12-29T07:18:16.477837+00:00",
+   "fetchedAt": "2026-12-30T06:39:17.053086+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -736,11 +721,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-24T06:16:07.153954+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -765,9 +745,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-29T07:18:16.477837+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-30T06:39:17.053086+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "http://pec.xjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1190&wbnewsid=5152",
@@ -775,7 +760,7 @@
    "site": "实践教学中心",
    "date": "2026-03-26",
    "source": "pec",
-   "fetchedAt": "2026-12-29T07:18:16.475168+00:00",
+   "fetchedAt": "2026-12-30T06:39:16.506998+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -796,11 +781,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:06.733082+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -825,9 +805,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:16.475168+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:16.506998+00:00"
     }
    ],
-   "totalAttempts": 51
+   "totalAttempts": 52
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/132.html",
@@ -835,7 +820,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-08",
    "source": "robocon",
-   "fetchedAt": "2026-12-29T07:18:16.473162+00:00",
+   "fetchedAt": "2026-12-30T06:39:16.400088+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -856,11 +841,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:06.584549+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -885,9 +865,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:16.473162+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:16.400088+00:00"
     }
    ],
-   "totalAttempts": 51
+   "totalAttempts": 52
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10511.htm",
@@ -895,7 +880,7 @@
    "site": "教务处",
    "date": "2026-10-14",
    "source": "jwc",
-   "fetchedAt": "2026-12-29T07:18:16.179216+00:00",
+   "fetchedAt": "2026-12-30T06:39:15.901129+00:00",
    "status": "failed",
    "error": "HTTP 404",
    "contentHash": "",
@@ -916,11 +901,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "HTTP 404",
-     "fetchedAt": "2026-12-24T06:16:06.356469+00:00"
-    },
     {
      "status": "failed",
      "error": "HTTP 404",
@@ -945,9 +925,14 @@
      "status": "failed",
      "error": "HTTP 404",
      "fetchedAt": "2026-12-29T07:18:16.179216+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-30T06:39:15.901129+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/133.html",
@@ -955,7 +940,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-20",
    "source": "robocon",
-   "fetchedAt": "2026-12-29T07:18:14.638001+00:00",
+   "fetchedAt": "2026-12-30T06:39:15.730871+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -976,11 +961,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:06.146484+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1005,9 +985,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:14.638001+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:15.730871+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/134.html",
@@ -1015,7 +1000,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-26",
    "source": "robocon",
-   "fetchedAt": "2026-12-29T07:18:14.636149+00:00",
+   "fetchedAt": "2026-12-30T06:39:14.839728+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1036,11 +1021,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:05.669140+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1065,9 +1045,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:14.636149+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:14.839728+00:00"
     }
    ],
-   "totalAttempts": 50
+   "totalAttempts": 51
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/135.html",
@@ -1075,7 +1060,7 @@
    "site": "ROBOCON官网",
    "date": "2026-10-29",
    "source": "robocon",
-   "fetchedAt": "2026-12-29T07:18:14.566698+00:00",
+   "fetchedAt": "2026-12-30T06:39:14.701793+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1096,11 +1081,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:05.556961+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1125,9 +1105,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:14.566698+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:14.701793+00:00"
     }
    ],
-   "totalAttempts": 51
+   "totalAttempts": 52
   },
   {
    "url": "https://www.ces.org.cn/html/report/26120083-1.htm",
@@ -1135,7 +1120,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-01",
    "source": "ces",
-   "fetchedAt": "2026-12-29T07:18:14.549638+00:00",
+   "fetchedAt": "2026-12-30T06:39:14.281297+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1156,11 +1141,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:04.818900+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1185,19 +1165,24 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:14.549638+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:14.281297+00:00"
     }
    ],
-   "totalAttempts": 23
+   "totalAttempts": 24
   },
   {
-   "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
-   "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
-   "site": "中国电工技术学会",
-   "date": "2026-12-09",
-   "source": "ces",
-   "fetchedAt": "2026-12-29T07:18:13.209420+00:00",
+   "url": "https://jwc.xjtu.edu.cn/info/1103/10691.htm",
+   "title": "关于开展第二批西安交通大学“人工智能先导计划”未来教学综改项目立项答辩的通知",
+   "site": "教务处",
+   "date": "2026-12-02",
+   "source": "jwc",
+   "fetchedAt": "2026-12-30T06:39:14.262593+00:00",
    "status": "failed",
-   "error": "ValueError:body_not_found: no configured article selector matched",
+   "error": "HTTP 404",
    "contentHash": "",
    "contentParserVersion": 2,
    "body": "",
@@ -1218,9 +1203,39 @@
    "attemptHistory": [
     {
      "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:04.774614+00:00"
-    },
+     "error": "HTTP 404",
+     "fetchedAt": "2026-12-30T06:39:14.262593+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://www.ces.org.cn/html/report/26121315-1.htm",
+   "title": "关于征集2028年第七届高校电气电子工程创新大赛全国总决赛承办单位的通知",
+   "site": "中国电工技术学会",
+   "date": "2026-12-09",
+   "source": "ces",
+   "fetchedAt": "2026-12-30T06:39:13.039467+00:00",
+   "status": "failed",
+   "error": "ValueError:body_not_found: no configured article selector matched",
+   "contentHash": "",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1245,9 +1260,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:13.209420+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:13.039467+00:00"
     }
    ],
-   "totalAttempts": 17
+   "totalAttempts": 18
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/141.html",
@@ -1255,7 +1275,7 @@
    "site": "ROBOCON官网",
    "date": "2026-12-16",
    "source": "robocon",
-   "fetchedAt": "2026-12-29T07:18:13.199911+00:00",
+   "fetchedAt": "2026-12-30T06:39:13.039132+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1276,11 +1296,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:04.618734+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1305,9 +1320,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:13.199911+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:13.039132+00:00"
     }
    ],
-   "totalAttempts": 10
+   "totalAttempts": 11
   },
   {
    "url": "https://www.ces.org.cn/html/report/26122548-1.htm",
@@ -1315,7 +1335,7 @@
    "site": "中国电工技术学会",
    "date": "2026-12-23",
    "source": "ces",
-   "fetchedAt": "2026-12-29T07:18:13.194294+00:00",
+   "fetchedAt": "2026-12-30T06:39:13.038713+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1360,9 +1380,14 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:13.194294+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:13.038713+00:00"
     }
    ],
-   "totalAttempts": 5
+   "totalAttempts": 6
   },
   {
    "url": "https://www.robocon.org.cn/sys-nd/142.html",
@@ -1370,7 +1395,7 @@
    "site": "ROBOCON官网",
    "date": "2026-12-23",
    "source": "robocon",
-   "fetchedAt": "2026-12-29T07:18:12.941997+00:00",
+   "fetchedAt": "2026-12-30T06:39:13.016672+00:00",
    "status": "failed",
    "error": "ValueError:body_not_found: no configured article selector matched",
    "contentHash": "",
@@ -1391,11 +1416,6 @@
    "qq": "",
    "attempts": 1,
    "attemptHistory": [
-    {
-     "status": "failed",
-     "error": "ValueError:body_not_found: no configured article selector matched",
-     "fetchedAt": "2026-12-24T06:16:01.921178+00:00"
-    },
     {
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
@@ -1420,9 +1440,458 @@
      "status": "failed",
      "error": "ValueError:body_not_found: no configured article selector matched",
      "fetchedAt": "2026-12-29T07:18:12.941997+00:00"
+    },
+    {
+     "status": "failed",
+     "error": "ValueError:body_not_found: no configured article selector matched",
+     "fetchedAt": "2026-12-30T06:39:13.016672+00:00"
     }
    ],
-   "totalAttempts": 7
+   "totalAttempts": 8
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1383/16085.htm",
+   "title": "\"电气之光大讲堂\"第22期：可再生电力驱动的等离子体绿色化工",
+   "site": "电气学院",
+   "date": "2026-12-29",
+   "source": "ee_yjs",
+   "fetchedAt": "2026-12-30T06:39:11.618954+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "96b213a8cff8a2af70734b942ece525328924e98732203165cc7c93e50ff1f45",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: center\"><img src=\"https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png\" width=\"800\" vsbhref=\"vurl\" vurl=\"/_vsl/F07890F03352C39F73006CEAA2D98966/CF12ACA8/AAE21\" vheight=\"\" vwidth=\"800\" orisrc=\"https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png\" class=\"img_vsb_content\"></p> \r\n   <p style=\"text-align: center;\"><br></p> \r\n  </div>",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [
+    {
+     "url": "https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-30T06:39:11.618954+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://ee.xjtu.edu.cn/info/1382/16084.htm",
+   "title": "\"电气之光大讲堂\"第22期：可再生电力驱动的等离子体绿色化工",
+   "site": "电气学院",
+   "date": "2026-12-29",
+   "source": "ee_bks",
+   "fetchedAt": "2026-12-30T06:39:11.618387+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "96b213a8cff8a2af70734b942ece525328924e98732203165cc7c93e50ff1f45",
+   "contentParserVersion": 2,
+   "body": "",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"text-align: center\"><img src=\"https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png\" width=\"800\" vsbhref=\"vurl\" vurl=\"/_vsl/F07890F03352C39F73006CEAA2D98966/CF12ACA8/AAE21\" vheight=\"\" vwidth=\"800\" orisrc=\"https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png\" class=\"img_vsb_content\"></p> \r\n   <p style=\"text-align: center;\"><br></p> \r\n  </div>",
+   "bodyLen": 0,
+   "excerpt": "",
+   "paragraphs": [],
+   "tables": [],
+   "blocks": [],
+   "images": [
+    {
+     "url": "https://ee.xjtu.edu.cn/__local/F/07/89/0F03352C39F73006CEAA2D98966_CF12ACA8_AAE21.png",
+     "alt": "",
+     "context": ""
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-30T06:39:11.618387+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1103/10754.htm",
+   "title": "关于开展2026年西安交通大学本科教学改革研究项目立项工作的通知",
+   "site": "教务处",
+   "date": "2026-12-29",
+   "source": "jwc",
+   "fetchedAt": "2026-12-30T06:39:11.617873+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "ec1d278008c7e06764e32e579f6618bb34621234afa29099cef2c9628fbb5642",
+   "contentParserVersion": 2,
+   "body": "各学院（部、中心）及有关单位：\n以习近平新时代中国特色社会主义思想为指导，服务学校“双一流”建设和“十五五”规划实施，围绕立德树人根本任务，深化教育教学改革，探索人才培养新模式，进一步提高人才培养质量，提高教师教学水平，培育优秀教学成果，学校决定启动2026年“西安交通大学本科教学改革研究项目”（以下简称“教改项目”）立项工作。现将具体工作安排如下：\n一、立项范围\n本次教改项目分为常规项目和专项项目。常规项目主要围绕创新人才培养模式改革等，强化内涵建设，发挥改革示范作用。专项项目主要围绕拔尖人才培养、未来技术学院人才培养、中外合作办学、国际教育等进行研究与改革试点。\n研究内容参照《2026年西安交通大学本科教学改革研究项目申报指南》（以下简称“指南”，见附件1）。申报项目须明确选择某一方向为主要研究内容进行申报。各单位应结合自身教学实际情况，择优向学校推荐。\n常规项目拟立项40项，拔尖人才培养专项、中外合作办学专项、国际教育专项分别拟立项10项，未来技术学院培养专项拟立项5项。项目层次分为重点项目、一般项目。\n二、申报条件\n1.申报项目负责人应对所申报项目的相关问题、国内外教学改革研究动态、我国高等教育相关政策等有相当的认识和了解，具备良好的组织协调能力。为保证项目研究的质量，项目负责人仅限主持1项。\n2.项目组成员应了解国内外高等教育教学规律，熟悉教育教学现状，具有一定的教学研究与改革经验。项目组应规模适度、梯队合理，项目成员人数不超过6人（不含负责人）。鼓励教学一线的教师积极申报并参与教改项目研究工作。\n3.教改项目不能多头申报、重复立项。学校已立项且尚未结题的其他各类教改项目（包括“智课”项目、课程思政专项、首批项目制教学改革专项等），项目负责人不能申报本项目，学校将进行逐一审核。\n4.申报项目的教学改革方案要切实可行，并具有示范作用和推广价值。校级教改项目将作为推荐省级教改项目的重要支撑，鼓励建设成效突出的教改项目申报各级教学成果奖项。\n三、项目管理\n1.为加大教学改革力度，学校将每年立项本科教学改革研究项目。项目建设期一般为2年，具体以立项和结题时间为准。\n⒉学校对批准立项的项目提供经费支持（常规项目），专项项目由对应组织单位提供经费支持。经费管理实行分期拨付、滚动资助的形式。对工作进展好的项目增加经费支持，对进展不好的项目，减少或终止经费资助甚至撤销。\n3.学校将对常规项目和专项项目组织统一结题验收，验收为“延期”“不合格”的项目，取消该项目负责人下一次教改项目申报资格。\n4.项目实行项目负责人和项目承担单位教学院长共同负责制。项目承担单位应提供必要条件，确保项目按计划完成。联合申报单位应协调好主持单位与参与单位之间的关系，明确研究分工和经费分配情况。\n四、申报程序\n1.请申报人登录本科教学项目管理系统（https://jxxmgl.xjtu.edu.cn/）提交《西安交通大学本科教学改革研究项目申请书》（附件2），各学院组织初评并根据限额进行推荐。申报书经学院教学副院长签字盖章并在系统内审核通过后完成报送。\n申报截止时间：2027年3月1日，逾期系统自动关闭。本次申报无需提交纸质版材料。\n2.各学院申报推荐名额详见附件3。学校将组织专家评审并公示。批准立项的项目由学校与项目负责人及所在单位签订三方项目任务书。\n五、联系方式\n如有疑问，请联系对应联系人：\n1.常规项目（教务处）\n吴愿晶，82668306，yuanjing96@xjtu.edu.cn\n2.拔尖专项（钱学森学院）\n程杉杉，82668600，chengshanshan@xjtu.edu.cn\n3.未来技术专项（未来技术学院）\n李熠凡，82663924/88963501，wxpyb@xjtu.edu.cn\n4.中外合作办学专项（西交米兰学院）\n赵莉莎，88960095，zhaolisha@xjtu.edu.cn\n5.国际教育专项（国际教育学院）\n邓甜，82663580，dengtian@xjtu.edu.cn\n附件：1.2026年西安交通大学本科教学改革研究项目申报指南\n2.2026年西安交通大学本科教学改革研究项目申请书\n3.各单位申报推荐名额\n教务处\n2026年12月29日",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">各学院（部</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">、</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">中心）及有关单位：</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">以习近平新时代中国特色社会主义思想为指导，服务学校</span><span style=\"font-family:仿宋_GB2312\">“双一流”建设和“</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">十五五</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">”规划实施，围绕立德树人根本任务，深化教育教学改革，探索人才培养新模式，进一步提高人才培养质量，提高教师教学水平，培育优秀教学成果，学校决定启动</span><span style=\"font-family:Times New Roman\">202</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">6</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">年</span><span style=\"font-family:仿宋_GB2312\">“西安交通大学本科教学改革研究项目”（以下简称“教改项目”）立项工作。现将具体工作安排如下：</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:黑体;font-size:21px\">一、立项范围</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">本次教改项目分为常规项目和专项</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。常规项目主要围绕创新人才培养模式改革等，强化内涵建设，发挥改革示范作用。专项</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">主要围绕拔尖人才培养、未来技术学院人才培养、中外合作办学、国际教育等进行研究与改革试点。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">研究内容</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">参照《</span><span style=\"font-family:Times New Roman\">202</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">6</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">年西安交通大学本科教学改革研究项目申报指南》（以下简称</span><span style=\"font-family:仿宋_GB2312\">“指南”，见附件</span><span style=\"font-family:Times New Roman\">1</span><span style=\"font-family:仿宋_GB2312\">）</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">申报项目须明确</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">选择</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">某一方向</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">为主要研究内容</span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\">进行申报。各单位应结合自身教学实际情况，择优向学校推荐。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">常规项目拟立项</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">40</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">项，拔尖人才培养专项</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">、</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">中外合作办学专项</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">、国际教育专项</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">分别</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">拟立项</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">10</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">项，未来技术</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">学院</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">培养专项拟立项</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">5</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">项。</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">层次</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">分为重点项目、一般项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:黑体;font-size:21px\">二、申报条件</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">1.</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">申报项目负责人应对所申报项目的相关问题、国内外教学改革研究动态、我国高等教育相关政策等有相当的认识和了解</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">，</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">具备良好的组织协调能力。为保证项目研究的质量，</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">项目负责人</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">仅限主持</span><span style=\"font-family:Times New Roman\">1</span><span style=\"font-family:仿宋_GB2312\">项</span></span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">2.</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">项目组成员应了解国内外高等教育教学规律，熟悉教育教学现状，具有一定的教学研究与改革</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">经验</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。项目组应规模适度、梯队合理，</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">项目成员</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">人数不超过</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:Times New Roman\">6</span></span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">人</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">（</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">不含负责人</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">）</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">。</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">鼓励教学一线的教师积极申报并参与教改项目研究工作。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:Times New Roman\">3.</span></span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">教改项目不能多头申报、重复立项</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">。</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">学校</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">已</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">立项且尚未结题的</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">其他各类教改项目</span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">（包括</span><span style=\"font-family:仿宋_GB2312\">“智课”项目、课程思政专项、首批项目制教学改革专项等），</span></span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">项目负责人</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">不</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">能</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">申报本项目</span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\">，学校将进行逐一审核</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:Times New Roman\">4.</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">申报项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">的</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">教学改革</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">方案</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">要</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">切实可行，并具有示范作用和推广价值</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">。</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">校级教改项目将作为推荐省级教改项目的重要支撑</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">，</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">鼓励建设成效突出的教改项目申报各级教学成果奖项。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:黑体;font-size:21px\">三</span><span style=\"font-family:黑体;font-size:21px\">、项目管理</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">1.</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">为加大教学改革力度</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">，</span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">学校将每年立项本科教学改革研究项目。</span></strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">项目</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:仿宋_GB2312\">建设期一般为</span><span style=\"font-family:Times New Roman\">2</span><span style=\"font-family:仿宋_GB2312\">年，</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">具体以立项和结题时间为准。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">⒉</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">学校对批准立项的项目提供经费支持（常规项目），</span><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">专项项目</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">由对应组织单位提供经费支持。经费管理实行分期拨付、滚动资助的形式。对工作进展好的项目增加经费支持，对进展不好的项目，减少或终止经费资助甚至撤销。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">3.</span><span style=\"font-family:仿宋_GB2312\">学校将对</span></span><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">常规项目</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">和专项项目组织统一结题验收</span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\">，</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">验收为</span><span style=\"font-family:仿宋_GB2312\">“延期”“不合格”的项目，取消该项目负责人下一次教改项目申报资格。</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">4.</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">项目实行项目负责人和项目承担单位教学院长共同负责制。项目承担单位应提供必要条件，确保项目按计划完成。联合申报单位应协调好主持单位与参与单位之间的关系，明确研究分工和经费分配情况。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:黑体;font-size:21px\">四</span><span style=\"font-family:黑体;font-size:21px\">、申报程序</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">1</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">.</span><span style=\"font-family:仿宋_GB2312\">请</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">申报人登录本科教学项目管理系统（</span><span style=\"font-family:Times New Roman\">https://jxxmgl.xjtu.edu.cn/</span><span style=\"font-family:仿宋_GB2312\">）提交</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">《西安交通大学本科教学改革研究项目申请书》（附件</span><span style=\"font-family:Times New Roman\">2</span><span style=\"font-family:仿宋_GB2312\">）</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">，各学院组织初评并根据限额进行推荐。申报书经学院教学副院长签字盖章并在系统内审核通过后完成报送。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">申报截止时间：</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:Times New Roman\">202</span></span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:Times New Roman\">7</span></span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">年</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:Times New Roman\">3</span></span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">月</span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:Times New Roman\">1</span></span></strong><strong><span style=\"font-family: 仿宋_gb2312;font-size: 21px\">日</span></strong><span style=\"font-family:仿宋_gb2312;font-size:21px\">，</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">逾期</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">系统自动关闭</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">本次申报无需提交纸质版材料。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family: 仿宋_gb2312;font-size: 21px\"><span style=\"font-family:Times New Roman\">2.</span><span style=\"font-family:仿宋_GB2312\">各学院申报推荐名额详见附件</span><span style=\"font-family:Times New Roman\">3</span><span style=\"font-family:仿宋_GB2312\">。</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">学校</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">将</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">组织</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">专家</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">评审</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">并</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">公示</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">。</span><span style=\"font-family:仿宋_gb2312;font-size:21px\">批准立项的项目由学校与项目负责人及所在单位签订三方项目任务书。</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:黑体;font-size:21px\">五</span><span style=\"font-family:黑体;font-size:21px\">、联系方式</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">如有疑问，请联系对应联系人：</span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">1.</span><span style=\"font-family:仿宋_GB2312\">常规项目（教务处）</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">吴愿晶，</span><span style=\"font-family:Times New Roman\">82668306</span><span style=\"font-family:仿宋_GB2312\">，</span><span style=\"font-family:Times New Roman\">yuanjing96@xjtu.edu.cn</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">2.</span><span style=\"font-family:仿宋_GB2312\">拔尖专项（钱学森学院）</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">程杉杉，</span><span style=\"font-family:Times New Roman\">82668600</span><span style=\"font-family:仿宋_GB2312\">，</span><span style=\"font-family:Times New Roman\">chengshanshan@xjtu.edu.cn</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">3.</span><span style=\"font-family:仿宋_GB2312\">未来技术专项（未来技术学院）</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">李熠凡，</span><span style=\"font-family:Times New Roman\">82663924/88963501</span><span style=\"font-family:仿宋_GB2312\">，</span><span style=\"font-family:Times New Roman\">wxpyb@xjtu.edu.cn</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">4.</span><span style=\"font-family:仿宋_GB2312\">中外合作办学专项（西交米兰学院）</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">赵莉莎，</span><span style=\"font-family:Times New Roman\">88960095</span><span style=\"font-family:仿宋_GB2312\">，</span><span style=\"font-family:Times New Roman\">zhaolisha@xjtu.edu.cn</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">5</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">.</span><span style=\"font-family:仿宋_GB2312\">国际教育专项（国际教育学院）</span></span></p> \r\n   <p style=\"text-indent:43px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">邓甜</span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">，</span><span style=\"font-family:Times New Roman\">82663580</span><span style=\"font-family:仿宋_GB2312\">，</span><span style=\"font-family:Times New Roman\">dengtian@xjtu.edu.cn</span></span></p> \r\n   <p style=\"line-height:37px\"><br></p> \r\n   <p style=\"line-height:37px\"><br></p> \r\n   <p style=\"line-height:37px\"><span style=\"font-family:仿宋_gb2312;letter-spacing:-1px;font-size:21px\">附件：</span><span style=\"font-family:仿宋_gb2312;letter-spacing:-1px;font-size:21px\"><span style=\"font-family:Times New Roman\">1.202</span></span><span style=\"font-family:仿宋_gb2312;letter-spacing:-1px;font-size:21px\"><span style=\"font-family:Times New Roman\">6</span></span><span style=\"font-family:仿宋_gb2312;letter-spacing:-1px;font-size:21px\">年西安交通大学本科教学改革研究项目申报指南</span></p> \r\n   <p style=\"text-indent:60px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;letter-spacing:-1px;font-size:21px\"><span style=\"font-family:Times New Roman\">2.202</span></span><span style=\"font-family:仿宋_gb2312;letter-spacing:-1px;font-size:21px\"><span style=\"font-family:Times New Roman\">6</span></span><span style=\"font-family:仿宋_gb2312;letter-spacing:-1px;font-size:21px\">年西安交通大学本科教学改革研究项目申请书</span></p> \r\n   <p style=\"text-indent:60px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;letter-spacing:-1px;font-size:21px\"><span style=\"font-family:Times New Roman\">3</span></span><span style=\"font-family:仿宋_gb2312;letter-spacing:-1px;font-size:21px\"><span style=\"font-family:Times New Roman\">.</span></span><span style=\"font-family:仿宋_gb2312;letter-spacing:-1px;font-size:21px\">各单位申报推荐名额</span></p> \r\n   <p style=\"line-height:37px\"><br></p> \r\n   <p style=\"line-height:37px\"><br></p> \r\n   <p style=\"text-indent:363px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\">                     教务处</span></p> \r\n   <p style=\"text-indent:320px;line-height:37px\"><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">                                            202</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">6</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:仿宋_GB2312\">年</span><span style=\"font-family:Times New Roman\">12</span><span style=\"font-family:仿宋_GB2312\">月</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\"><span style=\"font-family:Times New Roman\">29</span></span><span style=\"font-family:仿宋_gb2312;font-size:21px\">日</span></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 1756,
+   "excerpt": "各学院（部、中心）及有关单位： 以习近平新时代中国特色社会主义思想为指导，服务学校“双一流”建设和“十五五”规划实施，围绕立德树人根本任务，深化教育教学改革，探索人才培养新模式，进一步提高人才培养质量，提高教师教学水平，培育优秀教学成果，学校决定启动2026年“西安交通大学本科教学改革研究项目”（以下简称“教改项目”）立项工作。现将具体工作安排如下： 一、立项范围 本次教改项目分为常规项目和专项项目。常规项目主要围绕创新人才培养模式改革等，强化内涵建设，发挥改革示范作用。专项项目主要围绕拔尖人才培养、未来技术学院人才培养、中外合作办学、国际教育等进行研究与改革试点。 研究内容参照《2026年西安交通大学本科教学改革研究项目申报指南》（以下简称“指南”，见附件1）。申报项目须明确选择某一方向为主要研究内容进行申报。各单位应结合自身教学实际情况，择优向学校推荐。 常规项目拟立项40项，拔尖人才培养专项、中外合作办学专项、国际教育专项分别拟立项10项，未来技术学院培养专项拟立项5项。项目层次分为重点项目、一般项目。",
+   "paragraphs": [
+    "各学院（部、中心）及有关单位：",
+    "以习近平新时代中国特色社会主义思想为指导，服务学校“双一流”建设和“十五五”规划实施，围绕立德树人根本任务，深化教育教学改革，探索人才培养新模式，进一步提高人才培养质量，提高教师教学水平，培育优秀教学成果，学校决定启动2026年“西安交通大学本科教学改革研究项目”（以下简称“教改项目”）立项工作。现将具体工作安排如下：",
+    "一、立项范围",
+    "本次教改项目分为常规项目和专项项目。常规项目主要围绕创新人才培养模式改革等，强化内涵建设，发挥改革示范作用。专项项目主要围绕拔尖人才培养、未来技术学院人才培养、中外合作办学、国际教育等进行研究与改革试点。",
+    "研究内容参照《2026年西安交通大学本科教学改革研究项目申报指南》（以下简称“指南”，见附件1）。申报项目须明确选择某一方向为主要研究内容进行申报。各单位应结合自身教学实际情况，择优向学校推荐。",
+    "常规项目拟立项40项，拔尖人才培养专项、中外合作办学专项、国际教育专项分别拟立项10项，未来技术学院培养专项拟立项5项。项目层次分为重点项目、一般项目。",
+    "二、申报条件",
+    "1.申报项目负责人应对所申报项目的相关问题、国内外教学改革研究动态、我国高等教育相关政策等有相当的认识和了解，具备良好的组织协调能力。为保证项目研究的质量，项目负责人仅限主持1项。",
+    "2.项目组成员应了解国内外高等教育教学规律，熟悉教育教学现状，具有一定的教学研究与改革经验。项目组应规模适度、梯队合理，项目成员人数不超过6人（不含负责人）。鼓励教学一线的教师积极申报并参与教改项目研究工作。",
+    "3.教改项目不能多头申报、重复立项。学校已立项且尚未结题的其他各类教改项目（包括“智课”项目、课程思政专项、首批项目制教学改革专项等），项目负责人不能申报本项目，学校将进行逐一审核。",
+    "4.申报项目的教学改革方案要切实可行，并具有示范作用和推广价值。校级教改项目将作为推荐省级教改项目的重要支撑，鼓励建设成效突出的教改项目申报各级教学成果奖项。",
+    "三、项目管理",
+    "1.为加大教学改革力度，学校将每年立项本科教学改革研究项目。项目建设期一般为2年，具体以立项和结题时间为准。",
+    "⒉学校对批准立项的项目提供经费支持（常规项目），专项项目由对应组织单位提供经费支持。经费管理实行分期拨付、滚动资助的形式。对工作进展好的项目增加经费支持，对进展不好的项目，减少或终止经费资助甚至撤销。",
+    "3.学校将对常规项目和专项项目组织统一结题验收，验收为“延期”“不合格”的项目，取消该项目负责人下一次教改项目申报资格。",
+    "4.项目实行项目负责人和项目承担单位教学院长共同负责制。项目承担单位应提供必要条件，确保项目按计划完成。联合申报单位应协调好主持单位与参与单位之间的关系，明确研究分工和经费分配情况。",
+    "四、申报程序",
+    "1.请申报人登录本科教学项目管理系统（https://jxxmgl.xjtu.edu.cn/）提交《西安交通大学本科教学改革研究项目申请书》（附件2），各学院组织初评并根据限额进行推荐。申报书经学院教学副院长签字盖章并在系统内审核通过后完成报送。",
+    "申报截止时间：2027年3月1日，逾期系统自动关闭。本次申报无需提交纸质版材料。",
+    "2.各学院申报推荐名额详见附件3。学校将组织专家评审并公示。批准立项的项目由学校与项目负责人及所在单位签订三方项目任务书。",
+    "五、联系方式",
+    "如有疑问，请联系对应联系人：",
+    "1.常规项目（教务处）",
+    "吴愿晶，82668306，yuanjing96@xjtu.edu.cn",
+    "2.拔尖专项（钱学森学院）",
+    "程杉杉，82668600，chengshanshan@xjtu.edu.cn",
+    "3.未来技术专项（未来技术学院）",
+    "李熠凡，82663924/88963501，wxpyb@xjtu.edu.cn",
+    "4.中外合作办学专项（西交米兰学院）",
+    "赵莉莎，88960095，zhaolisha@xjtu.edu.cn",
+    "5.国际教育专项（国际教育学院）",
+    "邓甜，82663580，dengtian@xjtu.edu.cn",
+    "附件：1.2026年西安交通大学本科教学改革研究项目申报指南",
+    "2.2026年西安交通大学本科教学改革研究项目申请书",
+    "3.各单位申报推荐名额",
+    "教务处",
+    "2026年12月29日"
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    },
+    {
+     "type": "paragraph",
+     "index": 11
+    },
+    {
+     "type": "paragraph",
+     "index": 12
+    },
+    {
+     "type": "paragraph",
+     "index": 13
+    },
+    {
+     "type": "paragraph",
+     "index": 14
+    },
+    {
+     "type": "paragraph",
+     "index": 15
+    },
+    {
+     "type": "paragraph",
+     "index": 16
+    },
+    {
+     "type": "paragraph",
+     "index": 17
+    },
+    {
+     "type": "paragraph",
+     "index": 18
+    },
+    {
+     "type": "paragraph",
+     "index": 19
+    },
+    {
+     "type": "paragraph",
+     "index": 20
+    },
+    {
+     "type": "paragraph",
+     "index": 21
+    },
+    {
+     "type": "paragraph",
+     "index": 22
+    },
+    {
+     "type": "paragraph",
+     "index": 23
+    },
+    {
+     "type": "paragraph",
+     "index": 24
+    },
+    {
+     "type": "paragraph",
+     "index": 25
+    },
+    {
+     "type": "paragraph",
+     "index": 26
+    },
+    {
+     "type": "paragraph",
+     "index": 27
+    },
+    {
+     "type": "paragraph",
+     "index": 28
+    },
+    {
+     "type": "paragraph",
+     "index": 29
+    },
+    {
+     "type": "paragraph",
+     "index": 30
+    },
+    {
+     "type": "paragraph",
+     "index": 31
+    },
+    {
+     "type": "paragraph",
+     "index": 32
+    },
+    {
+     "type": "paragraph",
+     "index": 33
+    },
+    {
+     "type": "paragraph",
+     "index": 34
+    },
+    {
+     "type": "paragraph",
+     "index": 35
+    },
+    {
+     "type": "paragraph",
+     "index": 36
+    }
+   ],
+   "images": [],
+   "attachments": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748885",
+     "text": "附件1 2026年西安交通大学本科教学改革研究项目指南.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748887",
+     "text": "附件2 2026年西安交通大学本科教学改革研究项目申请书.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748888",
+     "text": "附件3 各单位申报推荐名额.docx",
+     "kind": "file"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748885",
+     "text": "附件1 2026年西安交通大学本科教学改革研究项目指南.docx",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748887",
+     "text": "附件2 2026年西安交通大学本科教学改革研究项目申请书.doc",
+     "kind": "file"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1968706210&wbfileid=18748888",
+     "text": "附件3 各单位申报推荐名额.docx",
+     "kind": "file"
+    }
+   ],
+   "contact": "",
+   "phone": "",
+   "email": "yuanjing96@xjtu.edu.cn",
+   "qq": "",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-30T06:39:11.617873+00:00"
+    }
+   ],
+   "totalAttempts": 1
+  },
+  {
+   "url": "https://jwc.xjtu.edu.cn/info/1093/10753.htm",
+   "title": "通识课程推介——创意电子设计训练营",
+   "site": "教务处",
+   "date": "2026-12-29",
+   "source": "jwc_kcap",
+   "fetchedAt": "2026-12-30T06:39:11.616928+00:00",
+   "status": "success",
+   "error": "",
+   "contentHash": "ca7c53cd63aa50fc66b16c266be24dea7e9338e50c9fba9b2e1ab363d37836a4",
+   "contentParserVersion": 2,
+   "body": "实践通识类选修课：创意电子设计训练营\n课程代码：GNED107804\n课程负责人简介：\n原晓楠 高级实验师，电气工程学院高级实验师。主要从事智能仪器仪表技术、传感器测量技术方面的研究，承担“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、中国大学生工程实践与创新能力大赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品90余项，指导学生大创项目10项，指导学生竞赛获奖20余项。发表教学论文30余篇，发明专利4项。获得全国实验教学案例设计竞赛一等奖7项，最佳授课奖1项，最佳创意奖1项，西安交通大学教学成果一等奖1项。\n陈琪 实验师，电气工程学院实验师。主要从事环境监测技术、传感器测量技术方面的研究，承担“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品60余项，指导学生大创项目6项，指导学生竞赛获奖10余项。发表教学论文10余篇。获得全国实验教学案例设计竞赛一等奖4项，二等奖2项，西安交通大学教学成果一等奖1项。\n课程简介：\n《创意电子设计训练营》是西安交通大学电气工程学院（电工电子国家级实验教学示范中心）开设的通识实践课程，面向全校各专业本科生，不设先修门槛，零基础即可参加。课程鼓励不同专业背景的学生自由组队，结合传感器测量、新型微处理器等知识，与自身专业领域及创意想法深度结合，完成从方案设计、硬件电路、软件编程、外观封装到答辩展示的一站式项目设计体验，把奇思妙想做成看得见、拿得出手的电子作品，为后续各类科创设计和学科竞赛活动提供技能储备，训练营已连续开设13期，参与学生1100余名，完成创意设计作品193项，是本科生入门电子设计和科创训练的有效实践平台。\n上课时间：2026-2027学年 第二学期 1-8周，星期二9-10节，星期四9-10节\n考核方式：考查\n课程咨询 QQ：1074887579。\n课程微信公众号：",
+   "bodyHtml": "<div class=\"v_news_content\"> \r\n   <p style=\"margin-top:13px;margin-bottom:8px\"><strong><span style=\"font-family:黑体;font-size:16px\">    实践通识类选修课：创意电子设计训练营</span></strong></p> \r\n   <p style=\"margin-top:13px;margin-bottom:8px\"><strong><span style=\"font-family:黑体;font-size:16px\">    课程代码：</span></strong><strong><span style=\"font-family:&#x27;times new roman&#x27;;font-size:16px\">GNED107804</span></strong></p> \r\n   <p style=\"text-align:center;margin-bottom:5px;line-height:150%\"><br></p> \r\n   <p style=\"margin-top:13px;margin-bottom:8px\"><strong><span style=\"font-family:&#x27;times new roman&#x27;;font-size:16px\"><span style=\"font-family:黑体\"></span></span></strong></p> \r\n   <p style=\"text-align: center\"><img src=\"https://jwc.xjtu.edu.cn/__local/4/B3/FB/D6ACC63D7CD46262A300DDB9FB2_F1A7B84E_515C9.png\" width=\"370\" height=\"766\" vsbhref=\"vurl\" vurl=\"/_vsl/4B3FBD6ACC63D7CD46262A300DDB9FB2/F1A7B84E/515C9\" vheight=\" 766px\" vwidth=\" 370px\" orisrc=\"https://jwc.xjtu.edu.cn/__local/F/56/19/290DB1B670DCD256B269F575560_621A6446_72F75B.png\" class=\"img_vsb_content\" style=\"width: 370px; height: 766px;\"></p> \r\n   <p style=\"margin-top:13px;margin-bottom:8px\"><strong><span style=\"font-family:&#x27;times new roman&#x27;;font-size:16px\"><span style=\"font-family:黑体\"></span></span></strong><br></p> \r\n   <p style=\"margin-top:13px;margin-bottom:8px\"><strong><span style=\"font-family:&#x27;times new roman&#x27;;font-size:16px\"><span style=\"font-family:黑体\">    课程</span></span></strong><strong><span style=\"font-family:黑体;font-size:16px\">负责人</span></strong><strong><span style=\"font-family:&#x27;times new roman&#x27;;font-size:16px\"><span style=\"font-family:黑体\">简介</span></span></strong><strong><span style=\"font-family:黑体;font-size:16px\">：</span></strong></p> \r\n   <p style=\"text-indent:29px\"><strong><span style=\"font-size: 15px\"><span style=\"font-family:宋体\">原晓楠</span> </span></strong><strong> </strong><strong><span style=\"font-size: 15px\">高级实验师，</span></strong><span style=\"font-size: 15px\"><span style=\"font-family:宋体\">电气工程学院高级实验师。主要从事智能仪器仪表技术、传感器测量技术方面的研究，承担</span><span style=\"font-family:宋体\">“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、中国大学生工程实践与创新能力大赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品</span></span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">90</span><span style=\"font-size: 15px\"><span style=\"font-family:宋体\">余项，指导学生大创项目</span><span style=\"font-family:Times New Roman\">1</span></span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">0</span><span style=\"font-size: 15px\">项，指导学生竞赛获奖</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">20</span><span style=\"font-size: 15px\">余项。发表教学论文</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">30</span><span style=\"font-size: 15px\">余篇，发明专利</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">4</span><span style=\"font-size: 15px\">项。获得全国实验教学案例设计竞赛一等奖</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">7</span><span style=\"font-size: 15px\">项，最佳授课奖</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">1</span><span style=\"font-size: 15px\"><span style=\"font-family:宋体\">项，最佳创意奖</span><span style=\"font-family:Times New Roman\">1</span><span style=\"font-family:宋体\">项，西安交通大学教学成果一等奖</span><span style=\"font-family:Times New Roman\">1</span><span style=\"font-family:宋体\">项。</span></span></p> \r\n   <p style=\"text-align: center\"><img src=\"https://jwc.xjtu.edu.cn/__local/7/FA/7B/0A10A8AC5C069649A7AC4D7881D_F3887A81_1DFF1.png\" width=\"203\" height=\"242\" vsbhref=\"vurl\" vurl=\"/_vsl/7FA7B0A10A8AC5C069649A7AC4D7881D/F3887A81/1DFF1\" vheight=\" 242px\" vwidth=\" 203px\" orisrc=\"https://jwc.xjtu.edu.cn/__local/F/03/1E/A92E1F8E8761A1482B6E9828EE7_A52B561E_9105B4.png\" class=\"img_vsb_content\" style=\"width: 203px; height: 242px;\"></p> \r\n   <p style=\"text-indent:29px\"><strong><span style=\"font-size: 15px\"><span style=\"font-family:宋体\">陈琪</span> </span></strong><strong> </strong><strong><span style=\"font-size: 15px\">实验师，</span></strong><span style=\"font-size: 15px\"><span style=\"font-family:宋体\">电气工程学院实验师。主要从事环境监测技术、传感器测量技术方面的研究，承担</span><span style=\"font-family:宋体\">“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品</span></span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">60</span><span style=\"font-size: 15px\"><span style=\"font-family:宋体\">余项，指导学生大创项目</span><span style=\"font-family:Times New Roman\">6</span><span style=\"font-family:宋体\">项，指导学生竞赛获奖</span></span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">10</span><span style=\"font-size: 15px\">余项。发表教学论文</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">10</span><span style=\"font-size: 15px\">余篇。获得全国实验教学案例设计竞赛一等奖</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\">4</span><span style=\"font-size: 15px\"><span style=\"font-family:宋体\">项，二等奖</span><span style=\"font-family:Times New Roman\">2</span><span style=\"font-family:宋体\">项，西安交通大学教学成果一等奖</span><span style=\"font-family:Times New Roman\">1</span><span style=\"font-family:宋体\">项。</span></span></p> \r\n   <p style=\"text-indent:29px\"><span style=\"font-family: 黑体; font-size: 16px; font-weight: bold;\">课程简介</span><strong><span style=\"font-family:黑体;font-size:16px\">：</span></strong></p> \r\n   <p style=\"margin-bottom:5px;text-indent:29px;line-height:150%\"><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\"><span style=\"font-family:宋体\">《创意电子设计训练营》是西安交通大学电气工程学院（电工电子国家级实验教学示范中心）开设的通识实践课程，面向全校各专业本科生，不设先修门槛，零基础即可参加。课程鼓励不同专业背景的学生自由组队，结合传感器测量、新型微处理器等知识，与自身专业领域及创意想法深度结合，完成从方案设计、硬件电路、软件编程、外观封装到答辩展示的一站式项目设计体验，把奇思妙想做成看得见、拿得出手的电子作品</span></span><span style=\"font-size: 15px\">，为后续各类科创设计和学科竞赛活动提供技能储备，训练营</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\"><span style=\"font-family:宋体\">已连续开设</span>13<span style=\"font-family:宋体\">期，参与学生</span><span style=\"font-family:Times New Roman\">1100</span><span style=\"font-family:宋体\">余名，完成创意设计作品</span><span style=\"font-family:Times New Roman\">193</span><span style=\"font-family:宋体\">项</span></span><span style=\"font-size: 15px\">，是本科生入门电子设计和科创训练的有效实践平台</span><span style=\"font-family:&#x27;times new roman&#x27;;font-size:15px\"><span style=\"font-family:宋体\">。</span></span></p> \r\n   <p style=\"margin-bottom:5px;line-height:150%\"><strong><span style=\"font-size: 15px\">上课时间：</span></strong><span style=\"font-size: 15px\">2026-2027学年 第二学期 1-8周，星期二9-10节，星期四9-10节</span></p> \r\n   <p style=\"margin-bottom:5px;line-height:150%\"><strong><span style=\"font-size: 15px\">考核方式：</span></strong><span style=\"font-size: 15px\">考查</span></p> \r\n   <p style=\"margin-bottom:5px;line-height:150%\"><span style=\"font-size: 15px\">课程咨询 QQ：1074887579。</span></p> \r\n   <p style=\"margin-bottom:5px;line-height:150%\"><span style=\"font-size: 15px\">课程微信公众号：</span></p> \r\n   <p style=\"margin-bottom:5px;line-height:150%\"><span style=\"font-size: 15px\"></span></p> \r\n   <p style=\"text-align: center\"><img src=\"https://jwc.xjtu.edu.cn/__local/1/A8/09/34485C90383B262E7B032BF3E01_E7753620_B5EE.png\" width=\"179\" height=\"191\" vsbhref=\"vurl\" vurl=\"/_vsl/1A80934485C90383B262E7B032BF3E01/E7753620/B5EE\" vheight=\" 191px\" vwidth=\" 179px\" orisrc=\"https://jwc.xjtu.edu.cn/__local/1/A8/09/34485C90383B262E7B032BF3E01_E7753620_B5EE.png\" class=\"img_vsb_content\" style=\"width: 179px; height: 191px;\"></p> \r\n   <p style=\"margin-bottom:5px;line-height:150%\"><span style=\"font-size: 15px\"></span><br></p> \r\n   <p style=\"margin-bottom:5px;text-indent:29px;line-height:150%\"><br></p> \r\n   <p><br></p> \r\n  </div>",
+   "bodyLen": 887,
+   "excerpt": "实践通识类选修课：创意电子设计训练营 课程代码：GNED107804 课程负责人简介： 原晓楠 高级实验师，电气工程学院高级实验师。主要从事智能仪器仪表技术、传感器测量技术方面的研究，承担“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、中国大学生工程实践与创新能力大赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品90余项，指导学生大创项目10项，指导学生竞赛获奖20余项。发表教学论文30余篇，发明专利4项。获得全国实验教学案例设计竞赛一等奖7项，最佳授课奖1项，最佳创意奖1项，西安交通大学教学成果一等奖1项。 陈琪 实验师，电气工程学院实验师。主要从事环境监测技术、传感器测量技术方面的研究，承担“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品60余项，指导学生大创项目6项，指导学生竞赛获奖10余项。",
+   "paragraphs": [
+    "实践通识类选修课：创意电子设计训练营",
+    "课程代码：GNED107804",
+    "课程负责人简介：",
+    "原晓楠 高级实验师，电气工程学院高级实验师。主要从事智能仪器仪表技术、传感器测量技术方面的研究，承担“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、中国大学生工程实践与创新能力大赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品90余项，指导学生大创项目10项，指导学生竞赛获奖20余项。发表教学论文30余篇，发明专利4项。获得全国实验教学案例设计竞赛一等奖7项，最佳授课奖1项，最佳创意奖1项，西安交通大学教学成果一等奖1项。",
+    "陈琪 实验师，电气工程学院实验师。主要从事环境监测技术、传感器测量技术方面的研究，承担“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品60余项，指导学生大创项目6项，指导学生竞赛获奖10余项。发表教学论文10余篇。获得全国实验教学案例设计竞赛一等奖4项，二等奖2项，西安交通大学教学成果一等奖1项。",
+    "课程简介：",
+    "《创意电子设计训练营》是西安交通大学电气工程学院（电工电子国家级实验教学示范中心）开设的通识实践课程，面向全校各专业本科生，不设先修门槛，零基础即可参加。课程鼓励不同专业背景的学生自由组队，结合传感器测量、新型微处理器等知识，与自身专业领域及创意想法深度结合，完成从方案设计、硬件电路、软件编程、外观封装到答辩展示的一站式项目设计体验，把奇思妙想做成看得见、拿得出手的电子作品，为后续各类科创设计和学科竞赛活动提供技能储备，训练营已连续开设13期，参与学生1100余名，完成创意设计作品193项，是本科生入门电子设计和科创训练的有效实践平台。",
+    "上课时间：2026-2027学年 第二学期 1-8周，星期二9-10节，星期四9-10节",
+    "考核方式：考查",
+    "课程咨询 QQ：1074887579。",
+    "课程微信公众号："
+   ],
+   "tables": [],
+   "blocks": [
+    {
+     "type": "paragraph",
+     "index": 0
+    },
+    {
+     "type": "paragraph",
+     "index": 1
+    },
+    {
+     "type": "paragraph",
+     "index": 2
+    },
+    {
+     "type": "paragraph",
+     "index": 3
+    },
+    {
+     "type": "paragraph",
+     "index": 4
+    },
+    {
+     "type": "paragraph",
+     "index": 5
+    },
+    {
+     "type": "paragraph",
+     "index": 6
+    },
+    {
+     "type": "paragraph",
+     "index": 7
+    },
+    {
+     "type": "paragraph",
+     "index": 8
+    },
+    {
+     "type": "paragraph",
+     "index": 9
+    },
+    {
+     "type": "paragraph",
+     "index": 10
+    }
+   ],
+   "images": [
+    {
+     "url": "https://jwc.xjtu.edu.cn/__local/4/B3/FB/D6ACC63D7CD46262A300DDB9FB2_F1A7B84E_515C9.png",
+     "alt": "",
+     "context": "课程代码：GNED107804"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/__local/7/FA/7B/0A10A8AC5C069649A7AC4D7881D_F3887A81_1DFF1.png",
+     "alt": "",
+     "context": "原晓楠 高级实验师，电气工程学院高级实验师。主要从事智能仪器仪表技术、传感器测量技术方面的研究，承担“电工电子技术实验”课程和“创意电子设计训练营”等教学工作。负责大学生创新创业训练、中国机器人及人工智能大赛、中国大学生物联网设计竞赛、中国大学生工程实践与创新能力大赛、腾飞杯等竞赛指导工作，累计指导学生完成创意电子设计作品90余项，指导学生大创项目10项，指导学生竞赛获奖20余项。发表教学论文30余篇，发明专利4项。获得全国实验教学案例设计竞赛一等奖7项，最佳授课奖1项，最佳创意奖1项，西安交通大学教学成果一等奖1项。"
+    },
+    {
+     "url": "https://jwc.xjtu.edu.cn/__local/1/A8/09/34485C90383B262E7B032BF3E01_E7753620_B5EE.png",
+     "alt": "",
+     "context": "课程微信公众号："
+    }
+   ],
+   "attachments": [],
+   "links": [],
+   "contact": "",
+   "phone": "",
+   "email": "",
+   "qq": "1074887579",
+   "attempts": 1,
+   "attemptHistory": [
+    {
+     "status": "success",
+     "error": "",
+     "fetchedAt": "2026-12-30T06:39:11.616928+00:00"
+    }
+   ],
+   "totalAttempts": 1
   },
   {
    "url": "https://jwc.xjtu.edu.cn/info/1099/10746.htm",
